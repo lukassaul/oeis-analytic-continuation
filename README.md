@@ -1,64 +1,39 @@
 # OEIS analytic-continuation survey
 
-Private research workspace for a method-versioned survey of **A000001–A010000**. The main output is a reproducible corpus of structurally justified complex-index continuations. Individual research papers require substantive mathematics beyond extending an index to a complex variable.
-
-This repository is separate from [oeis-fitting-survey](https://github.com/lukassaul/oeis-fitting-survey). Empirical orthogonal-basis fitting is outside this repository's scope.
-
-## Imported state
-
-The initial import preserves the November 7 recovery snapshot, November 8 supplemental ledger and November 8 descriptive analysis of `F(i)`. These are the bytes available in the originating conversation, **not a verified latest Library master**. No new sequence reviews or mathematical audits were performed during migration.
-
-| Record | Recovery snapshot | Supplemental batch |
-| --- | ---: | ---: |
-| Screened entries | 4,945/10,000 | 20/20 |
-| Continuations selected | 1,270/4,945 | 9/20 |
-| Complete, rigorous records | 1,066/4,945 | 9/20 |
-| Restricted-class distinguished continuations | 232/4,945 | 2/20 |
-
-The read-only validator confirms the supplement's baseline hash and that its 20 rows were pending in that recovery snapshot. Their reconstructed union has **4,965 screened, 5,035 pending, 1,279 selected, 1,075 complete/rigorous, and 234 distinguished**. It remains a derived recovery view awaiting reconciliation with the live master. There are 204 positive proof/selection audits outstanding.
-
-Earliest inherited pending accession: **A002560**. Next untouched saved supplemental cursor: **A005072**. These are different cursors; do not skip the 106 earlier gaps or treat a screened count as an accession number. Derive live counts and cursors from the loaded records.
+Private research survey of A000001–A010000, seeking structurally justified complex-index continuations and substantive mathematical results. The empirical [fitting survey](https://github.com/lukassaul/oeis-fitting-survey) is a separate project.
 
 ## Start here
 
+- [Checkpoint status](reports/STATUS.md): counts recomputed from the preserved October 30 checkpoint.
+- [Per-sequence index](data/sequence-index.csv): 10,000 accessions with separate continuation, proof, selection and literature statuses.
+- [Research queues](data/research-queues.json): inherited questions and next tests, without reranking or promotion.
+- [Methodology](docs/methodology.json): inherited criteria and scoring policy.
+- [Run summaries](data/run-summary.jsonl): concise outcomes without repeated embedded scripts.
+- [Recovery and storage](docs/RECOVERY.md): exact original-file references and restoration commands.
+
+## Which state is available?
+
+The attached checkpoint matches the repository's original backup byte for byte. It is dated **October 30, 2026**, with **4,925 screened**, **1,257 selected continuations**, **1,053 audited rigorous records**, and **204 positive proof audits outstanding**. Earliest pending is **A002560**; next untouched is **A005032**. These are historical totals, not a claim about today's live survey state.
+
+The November recovery candidate report is retained separately in `backup/oeis-research-candidates-recovery-2026-11-07.html`, together with the small A000698 audit note. The [previous README](docs/previous-readme.md) claims a later recovery/supplement union of 4,965 screened and 1,279 selected, but its referenced archives, supplement ledger, scripts and F(i) report were absent from the repository at cleanup. Those claims remain unverified; they have not been silently merged into the October summary. Obtain and reconcile the later source records before resuming from a newer cursor.
+
+## Regenerate and validate
+
+Use Python 3 with its standard library. First restore the full checkpoint using [the recovery instructions](docs/RECOVERY.md), then run:
+
 ```sh
-python3 scripts/survey_state.py --validate
-python3 -m unittest discover -s tests -v
+python3 scripts/summarize_checkpoint.py local/oeis-10000-checkpoint.json
+python3 scripts/summarize_checkpoint.py local/oeis-10000-checkpoint.json --check
 ```
 
-Both commands use the Python standard library. The validator checks file hashes, archive integrity, accession coverage, baseline guards, conflicts, inherited record preservation and descriptive-analysis consistency. It does not certify the mathematical correctness of inherited proofs.
-
-## Repository contents
-
-- `data/archives/`: byte-preserved recovery/supplement/analysis ZIPs and a lossless compressed copy of the original attachment. The recovery ZIP contains the complete 10,000-record checkpoint, three HTML reports, 20 pinned official exports and historical scripts.
-- `data/supplements/`: the complete November 8 JSON ledger, also preserved inside its original archive.
-- `data/provenance.json`: exact hashes, Library identities and known version metadata. Unavailable version guards stay null.
-- `docs/methodology.json`: methodology 2 and scoring policy 2, extracted without changes.
-- `docs/research-candidates.json`: the inherited ranked queue, without reranking or promotion.
-- `docs/RECOVERY.md`: provenance, reconciliation rules and remaining access limits.
-- `reports/recovery-view.json`: dynamically computed, explicitly qualified recovery summary.
-- `reports/fi-distribution-2026-11-08/`: the preliminary numerical summary, figure and self-contained report. Full data and original analysis scripts are in the analysis ZIP.
-
-To inspect the full checkpoint without extracting it:
-
-```python
-import json, zipfile
-with zipfile.ZipFile('data/archives/oeis-survey-recovery-2026-11-07.zip') as archive:
-    checkpoint = json.loads(archive.read('oeis-10000-checkpoint-recovery-2026-11-07.json'))
-```
-
-The archive's review scripts are historical reproducibility records with their original path assumptions and fixed batch ranges. Do not use them as incremental runners without adapting and reviewing them. The separately identified canonical research-record schema and earlier pilot files were not accessible for this migration; their identities are documented, but no replacement schema or missing audit has been fabricated.
+The script checks the pinned source hash, complete ordered accession coverage, aggregate counts and both cursors. It creates compact views; it does not certify inherited mathematical arguments. The CSV is a navigation index. Formulas, analytic domains, branches, derivations, numerical values and detailed provenance remain in the original checkpoint and must be restored for research.
 
 ## Research standards
 
-`PENDING` is never a negative result. `no_continuation_found` records a bounded investigation, not general nonexistence. A restricted-class obstruction is not an obstruction to every analytic continuation. Integer verification must be structural and exact; numerical agreement is supplementary. Arbitrary entire interpolation is excluded. Branch choices, actual offsets and exceptional terms must be explicit.
+Pending is never negative. A bounded search failure is not nonexistence. Restricted-class impossibility does not apply to all analytic continuations. Exact all-index arguments, actual offsets, exceptional terms, domains and branches must be explicit. Numerical agreement supplements proof. Arbitrary entire interpolation is excluded. Known constructions, exact complex-index publication, proof and uniqueness are separate questions. Missing publication hits do not establish novelty. Accession order is not a representative random sample.
 
-Known constructions, exact complex-index publications, proof status and uniqueness are separate fields. Scores and novelty remain provisional. No current lead is designated a manuscript candidate. The accession frame is not a representative random sample; family duplicates and method changes must remain visible in statistics.
+No new sequence reviews, mathematical audits, queue promotions or schedule changes accompany this cleanup. The original files remain in Git history, so ordinary full clones still contain their historical size. The working tree uses summaries; a shallow clone avoids downloading that old bulk.
 
-The `F(i)` report evaluates 808/1,075 recorded audited constructions. It leaves 266 unevaluated and quarantines the inconsistent numerical value for A001367. It does not establish a full-corpus mode or mean, and does not alter the source record.
+## Attribution
 
-## Attribution and release
-
-Pinned official OEIS exports retain their source, commit and checksums; source material identifies CC BY-SA 4.0 attribution requirements. See [OEIS licensing](https://oeis.org/wiki/The_OEIS_End-User_License_Agreement). No blanket license is assigned to mixed research notes and third-party material by this import.
-
-The repository is private. A blog series is planned after the 10,000-screened milestone, with the remaining audit backlog stated explicitly. Public release, manuscript submission and messages to others require a separate user instruction. This migration does not change the existing daily automation or its persistence destinations.
+Preserve OEIS source and reference attribution when restoring or publishing data. See the [OEIS end-user license agreement](https://oeis.org/wiki/The_OEIS_End-User_License_Agreement). No blanket license is assigned to mixed notes and third-party content. Publication remains a separate project decision.
