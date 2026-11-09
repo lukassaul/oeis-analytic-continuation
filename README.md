@@ -15,6 +15,8 @@ Private research survey of A000001–A010000, seeking structurally justified com
 
 The attached checkpoint matches the repository's original backup byte for byte. It is dated **October 30, 2026**, with **4,925 screened**, **1,257 selected continuations**, **1,053 audited rigorous records**, and **204 positive proof audits outstanding**. Earliest pending is **A002560**; next untouched is **A005032**. These are historical totals, not a claim about today's live survey state.
 
+Among the **4,925 screened sequences, 1,257 (25.52%) have selected analytic continuations** in this verified checkpoint. Of the screened sequences, **1,053 (21.38%) have audited rigorous continuations**; the other 204 positive records await proof audits. The 5,075 pending sequences are excluded from these percentages. These are descriptive results for the screened accession frame, not an estimate for all OEIS sequences.
+
 The November recovery candidate report is retained separately in `backup/oeis-research-candidates-recovery-2026-11-07.html`, together with the small A000698 audit note. The [previous README](docs/previous-readme.md) claims a later recovery/supplement union of 4,965 screened and 1,279 selected, but its referenced archives, supplement ledger, scripts and F(i) report were absent from the repository at cleanup. Those claims remain unverified; they have not been silently merged into the October summary. Obtain and reconcile the later source records before resuming from a newer cursor.
 
 ## Regenerate and validate
