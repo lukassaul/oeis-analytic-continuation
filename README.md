@@ -19,6 +19,22 @@ Among the **4,925 screened sequences, 1,257 (25.52%) have selected analytic cont
 
 The November recovery candidate report is retained separately in `backup/oeis-research-candidates-recovery-2026-11-07.html`, together with the small A000698 audit note. The [previous README](docs/previous-readme.md) claims a later recovery/supplement union of 4,965 screened and 1,279 selected, but its referenced archives, supplement ledger, scripts and F(i) report were absent from the repository at cleanup. Those claims remain unverified; they have not been silently merged into the October summary. Obtain and reconcile the later source records before resuming from a newer cursor.
 
+## Top research leads
+
+The inherited October 30 queue ranks the following leads. Scores are provisional research-interest scores out of 5. **None is currently a manuscript candidate, and novelty is not established.** Resolved routine constructions remain listed for context; their next step must go beyond constructing a continuation.
+
+| Rank | Sequence | Score | Current position and next research test |
+| ---: | --- | ---: | --- |
+| 1 | [A000511](https://oeis.org/A000511) | 3/5 | Lattice-walk continuation remains unresolved. Recover the original full-walk generating function, verify integer normalization, and seek a justified coefficient-index kernel. The tested positive-measure Mellin route is excluded. |
+| 2 | [A000172](https://oeis.org/A000172) | 3/5 | Franel continuation is known and proof-audited. Seek a substantive new growth characterization, complex-zero result or connection theorem, with a literature comparison. |
+| 3 | [A000657](https://oeis.org/A000657) | 2/5 | Entire positive-moment construction and selection within its positive-measure Mellin class are resolved. Further priority requires a new zero, growth or parameter-family theorem. |
+| 4 | [A000658](https://oeis.org/A000658) | 2/5 | Hypergeometric continuation is proved; routine catalogue follow-up. Compare exact publications and alternate transform representations; seek an intrinsic selection or growth/zero theorem. |
+| 5 | [A000521](https://oeis.org/A000521) | 2/5 | Modular-coefficient continuation remains unresolved for the full sequence: the Rademacher tail gives 24 at zero instead of 744. Seek a structurally justified normalization including indices −1 and 0, with a selection/growth theorem. |
+| 6 | [A000698](https://oeis.org/A000698) | 2/5 | Documented Mellin tail fails the exceptional initial term. Retain the obstruction as a survey example; a full-sequence continuation needs a new structural principle. Individual-paper work is deprioritized. |
+| 7 | [A000795](https://oeis.org/A000795) | 1/5 | Two structural continuations and positive-Mellin selection are resolved. Audit exact publications and compare the prescriptions; a substantive new theorem is still needed. |
+
+See [the complete research queues](data/research-queues.json) for detailed next tests, audit references and ranking history. This list preserves the saved ranking and does not reconcile later recovery material.
+
 ## Regenerate and validate
 
 Use Python 3 with its standard library. First restore the full checkpoint using [the recovery instructions](docs/RECOVERY.md), then run:
