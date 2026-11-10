@@ -1,0 +1,1871 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "run_date": "2026-11-10",
+  "mode": "supplemental_not_reconciled",
+  "master_access": "Library read/materialize routes and current version guards unavailable; original four identities untouched. Repository current snapshot explicitly historical, not a live master.",
+  "current_repo_snapshot": {
+    "commit": "028a49f339062296d19eecbb05606c6061ddf275",
+    "historical_checkpoint_date": "2026-10-30",
+    "screened": 4925,
+    "pending": 5075,
+    "found": 1257,
+    "complete_audited": 1053,
+    "rigorous": 1053,
+    "distinguished": 230,
+    "positive_audits_pending": 204,
+    "missing_classifications": 388,
+    "earliest_pending": "A002560",
+    "earlier_gaps": 106,
+    "note": "Read from reports/checkpoint-summary.json at pinned current head; these are historical summary counts, not a freshly restored full checkpoint."
+  },
+  "user_reported_recovery_baseline": {
+    "as_of": "2026-11-07",
+    "screened": 4945,
+    "pending": 5055,
+    "found": 1270,
+    "complete_audited": 1066,
+    "rigorous": 1066,
+    "distinguished": 232,
+    "source": "User supplied saved-run receipt; source records unavailable this run. Do not combine into verified totals."
+  },
+  "prior_supplement_receipts": [
+    {
+      "date": "2026-11-08",
+      "library_file_id": "libfile_7b0954a534108191bb6a98e4ee85a895",
+      "range": [
+        "A005052",
+        "A005071"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "library_file_id": "libfile_42397df869dc819189af8615544d3047",
+      "range": [
+        "A005072",
+        "A005091"
+      ]
+    }
+  ],
+  "survey_statistics": {
+    "scope": "This supplemental batch only; not reconciled with live master",
+    "screened": 20,
+    "block_size": 20,
+    "pending_in_block": 0,
+    "complete_audited": 2,
+    "provisional_investigations": 18,
+    "found": 2,
+    "rigorous": 2,
+    "distinguished": 2,
+    "no_continuation_found": 18,
+    "positive_proof_audits_pending": 0,
+    "restricted_class_obstructions": 1,
+    "new_manuscript_candidates": 0,
+    "frame_contribution_screened": "20/10000 newly screened",
+    "frame_contribution_complete_audited": "2/10000 newly complete",
+    "found_among_screened": "2/20",
+    "rigorous_among_screened": "2/20",
+    "rigorous_among_found": "2/2",
+    "distinguished_among_screened": "2/20",
+    "distinguished_among_found": "2/2",
+    "audit_backlog_in_batch": "18/20 remain provisional; zero positive proof audits pending",
+    "sample_caveat": "Entry-level proportions for a convenience accession frame. No random-sampling or family-independent inference."
+  },
+  "entries": [
+    {
+      "oeis": "A005092",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The divisor identity is the definition for every n>=1. Expand each geometric series and collect multiples F_j*h; absolute convergence holds in the stated disk/half-plane. These are transforms, not continuation of n.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005092",
+        "sequence_identity": "Sum of Fibonacci numbers 1,2,3,5,... that divide n.",
+        "mathematical_class": "Weighted Fibonacci-divisor sum; divisor convolution",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Offset 1; a(1)=1. Do not double-count F_1=F_2=1. A005093 offset was corrected from 0 to 1 in OEIS.",
+        "integer_identity": "a(n)=sum_{j>=2,F_j|n}F_j^1; F_0=0,F_1=1, F_2=1 counted once.",
+        "transform_identity": "Sum a(n)q^n=Sum_{j>=2}F_j^1q^(F_j)/(1-q^(F_j)), |q|<1. Sum a(n)n^(-s)=zeta(s)Sum_{j>=2}F_j^(1-s), Re(s)>2.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The divisor identity is the definition for every n>=1. Expand each geometric series and collect multiples F_j*h; absolute convergence holds in the stated disk/half-plane. These are transforms, not continuation of n.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 79,
+          "range": [
+            1,
+            79
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005092.seq",
+          "main_entry": "https://oeis.org/A005092",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "3142ed75116784fea8f64ff77a404cc42ecab313c789792db9bbe011cbaf87fe",
+          "retained_raw": "sources/A005092.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005093",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The divisor identity is the definition for every n>=1. Expand each geometric series and collect multiples F_j*h; absolute convergence holds in the stated disk/half-plane. These are transforms, not continuation of n.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005093",
+        "sequence_identity": "Sum of squares of Fibonacci numbers 1,2,3,5,... that divide n.",
+        "mathematical_class": "Weighted Fibonacci-divisor sum; divisor convolution",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Offset 1; a(1)=1. Do not double-count F_1=F_2=1. A005093 offset was corrected from 0 to 1 in OEIS.",
+        "integer_identity": "a(n)=sum_{j>=2,F_j|n}F_j^2; F_0=0,F_1=1, F_2=1 counted once.",
+        "transform_identity": "Sum a(n)q^n=Sum_{j>=2}F_j^2q^(F_j)/(1-q^(F_j)), |q|<1. Sum a(n)n^(-s)=zeta(s)Sum_{j>=2}F_j^(2-s), Re(s)>3.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The divisor identity is the definition for every n>=1. Expand each geometric series and collect multiples F_j*h; absolute convergence holds in the stated disk/half-plane. These are transforms, not continuation of n.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 60,
+          "range": [
+            1,
+            60
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005093.seq",
+          "main_entry": "https://oeis.org/A005093",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "408b7f195a4a9b05fef3c914cf2e0c18240a6b4fdaf1591df69357e6a438a61e",
+          "retained_raw": "sources/A005093.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005094",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Direct separation of the prime-divisor sum by residues verifies the identity for every n>=1.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005094",
+        "sequence_identity": "Number of distinct primes of the form 4k+1 dividing n minus number of distinct primes of the form 4k+3 dividing n.",
+        "mathematical_class": "Strongly additive prime-divisor character sum",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,21",
+        "exceptional_term_handling": "Offset 1; a(1)=0 by empty sum. Ignore multiplicity and p=2.",
+        "integer_identity": "a(n)=sum_{p|n} chi_4(p)=A005089(n)-A005091(n), with distinct prime divisors and chi_4(2)=0.",
+        "transform_identity": "Sum a(n)q^n=Sum_p chi_4(p)q^p/(1-q^p), |q|<1. Sum a(n)n^(-s)=zeta(s)Sum_p chi_4(p)p^(-s), Re(s)>1.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Direct separation of the prime-divisor sum by residues verifies the identity for every n>=1.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 81,
+          "range": [
+            1,
+            81
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": {
+          "status": "proved_in_restricted_class",
+          "class": "Finite sums P_j(z)exp(alpha_j*z)",
+          "proof": "|a(n)|<=omega(n)<=log(n)/log(2), but products of t distinct primes 1 mod 4 give a(n)=t (Dirichlet theorem ensures infinitude). An O(log n) finite exponential-polynomial sequence must be bounded: group roots lambda_j=exp(alpha_j), select the maximal modulus >1 and leading polynomial degree, divide by that growth and use Cesaro mean square of distinct unit phases to contradict convergence to zero. After removing roots >1, the same argument excludes degrees >=1 at modulus 1. The remaining terms are bounded. This contradicts unboundedness. No obstruction in other analytic classes is proved.",
+          "general_nonexistence_claim": false
+        },
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005094.seq",
+          "main_entry": "https://oeis.org/A005094",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "7ba70c42c883a0c967064ad86a63b903abb4ec848f065621e0ef2db0755c0154",
+          "retained_raw": "sources/A005094.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005095",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "F_i": {
+        "exact": "Gamma(1+i) + i",
+        "real": "0.498015668118356042713691117462198091952963",
+        "imag": "0.84505017169818931487504486951611339480412",
+        "evaluation": "mpmath at 80 decimal digits, rounded to 42 significant digits; numerical value is supplemental, no certified error bound."
+      },
+      "literature": "YES",
+      "literature_flag_scope": "Legacy known-construction flag; exact sequence-specific publication is separately unverified.",
+      "formula": "Gamma(z+1) + z",
+      "branch_domain": "Single-valued meromorphic on C; holomorphic on D=C\\{-1,-2,...}, containing all n>=0 and i. No logarithm branch is required. Euler-integral t^z uses real log(t), t>0, initially Re(z)>-1.",
+      "evidence": "Gamma(1)=1 and Gamma(w+1)=w*Gamma(w) imply Gamma(n+1)=n! by induction for every n>=0. Adding the signed n term gives the OEIS definition exactly, including n=0.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005095",
+        "sequence_identity": "a(n) = n! + n.",
+        "mathematical_class": "Gamma plus signed linear polynomial; routine factorial continuation",
+        "explicit_continuation_formula": "Gamma(z+1) + z",
+        "analytic_domain_and_branches": "Single-valued meromorphic on C; holomorphic on D=C\\{-1,-2,...}, containing all n>=0 and i. No logarithm branch is required. Euler-integral t^z uses real log(t), t>0, initially Re(z)>-1.",
+        "F_i": {
+          "exact": "Gamma(1+i) + i",
+          "real": "0.498015668118356042713691117462198091952963",
+          "imag": "0.84505017169818931487504486951611339480412",
+          "evaluation": "mpmath at 80 decimal digits, rounded to 42 significant digits; numerical value is supplemental, no certified error bound."
+        },
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Offset 0; a(0)=1. a(1)=2 recovered exactly.",
+        "integer_identity": "a(n)=n!+1*n, n>=0.",
+        "transform_identity": null,
+        "derivation_proof_status": "rigorously_established",
+        "derivation": "Gamma(1)=1 and Gamma(w+1)=w*Gamma(w) imply Gamma(n+1)=n! by induction for every n>=0. Adding the signed n term gives the OEIS definition exactly, including n=0.",
+        "proof_references": [
+          {
+            "url": "https://dlmf.nist.gov/5.2",
+            "title": "NIST DLMF 5.2(i)",
+            "evidence": "Euler integral and meromorphic gamma function, simple poles at nonpositive integers. Read definitions/analytic properties."
+          },
+          {
+            "url": "https://dlmf.nist.gov/5.5#iv",
+            "title": "NIST DLMF 5.5(i),(iv)",
+            "evidence": "Gamma recurrence and Bohr–Mollerup theorem read. Routine selection after subtracting the signed linear term; no unconstrained interpolation uniqueness."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 22,
+          "range": [
+            0,
+            21
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "distinguished_in_explicit_class",
+        "admissible_function_class": "F holomorphic on D; residual G(x)=F(x)-(1)*x positive and log-convex for x>-1, G(0)=1, G(x+1)=(x+1)G(x).",
+        "selection_audit": {
+          "status": "distinguished_in_explicit_class",
+          "class": "F holomorphic on D; residual G(x)=F(x)-(1)*x positive and log-convex for x>-1, G(0)=1, G(x+1)=(x+1)G(x).",
+          "proof": "Set f(t)=G(t-1) for t>0. It is positive and log-convex, f(1)=1 and f(t+1)=t*f(t). Bohr–Mollerup gives f(t)=Gamma(t). Identity theorem on connected D then gives F(z)=Gamma(z+1)+s*z throughout D. This is uniqueness only in the stated gamma-residual class; integer values alone are not unique.",
+          "reference": "https://dlmf.nist.gov/5.5#iv"
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "known",
+        "known_construction_status": "standard Gamma plus polynomial",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact sequence-specific complex-index publication verified; standard Gamma construction documented in DLMF.",
+          "references": [
+            {
+              "url": "https://dlmf.nist.gov/5.2",
+              "title": "NIST DLMF 5.2(i)",
+              "evidence": "Euler integral and meromorphic gamma function, simple poles at nonpositive integers. Read definitions/analytic properties."
+            },
+            {
+              "url": "https://dlmf.nist.gov/5.5#iv",
+              "title": "NIST DLMF 5.5(i),(iv)",
+              "evidence": "Gamma recurrence and Bohr–Mollerup theorem read. Routine selection after subtracting the signed linear term; no unconstrained interpolation uniqueness."
+            }
+          ]
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue entry; Bohr–Mollerup characterization is standard, not a new theorem.",
+        "investigation_status": "complete",
+        "rigorous": true,
+        "distinguished": true,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005095.seq",
+          "main_entry": "https://oeis.org/A005095",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "9d8432798675c2c72821f741c753156d9472a1e135192526afd9b17528dcd39d",
+          "retained_raw": "sources/A005095.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005096",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "F_i": {
+        "exact": "Gamma(1+i) - i",
+        "real": "0.498015668118356042713691117462198091952963",
+        "imag": "-1.15494982830181068512495513048388660519588",
+        "evaluation": "mpmath at 80 decimal digits, rounded to 42 significant digits; numerical value is supplemental, no certified error bound."
+      },
+      "literature": "YES",
+      "literature_flag_scope": "Legacy known-construction flag; exact sequence-specific publication is separately unverified.",
+      "formula": "Gamma(z+1) - z",
+      "branch_domain": "Single-valued meromorphic on C; holomorphic on D=C\\{-1,-2,...}, containing all n>=0 and i. No logarithm branch is required. Euler-integral t^z uses real log(t), t>0, initially Re(z)>-1.",
+      "evidence": "Gamma(1)=1 and Gamma(w+1)=w*Gamma(w) imply Gamma(n+1)=n! by induction for every n>=0. Adding the signed n term gives the OEIS definition exactly, including n=0.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005096",
+        "sequence_identity": "a(n) = n! - n.",
+        "mathematical_class": "Gamma plus signed linear polynomial; routine factorial continuation",
+        "explicit_continuation_formula": "Gamma(z+1) - z",
+        "analytic_domain_and_branches": "Single-valued meromorphic on C; holomorphic on D=C\\{-1,-2,...}, containing all n>=0 and i. No logarithm branch is required. Euler-integral t^z uses real log(t), t>0, initially Re(z)>-1.",
+        "F_i": {
+          "exact": "Gamma(1+i) - i",
+          "real": "0.498015668118356042713691117462198091952963",
+          "imag": "-1.15494982830181068512495513048388660519588",
+          "evaluation": "mpmath at 80 decimal digits, rounded to 42 significant digits; numerical value is supplemental, no certified error bound."
+        },
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Offset 0; a(0)=1. For minus: a(1)=a(2)=0 are recovered exactly.",
+        "integer_identity": "a(n)=n!-1*n, n>=0.",
+        "transform_identity": null,
+        "derivation_proof_status": "rigorously_established",
+        "derivation": "Gamma(1)=1 and Gamma(w+1)=w*Gamma(w) imply Gamma(n+1)=n! by induction for every n>=0. Adding the signed n term gives the OEIS definition exactly, including n=0.",
+        "proof_references": [
+          {
+            "url": "https://dlmf.nist.gov/5.2",
+            "title": "NIST DLMF 5.2(i)",
+            "evidence": "Euler integral and meromorphic gamma function, simple poles at nonpositive integers. Read definitions/analytic properties."
+          },
+          {
+            "url": "https://dlmf.nist.gov/5.5#iv",
+            "title": "NIST DLMF 5.5(i),(iv)",
+            "evidence": "Gamma recurrence and Bohr–Mollerup theorem read. Routine selection after subtracting the signed linear term; no unconstrained interpolation uniqueness."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 23,
+          "range": [
+            0,
+            22
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "distinguished_in_explicit_class",
+        "admissible_function_class": "F holomorphic on D; residual G(x)=F(x)-(-1)*x positive and log-convex for x>-1, G(0)=1, G(x+1)=(x+1)G(x).",
+        "selection_audit": {
+          "status": "distinguished_in_explicit_class",
+          "class": "F holomorphic on D; residual G(x)=F(x)-(-1)*x positive and log-convex for x>-1, G(0)=1, G(x+1)=(x+1)G(x).",
+          "proof": "Set f(t)=G(t-1) for t>0. It is positive and log-convex, f(1)=1 and f(t+1)=t*f(t). Bohr–Mollerup gives f(t)=Gamma(t). Identity theorem on connected D then gives F(z)=Gamma(z+1)+s*z throughout D. This is uniqueness only in the stated gamma-residual class; integer values alone are not unique.",
+          "reference": "https://dlmf.nist.gov/5.5#iv"
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "known",
+        "known_construction_status": "standard Gamma plus polynomial",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact sequence-specific complex-index publication verified; standard Gamma construction documented in DLMF.",
+          "references": [
+            {
+              "url": "https://dlmf.nist.gov/5.2",
+              "title": "NIST DLMF 5.2(i)",
+              "evidence": "Euler integral and meromorphic gamma function, simple poles at nonpositive integers. Read definitions/analytic properties."
+            },
+            {
+              "url": "https://dlmf.nist.gov/5.5#iv",
+              "title": "NIST DLMF 5.5(i),(iv)",
+              "evidence": "Gamma recurrence and Bohr–Mollerup theorem read. Routine selection after subtracting the signed linear term; no unconstrained interpolation uniqueness."
+            }
+          ]
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue entry; Bohr–Mollerup characterization is standard, not a new theorem.",
+        "investigation_status": "complete",
+        "rigorous": true,
+        "distinguished": true,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005096.seq",
+          "main_entry": "https://oeis.org/A005096",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "ab55308fac6adbba518b9a02b9a1b60f3deb55ced0cfc480852ca8eebde68ec5",
+          "retained_raw": "sources/A005096.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005097",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact affine bijection with the defining ordered prime set gives the identity at every positive integer rank. No analytic inverse-rank mechanism or selection theorem has been established in this review.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005097",
+        "sequence_identity": "(Odd primes - 1)/2.",
+        "mathematical_class": "Affine transform of an ordered prime subsequence",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Offset 1; a(1)=1. Ordering/filtering is essential; continuous prime-count approximations do not recover the exact rank.",
+        "integer_identity": "a(n)=(p_(n+1)-1)/2, where p_j is j-th prime, n>=1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact affine bijection with the defining ordered prime set gives the identity at every positive integer rank. No analytic inverse-rank mechanism or selection theorem has been established in this review.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 64,
+          "range": [
+            1,
+            64
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005097.seq",
+          "main_entry": "https://oeis.org/A005097",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "c7031a0c785aec47e31eb676a1b0cbebf7bb5e958ff3d52099e5d74680d74816",
+          "retained_raw": "sources/A005097.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005098",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact affine bijection with the defining ordered prime set gives the identity at every positive integer rank. No analytic inverse-rank mechanism or selection theorem has been established in this review.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005098",
+        "sequence_identity": "Numbers k such that 4k + 1 is prime.",
+        "mathematical_class": "Affine transform of an ordered prime subsequence",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Offset 1; a(1)=1. Ordering/filtering is essential; continuous prime-count approximations do not recover the exact rank.",
+        "integer_identity": "a(n)=(p_(1 mod 4,n)-1)/4, sorted positive primes in residue 1 mod 4.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact affine bijection with the defining ordered prime set gives the identity at every positive integer rank. No analytic inverse-rank mechanism or selection theorem has been established in this review.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 62,
+          "range": [
+            1,
+            62
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005098.seq",
+          "main_entry": "https://oeis.org/A005098",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "31f9faf4ab0c7be1448eefe348a04eddf04760afa8044a90f267c323b70acf20",
+          "retained_raw": "sources/A005098.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005099",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact affine bijection with the defining ordered prime set gives the identity at every positive integer rank. No analytic inverse-rank mechanism or selection theorem has been established in this review.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005099",
+        "sequence_identity": "(( Primes == -1 (mod 4) ) + 1)/4.",
+        "mathematical_class": "Affine transform of an ordered prime subsequence",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Offset 1; a(1)=1. Ordering/filtering is essential; continuous prime-count approximations do not recover the exact rank.",
+        "integer_identity": "a(n)=(p_(3 mod 4,n)+1)/4, sorted positive primes in residue 3 mod 4.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact affine bijection with the defining ordered prime set gives the identity at every positive integer rank. No analytic inverse-rank mechanism or selection theorem has been established in this review.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 63,
+          "range": [
+            1,
+            63
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005099.seq",
+          "main_entry": "https://oeis.org/A005099",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "f88e23f2585a3d594ee39722875f098a45db997785f06e98bb85e263f5a7ce60",
+          "retained_raw": "sources/A005099.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005100",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The counting function increases by one exactly at each qualifying integer, so its first attaining n is the nth qualifying integer. This exact discrete inverse is not a complex-index continuation. Abundant infinitude follows from multiples of 12; deficient infinitude from primes.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005100",
+        "sequence_identity": "Deficient numbers: numbers k such that sigma(k) < 2k.",
+        "mathematical_class": "Ordered deficient integers; inverse arithmetic counting function",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Offset 1; a(1)=1. Perfect numbers (sigma(j)=2*j) excluded. Strict inequality used.",
+        "integer_identity": "a(n)=min{m>=1: Sum_{j=1..m}1_{sigma(j)<2*j}=n}, n>=1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The counting function increases by one exactly at each qualifying integer, so its first attaining n is the nth qualifying integer. This exact discrete inverse is not a complex-index continuation. Abundant infinitude follows from multiples of 12; deficient infinitude from primes.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 66,
+          "range": [
+            1,
+            66
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005100.seq",
+          "main_entry": "https://oeis.org/A005100",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "3898f23ce5e8d8c3a821f1e74915fe1edb77b93f0f8a22b32d82dc6f51cc7624",
+          "retained_raw": "sources/A005100.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005101",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The counting function increases by one exactly at each qualifying integer, so its first attaining n is the nth qualifying integer. This exact discrete inverse is not a complex-index continuation. Abundant infinitude follows from multiples of 12; deficient infinitude from primes.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005101",
+        "sequence_identity": "Abundant numbers (sum of divisors of m exceeds 2m).",
+        "mathematical_class": "Ordered abundant integers; inverse arithmetic counting function",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Offset 1; a(1)=12. Perfect numbers (sigma(j)=2*j) excluded. Strict inequality used.",
+        "integer_identity": "a(n)=min{m>=1: Sum_{j=1..m}1_{sigma(j)>2*j}=n}, n>=1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The counting function increases by one exactly at each qualifying integer, so its first attaining n is the nth qualifying integer. This exact discrete inverse is not a complex-index continuation. Abundant infinitude follows from multiples of 12; deficient infinitude from primes.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 62,
+          "range": [
+            1,
+            62
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005101.seq",
+          "main_entry": "https://oeis.org/A005101",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "5fd6000e63bdf30f5977442be0013d82603ff6df1f1ca6018c9c51cd3f751171",
+          "retained_raw": "sources/A005101.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005102",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "No independent extremal-lattice theorem or coefficient-index formula verified. Conway–Sloane, Sphere Packings, Lattices and Groups p.180 is referenced but not accessed. Finite interpolation is excluded. OEIS labels eventual constancy; this alone does not supply an admissible all-index analytic formula handling the finite prefix.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005102",
+        "sequence_identity": "Minimal determinant of any n-dimensional norm 2 lattice.",
+        "mathematical_class": "Extremal integral lattice determinant; minimum norm 2",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Offset 0; a(0)=1. Only 71 exported terms supplied; finite data must not be treated as an all-dimension formula.",
+        "integer_identity": "OEIS defining extremum: minimal determinant of n-dimensional norm 2 lattice.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "No independent extremal-lattice theorem or coefficient-index formula verified. Conway–Sloane, Sphere Packings, Lattices and Groups p.180 is referenced but not accessed. Finite interpolation is excluded. OEIS labels eventual constancy; this alone does not supply an admissible all-index analytic formula handling the finite prefix.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_passed": null,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005102.seq",
+          "main_entry": "https://oeis.org/A005102",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "58d5b60fbd3c7a35428d63aa974e8f2d7f2e2eabf8d95fc072c91760b53d50cf",
+          "retained_raw": "sources/A005102.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005103",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "No independent extremal-lattice theorem or coefficient-index formula verified. Conway–Sloane, Sphere Packings, Lattices and Groups p.180 is referenced but not accessed. Finite interpolation is excluded. OEIS warns that the rational generating-function conjecture in Plouffe 1992 is almost certainly wrong; it is explicitly rejected here.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005103",
+        "sequence_identity": "Minimal determinant of n-dimensional norm 3 lattice.",
+        "mathematical_class": "Extremal integral lattice determinant; minimum norm 3",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Offset 0; a(0)=1. Only 8 exported terms supplied; finite data must not be treated as an all-dimension formula.",
+        "integer_identity": "OEIS defining extremum: minimal determinant of n-dimensional norm 3 lattice.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "No independent extremal-lattice theorem or coefficient-index formula verified. Conway–Sloane, Sphere Packings, Lattices and Groups p.180 is referenced but not accessed. Finite interpolation is excluded. OEIS warns that the rational generating-function conjecture in Plouffe 1992 is almost certainly wrong; it is explicitly rejected here.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_passed": null,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005103.seq",
+          "main_entry": "https://oeis.org/A005103",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "c1c240c9594069a55c0876ca43a54a921bceae96f6b916eb0aa1d51a2bc7643d",
+          "retained_raw": "sources/A005103.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005104",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "No independent extremal-lattice theorem or coefficient-index formula verified. Conway–Sloane, Sphere Packings, Lattices and Groups p.180 is referenced but not accessed. Finite interpolation is excluded.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005104",
+        "sequence_identity": "Minimal determinant of n-dimensional norm 4 lattice.",
+        "mathematical_class": "Extremal integral lattice determinant; minimum norm 4",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Offset 0; a(0)=1. Only 9 exported terms supplied; finite data must not be treated as an all-dimension formula.",
+        "integer_identity": "OEIS defining extremum: minimal determinant of n-dimensional norm 4 lattice.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "No independent extremal-lattice theorem or coefficient-index formula verified. Conway–Sloane, Sphere Packings, Lattices and Groups p.180 is referenced but not accessed. Finite interpolation is excluded.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_passed": null,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005104.seq",
+          "main_entry": "https://oeis.org/A005104",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "769fc45a99e7ea3f8f4f5a2ca3e905cf02de2fbe278ea1a32d4455a5e9507c99",
+          "retained_raw": "sources/A005104.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005105",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005105",
+        "sequence_identity": "Class 1+ primes: primes of the form 2^i*3^j - 1 with i, j >= 0.",
+        "mathematical_class": "Recursively filtered ordered primes; Erdos–Selfridge class",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Offset 1; a(1)=2. For the parent recursion only, 2 and 3 have depth 0; they occur specially in class 1 lists. Distinct prime factors suffice.",
+        "integer_identity": "a(n) is the nth increasing prime of class 1+. For p>3 define h(2)=h(3)=0, h(p)=1+max({h(q): q>3 prime, q|p+1} union {0}); h(p)=1. Include 2 and 3 specially in class 1. Equivalently, sorted prime values 2^u*3^v-1, u,v>=0.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+        "proof_references": [
+          {
+            "url": "https://ueaeprints.uea.ac.uk/id/eprint/19707/1/everogwar.pdf",
+            "title": "Everest, Rogers, Ward, A higher-rank Mersenne problem",
+            "publication": "ANTS V, LNCS 2369 (2002), 95–107",
+            "evidence": "Primary PDF introduction and abstract read: higher-rank prime-value heuristics and computational evidence. No coefficient-index continuation theorem verified; remaining sections not audited."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 43,
+          "range": [
+            1,
+            43
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": [
+            {
+              "url": "https://ueaeprints.uea.ac.uk/id/eprint/19707/1/everogwar.pdf",
+              "title": "Everest, Rogers, Ward, A higher-rank Mersenne problem",
+              "publication": "ANTS V, LNCS 2369 (2002), 95–107",
+              "evidence": "Primary PDF introduction and abstract read: higher-rank prime-value heuristics and computational evidence. No coefficient-index continuation theorem verified; remaining sections not audited."
+            }
+          ]
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005105.seq",
+          "main_entry": "https://oeis.org/A005105",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "631d37b1184e8440cd5581328d2487f4902a9dac0fdc5641685175756e67a2ff",
+          "retained_raw": "sources/A005105.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005106",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005106",
+        "sequence_identity": "Class 2+ primes (for definition see A005105).",
+        "mathematical_class": "Recursively filtered ordered primes; Erdos–Selfridge class",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Offset 1; a(1)=13. For the parent recursion only, 2 and 3 have depth 0; they occur specially in class 1 lists. Distinct prime factors suffice.",
+        "integer_identity": "a(n) is the nth increasing prime of class 2+. For p>3 define h(2)=h(3)=0, h(p)=1+max({h(q): q>3 prime, q|p+1} union {0}); h(p)=2. Include 2 and 3 specially in class 1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 54,
+          "range": [
+            1,
+            54
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005106.seq",
+          "main_entry": "https://oeis.org/A005106",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "42124f95bcbb7a3ba237e39cb21faf54955274b0d540be2226c95432117d5d73",
+          "retained_raw": "sources/A005106.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005107",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005107",
+        "sequence_identity": "Class 3+ primes (for definition see A005105).",
+        "mathematical_class": "Recursively filtered ordered primes; Erdos–Selfridge class",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Offset 1; a(1)=37. For the parent recursion only, 2 and 3 have depth 0; they occur specially in class 1 lists. Distinct prime factors suffice.",
+        "integer_identity": "a(n) is the nth increasing prime of class 3+. For p>3 define h(2)=h(3)=0, h(p)=1+max({h(q): q>3 prime, q|p+1} union {0}); h(p)=3. Include 2 and 3 specially in class 1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 52,
+          "range": [
+            1,
+            52
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005107.seq",
+          "main_entry": "https://oeis.org/A005107",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "09c955af61da73875e83bc4b6fd03efc02b343e263242cc6dabd16f2de1847d0",
+          "retained_raw": "sources/A005107.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005108",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005108",
+        "sequence_identity": "Class 4+ primes (for definition see A005105).",
+        "mathematical_class": "Recursively filtered ordered primes; Erdos–Selfridge class",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Offset 1; a(1)=73. For the parent recursion only, 2 and 3 have depth 0; they occur specially in class 1 lists. Distinct prime factors suffice.",
+        "integer_identity": "a(n) is the nth increasing prime of class 4+. For p>3 define h(2)=h(3)=0, h(p)=1+max({h(q): q>3 prime, q|p+1} union {0}); h(p)=4. Include 2 and 3 specially in class 1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 45,
+          "range": [
+            1,
+            45
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005108.seq",
+          "main_entry": "https://oeis.org/A005108",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "e84bde6c95e5537d92d39ef2ad4c735fde93d907483c7a5674e29839a1a6f6e1",
+          "retained_raw": "sources/A005108.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005109",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005109",
+        "sequence_identity": "Class 1- (or Pierpont) primes: primes of the form 2^t*3^u + 1.",
+        "mathematical_class": "Recursively filtered ordered primes; Erdos–Selfridge class",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Offset 1; a(1)=2. For the parent recursion only, 2 and 3 have depth 0; they occur specially in class 1 lists. Distinct prime factors suffice.",
+        "integer_identity": "a(n) is the nth increasing prime of class 1-. For p>3 define h(2)=h(3)=0, h(p)=1+max({h(q): q>3 prime, q|p-1} union {0}); h(p)=1. Include 2 and 3 specially in class 1. Equivalently, sorted prime values 2^u*3^v+1, u,v>=0.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+        "proof_references": [
+          {
+            "url": "https://ueaeprints.uea.ac.uk/id/eprint/19707/1/everogwar.pdf",
+            "title": "Everest, Rogers, Ward, A higher-rank Mersenne problem",
+            "publication": "ANTS V, LNCS 2369 (2002), 95–107",
+            "evidence": "Primary PDF introduction and abstract read: higher-rank prime-value heuristics and computational evidence. No coefficient-index continuation theorem verified; remaining sections not audited."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 46,
+          "range": [
+            1,
+            46
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": [
+            {
+              "url": "https://ueaeprints.uea.ac.uk/id/eprint/19707/1/everogwar.pdf",
+              "title": "Everest, Rogers, Ward, A higher-rank Mersenne problem",
+              "publication": "ANTS V, LNCS 2369 (2002), 95–107",
+              "evidence": "Primary PDF introduction and abstract read: higher-rank prime-value heuristics and computational evidence. No coefficient-index continuation theorem verified; remaining sections not audited."
+            }
+          ]
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005109.seq",
+          "main_entry": "https://oeis.org/A005109",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "6a4cb90912bbd0a994148e2b1a985de8e2912ba6024eff4481b267e73aba0af4",
+          "retained_raw": "sources/A005109.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005110",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005110",
+        "sequence_identity": "Class 2- primes (for definition see A005109).",
+        "mathematical_class": "Recursively filtered ordered primes; Erdos–Selfridge class",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Offset 1; a(1)=11. For the parent recursion only, 2 and 3 have depth 0; they occur specially in class 1 lists. Distinct prime factors suffice.",
+        "integer_identity": "a(n) is the nth increasing prime of class 2-. For p>3 define h(2)=h(3)=0, h(p)=1+max({h(q): q>3 prime, q|p-1} union {0}); h(p)=2. Include 2 and 3 specially in class 1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 55,
+          "range": [
+            1,
+            55
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005110.seq",
+          "main_entry": "https://oeis.org/A005110",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "d5a1a1cfe26aee28dd66b34255e6f3d8d341a43e3175393621514d1594da8c12",
+          "retained_raw": "sources/A005110.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005111",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No index continuation source verified within bounded scope; not absence or novelty proof.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005111",
+        "sequence_identity": "Class 3- primes (for definition see A005109).",
+        "mathematical_class": "Recursively filtered ordered primes; Erdos–Selfridge class",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Offset 1; a(1)=23. For the parent recursion only, 2 and 3 have depth 0; they occur specially in class 1 lists. Distinct prime factors suffice.",
+        "integer_identity": "a(n) is the nth increasing prime of class 3-. For p>3 define h(2)=h(3)=0, h(p)=1+max({h(q): q>3 prime, q|p-1} union {0}); h(p)=3. Include 2 and 3 specially in class 1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The prime-factor class definition gives this exact recursive characterization. For p>3, each prime q>3 dividing p+1 or p-1 satisfies q<p, so recursion terminates. It generates the finite prefix exactly; no all-index analytic rank prescription or infinitude proof is claimed.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 55,
+          "range": [
+            1,
+            55
+          ],
+          "all_passed": true,
+          "scope": "Finite exact checks supplement the stated structural argument; not proof of analytic continuation. Lattice extrema were not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "selection_audit": {
+          "status": "unresolved",
+          "class": null,
+          "proof": null
+        },
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "known_construction_status": "Integer definitions/transforms documented; index-continuation literature unresolved.",
+        "exact_publication_evidence": {
+          "status": "unverified",
+          "evidence": "No exact full-index continuation publication verified within this bounded scope.",
+          "references": []
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Lack of formula or hits does not imply mathematical promise. No bounded substantial theorem route identified.",
+        "investigation_status": "provisional",
+        "rigorous": false,
+        "distinguished": false,
+        "search_scope": {
+          "queries": [
+            "site.dlmf.nist.gov Gamma Bohr Mollerup theorem logarithm convex",
+            "\"Minimal determinant\" \"norm 3\" lattice",
+            "\"A higher-rank Mersenne problem\" Everest Rogers Ward",
+            "\"n! + n\" \"Gamma\" analytic continuation",
+            "\"Pierpont primes\" infinitely many conjecture",
+            "\"Bounds for the density of abundant integers\" Deleglise"
+          ],
+          "oeis_material": "Complete pinned entry definition, offset, formulas, references and programs read.",
+          "literature_depth": "DLMF properties and theorem read for Gamma cases; Mersenne primary PDF intro only; other searches are discovery-level, no full specialist novelty audit.",
+          "limitations": "Lattice book p.180 not accessed; primality-class and extremal-lattice theories not fully audited; no uniqueness claim beyond the explicit residual class."
+        },
+        "novelty": "PROVISIONAL; no new mathematical result or novelty claimed",
+        "journal_viability": "Not a manuscript candidate. No submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005111.seq",
+          "main_entry": "https://oeis.org/A005111",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-10",
+          "sha256": "c82292425c7c8744d21d085cfd1901bea317751b70875216140ae52e1d0be14b",
+          "retained_raw": "sources/A005111.seq"
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    }
+  ],
+  "run_history": [
+    {
+      "scope": "This supplemental batch only; not reconciled with live master",
+      "screened": 20,
+      "block_size": 20,
+      "pending_in_block": 0,
+      "complete_audited": 2,
+      "provisional_investigations": 18,
+      "found": 2,
+      "rigorous": 2,
+      "distinguished": 2,
+      "no_continuation_found": 18,
+      "positive_proof_audits_pending": 0,
+      "restricted_class_obstructions": 1,
+      "new_manuscript_candidates": 0,
+      "frame_contribution_screened": "20/10000 newly screened",
+      "frame_contribution_complete_audited": "2/10000 newly complete",
+      "found_among_screened": "2/20",
+      "rigorous_among_screened": "2/20",
+      "rigorous_among_found": "2/2",
+      "distinguished_among_screened": "2/20",
+      "distinguished_among_found": "2/2",
+      "audit_backlog_in_batch": "18/20 remain provisional; zero positive proof audits pending",
+      "sample_caveat": "Entry-level proportions for a convenience accession frame. No random-sampling or family-independent inference.",
+      "reviewed_range": [
+        "A005092",
+        "A005111"
+      ]
+    }
+  ],
+  "ranked_research_candidates": {
+    "new": [],
+    "inherited_queue": "Preserved unchanged; repository October ranking and user-reported November priorities are distinct histories, not silently reconciled.",
+    "user_reported_leading_unresolved": [
+      "A000521",
+      "A000658"
+    ],
+    "conditional_exploratory_lead": "A005041",
+    "next_action": "Recover latest full records before specialist follow-up. No priority promotions from this batch."
+  },
+  "next_untouched_supplemental_cursor": "A005112",
+  "master_next_pending": null,
+  "reconciliation": "Recover and checksum recovery and all supplements before merging, conflict-check accession records and specialist audits, preserve current guards and avoid double counting. Do not interpret count as accession boundary.",
+  "publication": "No posting, submission, or messages performed; no journal recommendation."
+}
