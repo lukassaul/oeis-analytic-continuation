@@ -4,6 +4,8 @@ Private research survey of A000001–A010000, seeking structurally justified com
 
 ## Start here
 
+- [Latest saved supplement and resume cursor](supplements/resume.json): independently verified new batches; historical master reconciliation remains outstanding.
+
 - [Checkpoint status](reports/STATUS.md): counts recomputed from the preserved October 30 checkpoint.
 - [Per-sequence index](data/sequence-index.csv): 10,000 accessions with separate continuation, proof, selection and literature statuses.
 - [Research queues](data/research-queues.json): inherited questions and next tests, without reranking or promotion.
