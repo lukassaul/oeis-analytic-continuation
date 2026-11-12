@@ -1,0 +1,1804 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "run_date": "2026-11-12",
+  "run_id": "batch01-A005132-A005151",
+  "mode": "supplemental_not_reconciled_with_master",
+  "run_inputs": "run-inputs.json",
+  "entries": [
+    {
+      "oeis": "A005132",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Definition gives an exact integer recurrence with memory of the whole previous set. Choosing a complex sign or smoothing the membership test is not a verified analytic continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005132",
+        "sequence_identity": "Recamán's sequence (or Recaman's sequence): a(0) = 0; for n > 0, a(n) = a(n-1) - n if nonnegative and not already in the sequence, otherwise a(n) = a(n-1) + n.",
+        "mathematical_class": "History-dependent greedy arithmetic recurrence",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Actual offset0; a(0)=0. No invented pre-offset terms.",
+        "integer_identity": "a(0)=0; subtract n from a(n-1) if the result is nonnegative and has not appeared, otherwise add n.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Definition gives an exact integer recurrence with memory of the whole previous set. Choosing a complex sign or smoothing the membership test is not a verified analytic continuation.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 71,
+          "range": [
+            0,
+            70
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005132.seq",
+          "main_entry": "https://oeis.org/A005132",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "c9153afe202c1342a80787b0a962b536b33cb224ae6ed0d803dc171487258f91",
+          "retained_raw": "sources/A005132.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005133",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "PSL2(Z) permutation actions correspond to a permutation of order dividing2 and one of order dividing3. Decomposition into transitive orbits yields the formal exponential/logarithmic identity; coefficient comparison gives the exact recurrence. This is not a convergent complex-index formula.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005133",
+        "sequence_identity": "Number of index n subgroups of modular group PSL_2(Z).",
+        "mathematical_class": "Finite-index subgroup count for PSL2(Z)=C2*C3; formal logarithmic derivative",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "Actual offset1; a(1)=1. No invented pre-offset terms.",
+        "integer_identity": "Let h_j(n)=n! Sum_{k=0..floor(n/j)}1/(j^k k!(n-jk)!), j=2,3; b_n=h_2(n)h_3(n)/n!. Then a(n)=n b_n-Sum_{k=1..n-1}a(k)b_(n-k).",
+        "transform_identity": "A(x)=x S'(x)/S(x), S(x)=Sum b_n x^n, interpreted formally; do not assume ordinary GF convergence.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "PSL2(Z) permutation actions correspond to a permutation of order dividing2 and one of order dividing3. Decomposition into transitive orbits yields the formal exponential/logarithmic identity; coefficient comparison gives the exact recurrence. This is not a convergent complex-index formula.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 50,
+          "range": [
+            1,
+            50
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005133.seq",
+          "main_entry": "https://oeis.org/A005133",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "060b265cf8bb9884d5da0ef91e5465257f323bd253ad3641aca34a6a74293dc2",
+          "retained_raw": "sources/A005133.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005134",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified. The linked primary classification abstract was read. A weighted mass formula is not an unweighted number of isometry classes; no substitution of these quantities is permitted.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005134",
+        "sequence_identity": "Number of n-dimensional unimodular lattices (or quadratic forms).",
+        "mathematical_class": "Isometry-class counts of positive definite integral unimodular lattices by dimension",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,9",
+        "exceptional_term_handling": "Actual offset0; a(0)=1. No invented pre-offset terms.",
+        "integer_identity": "Number of n-dimensional unimodular lattices (or quadratic forms).",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified. The linked primary classification abstract was read. A weighted mass formula is not an unweighted number of isometry classes; no substitution of these quantities is permitted.",
+        "proof_references": [
+          {
+            "title": "Allombert–Chenevier, Unimodular Hunting II",
+            "url": "https://arxiv.org/abs/2410.19569",
+            "publication": "Forum Math. Sigma13 (2025),e136",
+            "scope": "Primary abstract and publication metadata read; rank28 isometry classification and restricted rank29 classification. These are dimension-specific counts, not a continuous-dimension theorem or an unweighted count obtained from a mass formula."
+          }
+        ],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Allombert–Chenevier, Unimodular Hunting II",
+              "url": "https://arxiv.org/abs/2410.19569",
+              "publication": "Forum Math. Sigma13 (2025),e136",
+              "scope": "Primary abstract and publication metadata read; rank28 isometry classification and restricted rank29 classification. These are dimension-specific counts, not a continuous-dimension theorem or an unweighted count obtained from a mass formula."
+            }
+          ],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005134.seq",
+          "main_entry": "https://oeis.org/A005134",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "a265647cf18237d2d7bf3b3ea7aab3379c4af36afca99e9e2a9eaea8c5a1918c",
+          "retained_raw": "sources/A005134.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [
+            {
+              "title": "Allombert–Chenevier, Unimodular Hunting II",
+              "url": "https://arxiv.org/abs/2410.19569",
+              "publication": "Forum Math. Sigma13 (2025),e136",
+              "scope": "Primary abstract and publication metadata read; rank28 isometry classification and restricted rank29 classification. These are dimension-specific counts, not a continuous-dimension theorem or an unweighted count obtained from a mass formula."
+            }
+          ],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005135",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005135",
+        "sequence_identity": "Number of laminated lattices of dimension n.",
+        "mathematical_class": "Laminated-lattice isometry-class counts by dimension",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,12",
+        "exceptional_term_handling": "Actual offset0; a(0)=1. No invented pre-offset terms.",
+        "integer_identity": "Number of laminated lattices of dimension n.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005135.seq",
+          "main_entry": "https://oeis.org/A005135",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "9bba4ce9a5eb896801b1dc3af5c199d82e23b031e9294ae392e51627eaca6b11",
+          "retained_raw": "sources/A005135.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005136",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified. The OEIS extension note gives uncertain alternatives at further dimensions; none is treated as an exact continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005136",
+        "sequence_identity": "Highest minimal norm of n-dimensional unimodular lattice.",
+        "mathematical_class": "Extremal minimum norm of unimodular lattices",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,9",
+        "exceptional_term_handling": "Actual offset0; a(0)=0. No invented pre-offset terms.",
+        "integer_identity": "Highest minimal norm of n-dimensional unimodular lattice.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified. The OEIS extension note gives uncertain alternatives at further dimensions; none is treated as an exact continuation.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005136.seq",
+          "main_entry": "https://oeis.org/A005136",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "63e7080c5e7d87e1e6a584bb997a7e3ad3219bcda922485f7bb0f1d93e8be66f",
+          "retained_raw": "sources/A005136.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005137",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005137",
+        "sequence_identity": "Highest minimal distance of self-dual code of length 2n.",
+        "mathematical_class": "Extremal minimum distance of self-dual codes",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Actual offset0; a(0)=0. No invented pre-offset terms. The parameter is n while code length is2n; no mixing of these indices.",
+        "integer_identity": "Highest minimal distance of self-dual code of length 2n.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005137.seq",
+          "main_entry": "https://oeis.org/A005137",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "debf83910e8e8a54cd6fe3e8e07774da9b8f227f888ae10280a69b21721fd333",
+          "retained_raw": "sources/A005137.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005138",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005138",
+        "sequence_identity": "Number of n-dimensional determinant 2 lattices.",
+        "mathematical_class": "Determinant2 lattice counts by dimension",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,8",
+        "exceptional_term_handling": "Actual offset0; a(0)=0. No invented pre-offset terms.",
+        "integer_identity": "Number of n-dimensional determinant 2 lattices.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005138.seq",
+          "main_entry": "https://oeis.org/A005138",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "70e6bc4cc702f009500124f10919c80e416cdf127f092dc534109c66c5261b3b",
+          "retained_raw": "sources/A005138.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005139",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005139",
+        "sequence_identity": "Number of n-dimensional determinant 3 lattices.",
+        "mathematical_class": "Determinant3 lattice counts by dimension",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Actual offset0; a(0)=0. No invented pre-offset terms.",
+        "integer_identity": "Number of n-dimensional determinant 3 lattices.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005139.seq",
+          "main_entry": "https://oeis.org/A005139",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "9ad438a9d2401a36e794d64dbc045704225977540c771e095f7fcabf1e332a73",
+          "retained_raw": "sources/A005139.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005140",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005140",
+        "sequence_identity": "Number of n-dimensional determinant 4 lattices.",
+        "mathematical_class": "Determinant4 lattice counts by dimension",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Actual offset0; a(0)=0. No invented pre-offset terms.",
+        "integer_identity": "Number of n-dimensional determinant 4 lattices.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005140.seq",
+          "main_entry": "https://oeis.org/A005140",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "88247ab23a2eea0778adc3a7c70a6e3dc5051f20b09d2ecdea1491afc619b3f5",
+          "retained_raw": "sources/A005140.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005141",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005141",
+        "sequence_identity": "Number of genera of forms with |determinant| = n.",
+        "mathematical_class": "Genera of quadratic forms by absolute determinant; precise form class requires source audit",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Actual offset1; a(1)=2. No invented pre-offset terms.",
+        "integer_identity": "Number of genera of forms with |determinant| = n.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite classification/extremal data and referenced source examined at OEIS-entry level. No all-index structural formula or continuous dimension/determinant mechanism established. Fitting the finite list is arbitrary interpolation and excluded. The cited Conway–Sloane book/chapter was not accessed; published extrema/counts were not independently certified.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005141.seq",
+          "main_entry": "https://oeis.org/A005141",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "d62dc82707504655323862a73cfecf3d699927659faa6889075ebec3755afc23",
+          "retained_raw": "sources/A005141.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005142",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Graph-counting definitions and the available entry formulas/reference trails were examined. No verified coefficient-index analytic mechanism; finite graph counts and cycle-index/Euler transforms do not select analytic n.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005142",
+        "sequence_identity": "Number of connected bipartite graphs with n nodes.",
+        "mathematical_class": "Unlabeled connected bipartite graph counts",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,5",
+        "exceptional_term_handling": "Offset0; a(0)=1 is an OEIS convention, not the usual connected-empty-graph test. Color-class swap is identified.",
+        "integer_identity": "Number of connected bipartite graphs with n nodes.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Graph-counting definitions and the available entry formulas/reference trails were examined. No verified coefficient-index analytic mechanism; finite graph counts and cycle-index/Euler transforms do not select analytic n.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 6,
+          "range": [
+            0,
+            5
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005142.seq",
+          "main_entry": "https://oeis.org/A005142",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "3677bf7318269198eefac87e4e51791b1c373b0acdaed38e15fa8184dee806f9",
+          "retained_raw": "sources/A005142.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005143",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Graph-counting definitions and the available entry formulas/reference trails were examined. No verified coefficient-index analytic mechanism; finite graph counts and cycle-index/Euler transforms do not select analytic n. The referenced Field Guide was not accessed; the precise sub-class convention and full finite enumeration remain unaudited.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005143",
+        "sequence_identity": "Number of sub-Eulerian graphs with n nodes.",
+        "mathematical_class": "Sub-Eulerian graph counts; graph-class definition requires original reference",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "2,3",
+        "exceptional_term_handling": "Actual offset2; a(2)=1. No invented pre-offset terms.",
+        "integer_identity": "Number of sub-Eulerian graphs with n nodes.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Graph-counting definitions and the available entry formulas/reference trails were examined. No verified coefficient-index analytic mechanism; finite graph counts and cycle-index/Euler transforms do not select analytic n. The referenced Field Guide was not accessed; the precise sub-class convention and full finite enumeration remain unaudited.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005143.seq",
+          "main_entry": "https://oeis.org/A005143",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "af1898553df9aa935135fba3891d4cf928388f1d51d949c001f20c553593b527",
+          "retained_raw": "sources/A005143.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005144",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Graph-counting definitions and the available entry formulas/reference trails were examined. No verified coefficient-index analytic mechanism; finite graph counts and cycle-index/Euler transforms do not select analytic n. The referenced Field Guide was not accessed; the precise sub-class convention and full finite enumeration remain unaudited.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005144",
+        "sequence_identity": "Number of sub-Hamiltonian graphs with n nodes.",
+        "mathematical_class": "Sub-Hamiltonian graph counts; graph-class definition requires original reference",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "2,3",
+        "exceptional_term_handling": "Actual offset2; a(2)=1. No invented pre-offset terms.",
+        "integer_identity": "Number of sub-Hamiltonian graphs with n nodes.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Graph-counting definitions and the available entry formulas/reference trails were examined. No verified coefficient-index analytic mechanism; finite graph counts and cycle-index/Euler transforms do not select analytic n. The referenced Field Guide was not accessed; the precise sub-class convention and full finite enumeration remain unaudited.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "range": null,
+          "all_checked_passed": null,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005144.seq",
+          "main_entry": "https://oeis.org/A005144",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "22f1ac0ab434286381e878263986972b3066b5d698a66779b4cad1222389c2e4",
+          "retained_raw": "sources/A005144.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005145",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Triangular run boundaries give the exact integer rank identity for every m>=1. Neither flooring a complex square root nor an approximate nth-prime function is an analytic continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005145",
+        "sequence_identity": "n copies of n-th prime.",
+        "mathematical_class": "Triangularly repeated prime sequence",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Actual offset1; a(1)=2. No invented pre-offset terms.",
+        "integer_identity": "a(m)=p_k where k(k-1)/2<m<=k(k+1)/2; equivalently k=floor(1/2+sqrt(2m)).",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Triangular run boundaries give the exact integer rank identity for every m>=1. Neither flooring a complex square root nor an approximate nth-prime function is an analytic continuation.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 66,
+          "range": [
+            1,
+            66
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005145.seq",
+          "main_entry": "https://oeis.org/A005145",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "eb40dd079821997082a20f146e17d761169a8b818ea56beb57808ebacca3e024",
+          "retained_raw": "sources/A005145.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005146",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact rational quotient-difference table independently reproduces the complete exported prefix. The gamma function variable in the continued fraction is different from the coefficient number n; numerator/denominator extraction via integer gcd has no verified complex-index extension.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005146",
+        "sequence_identity": "Numerators of numbers occurring in continued fraction connected with expansion of gamma function.",
+        "mathematical_class": "Numerator/denominator extraction of Stieltjes gamma continued-fraction coefficients",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Actual offset0; a(0)=1. No invented pre-offset terms.",
+        "integer_identity": "a(n) is the reduced numerator of the (n+1)st quotient-difference coefficient constructed from s_j=(-1)^j B_(2j+2)/((2j+1)(2j+2)).",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact rational quotient-difference table independently reproduces the complete exported prefix. The gamma function variable in the continued fraction is different from the coefficient number n; numerator/denominator extraction via integer gcd has no verified complex-index extension.",
+        "proof_references": [
+          {
+            "title": "Char, On Stieltjes’ continued fraction for the gamma function",
+            "url": "https://ntrs.nasa.gov/citations/19800049951",
+            "publication": "Math. Comp.34 (1980),547–551",
+            "scope": "Institutional bibliographic record inspected; no downloadable proof there. OEIS exact quotient-difference algorithm independently reproduced, but no coefficient-index continuation verified."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 12,
+          "range": [
+            0,
+            11
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Char, On Stieltjes’ continued fraction for the gamma function",
+              "url": "https://ntrs.nasa.gov/citations/19800049951",
+              "publication": "Math. Comp.34 (1980),547–551",
+              "scope": "Institutional bibliographic record inspected; no downloadable proof there. OEIS exact quotient-difference algorithm independently reproduced, but no coefficient-index continuation verified."
+            }
+          ],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005146.seq",
+          "main_entry": "https://oeis.org/A005146",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "2939a9b40c2dfdc6f310303a087778b9eaf69b6dc0571ff96b46daf3cfd75516",
+          "retained_raw": "sources/A005146.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [
+            {
+              "title": "Char, On Stieltjes’ continued fraction for the gamma function",
+              "url": "https://ntrs.nasa.gov/citations/19800049951",
+              "publication": "Math. Comp.34 (1980),547–551",
+              "scope": "Institutional bibliographic record inspected; no downloadable proof there. OEIS exact quotient-difference algorithm independently reproduced, but no coefficient-index continuation verified."
+            }
+          ],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005147",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact rational quotient-difference table independently reproduces the complete exported prefix. The gamma function variable in the continued fraction is different from the coefficient number n; numerator/denominator extraction via integer gcd has no verified complex-index extension.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005147",
+        "sequence_identity": "Denominators of numbers occurring in continued fraction connected with expansion of gamma function.",
+        "mathematical_class": "Numerator/denominator extraction of Stieltjes gamma continued-fraction coefficients",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,1",
+        "exceptional_term_handling": "Actual offset0; a(0)=12. No invented pre-offset terms.",
+        "integer_identity": "a(n) is the reduced denominator of the (n+1)st quotient-difference coefficient constructed from s_j=(-1)^j B_(2j+2)/((2j+1)(2j+2)).",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact rational quotient-difference table independently reproduces the complete exported prefix. The gamma function variable in the continued fraction is different from the coefficient number n; numerator/denominator extraction via integer gcd has no verified complex-index extension.",
+        "proof_references": [
+          {
+            "title": "Char, On Stieltjes’ continued fraction for the gamma function",
+            "url": "https://ntrs.nasa.gov/citations/19800049951",
+            "publication": "Math. Comp.34 (1980),547–551",
+            "scope": "Institutional bibliographic record inspected; no downloadable proof there. OEIS exact quotient-difference algorithm independently reproduced, but no coefficient-index continuation verified."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 12,
+          "range": [
+            0,
+            11
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Char, On Stieltjes’ continued fraction for the gamma function",
+              "url": "https://ntrs.nasa.gov/citations/19800049951",
+              "publication": "Math. Comp.34 (1980),547–551",
+              "scope": "Institutional bibliographic record inspected; no downloadable proof there. OEIS exact quotient-difference algorithm independently reproduced, but no coefficient-index continuation verified."
+            }
+          ],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005147.seq",
+          "main_entry": "https://oeis.org/A005147",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "8e5c32f58186ab4efa03f5e0a9688cfdbf310f33d90f40bd337e5c582128f55a",
+          "retained_raw": "sources/A005147.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [
+            {
+              "title": "Char, On Stieltjes’ continued fraction for the gamma function",
+              "url": "https://ntrs.nasa.gov/citations/19800049951",
+              "publication": "Math. Comp.34 (1980),547–551",
+              "scope": "Institutional bibliographic record inspected; no downloadable proof there. OEIS exact quotient-difference algorithm independently reproduced, but no coefficient-index continuation verified."
+            }
+          ],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005148",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Summing the exact binomial convolution gives A(x)C(x)=((1-64x)^(-1/2)-C(x))/24, where C(x)=Sum binom(2n,n)^3 x^n. Pochhammer expansion and Clausen give C(x)=2F1(1/4,1/4;1;64x)^2. This is an exact generating-variable identity, NOT coefficient-index continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005148",
+        "sequence_identity": "Sequence of coefficients arising in connection with a rapidly converging series for Pi.",
+        "mathematical_class": "Newman–Shanks modular/pi coefficients; reciprocal hypergeometric GF",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Offset0, a(0)=0. The source product formula (1/24)[x^n]Product(1+x^(2k-1))^(24n) applies only n>=1: at n0 it would give1/24, not0. The subtracted1 in the derived GF handles the true zero coefficient.",
+        "integer_identity": "a(0)=0; for n>=1, Sum_{k=0..n} binom(2(n-k),n-k)^3 a(k)=binom(2n,n)(16^n-binom(2n,n)^2)/24.",
+        "transform_identity": "A(x)=Sum_{n>=0}a(n)x^n=1/24*((1-64x)^(-1/2)/2F1(1/4,1/4;1;64x)^2-1), initially |x| small. Along x<0 take the positive square root and positive Euler-integral hypergeometric value; no denominator zeros there.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Summing the exact binomial convolution gives A(x)C(x)=((1-64x)^(-1/2)-C(x))/24, where C(x)=Sum binom(2n,n)^3 x^n. Pochhammer expansion and Clausen give C(x)=2F1(1/4,1/4;1;64x)^2. This is an exact generating-variable identity, NOT coefficient-index continuation.",
+        "proof_references": [
+          {
+            "title": "Newman–Shanks, On a sequence arising in series for pi; appendix by Zagier",
+            "publication": "Math. Comp.42 (1984),199–217",
+            "url": "https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1090/S0025-5718-1984-0725996-9/fulltext.pdf",
+            "scope": "Primary introduction, growth discussion and modular appendix sections read. Positivity, congruences, known modular structure/asymptotics precede this review; no new index continuation established."
+          },
+          {
+            "title": "Brent, On the constant terms of certain meromorphic modular forms for Hecke groups",
+            "url": "https://arxiv.org/abs/2212.12515",
+            "scope": "Primary abstract read; polynomial interpolation of modular constant terms is distinct from coefficient-index continuation."
+          },
+          {
+            "title": "DLMF16.12.2, Clausen formula",
+            "url": "https://dlmf.nist.gov/16.12.E2",
+            "scope": "Product identity checked with a=b=1/4; used for an exact GF rewrite, not an index-continuation theorem."
+          },
+          {
+            "title": "DLMF15.6.1, Euler integral",
+            "url": "https://dlmf.nist.gov/15.6.E1",
+            "scope": "Integral representation checked for a=b=1/4,c=1; since Gamma(c)=1, ordinary and normalized hypergeometric functions agree."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 17,
+          "range": [
+            0,
+            16
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": {
+          "status": "proved_in_defined_class",
+          "admissible_class": "Mellin transforms of finite signed measures on a compact nonnegative interval, analytically extending through0 and matching all n>=0",
+          "proof": "Class: F(z)=integral_[0,R] t^z dmu(t) for Re(z)>0, mu a finite signed Borel measure, with an analytic extension through z=0 and F(n)=a(n) for every n>=0. Such a full-sequence continuation cannot exist. Let H(y)=2F1(1/4,1/4;1;y). The exact GF is A(x)=((1-64x)^(-1/2)/H(64x)^2-1)/24 near0. Put M=mu([0,R]). If mu has the required positive moments, its Stieltjes GF integral (1-xt)^(-1)dmu(t) equals M+A(x), and equality extends down the negative real axis: Euler's integral makes H(-u)>0 there. For u>2, restricting that integral to v in[1/u,1/2] gives H(-u)>=c*u^(-1/4)*log(u/2), c>0. Therefore (1+u)^(-1/2)/H(-u)^2 tends to0, so A(-s) tends to-1/24 as s tends to infinity. Dominated convergence on finite signed measures gives mu({0})=M-1/24. Consequently mu((0,R])=1/24 regardless of M, and the limit as z decreases to0 through positive reals of the Mellin integral is1/24. If one additionally requires the ordinary zeroth moment to equal a(0)=0, the forced atom is mu({0})=-1/24. This contradicts continuity at0 and F(0)=0. This argument does NOT assert existence of any representing measure, exclude generalized distributions or other kernels, or prove general nonexistence of analytic continuation.",
+          "global_nonexistence_claim": false,
+          "measure_existence_claim": false
+        },
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Newman–Shanks, On a sequence arising in series for pi; appendix by Zagier",
+              "publication": "Math. Comp.42 (1984),199–217",
+              "url": "https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1090/S0025-5718-1984-0725996-9/fulltext.pdf",
+              "scope": "Primary introduction, growth discussion and modular appendix sections read. Positivity, congruences, known modular structure/asymptotics precede this review; no new index continuation established."
+            },
+            {
+              "title": "Brent, On the constant terms of certain meromorphic modular forms for Hecke groups",
+              "url": "https://arxiv.org/abs/2212.12515",
+              "scope": "Primary abstract read; polynomial interpolation of modular constant terms is distinct from coefficient-index continuation."
+            },
+            {
+              "title": "DLMF16.12.2, Clausen formula",
+              "url": "https://dlmf.nist.gov/16.12.E2",
+              "scope": "Product identity checked with a=b=1/4; used for an exact GF rewrite, not an index-continuation theorem."
+            },
+            {
+              "title": "DLMF15.6.1, Euler integral",
+              "url": "https://dlmf.nist.gov/15.6.E1",
+              "scope": "Integral representation checked for a=b=1/4,c=1; since Gamma(c)=1, ordinary and normalized hypergeometric functions agree."
+            }
+          ],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": 2,
+        "score_rationale": "Exact hypergeometric foothold, proved restricted Mellin obstruction and a falsifiable signed-Stieltjes-measure test; likely routine normalization follow-up, not a manuscript lead.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Bounded catalogue follow-up, not ranked manuscript lead: determine whether the hypergeometric GF has a finite signed Stieltjes measure via its cut discontinuity and zero structure. Any ordinary compact-measure Mellin continuation already fails a0; a different intrinsic normalization/mechanism and a substantive new theorem would be needed. Compare Newman–Shanks/Zagier and Brent before any novelty claim.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005148.seq",
+          "main_entry": "https://oeis.org/A005148",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "b1d096338e1ed5134d628715ecbd084b36ff6dd6ab0b8cdbdfb151c4201face3",
+          "retained_raw": "sources/A005148.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [
+            {
+              "title": "Newman–Shanks, On a sequence arising in series for pi; appendix by Zagier",
+              "publication": "Math. Comp.42 (1984),199–217",
+              "url": "https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1090/S0025-5718-1984-0725996-9/fulltext.pdf",
+              "scope": "Primary introduction, growth discussion and modular appendix sections read. Positivity, congruences, known modular structure/asymptotics precede this review; no new index continuation established."
+            },
+            {
+              "title": "Brent, On the constant terms of certain meromorphic modular forms for Hecke groups",
+              "url": "https://arxiv.org/abs/2212.12515",
+              "scope": "Primary abstract read; polynomial interpolation of modular constant terms is distinct from coefficient-index continuation."
+            },
+            {
+              "title": "DLMF16.12.2, Clausen formula",
+              "url": "https://dlmf.nist.gov/16.12.E2",
+              "scope": "Product identity checked with a=b=1/4; used for an exact GF rewrite, not an index-continuation theorem."
+            },
+            {
+              "title": "DLMF15.6.1, Euler integral",
+              "url": "https://dlmf.nist.gov/15.6.E1",
+              "scope": "Integral representation checked for a=b=1/4,c=1; since Gamma(c)=1, ordinary and normalized hypergeometric functions agree."
+            }
+          ],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005149",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Formal Lagrange inversion gives the exact all-integer coefficient formula; each target coefficient needs finitely many factors. Inversion in the generating variable does not continue the coefficient index.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005149",
+        "sequence_identity": "Sequence of coefficients arising in connection with a rapidly converging series for Pi.",
+        "mathematical_class": "Coefficients of inverse modular product series",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Actual offset1; a(1)=1. No invented pre-offset terms.",
+        "integer_identity": "If Y(q)=q Product_{k>=1}(1+q^k)^24, a(n)=[x^n]Y^(-1)(x)=(1/n)[q^(n-1)]Product_{k>=1}(1+q^k)^(-24n), n>=1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Formal Lagrange inversion gives the exact all-integer coefficient formula; each target coefficient needs finitely many factors. Inversion in the generating variable does not continue the coefficient index.",
+        "proof_references": [
+          {
+            "title": "Newman–Shanks, On a sequence arising in series for pi; appendix by Zagier",
+            "publication": "Math. Comp.42 (1984),199–217",
+            "url": "https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1090/S0025-5718-1984-0725996-9/fulltext.pdf",
+            "scope": "Primary introduction, growth discussion and modular appendix sections read. Positivity, congruences, known modular structure/asymptotics precede this review; no new index continuation established."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 16,
+          "range": [
+            1,
+            16
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Newman–Shanks, On a sequence arising in series for pi; appendix by Zagier",
+              "publication": "Math. Comp.42 (1984),199–217",
+              "url": "https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1090/S0025-5718-1984-0725996-9/fulltext.pdf",
+              "scope": "Primary introduction, growth discussion and modular appendix sections read. Positivity, congruences, known modular structure/asymptotics precede this review; no new index continuation established."
+            }
+          ],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005149.seq",
+          "main_entry": "https://oeis.org/A005149",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "0141736079e389157c0001d85124c29a4c51d52487bfedbc31966d69c7a8dc7a",
+          "retained_raw": "sources/A005149.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [
+            {
+              "title": "Newman–Shanks, On a sequence arising in series for pi; appendix by Zagier",
+              "publication": "Math. Comp.42 (1984),199–217",
+              "url": "https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1090/S0025-5718-1984-0725996-9/fulltext.pdf",
+              "scope": "Primary introduction, growth discussion and modular appendix sections read. Positivity, congruences, known modular structure/asymptotics precede this review; no new index continuation established."
+            }
+          ],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005150",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact word iteration verifies the exported prefix. Audioactive-element linear recurrences for digit lengths or counts are different sequences and cannot be assigned as continuations of the full decimal integer. No full encoded-index continuation established.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005150",
+        "sequence_identity": "Look and Say sequence: describe the previous term! (method A - initial term is 1).",
+        "mathematical_class": "Decimal look-and-say word morphism; integer encoding",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Actual offset1; a(1)=1. No invented pre-offset terms.",
+        "integer_identity": "Start word1; concatenate each maximal consecutive run length followed by its digit. Interpret the resulting decimal word as an integer.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact word iteration verifies the exported prefix. Audioactive-element linear recurrences for digit lengths or counts are different sequences and cannot be assigned as continuations of the full decimal integer. No full encoded-index continuation established.",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 15,
+          "range": [
+            1,
+            15
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005150.seq",
+          "main_entry": "https://oeis.org/A005150",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "dc103a1abc6afbf3bec1cc7f76f174488011b91cc70a78c059783a43e5474fc4",
+          "retained_raw": "sources/A005150.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005151",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "No full-index continuation source verified within stated scope; known generating-variable/arithmetic literature recorded separately. Not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The finite orbit is computed exactly and the fixed point is checked by the same map, proving a(n)=21322314 for all n>=13. A rational GF with a nonconstant polynomial part does NOT imply a full Binet continuation: the exceptional prefix cannot simply be discarded.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005151",
+        "sequence_identity": "Summarize the previous term (digits in increasing order), starting with a(1) = 1.",
+        "mathematical_class": "Decimal digit inventory iteration, eventually fixed",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Actual offset1; a(1)=1. No invented pre-offset terms.",
+        "integer_identity": "Start1; replace by concatenating count(d),d for present digits d in increasing order. Fixed point21322314 is reached at n13.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The finite orbit is computed exactly and the fixed point is checked by the same map, proving a(n)=21322314 for all n>=13. A rational GF with a nonconstant polynomial part does NOT imply a full Binet continuation: the exceptional prefix cannot simply be discarded.",
+        "proof_references": [
+          {
+            "title": "Cain–Enin, Inventory Loops",
+            "url": "https://arxiv.org/abs/2004.00209",
+            "scope": "Primary abstract read; infinite-base inventory theorem not silently applied to all decimal encodings. The particular A005151 fixed point is independently verified exactly."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 29,
+          "range": [
+            1,
+            29
+          ],
+          "all_checked_passed": true,
+          "limits": "Finite checks do not prove index continuation. Classification/extremal counts with zero checked terms were examined mathematically but not independently recomputed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": {
+          "status": "proved_in_defined_class",
+          "admissible_class": "Finite exponential polynomials Sum P_j(z)exp(alpha_j z)",
+          "proof": "Subtract the constant fixed-point value. If a finite exponential polynomial represented the full sequence, its sampled sequence would satisfy a constant-coefficient recurrence with nonzero trailing coefficient (all characteristic bases exp(alpha_j) are nonzero). The zero tail forces every earlier value to be zero by backward recurrence. But a(1)-21322314 is nonzero. Contradiction only in this class; no general impossibility theorem.",
+          "global_nonexistence_claim": false
+        },
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Cain–Enin, Inventory Loops",
+              "url": "https://arxiv.org/abs/2004.00209",
+              "scope": "Primary abstract read; infinite-base inventory theorem not silently applied to all decimal encodings. The particular A005151 fixed point is independently verified exactly."
+            }
+          ],
+          "scope": "Known integer structures, gamma-variable, GF-variable, modular-form and word-dynamical results are separate from index continuation."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Search failure, finite-data hardness and lack of formula do not establish interest or novelty.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": null,
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005151.seq",
+          "main_entry": "https://oeis.org/A005151",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-12",
+          "sha256": "db2ef3e6e77680a923aa4801c5dbbe447ff995e0e04eb76d3b42e030ee3aeabc",
+          "retained_raw": "sources/A005151.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Newman Shanks sequence arising series pi Beukers hypergeometric",
+            "A005148 analytic continuation",
+            "A005148 Mellin hypergeometric",
+            "On Stieltjes gamma function Char1980",
+            "Number index modular group Godsil"
+          ],
+          "entry_material": "Full pinned official definition, offset, formulas, comments and reference trails retained and examined; routine programs inspected where relevant.",
+          "primary_sources_read": [
+            {
+              "title": "Cain–Enin, Inventory Loops",
+              "url": "https://arxiv.org/abs/2004.00209",
+              "scope": "Primary abstract read; infinite-base inventory theorem not silently applied to all decimal encodings. The particular A005151 fixed point is independently verified exactly."
+            }
+          ],
+          "literature_depth": "Bounded formula/family/author trails, not specialist novelty clearance. Referenced books and all classification proofs not re-audited."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    }
+  ],
+  "survey_statistics": {
+    "scope": "New batch only, master unreconciled",
+    "screened": 20,
+    "pending_in_block": 0,
+    "complete_audited": 0,
+    "provisional": 20,
+    "found": 0,
+    "rigorous": 0,
+    "distinguished": 0,
+    "positive_proof_audits_pending": 0,
+    "new_manuscript_candidates": 0,
+    "new_ranked_theorem_leads": 0,
+    "routine_normalization_followups": 1,
+    "restricted_class_obstructions": 2,
+    "screening_frame_contribution": "20/10000 new screens",
+    "complete_frame_contribution": "0/10000 new complete records",
+    "complete_among_screened": "0/20",
+    "found_among_screened": "0/20",
+    "rigorous_among_screened": "0/20",
+    "rigorous_among_found": "0/0 undefined, no positives",
+    "distinguished_among_screened": "0/20",
+    "distinguished_among_found": "0/0 undefined, no positives",
+    "unaudited_or_provisional": "20/20 provisional; zero positive proof audits pending",
+    "entry_level_only": true,
+    "interpretation": "No updated cumulative master totals or representative sampling inference. Zero verified positives in this block is not a general nonexistence claim."
+  },
+  "run_history": [
+    {
+      "range": [
+        "A005132",
+        "A005151"
+      ],
+      "counts": {
+        "scope": "New batch only, master unreconciled",
+        "screened": 20,
+        "pending_in_block": 0,
+        "complete_audited": 0,
+        "provisional": 20,
+        "found": 0,
+        "rigorous": 0,
+        "distinguished": 0,
+        "positive_proof_audits_pending": 0,
+        "new_manuscript_candidates": 0,
+        "new_ranked_theorem_leads": 0,
+        "routine_normalization_followups": 1,
+        "restricted_class_obstructions": 2,
+        "screening_frame_contribution": "20/10000 new screens",
+        "complete_frame_contribution": "0/10000 new complete records",
+        "complete_among_screened": "0/20",
+        "found_among_screened": "0/20",
+        "rigorous_among_screened": "0/20",
+        "rigorous_among_found": "0/0 undefined, no positives",
+        "distinguished_among_screened": "0/20",
+        "distinguished_among_found": "0/0 undefined, no positives",
+        "unaudited_or_provisional": "20/20 provisional; zero positive proof audits pending",
+        "entry_level_only": true,
+        "interpretation": "No updated cumulative master totals or representative sampling inference. Zero verified positives in this block is not a general nonexistence claim."
+      }
+    }
+  ],
+  "ranked_research_candidates": {
+    "new_manuscript_or_theorem_leads": [],
+    "routine_followups": [
+      {
+        "oeis": "A005148",
+        "score": 2,
+        "status": "PROVISIONAL normalization audit, not a verified continuation",
+        "note": "See A005148-normalization-audit.md; no promotion into inherited theorem ranking."
+      }
+    ],
+    "inherited_priorities_preserved": true,
+    "note": "Historical repository queue and user-reported November priorities remain separate; no specialist record overwritten."
+  },
+  "next_untouched_supplemental_cursor": "A005152",
+  "master_next_pending": null,
+  "historical_counts": "Historical October30 checkpoint summary and user-reported November7 recovery baseline remain distinct and unreconciled; no current cumulative total asserted.",
+  "remaining_work": "A005152 onward through A010000;106 earlier gaps including A002560; classification/proof/uniqueness backlogs and missing November7/8/9 full-record reconciliation remain.",
+  "access_failures": [
+    "Library current read/materialize routes and version guards unavailable: original four identities untouched.",
+    "AMS Newman–Shanks PDF timed out; author-hosted Zagier PDF fallback succeeded.",
+    "Vidal arXiv page inaccessible; no claim of having read its full proof.",
+    "Referenced lattice/graph books not accessed; original classification counts not recomputed."
+  ],
+  "publication": "No public release, submission or person-directed messages."
+}
