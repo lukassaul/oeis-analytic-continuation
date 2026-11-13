@@ -1,0 +1,2139 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "run_date": "2026-11-13",
+  "run_id": "batch01-A005152-A005171",
+  "mode": "supplemental_not_reconciled_with_master",
+  "run_inputs": "run-inputs.json",
+  "entries": [
+    {
+      "oeis": "A005152",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Published exact tail is not the full sequence. Its rational GF has a polynomial transient part. Nonzero initial discrepancy excludes finite exponential polynomials only; no arbitrary finite-prefix patch accepted.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005152",
+        "sequence_identity": "Rotation distance between binary trees on n nodes.",
+        "mathematical_class": "Extremal rotation distance; eventual polynomial with exceptional prefix",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "Actual offset1; first exported term a(1)=0. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "a(n)=2n-6 for n>=11; first10 values are0,1,2,4,5,7,9,11,12,15.",
+        "transform_identity": "A(x)=x*(x^11-2*x^10+2*x^9-x^8+x^5-x^4+x^3+x)/(x-1)^2.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Published exact tail is not the full sequence. Its rational GF has a polynomial transient part. Nonzero initial discrepancy excludes finite exponential polynomials only; no arbitrary finite-prefix patch accepted.",
+        "proof_references": [
+          {
+            "title": "Pournin, The diameter of associahedra",
+            "url": "https://arxiv.org/abs/1207.6296",
+            "publication": "Adv. Math.259(2014),13-42",
+            "scope": "Primary abstract and metadata: dimension d>=10 diameter2d-4. OEIS n=d+1 gives tail2n-6, not whole-sequence polynomial."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 43,
+          "range": [
+            11,
+            53
+          ],
+          "all_checked_passed": true,
+          "detail": "Known polynomial tail only. First10 extremal values not independently certified.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": {
+          "class": "finite sums P_j(z)exp(alpha_j z), finitely many complex alpha_j and polynomials P_j",
+          "status": "proved_in_class_only",
+          "proof": "proofs.md",
+          "not_general_nonexistence": true
+        },
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Pournin, The diameter of associahedra",
+              "url": "https://arxiv.org/abs/1207.6296",
+              "publication": "Adv. Math.259(2014),13-42",
+              "scope": "Primary abstract and metadata: dimension d>=10 diameter2d-4. OEIS n=d+1 gives tail2n-6, not whole-sequence polynomial."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require a structural treatment of the finite transient in an explicitly selected class; do not extend only the polynomial tail.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005152.seq",
+          "main_entry": "https://oeis.org/A005152",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "5580faec5c4ac740456f2d8a97a6a7ddb2a1708c6b281ad13a9ca6ae419e2ed0",
+          "retained_raw": "sources/A005152.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Pournin, The diameter of associahedra",
+              "url": "https://arxiv.org/abs/1207.6296",
+              "publication": "Adv. Math.259(2014),13-42",
+              "scope": "Primary abstract and metadata: dimension d>=10 diameter2d-4. OEIS n=d+1 gives tail2n-6, not whole-sequence polynomial."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005153",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "The divisor coverage criterion is exact, with a finite subset-sum induction, but enumerating the nth member is not a complex-index formula. Asymptotic inversion n log n does not give exact continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005153",
+        "sequence_identity": "Practical numbers: positive integers m such that every k <= sigma(m) is a sum of distinct divisors of m. Also called panarithmic numbers.",
+        "mathematical_class": "Ordered arithmetic set; practical numbers",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Actual offset1; first exported term a(1)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "Enumerate m>=1 for which sorted divisors d_j satisfy d_(j+1)<=1+sum_(k<=j)d_k; m=1 included.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "The divisor coverage criterion is exact, with a finite subset-sum induction, but enumerating the nth member is not a complex-index formula. Asymptotic inversion n log n does not give exact continuation.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 60,
+          "range": [
+            1,
+            60
+          ],
+          "all_checked_passed": true,
+          "detail": "Sorted divisors cover every subset sum from0 through their total iff next divisor<=reach+1. Exhaustive prefix, including omissions.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "An index continuation would need a selected analytic mechanism for the inverse counting function, not just a smooth asymptotic.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005153.seq",
+          "main_entry": "https://oeis.org/A005153",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "de443e83130a6facb5ab3395b11882964b0cb4ccf28a9d58c989c36114ddbb07",
+          "retained_raw": "sources/A005153.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005154",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Ratio dynamics gives an exact rational-map foothold. Fractional iteration and an analytic solution for log a have not been constructed through i or shown to match a0. The sequence is a lower bound, not the exact extremal stable matching count.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005154",
+        "sequence_identity": "a(0) = 1, a(1) = 2; thereafter a(n) = 3*a(n-1)^2 - 2*a(n-2)^4.",
+        "mathematical_class": "Nonlinear quartic recurrence; stable-matching lower bound",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "a0=1,a1=2; a_n=3 a_(n-1)^2-2 a_(n-2)^4. For n>=2, r_n=a_n/a_(n-1)^2=3-2/r_(n-1)^2, r1=2.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Ratio dynamics gives an exact rational-map foothold. Fractional iteration and an analytic solution for log a have not been constructed through i or shown to match a0. The sequence is a lower bound, not the exact extremal stable matching count.",
+        "proof_references": [
+          {
+            "title": "Karlin–Oveis Gharan–Weber, A Simply Exponential Upper Bound on the Maximum Number of Stable Matchings",
+            "url": "https://arxiv.org/abs/1711.01032",
+            "publication": "STOC2018,920-925",
+            "scope": "Primary abstract read; extremal stable-matching count, not exact A005154 index continuation."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 9,
+          "range": [
+            0,
+            8
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact defining nonlinear recurrence; ratio reduction proved algebraically in proofs.md.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Karlin–Oveis Gharan–Weber, A Simply Exponential Upper Bound on the Maximum Number of Stable Matchings",
+              "url": "https://arxiv.org/abs/1711.01032",
+              "publication": "STOC2018,920-925",
+              "scope": "Primary abstract read; extremal stable-matching count, not exact A005154 index continuation."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Test Koenigs conjugacy at1+sqrt3, analytic inverse branch along the orbit from2, then solve log a(z)-2log a(z-1)=log r(z) with a justified selection condition. Shor/Thomas analysis inaccessible; literature gap remains.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005154.seq",
+          "main_entry": "https://oeis.org/A005154",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "5e7b6b4426e2551a77234bd8acd4af89ddb0086835213dbffa5963f4bd22cb92",
+          "retained_raw": "sources/A005154.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Karlin–Oveis Gharan–Weber, A Simply Exponential Upper Bound on the Maximum Number of Stable Matchings",
+              "url": "https://arxiv.org/abs/1711.01032",
+              "publication": "STOC2018,920-925",
+              "scope": "Primary abstract read; extremal stable-matching count, not exact A005154 index continuation."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005155",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Graph enumeration and formal EGF independently agree. Continuing x in Lambert W continues the EGF variable, not the coefficient index; no coefficient-index contour selection theorem proved.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005155",
+        "sequence_identity": "Number of degree sequences of n-node graphs.",
+        "mathematical_class": "Ordered graphical degree-vector counts; Lambert W exponential GF",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "a(n) counts distinct labelled degree vectors of simple graphs on n vertices, not degree multisets up to permutation.",
+        "transform_identity": "EGF=(sqrt((1-W(-x))/(1+W(-x)))-W(-x)/x)*exp(-W(-x)^2/2)/2; principal W germ, removable x0, positive sqrt at0.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Graph enumeration and formal EGF independently agree. Continuing x in Lambert W continues the EGF variable, not the coefficient index; no coefficient-index contour selection theorem proved.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 20,
+          "range": [
+            0,
+            19
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact formal EGF series. Separately, all simple labelled graphs on0..5 vertices reproduce first6 ordered degree-vector counts.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "First audit the known graphical-zonotope formula before any coefficient-index contour proposal.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005155.seq",
+          "main_entry": "https://oeis.org/A005155",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "84c8a715165d7447855aabb48f636e27d98ce8f36c6b4014dfe5fbf784a94d64",
+          "retained_raw": "sources/A005155.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005156",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "F_i": {
+        "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005156",
+        "real": "0.4771848828219536713302722121303324801099",
+        "imaginary": "-0.274239564068467887530225130561737161072",
+        "display_digits": 40,
+        "working_precision_digits": 65,
+        "numerical_error_certified": false,
+        "proof": "structural; numerical display is approximate and is not proof"
+      },
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": "F(z)=2^-z Q(6,-1;z)Q(2,0;z)/(Q(4,0;z)Q(4,-1;z)); Q explicitly defined in proofs.md.",
+      "branch_domain": "Meromorphic C; holomorphic Re z>-3/4, includes0 and i. Positive real base logs; standard entire Barnes G; no variable-power branch.",
+      "evidence": "Known VSASM product plus exact Q recurrence proves all n>=0, including a0=1. Kuperberg enumeration is established; no new theorem claimed.",
+      "novelty_triage": "routine_known_family",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005156",
+        "sequence_identity": "Number of alternating sign 2n+1 X 2n+1 matrices symmetric about the vertical axis (VSASM's); also 2n X 2n off-diagonally symmetric alternating sign matrices (OSASM's).",
+        "mathematical_class": "VSASM factorial product; meromorphic Barnes quotient",
+        "explicit_continuation_formula": "F(z)=2^-z Q(6,-1;z)Q(2,0;z)/(Q(4,0;z)Q(4,-1;z)); Q explicitly defined in proofs.md.",
+        "analytic_domain_and_branches": "Meromorphic C; holomorphic Re z>-3/4, includes0 and i. Positive real base logs; standard entire Barnes G; no variable-power branch.",
+        "F_i": {
+          "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005156",
+          "real": "0.4771848828219536713302722121303324801099",
+          "imaginary": "-0.274239564068467887530225130561737161072",
+          "display_digits": 40,
+          "working_precision_digits": 65,
+          "numerical_error_certified": false,
+          "proof": "structural; numerical display is approximate and is not proof"
+        },
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. See proofs.md for empty-product/initial-term and inactive-sector regularity checks.",
+        "integer_identity": "a(n)=2^-n product(k=1..n,(6k-2)!(2k-1)!/((4k-1)!(4k-2)!)).",
+        "transform_identity": null,
+        "derivation_proof_status": "structurally_proved_full_actual_index",
+        "derivation": "Known VSASM product plus exact Q recurrence proves all n>=0, including a0=1. Kuperberg enumeration is established; no new theorem claimed.",
+        "proof_references": [
+          {
+            "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+            "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+            "publication": "Ann. Math.156(2002),835-866",
+            "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+          },
+          {
+            "title": "DLMF gamma multiplication and Barnes G",
+            "url": "https://dlmf.nist.gov/5.17",
+            "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+            "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 15,
+          "range": [
+            0,
+            14
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact factorial product, including empty product at0.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": "Explicit standard meromorphic construction; no intrinsic selection claimed.",
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "integer_identity_and_standard_tools_known_exact_continuation_publication_not_located",
+          "references": [
+            {
+              "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+              "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+              "publication": "Ann. Math.156(2002),835-866",
+              "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+            },
+            {
+              "title": "DLMF gamma multiplication and Barnes G",
+              "url": "https://dlmf.nist.gov/5.17",
+              "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+              "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine known-family construction; no substantive theorem-development proposal.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "next_test": "Intrinsic growth/functional-equation selection for this known Barnes construction remains unresolved; not a standalone-paper rationale.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005156.seq",
+          "main_entry": "https://oeis.org/A005156",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "221a29416088683fe5ba46b16065909cce72dd6ce773eb83391a9ec07ce62b00",
+          "retained_raw": "sources/A005156.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+              "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+              "publication": "Ann. Math.156(2002),835-866",
+              "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+            },
+            {
+              "title": "DLMF gamma multiplication and Barnes G",
+              "url": "https://dlmf.nist.gov/5.17",
+              "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+              "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005157",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "F_i": {
+        "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005157",
+        "real": "0.7732636244736103433946270267305881151224",
+        "imaginary": "0.5000241675862618798452744413247698518956",
+        "display_digits": 40,
+        "working_precision_digits": 65,
+        "numerical_error_certified": false,
+        "proof": "structural; numerical display is approximate and is not proof"
+      },
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": "F(z)=(1+cos(pi*z))*E(z/2)/2+(1-cos(pi*z))*E((z-1)/2)*R(z)/2. E(m)=2^(-2m^2-m)Q(6,-3;m)Q(1,-1/2;m)Q(6,0;m)Q(1,0;m)/(Q(4,-2;m)Q(3,-3/2;m)Q(4,0;m)Q(3,0;m)); R(z)=Gamma(3z)Gamma(z/2)/(2^z Gamma(2z)Gamma(3z/2)); Q in proofs.md.",
+      "branch_domain": "Meromorphic C excluding remaining explicit quotient poles, removable singularities filled. Holomorphic Re z>0 and neighborhoods of0 and i. At0 inactive sector is removable by two simple G zeros over two simple G zeros and R(0)=2. Fixed real logs.",
+      "evidence": "Stembridge triple product telescopes to R(n), pairing R(2j-1)R(2j) gives E. Finite Fourier projectors recover every actual n, including0 after the explicit inactive-sector pole audit. No intrinsic uniqueness.",
+      "novelty_triage": "routine_known_family",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005157",
+        "sequence_identity": "Number of totally symmetric plane partitions that fit in an n X n X n box.",
+        "mathematical_class": "Totally symmetric plane partitions; parity Barnes products",
+        "explicit_continuation_formula": "F(z)=(1+cos(pi*z))*E(z/2)/2+(1-cos(pi*z))*E((z-1)/2)*R(z)/2. E(m)=2^(-2m^2-m)Q(6,-3;m)Q(1,-1/2;m)Q(6,0;m)Q(1,0;m)/(Q(4,-2;m)Q(3,-3/2;m)Q(4,0;m)Q(3,0;m)); R(z)=Gamma(3z)Gamma(z/2)/(2^z Gamma(2z)Gamma(3z/2)); Q in proofs.md.",
+        "analytic_domain_and_branches": "Meromorphic C excluding remaining explicit quotient poles, removable singularities filled. Holomorphic Re z>0 and neighborhoods of0 and i. At0 inactive sector is removable by two simple G zeros over two simple G zeros and R(0)=2. Fixed real logs.",
+        "F_i": {
+          "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005157",
+          "real": "0.7732636244736103433946270267305881151224",
+          "imaginary": "0.5000241675862618798452744413247698518956",
+          "display_digits": 40,
+          "working_precision_digits": 65,
+          "numerical_error_certified": false,
+          "proof": "structural; numerical display is approximate and is not proof"
+        },
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. See proofs.md for empty-product/initial-term and inactive-sector regularity checks.",
+        "integer_identity": "a(n)=product(1<=i<=j<=k<=n,(i+j+k-1)/(i+j+k-2)), empty product1.",
+        "transform_identity": null,
+        "derivation_proof_status": "structurally_proved_full_actual_index",
+        "derivation": "Stembridge triple product telescopes to R(n), pairing R(2j-1)R(2j) gives E. Finite Fourier projectors recover every actual n, including0 after the explicit inactive-sector pole audit. No intrinsic uniqueness.",
+        "proof_references": [
+          {
+            "title": "Stembridge, The enumeration of totally symmetric plane partitions",
+            "url": "https://doi.org/10.1006/aima.1995.1023",
+            "publication": "Adv. Math.111(1995),227-243",
+            "scope": "Primary publisher abstract read; exact triple-product displayed in Andrews-Paule-Schneider introduction Eq.(1), https://www3.risc.jku.at/publications/download/risc_1260/TSPPDetails.pdf . Enumeration is known, continuation uses routine algebra."
+          },
+          {
+            "title": "DLMF gamma multiplication and Barnes G",
+            "url": "https://dlmf.nist.gov/5.17",
+            "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+            "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 21,
+          "range": [
+            0,
+            20
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact triple product including0; consecutive ratio also checked exactly for all exported n>=1.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": "Explicit standard meromorphic construction; no intrinsic selection claimed.",
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "integer_identity_and_standard_tools_known_exact_continuation_publication_not_located",
+          "references": [
+            {
+              "title": "Stembridge, The enumeration of totally symmetric plane partitions",
+              "url": "https://doi.org/10.1006/aima.1995.1023",
+              "publication": "Adv. Math.111(1995),227-243",
+              "scope": "Primary publisher abstract read; exact triple-product displayed in Andrews-Paule-Schneider introduction Eq.(1), https://www3.risc.jku.at/publications/download/risc_1260/TSPPDetails.pdf . Enumeration is known, continuation uses routine algebra."
+            },
+            {
+              "title": "DLMF gamma multiplication and Barnes G",
+              "url": "https://dlmf.nist.gov/5.17",
+              "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+              "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine known-family construction; no substantive theorem-development proposal.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "next_test": "Selection among parity/Barnes continuations is unresolved. Routine catalogue contribution.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005157.seq",
+          "main_entry": "https://oeis.org/A005157",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "e5f0a294f16a8f2c5fb75e4a1f56fb11308af19b93d295ca8b28581fdca192d8",
+          "retained_raw": "sources/A005157.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Stembridge, The enumeration of totally symmetric plane partitions",
+              "url": "https://doi.org/10.1006/aima.1995.1023",
+              "publication": "Adv. Math.111(1995),227-243",
+              "scope": "Primary publisher abstract read; exact triple-product displayed in Andrews-Paule-Schneider introduction Eq.(1), https://www3.risc.jku.at/publications/download/risc_1260/TSPPDetails.pdf . Enumeration is known, continuation uses routine algebra."
+            },
+            {
+              "title": "DLMF gamma multiplication and Barnes G",
+              "url": "https://dlmf.nist.gov/5.17",
+              "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+              "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005158",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "F_i": {
+        "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005158",
+        "real": "2.312878128855340850750152774435997043635",
+        "imaginary": "0.3653725879671907379909951969080909040129",
+        "display_digits": 40,
+        "working_precision_digits": 65,
+        "numerical_error_certified": false,
+        "proof": "structural; numerical display is approximate and is not proof"
+      },
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": "B(m)=Gamma(3m+1)Gamma(m+1)/Gamma(2m+1)^2; P(m)=Q(3,1;m)Q(1,1;m)/Q(2,1;m)^2; E(m)=(4/3)^m P(m)^2/B(m), O(m)=(4/3)^m P(m)^2; F(z)=(1+cos(pi*z))*E(z/2)/2+(1-cos(pi*z))*O((z-1)/2)/2; Q in proofs.md.",
+      "branch_domain": "Meromorphic C excluding explicit remaining gamma/Barnes quotient poles. All actual n>=1 and i regular; real log(4/3), standard G. Offset0 not asserted as an OEIS term.",
+      "evidence": "Kuperberg even enumeration and Razumov–Stroganov Sec5.2 odd-to-even ratio prove the products. OEIS conjecture labels are outdated. Q recurrence and parity projectors prove all n>=1, including a1=1.",
+      "novelty_triage": "routine_known_family",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005158",
+        "sequence_identity": "Number of alternating sign n X n matrices invariant under a half-turn.",
+        "mathematical_class": "Half-turn ASM counts; known even/odd factorial products and Barnes combination",
+        "explicit_continuation_formula": "B(m)=Gamma(3m+1)Gamma(m+1)/Gamma(2m+1)^2; P(m)=Q(3,1;m)Q(1,1;m)/Q(2,1;m)^2; E(m)=(4/3)^m P(m)^2/B(m), O(m)=(4/3)^m P(m)^2; F(z)=(1+cos(pi*z))*E(z/2)/2+(1-cos(pi*z))*O((z-1)/2)/2; Q in proofs.md.",
+        "analytic_domain_and_branches": "Meromorphic C excluding explicit remaining gamma/Barnes quotient poles. All actual n>=1 and i regular; real log(4/3), standard G. Offset0 not asserted as an OEIS term.",
+        "F_i": {
+          "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005158",
+          "real": "2.312878128855340850750152774435997043635",
+          "imaginary": "0.3653725879671907379909951969080909040129",
+          "display_digits": 40,
+          "working_precision_digits": 65,
+          "numerical_error_certified": false,
+          "proof": "structural; numerical display is approximate and is not proof"
+        },
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Actual offset1; first exported term a(1)=1. See proofs.md for empty-product/initial-term and inactive-sector regularity checks.",
+        "integer_identity": "For m>=0, a(2m)=(4/3)^m P(m)^2/B(m), a(2m+1)=(4/3)^m P(m)^2; actual offset1.",
+        "transform_identity": null,
+        "derivation_proof_status": "structurally_proved_full_actual_index",
+        "derivation": "Kuperberg even enumeration and Razumov–Stroganov Sec5.2 odd-to-even ratio prove the products. OEIS conjecture labels are outdated. Q recurrence and parity projectors prove all n>=1, including a1=1.",
+        "proof_references": [
+          {
+            "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+            "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+            "publication": "Ann. Math.156(2002),835-866",
+            "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+          },
+          {
+            "title": "Razumov–Stroganov, Enumerations of half-turn symmetric alternating-sign matrices of odd order",
+            "url": "https://arxiv.org/pdf/math-ph/0504022",
+            "publication": "Theor. Math. Phys.148(2006),1174-1198",
+            "scope": "Section5.2 pp.25-26: known even product, ratio to odd enumeration derived. OEIS conjecture label not treated as current proof status."
+          },
+          {
+            "title": "DLMF gamma multiplication and Barnes G",
+            "url": "https://dlmf.nist.gov/5.17",
+            "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+            "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 12,
+          "range": [
+            1,
+            12
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact proved even/odd factorial products; checked actual offset1.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": "Explicit standard meromorphic construction; no intrinsic selection claimed.",
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "integer_identity_and_standard_tools_known_exact_continuation_publication_not_located",
+          "references": [
+            {
+              "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+              "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+              "publication": "Ann. Math.156(2002),835-866",
+              "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+            },
+            {
+              "title": "Razumov–Stroganov, Enumerations of half-turn symmetric alternating-sign matrices of odd order",
+              "url": "https://arxiv.org/pdf/math-ph/0504022",
+              "publication": "Theor. Math. Phys.148(2006),1174-1198",
+              "scope": "Section5.2 pp.25-26: known even product, ratio to odd enumeration derived. OEIS conjecture label not treated as current proof status."
+            },
+            {
+              "title": "DLMF gamma multiplication and Barnes G",
+              "url": "https://dlmf.nist.gov/5.17",
+              "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+              "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine known-family construction; no substantive theorem-development proposal.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "next_test": "Intrinsic selection remains unresolved; this is a standard known-family construction.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005158.seq",
+          "main_entry": "https://oeis.org/A005158",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "debfc16a39645f65244f722b7d7116aa42c4a70ee530d603b7f7cd0b0f9d15fa",
+          "retained_raw": "sources/A005158.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+              "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+              "publication": "Ann. Math.156(2002),835-866",
+              "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+            },
+            {
+              "title": "Razumov–Stroganov, Enumerations of half-turn symmetric alternating-sign matrices of odd order",
+              "url": "https://arxiv.org/pdf/math-ph/0504022",
+              "publication": "Theor. Math. Phys.148(2006),1174-1198",
+              "scope": "Section5.2 pp.25-26: known even product, ratio to odd enumeration derived. OEIS conjecture label not treated as current proof status."
+            },
+            {
+              "title": "DLMF gamma multiplication and Barnes G",
+              "url": "https://dlmf.nist.gov/5.17",
+              "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+              "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005159",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "F_i": {
+        "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005159",
+        "real": "0.199463198015759555610785932044489089107",
+        "imaginary": "0.3446390259855719866085912130567083721492",
+        "display_digits": 40,
+        "working_precision_digits": 65,
+        "numerical_error_certified": false,
+        "proof": "structural; numerical display is approximate and is not proof"
+      },
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": "F(z)=12^z Gamma(z+1/2)/(sqrt(pi)Gamma(z+2))=integral_0^12 t^z sqrt((12-t)/t)/(6*pi) dt.",
+      "branch_domain": "Holomorphic Re z>-1/2; meromorphic gamma extension. t^z uses real log t on(0,12),12^z=exp(z log12). Includes actual0 and i.",
+      "evidence": "Euler beta integral proves the formula and every integer value. Uniform polynomial approximation proves uniqueness of the positive measure on[0,12], including mass at0 through moment0. Selection only in specified Mellin class.",
+      "novelty_triage": "routine_known_family",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005159",
+        "sequence_identity": "a(n) = 3^n*Catalan(n).",
+        "mathematical_class": "Scaled Catalan gamma quotient; positive compact-support Mellin transform",
+        "explicit_continuation_formula": "F(z)=12^z Gamma(z+1/2)/(sqrt(pi)Gamma(z+2))=integral_0^12 t^z sqrt((12-t)/t)/(6*pi) dt.",
+        "analytic_domain_and_branches": "Holomorphic Re z>-1/2; meromorphic gamma extension. t^z uses real log t on(0,12),12^z=exp(z log12). Includes actual0 and i.",
+        "F_i": {
+          "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005159",
+          "real": "0.199463198015759555610785932044489089107",
+          "imaginary": "0.3446390259855719866085912130567083721492",
+          "display_digits": 40,
+          "working_precision_digits": 65,
+          "numerical_error_certified": false,
+          "proof": "structural; numerical display is approximate and is not proof"
+        },
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. See proofs.md for empty-product/initial-term and inactive-sector regularity checks.",
+        "integer_identity": "a(n)=3^n binomial(2n,n)/(n+1), n>=0.",
+        "transform_identity": null,
+        "derivation_proof_status": "structurally_proved_full_actual_index",
+        "derivation": "Euler beta integral proves the formula and every integer value. Uniform polynomial approximation proves uniqueness of the positive measure on[0,12], including mass at0 through moment0. Selection only in specified Mellin class.",
+        "proof_references": [
+          {
+            "title": "DLMF beta integral",
+            "url": "https://dlmf.nist.gov/5.12",
+            "publication": "DLMF5.12.1",
+            "scope": "Euler beta identity, used to derive the scaled Catalan Mellin formula; compact-moment selection proof supplied in proofs.md."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 20,
+          "range": [
+            0,
+            19
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact scaled Catalan formula including0; beta/moment selection proof in proofs.md.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "proved_in_explicit_positive_compact_measure_Mellin_class",
+        "admissible_function_class": "Mellin transforms of finite positive measures on[0,12], holomorphic Re z>-1/2, using real log t; includes moment0.",
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "integer_identity_and_standard_tools_known_exact_continuation_publication_not_located",
+          "references": [
+            {
+              "title": "DLMF beta integral",
+              "url": "https://dlmf.nist.gov/5.12",
+              "publication": "DLMF5.12.1",
+              "scope": "Euler beta identity, used to derive the scaled Catalan Mellin formula; compact-moment selection proof supplied in proofs.md."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine known-family construction; no substantive theorem-development proposal.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "next_test": "Routine known scaled-Catalan entry; no new research lead.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005159.seq",
+          "main_entry": "https://oeis.org/A005159",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "255026950eca237e0110001220c7eb6140608fe7711ffcc397bc9b0bd41af8aa",
+          "retained_raw": "sources/A005159.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "DLMF beta integral",
+              "url": "https://dlmf.nist.gov/5.12",
+              "publication": "DLMF5.12.1",
+              "scope": "Euler beta identity, used to derive the scaled Catalan Mellin formula; compact-moment selection proof supplied in proofs.md."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005160",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "All exported values agree exactly with residue products; a12=6860 corrects old6460. Known primary symmetry enumerations prevent novelty claims. Full four-residue complex-index Barnes expression and all inactive-sector pole checks not completed in this bounded screen.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005160",
+        "sequence_identity": "Number of alternating sign n X n matrices invariant under a quarter turn.",
+        "mathematical_class": "Quarter-turn ASM counts by size modulo4",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,4",
+        "exceptional_term_handling": "Actual offset1; first exported term a(1)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "Known integer products: a(4m)=HT(2m)ASM(m)^2; a(4m+1)=HT(2m+1)ASM(m)^2; a(4m+3)=HT(2m+1)ASM(m+1)^2; a(4m+2)=0.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "All exported values agree exactly with residue products; a12=6860 corrects old6460. Known primary symmetry enumerations prevent novelty claims. Full four-residue complex-index Barnes expression and all inactive-sector pole checks not completed in this bounded screen.",
+        "proof_references": [
+          {
+            "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+            "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+            "publication": "Ann. Math.156(2002),835-866",
+            "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 16,
+          "range": [
+            1,
+            16
+          ],
+          "all_checked_passed": true,
+          "detail": "Integer residue-class product checks only; full complex-index/branch audit deferred. Includes corrected a(12)=6860, not6460.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+              "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+              "publication": "Ann. Math.156(2002),835-866",
+              "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Routine audit backlog: read odd-quarter-turn proof math-ph/0507003 in full, then four-residue Barnes construction and exceptional-sector regularity. No continuation counted until audited.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005160.seq",
+          "main_entry": "https://oeis.org/A005160",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "3d8d1623abf32064525606b101d0b1a0d962cd62dd5c1c4b6a65e8494aec9a93",
+          "retained_raw": "sources/A005160.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+              "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+              "publication": "Ann. Math.156(2002),835-866",
+              "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005161",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact integer products checked including a0=1. Okada Theorem1.2 proves character formulas for this enumeration. Product-to-Barnes conversion and full complex-index/selection audit remain a routine backlog, not a nonexistence claim.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005161",
+        "sequence_identity": "Number of alternating sign 2n+1 X 2n+1 matrices symmetric with respect to both horizontal and vertical axes (VHSASM's).",
+        "mathematical_class": "Vertically/horizontally symmetric ASM counts; known parity product",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "a(2m)=V(m)C(m), a(2m+1)=V(m)C(m+1), V=A005156; C(m)=product(k=0..m-1,(3k+1)(6k)!(2k)!/((4k)!(4k+1)!)).",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact integer products checked including a0=1. Okada Theorem1.2 proves character formulas for this enumeration. Product-to-Barnes conversion and full complex-index/selection audit remain a routine backlog, not a nonexistence claim.",
+        "proof_references": [
+          {
+            "title": "Okada, Enumeration of Symmetry Classes of Alternating Sign Matrices and Characters of Classical Groups",
+            "url": "https://arxiv.org/pdf/math/0408234",
+            "publication": "J. Algebraic Combin.23(2006),43-69",
+            "scope": "Introduction and Theorem1.2 read; known VHSASM enumeration by character dimensions. Full product-to-Barnes audit deferred."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 20,
+          "range": [
+            0,
+            19
+          ],
+          "all_checked_passed": true,
+          "detail": "Known integer products checked exactly, including0. Barnes continuation and intrinsic selection not audited here.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Okada, Enumeration of Symmetry Classes of Alternating Sign Matrices and Characters of Classical Groups",
+              "url": "https://arxiv.org/pdf/math/0408234",
+              "publication": "J. Algebraic Combin.23(2006),43-69",
+              "scope": "Introduction and Theorem1.2 read; known VHSASM enumeration by character dimensions. Full product-to-Barnes audit deferred."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Routine audit: derive C(z) with Gauss/Barnes, check parity sectors at z0, and identify admissible uniqueness class; no novel-paper claim.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005161.seq",
+          "main_entry": "https://oeis.org/A005161",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "d0a5664f0f0d41f5b89c136f3827fad2d9a4a52289ea279e3766d2d73f532a01",
+          "retained_raw": "sources/A005161.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Okada, Enumeration of Symmetry Classes of Alternating Sign Matrices and Characters of Classical Groups",
+              "url": "https://arxiv.org/pdf/math/0408234",
+              "publication": "J. Algebraic Combin.23(2006),43-69",
+              "scope": "Introduction and Theorem1.2 read; known VHSASM enumeration by character dimensions. Full product-to-Barnes audit deferred."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005162",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Primary 2017 theorem proves the odd product, checked exactly. It does not continue the full size sequence because even sizes are present in actual offset1. No even-size coefficient-index mechanism established.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005162",
+        "sequence_identity": "Number of alternating sign n X n matrices symmetric with respect to both diagonals.",
+        "mathematical_class": "Doubly diagonally symmetric ASM counts; known odd-size product",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Actual offset1; first exported term a(1)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "a(2m+1)=product(j=0..m,(3j)!/(m+j)!), m>=0. Even subsequence separate.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Primary 2017 theorem proves the odd product, checked exactly. It does not continue the full size sequence because even sizes are present in actual offset1. No even-size coefficient-index mechanism established.",
+        "proof_references": [
+          {
+            "title": "Behrend–Fischer–Konvalinka, Diagonally and antidiagonally symmetric alternating sign matrices of odd order",
+            "url": "https://arxiv.org/abs/1512.06030",
+            "publication": "Adv. Math.315(2017),324-365",
+            "scope": "Primary abstract explicitly gives the odd-size product. Even-size subsequence not supplied by that product."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 13,
+          "indices": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25
+          ],
+          "all_checked_passed": true,
+          "detail": "Odd-size product only; even-size counts not independently recomputed. No full-index continuation counted."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Behrend–Fischer–Konvalinka, Diagonally and antidiagonally symmetric alternating sign matrices of odd order",
+              "url": "https://arxiv.org/abs/1512.06030",
+              "publication": "Adv. Math.315(2017),324-365",
+              "scope": "Primary abstract explicitly gives the odd-size product. Even-size subsequence not supplied by that product."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Obtain structural even-size formula before any full-index continuation claim.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005162.seq",
+          "main_entry": "https://oeis.org/A005162",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "c1eb173636776346ba390d1c2fc8aace936111e47d95fcf468e0e5f35d30bfa8",
+          "retained_raw": "sources/A005162.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Behrend–Fischer–Konvalinka, Diagonally and antidiagonally symmetric alternating sign matrices of odd order",
+              "url": "https://arxiv.org/abs/1512.06030",
+              "publication": "Adv. Math.315(2017),324-365",
+              "scope": "Primary abstract explicitly gives the odd-size product. Even-size subsequence not supplied by that product."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005163",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Primary Behrend–Fischer–Koutschan abstract supersedes the old2008 no-formula comment. Pfaffian order changes with integer n and is not a complex-index formula. No selected Fredholm/complex-rank extension or F(i) established.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005163",
+        "sequence_identity": "Number of alternating sign n X n matrices that are symmetric about a diagonal.",
+        "mathematical_class": "Diagonally symmetric ASM counts; known fixed-size Pfaffian",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Actual offset1; first exported term a(1)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "Counts size-n diagonal-symmetric ASMs; known 2026 Pfaffian enumeration with binomial entries.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Primary Behrend–Fischer–Koutschan abstract supersedes the old2008 no-formula comment. Pfaffian order changes with integer n and is not a complex-index formula. No selected Fredholm/complex-rank extension or F(i) established.",
+        "proof_references": [
+          {
+            "title": "Behrend–Fischer–Koutschan, Diagonally symmetric alternating sign matrices",
+            "url": "https://arxiv.org/abs/2309.08446v3",
+            "publication": "Adv. Math.504(2026),111235",
+            "scope": "Primary abstract and metadata read: exact fixed-size Pfaffian formulas. Updates obsolete OEIS2008 no-formula comment. No complex matrix-size prescription established."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "all_checked_passed": null,
+          "detail": "Definition, qualifications, full export and reference trail examined; enumeration/erroneous legacy data not independently certified."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Behrend–Fischer–Koutschan, Diagonally symmetric alternating sign matrices",
+              "url": "https://arxiv.org/abs/2309.08446v3",
+              "publication": "Adv. Math.504(2026),111235",
+              "scope": "Primary abstract and metadata read: exact fixed-size Pfaffian formulas. Updates obsolete OEIS2008 no-formula comment. No complex matrix-size prescription established."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Read fixed-size Pfaffian and asymptotic theorems fully before testing whether a single trace-class operator gives an admissible determinant prescription. No score: no operator or falsifiable uniqueness theorem yet.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005163.seq",
+          "main_entry": "https://oeis.org/A005163",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "4873cd5abd556dfbf826c35d34153501d22dbe54c7158f6b7a3c50aa4e3e17ab",
+          "retained_raw": "sources/A005163.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Behrend–Fischer–Koutschan, Diagonally symmetric alternating sign matrices",
+              "url": "https://arxiv.org/abs/2309.08446v3",
+              "publication": "Adv. Math.504(2026),111235",
+              "scope": "Primary abstract and metadata read: exact fixed-size Pfaffian formulas. Updates obsolete OEIS2008 no-formula comment. No complex matrix-size prescription established."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005164",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Hagendorf–Lienardy primary abstract explicitly labels enumeration connection conjectural. Continuing boundary parameter x or contour variables does not continue n, which also controls model size/integral count. No full-index proof.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005164",
+        "sequence_identity": "Number of alternating sign 2n+1 X 2n+1 matrices invariant under all symmetries of the square.",
+        "mathematical_class": "Totally symmetric ASM counts; conjectural contour-enumeration connection",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "Counts size2n+1 ASMs invariant under full square symmetry, n>=0.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Hagendorf–Lienardy primary abstract explicitly labels enumeration connection conjectural. Continuing boundary parameter x or contour variables does not continue n, which also controls model size/integral count. No full-index proof.",
+        "proof_references": [
+          {
+            "title": "Hagendorf–Lienardy, The open XXZ chain at Delta=-1/2 and the boundary qKZ equations",
+            "url": "https://arxiv.org/abs/2008.03220v2",
+            "publication": "J. Stat. Mech.(2021),013104",
+            "scope": "Primary abstract: relation to totally-symmetric ASM enumeration conjectured. Finite-size determinant/contour formula is not verified index continuation."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "all_checked_passed": null,
+          "detail": "Definition, qualifications, full export and reference trail examined; enumeration/erroneous legacy data not independently certified."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [
+            {
+              "title": "Hagendorf–Lienardy, The open XXZ chain at Delta=-1/2 and the boundary qKZ equations",
+              "url": "https://arxiv.org/abs/2008.03220v2",
+              "publication": "J. Stat. Mech.(2021),013104",
+              "scope": "Primary abstract: relation to totally-symmetric ASM enumeration conjectured. Finite-size determinant/contour formula is not verified index continuation."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "First establish or locate proof of enumeration conjecture; varying number of contour variables is not an analytic continuation recipe.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005164.seq",
+          "main_entry": "https://oeis.org/A005164",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "b47c608ffb28fa18549fd92c802ca7dde9000d7ea5045a8ddd1791d6a68c42af",
+          "retained_raw": "sources/A005164.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Hagendorf–Lienardy, The open XXZ chain at Delta=-1/2 and the boundary qKZ equations",
+              "url": "https://arxiv.org/abs/2008.03220v2",
+              "publication": "J. Stat. Mech.(2021),013104",
+              "scope": "Primary abstract: relation to totally-symmetric ASM enumeration conjectured. Finite-size determinant/contour formula is not verified index continuation."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005165",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "F_i": {
+        "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005165",
+        "real": "0.264744500747372929825526433383696048151",
+        "imaginary": "0.04209461603767688068204041700293118172751",
+        "display_digits": 40,
+        "working_precision_digits": 65,
+        "numerical_error_certified": false,
+        "proof": "structural; numerical display is approximate and is not proof"
+      },
+      "literature": "YES",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": "H(z)=integral_0^infinity exp(-t)t^(z+1)/(1+t)dt=e Gamma(z+2)Gamma(-z-1,1); c=1-e E1(1); F(z)=H(z)-c exp(i*pi*z).",
+      "branch_domain": "Holomorphic Re z>-2, meromorphic extension via gamma/incomplete gamma. Real log t; explicit upper choice log(-1)=i*pi. At i, F(i)=e Gamma(i+2)Gamma(-i-1,1)-(1-e E1(1))*exp(-pi).",
+      "evidence": "Petojevic Section4 Definition3 already defines this integral index continuation. Integral recurrence plus F0=0 proves all n>=0. Homogeneous exp(i*pi*z) coefficient fixed by actual0, branch remains a choice; no uniqueness.",
+      "novelty_triage": "routine_known_family",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005165",
+        "sequence_identity": "Alternating factorials: n! - (n-1)! + (n-2)! - ... 1!.",
+        "mathematical_class": "Alternating factorials; documented integral/incomplete-gamma continuation",
+        "explicit_continuation_formula": "H(z)=integral_0^infinity exp(-t)t^(z+1)/(1+t)dt=e Gamma(z+2)Gamma(-z-1,1); c=1-e E1(1); F(z)=H(z)-c exp(i*pi*z).",
+        "analytic_domain_and_branches": "Holomorphic Re z>-2, meromorphic extension via gamma/incomplete gamma. Real log t; explicit upper choice log(-1)=i*pi. At i, F(i)=e Gamma(i+2)Gamma(-i-1,1)-(1-e E1(1))*exp(-pi).",
+        "F_i": {
+          "exact_expression": "F(i) with F as in explicit_continuation_formula and proofs.md for A005165",
+          "real": "0.264744500747372929825526433383696048151",
+          "imaginary": "0.04209461603767688068204041700293118172751",
+          "display_digits": 40,
+          "working_precision_digits": 65,
+          "numerical_error_certified": false,
+          "proof": "structural; numerical display is approximate and is not proof"
+        },
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=0. See proofs.md for empty-product/initial-term and inactive-sector regularity checks.",
+        "integer_identity": "a0=0, a(n)=n!-a(n-1), n>=1.",
+        "transform_identity": null,
+        "derivation_proof_status": "structurally_proved_full_actual_index",
+        "derivation": "Petojevic Section4 Definition3 already defines this integral index continuation. Integral recurrence plus F0=0 proves all n>=0. Homogeneous exp(i*pi*z) coefficient fixed by actual0, branch remains a choice; no uniqueness.",
+        "proof_references": [
+          {
+            "title": "Petojevic, The Function vM_m(s;a,z) and Some Well-Known Sequences",
+            "url": "https://cs.uwaterloo.ca/journals/JIS/VOL5/Petojevic/petojevic5.pdf",
+            "publication": "JIS5(2002); PDF labels02.1.6, OEIS labels02.1.7",
+            "scope": "Section4 Definition3 explicitly defines alternating-factorial index continuation. Read integral and functional equation; branch log(-1)=i*pi fixed here. Title/URL resolve article-number discrepancy."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 22,
+          "range": [
+            0,
+            21
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact defining recurrence including a0=0. Integral construction proved structurally, not by these checks.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": "Explicit standard meromorphic construction; no intrinsic selection claimed.",
+        "restricted_class_obstruction": null,
+        "literature_status": "known",
+        "exact_publication_evidence": {
+          "status": "documented_full_index_continuation",
+          "references": [
+            {
+              "title": "Petojevic, The Function vM_m(s;a,z) and Some Well-Known Sequences",
+              "url": "https://cs.uwaterloo.ca/journals/JIS/VOL5/Petojevic/petojevic5.pdf",
+              "publication": "JIS5(2002); PDF labels02.1.6, OEIS labels02.1.7",
+              "scope": "Section4 Definition3 explicitly defines alternating-factorial index continuation. Read integral and functional equation; branch log(-1)=i*pi fixed here. Title/URL resolve article-number discrepancy."
+            }
+          ],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine known-family construction; no substantive theorem-development proposal.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "next_test": "Known routine construction, no standalone research recommendation.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005165.seq",
+          "main_entry": "https://oeis.org/A005165",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "96df60097169b8b64ef5f7babef11315b4fe7dafe42b738b308093a18cc22664",
+          "retained_raw": "sources/A005165.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [
+            {
+              "title": "Petojevic, The Function vM_m(s;a,z) and Some Well-Known Sequences",
+              "url": "https://cs.uwaterloo.ca/journals/JIS/VOL5/Petojevic/petojevic5.pdf",
+              "publication": "JIS5(2002); PDF labels02.1.6, OEIS labels02.1.7",
+              "scope": "Section4 Definition3 explicitly defines alternating-factorial index continuation. Read integral and functional equation; branch log(-1)=i*pi fixed here. Title/URL resolve article-number discrepancy."
+            }
+          ],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005166",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact rational prefix checked. Source reports first noninteger at n89; this run does not independently prove that index. Summation length is discrete and no analytic recurrence/selection construction established.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005166",
+        "sequence_identity": "a(0) = 1; a(n) = (1 + a(0)^3 + ... + a(n-1)^3)/n (not always integral!).",
+        "mathematical_class": "Cubic Goebel rational recurrence, not integral for all indices",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "a0=1, n*a(n)=1+sum(k=0..n-1,a(k)^3).",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact rational prefix checked. Source reports first noninteger at n89; this run does not independently prove that index. Summation length is discrete and no analytic recurrence/selection construction established.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 7,
+          "range": [
+            0,
+            6
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact rational recurrence; OEIS-reported first nonintegrality at89/97 not independently computed.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Audit primary modular integrality results before extending the underlying rational sequence; do not assume the OEIS integer prefix stays integral.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005166.seq",
+          "main_entry": "https://oeis.org/A005166",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "9739140e27b627aa22a6418124f577aa7f5d580f7cd1a6c2d2a867f04f24dae3",
+          "retained_raw": "sources/A005166.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005167",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact rational prefix checked. Source reports first noninteger at n97, not independently proved here. No complex-index solution/admissible selection verified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005167",
+        "sequence_identity": "a(n+1) = (1 + a(0)^4 + ... + a(n)^4 )/(n+1) (not always integral!).",
+        "mathematical_class": "Quartic Goebel rational recurrence, not integral for all indices",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "a0=1, n*a(n)=1+sum(k=0..n-1,a(k)^4).",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact rational prefix checked. Source reports first noninteger at n97, not independently proved here. No complex-index solution/admissible selection verified.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 6,
+          "range": [
+            0,
+            5
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact rational recurrence; OEIS-reported first nonintegrality at89/97 not independently computed.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Same rational-recursion and modular-evidence audit as cubic Goebel; no general impossibility or novelty claim.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005167.seq",
+          "main_entry": "https://oeis.org/A005167",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "30bfba09c5dfee285049fe4c571fe51b5bf33b8e01431d6dec83724a30adcb92",
+          "retained_raw": "sources/A005167.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005168",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact rational series proves finite derivative values. Analytic continuation of the base variable x or an arbitrary fractional derivative convention is not a verified selected continuation of derivative order n.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005168",
+        "sequence_identity": "n-th derivative of x^x at 1, divided by n.",
+        "mathematical_class": "Derivative-index coefficients of x^x; exact formal exponential/Stirling structure",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,4",
+        "exceptional_term_handling": "Actual offset1; first exported term a(1)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "a(n)=(n-1)! [x^n](1+x)^(1+x), n>=1; exp exponent x+sum(k>=2,(-1)^k x^k/(k(k-1))).",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact rational series proves finite derivative values. Analytic continuation of the base variable x or an arbitrary fractional derivative convention is not a verified selected continuation of derivative order n.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 24,
+          "range": [
+            1,
+            24
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact expansion of (1+x)^(1+x); divide kth derivative by k. No fractional-derivative continuation assumed.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "A proposed fractional derivative needs a specified contour, domain and integer recovery theorem including n1; none selected in this run.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005168.seq",
+          "main_entry": "https://oeis.org/A005168",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "972bc1c22021fadccee9f8d77224e8c738b56a7f9a2b3126399b9cb081663429",
+          "retained_raw": "sources/A005168.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005169",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Column-composition bijection proves the finite recurrence. All exported terms checked exactly. Known continued-fraction GF is not coefficient-index continuation; asymptotic dominant pole is only a tail approximation. Full primary paper fetch403, indexed first-page excerpt only.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005169",
+        "sequence_identity": "Number of fountains of n coins.",
+        "mathematical_class": "Coin fountains; restricted compositions and Rogers–Ramanujan GF",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Actual offset0; first exported term a(0)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "b(0,k)=1; b(n,k)=sum(j=1..min(n,k),b(n-j,j+1)); a(n)=b(n,1).",
+        "transform_identity": "GF=1/(1-x/(1-x^2/(1-x^3/...)))=P(x)/Q(x), P=sum_m>=0 (-1)^m x^(m(m+1))/(x;x)_m, Q=sum_m>=0 (-1)^m x^(m*m)/(x;x)_m, |x|<1 where denominator nonzero.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Column-composition bijection proves the finite recurrence. All exported terms checked exactly. Known continued-fraction GF is not coefficient-index continuation; asymptotic dominant pole is only a tail approximation. Full primary paper fetch403, indexed first-page excerpt only.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 44,
+          "range": [
+            0,
+            43
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact bounded-composition recurrence; continued-fraction GF is a different variable.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "A residue-sum proposal would require control of every pole and contour remainder and growth-selected branch; no such exact expansion proved or score assigned.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005169.seq",
+          "main_entry": "https://oeis.org/A005169",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "c14412d5a42b3af6e24df274356fc6b3678f3eafd77c0726d276b9373ac3a4ac",
+          "retained_raw": "sources/A005169.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005170",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Preserve actual offset1 and erroneous exported list as provenance. No all-index identity is justified for this retired record. Do not silently replace its terms or fit a formula.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005170",
+        "sequence_identity": "Erroneous version of A226999.",
+        "mathematical_class": "Obsolete erroneous OEIS record",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,5",
+        "exceptional_term_handling": "Actual offset1; first exported term a(1)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "A005170 is explicitly dead: erroneous version of A226999.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Preserve actual offset1 and erroneous exported list as provenance. No all-index identity is justified for this retired record. Do not silently replace its terms or fit a formula.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "not_independently_verified",
+          "exported_terms_checked": 0,
+          "all_checked_passed": null,
+          "detail": "Definition, qualifications, full export and reference trail examined; enumeration/erroneous legacy data not independently certified."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "failed",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Resolve corrected sequence A226999 separately within its authorized accession frame only; no cross-frame screening advancement.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005170.seq",
+          "main_entry": "https://oeis.org/A005170",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "fe9149a277d5591e7ff06e893d016e2668d127d98fd38003706beeeb1e7ee815",
+          "retained_raw": "sources/A005170.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    },
+    {
+      "oeis": "A005171",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "F_i": null,
+      "literature": "NO",
+      "literature_flag_scope": "Verified full-index publication only. Standard tools or integer enumeration separately recorded; NO not nonexistence or novelty.",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact primality checks support the definition. Finite-exponential-polynomial samples would obey a recurrence and, because binary, be eventually periodic. Infinite primes and a composite in each prime progression contradict this. Restricted obstruction only.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005171",
+        "sequence_identity": "Characteristic function of nonprimes: 0 if n is prime, else 1.",
+        "mathematical_class": "Arithmetic nonprime indicator; bounded aperiodic binary sequence",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Actual offset1; first exported term a(1)=1. No pre-offset term or arbitrary finite-prefix interpolation introduced.",
+        "integer_identity": "a(n)=1-isprime(n), n>=1, includes a1=1.",
+        "transform_identity": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact primality checks support the definition. Finite-exponential-polynomial samples would obey a recurrence and, because binary, be eventually periodic. Infinite primes and a composite in each prime progression contradict this. Restricted obstruction only.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 105,
+          "range": [
+            1,
+            105
+          ],
+          "all_checked_passed": true,
+          "detail": "Exact primality, including nonprime1.",
+          "limits": "Finite checks do not prove continuation or independently reprove published counting theorems."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": {
+          "class": "finite sums P_j(z)exp(alpha_j z), finitely many complex alpha_j and polynomials P_j",
+          "status": "proved_in_class_only",
+          "proof": "proofs.md",
+          "not_general_nonexistence": true
+        },
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "no_full_index_publication_verified",
+          "references": [],
+          "scope": "Integer enumeration, EGF/GF variable, spin-chain boundary parameter, and asymptotic results are separate from coefficient-index continuation. NO means no publication verified within this bounded scope, never novelty."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored. Absence of formula/search hit or finite-data difficulty does not raise interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "No full structural index continuation found; do not confuse prime-zeta/Dirichlet variable continuations with index continuation.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "No manuscript candidate; no submission recommendation.",
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005171.seq",
+          "main_entry": "https://oeis.org/A005171",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-13",
+          "sha256": "ed7a76595de6e99d37a0d3b30be3ad25f57deeab2cfc06809e29cff71e62293a",
+          "retained_raw": "sources/A005171.seq"
+        },
+        "search_scope": {
+          "queries": [
+            "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+            "Petojevic alternating factorial function 2002 integral gamma",
+            "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+            "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+            "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+            "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+            "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+            "\"A005154\" \"Shor\""
+          ],
+          "entry_material": "Full pinned official definition, comments, formulas, actual offset and reference trail examined.",
+          "primary_sources_read": [],
+          "literature_depth": "Bounded family/formula/author trails and indicated theorem sections or abstracts; not specialist novelty clearance. Search scope shared at run level, no claim every query names every accession."
+        },
+        "method_version": 2,
+        "scoring_policy_version": 2
+      }
+    }
+  ],
+  "new_batch_counts": {
+    "screened": 20,
+    "found": 5,
+    "rigorous": 5,
+    "complete_audited": 5,
+    "distinguished": 1,
+    "no_continuation_found": 15,
+    "provisional_investigations": 14,
+    "failed_investigations": 1,
+    "screened_without_complete_audit": 15,
+    "positive_proof_audits_pending": 0,
+    "positive_intrinsic_uniqueness_unresolved": 4,
+    "restricted_class_obstructions": 2,
+    "new_ranked_research_leads": 0,
+    "manuscript_candidates": 0,
+    "exact_exported_term_checks": 457,
+    "source_exports_retrieved": 20,
+    "source_retrieval_failures": 0
+  },
+  "next_untouched_accession": "A005172",
+  "earliest_inherited_pending": "A002560",
+  "inherited_gap_count": {
+    "count": 106,
+    "provenance": "prior saved resume; unresolved inherited gaps, not recomputed"
+  },
+  "master_cumulative_totals": null,
+  "master_reconciled": false,
+  "historical_counts_policy": "Do not aggregate October/November prose into current master totals; Nov7 recovery and Nov8/9 full-record reconciliation pending.",
+  "run_history": [
+    {
+      "date": "2026-11-13",
+      "from": "A005152",
+      "through": "A005171",
+      "new_screened": 20,
+      "method": 2,
+      "scoring": 2,
+      "agent_runtime": "current Work Mode run; mathematical evidence versioned by this commit"
+    }
+  ],
+  "candidate_queue_update": {
+    "added": [],
+    "removed": [],
+    "policy": "Preserve latest ranked queue; A000521/A000658 leading inherited unresolved questions, no current re-ranking without full audits."
+  },
+  "access_failures": [
+    {
+      "url": "https://oeis.org/A005154/a005154.pdf",
+      "failure": "web fetch403; no claim to have read Shor/Thomas proof"
+    },
+    {
+      "url": "https://www2.math.upenn.edu/~wilf/website/Coins%20in%20a%20fountain.pdf",
+      "failure": "web fetch403; indexed first-page excerpt only, not full-paper audit"
+    },
+    {
+      "resource": "Library master/recovery/schema and four version guards",
+      "failure": "No approved live read route. Text IDs not materialized; originals unchanged."
+    }
+  ],
+  "scope_limit": "A000001–A010000 only; no public posting, manuscript submission, messages or schedule changes."
+}

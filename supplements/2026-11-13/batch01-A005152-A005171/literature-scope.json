@@ -1,0 +1,108 @@
+{
+  "run_date": "2026-11-13",
+  "queries": [
+    "Kuperberg symmetry classes alternating sign matrices vertically symmetric product 2002 Stembridge totally symmetric plane partitions theorem",
+    "Petojevic alternating factorial function 2002 integral gamma",
+    "Razumov Stroganov half turn symmetric alternating sign matrices odd order enumeration proof",
+    "Stembridge enumeration totally symmetric plane partitions product theorem 1995",
+    "site.cs.uwaterloo.ca Petojevic petojevic5 alternating factorial",
+    "site.arxiv.org \"fountains\" \"coins\" Odlyzko Wilf",
+    "\"Goebel\" \"non-integer\" \"89\" \"97\"",
+    "\"A005154\" \"Shor\""
+  ],
+  "primary_sources": [
+    {
+      "title": "Kuperberg, Symmetry classes of alternating-sign matrices under one roof",
+      "url": "https://www.math.ucdavis.edu/static/research/infovault/greg/Ann_Math-156-02.pdf",
+      "publication": "Ann. Math.156(2002),835-866",
+      "scope": "Theorem2 and introduction read: VSASM, even HTASM, 4n QTASM enumeration. Not a source asserting these exact Barnes continuations."
+    },
+    {
+      "title": "Stembridge, The enumeration of totally symmetric plane partitions",
+      "url": "https://doi.org/10.1006/aima.1995.1023",
+      "publication": "Adv. Math.111(1995),227-243",
+      "scope": "Primary publisher abstract read; exact triple-product displayed in Andrews-Paule-Schneider introduction Eq.(1), https://www3.risc.jku.at/publications/download/risc_1260/TSPPDetails.pdf . Enumeration is known, continuation uses routine algebra."
+    },
+    {
+      "title": "Razumov–Stroganov, Enumerations of half-turn symmetric alternating-sign matrices of odd order",
+      "url": "https://arxiv.org/pdf/math-ph/0504022",
+      "publication": "Theor. Math. Phys.148(2006),1174-1198",
+      "scope": "Section5.2 pp.25-26: known even product, ratio to odd enumeration derived. OEIS conjecture label not treated as current proof status."
+    },
+    {
+      "title": "DLMF gamma multiplication and Barnes G",
+      "url": "https://dlmf.nist.gov/5.17",
+      "publication": "DLMF5.17.1; gamma multiplication5.5.6",
+      "scope": "Barnes recurrence/normalization read; routine Q identity independently derived in proofs.md."
+    },
+    {
+      "title": "DLMF beta integral",
+      "url": "https://dlmf.nist.gov/5.12",
+      "publication": "DLMF5.12.1",
+      "scope": "Euler beta identity, used to derive the scaled Catalan Mellin formula; compact-moment selection proof supplied in proofs.md."
+    },
+    {
+      "title": "Petojevic, The Function vM_m(s;a,z) and Some Well-Known Sequences",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/VOL5/Petojevic/petojevic5.pdf",
+      "publication": "JIS5(2002); PDF labels02.1.6, OEIS labels02.1.7",
+      "scope": "Section4 Definition3 explicitly defines alternating-factorial index continuation. Read integral and functional equation; branch log(-1)=i*pi fixed here. Title/URL resolve article-number discrepancy."
+    },
+    {
+      "title": "Pournin, The diameter of associahedra",
+      "url": "https://arxiv.org/abs/1207.6296",
+      "publication": "Adv. Math.259(2014),13-42",
+      "scope": "Primary abstract and metadata: dimension d>=10 diameter2d-4. OEIS n=d+1 gives tail2n-6, not whole-sequence polynomial."
+    },
+    {
+      "title": "Karlin–Oveis Gharan–Weber, A Simply Exponential Upper Bound on the Maximum Number of Stable Matchings",
+      "url": "https://arxiv.org/abs/1711.01032",
+      "publication": "STOC2018,920-925",
+      "scope": "Primary abstract read; extremal stable-matching count, not exact A005154 index continuation."
+    },
+    {
+      "title": "Okada, Enumeration of Symmetry Classes of Alternating Sign Matrices and Characters of Classical Groups",
+      "url": "https://arxiv.org/pdf/math/0408234",
+      "publication": "J. Algebraic Combin.23(2006),43-69",
+      "scope": "Introduction and Theorem1.2 read; known VHSASM enumeration by character dimensions. Full product-to-Barnes audit deferred."
+    },
+    {
+      "title": "Behrend–Fischer–Konvalinka, Diagonally and antidiagonally symmetric alternating sign matrices of odd order",
+      "url": "https://arxiv.org/abs/1512.06030",
+      "publication": "Adv. Math.315(2017),324-365",
+      "scope": "Primary abstract explicitly gives the odd-size product. Even-size subsequence not supplied by that product."
+    },
+    {
+      "title": "Behrend–Fischer–Koutschan, Diagonally symmetric alternating sign matrices",
+      "url": "https://arxiv.org/abs/2309.08446v3",
+      "publication": "Adv. Math.504(2026),111235",
+      "scope": "Primary abstract and metadata read: exact fixed-size Pfaffian formulas. Updates obsolete OEIS2008 no-formula comment. No complex matrix-size prescription established."
+    },
+    {
+      "title": "Hagendorf–Lienardy, The open XXZ chain at Delta=-1/2 and the boundary qKZ equations",
+      "url": "https://arxiv.org/abs/2008.03220v2",
+      "publication": "J. Stat. Mech.(2021),013104",
+      "scope": "Primary abstract: relation to totally-symmetric ASM enumeration conjectured. Finite-size determinant/contour formula is not verified index continuation."
+    }
+  ],
+  "access_failures": [
+    {
+      "url": "https://oeis.org/A005154/a005154.pdf",
+      "failure": "web fetch403; no claim to have read Shor/Thomas proof"
+    },
+    {
+      "url": "https://www2.math.upenn.edu/~wilf/website/Coins%20in%20a%20fountain.pdf",
+      "failure": "web fetch403; indexed first-page excerpt only, not full-paper audit"
+    },
+    {
+      "resource": "Library master/recovery/schema and four version guards",
+      "failure": "No approved live read route. Text IDs not materialized; originals unchanged."
+    }
+  ],
+  "depth": "Bounded primary theorem sections for products/integrals; other references abstract/metadata or OEIS-entry level. No specialist novelty clearance or absence-based novelty claim.",
+  "not_full_text_review": [
+    "Odlyzko–Wilf1988 coins paper: indexed first-page excerpt only; direct403",
+    "Shor/Thomas analysis:403",
+    "Most cited books not accessed"
+  ],
+  "submission_policy": "No submission recommended; journal-policy check not triggered."
+}
