@@ -1,0 +1,1612 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "run_date": "2026-11-14",
+  "run_id": "batch01-A005172-A005191",
+  "run_history": [
+    {
+      "date": "2026-11-14",
+      "start": "A005172",
+      "through": "A005191",
+      "new_screens": 20,
+      "method_version": 2,
+      "scoring_version": 2
+    }
+  ],
+  "mode": "supplemental_master_unreconciled",
+  "entries": [
+    {
+      "oeis": "A005172",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": {
+        "real": "0.384063549466663798775234823057",
+        "imaginary": "0.154009679173527827765451922062",
+        "exact": "Substitute z=i in explicit formula",
+        "working_precision_digits": 65,
+        "certified_numeric_error": false
+      },
+      "review_status": "SCREENED",
+      "formula": "Sum(k>=1, k^(k-1)*exp(-k/2)/(2^k*k!)*exp(z*log(k)))",
+      "branch_domain": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+      "evidence": "Tree W Taylor series differentiated in EGF variable yields positive discrete moment formula. Actual offset1; F0=1/2 is not an OEIS term. Entire series and exponential-moment selection proved in proofs.md.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005172",
+        "sequence_identity": "Number of labeled rooted trees of subsets of an n-set.",
+        "mathematical_class": "Set-labelled rooted trees; exponential-tail discrete moments",
+        "explicit_continuation_formula": "Sum(k>=1, k^(k-1)*exp(-k/2)/(2^k*k!)*exp(z*log(k)))",
+        "analytic_domain_and_branches": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Tree W Taylor series differentiated in EGF variable yields positive discrete moment formula. Actual offset1; F0=1/2 is not an OEIS term. Entire series and exponential-moment selection proved in proofs.md.",
+        "F_i": {
+          "real": "0.384063549466663798775234823057",
+          "imaginary": "0.154009679173527827765451922062",
+          "exact": "Substitute z=i in explicit formula",
+          "working_precision_digits": 65,
+          "certified_numeric_error": false
+        },
+        "integer_identity": "E.g.f.: -1/2 - LambertW ( - exp( -1/2 + x) / 2 ).\nE.g.f.: A(x) = 1 + Integral A(x)*(1 + A(x))^2 dx. - _Paul D. Hanna_, Sep 06 2008\nFrom _Peter Bala_, Sep 06 2011: (Start)\nThe generating function A(x) = x+4*x^2/2!+32*x^3/3!+... satisfies the autonomous differential equation A'(x) = (1+2*A)/(1-2*A) with A(0) = 0. Hence the inverse function A^-1(x) = Integral_{t = 0..x} (1-2*t)/(1+2*t) dt = log(1+2*x)-x.\nThe expansion of A(x) can be found by inverting the above integral using the method of [Dominici, Theorem 4.1] to arrive at the result a(n) = D^(n-1)(1) evaluated at x = 0, where D denotes the operator g(x) -> d/dx((1+2*x)/(1-2*x)*g(x)). Compare with A032188.\nApplying [Bergeron et al., Theorem 1] to the result x = Integral_{t = 0..A(x)} 1/phi(t) dt, where phi(t) = (1+2*t)/(1-2*t) = 1+4*t+8*t^2+16*t^3+32*t^4+... leads to the following combinatorial interpretation for this sequence: a(n) gives the number of plane increasing trees on n vertices where each vertex of outdegree k >= 1 can be colored in 2^(k+1) ways. An example is given below. (End)\na(n) = Sum_{k=1..n-1} (n+k-1)!*Sum_{j=1..k} (-1)^j/(k-j)!*Sum_{i=0..j} (-1)^i* 2^(n-i+j-1)*Stirling1(n-i+j-1,j-i)/((n-i+j-1)!*i!), n>1, a(1)=1. - _Vladimir Kruchinin_, Jan 30 2012\nLet p(n,w) = w*Sum_{k=0..n-1}((-1)^k*E2(n-1,k)*w^k)/(1+w)^(2*n-1), E2 the second-order Eulerian numbers as defined by Knuth, then a(n) = -p(n,-1/2). - _Peter Luschny_, Nov 10 2012\na(n) ~ (2/(2*log(2)-1))^(n-1/2)*n^(n-1)/exp(n). - _Vaclav Kotesovec_, Jan 05 2013\nG.f.: 1/Q(0), where Q(k)= 1 - 2*(k+1)*x - 2*x*(k+1)/Q(k+1); (continued fraction). - _Sergei N. Gladkovskii_, May 01 2013\na(n) = 2*a(n-1) + Sum_{j=1..n-1} binomial(n,j)*a(j)*a(n-j) for n>1, a(1) = 1. - _Peter Luschny_, May 24 2017\na(1) = 1; a(n) = n! * [x^n] exp(x + Sum_{k=1..n-1} a(k)*x^k/k!). - _Ilya Gutkovskiy_, Oct 18 2017",
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Tree W Taylor series differentiated in EGF variable yields positive discrete moment formula. Actual offset1; F0=1/2 is not an OEIS term. Entire series and exponential-moment selection proved in proofs.md.",
+        "proof_references": [
+          {
+            "url": "https://people.math.binghamton.edu/zaslav/Tpapers/clad.pdf",
+            "title": "McMorris–Zaslavsky, The number of cladistic characters, Math Biosci54(1981),3-10",
+            "scope": "Scanned primary PDF retrieved but no readable text; structural species proof supplied independently, not claimed theorem-by-theorem audit."
+          },
+          {
+            "url": "https://dlmf.nist.gov/4.13",
+            "title": "DLMF Lambert W",
+            "scope": "Principal branch and Taylor-series identities; standard analytic tools, no exact-index publication claim."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 19,
+          "range": [
+            1,
+            19
+          ],
+          "detail": "Exact convolution recurrence from the set-tree EGF.",
+          "passed": true
+        },
+        "uniqueness_status": "proved_in_explicit_class",
+        "admissible_function_class": "Positive measures on[1,infinity) with an exponential moment, Mellin transforms; no atom0 allowed.",
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": [
+            {
+              "url": "https://people.math.binghamton.edu/zaslav/Tpapers/clad.pdf",
+              "title": "McMorris–Zaslavsky, The number of cladistic characters, Math Biosci54(1981),3-10",
+              "scope": "Scanned primary PDF retrieved but no readable text; structural species proof supplied independently, not claimed theorem-by-theorem audit."
+            },
+            {
+              "url": "https://dlmf.nist.gov/4.13",
+              "title": "DLMF Lambert W",
+              "scope": "Principal branch and Taylor-series identities; standard analytic tools, no exact-index publication claim."
+            }
+          ]
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine structural catalogue construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Substantive theorem beyond this standard construction and primary novelty audit required.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005172.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "62c2d6a581c11fda1e6c83699a696b23d9e59f5704b15d4775c1ef0e7115e2bd",
+          "retained_raw": "sources/A005172.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005173",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": {
+        "real": "1.10529302878402612622802774075",
+        "imaginary": "-1.21997954275291861598774068601",
+        "exact": "Substitute z=i in explicit formula",
+        "working_precision_digits": 65,
+        "certified_numeric_error": false
+      },
+      "review_status": "SCREENED",
+      "formula": "(3*3^(z)-8*2^(z)+7)/2",
+      "branch_domain": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+      "evidence": "Rooted-shape species derives exact coefficients and validates actual n>=1; finite-dimensional Vandermonde selection only.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005173",
+        "sequence_identity": "Number of rooted trees with 3 nodes of disjoint sets of labels with union {1..n}. If a node has an empty set of labels then it must have at least two children.",
+        "mathematical_class": "Fixed3-node set trees; exponential polynomial",
+        "explicit_continuation_formula": "(3*3^(z)-8*2^(z)+7)/2",
+        "analytic_domain_and_branches": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "Rooted-shape species derives exact coefficients and validates actual n>=1; finite-dimensional Vandermonde selection only.",
+        "F_i": {
+          "real": "1.10529302878402612622802774075",
+          "imaginary": "-1.21997954275291861598774068601",
+          "exact": "Substitute z=i in explicit formula",
+          "working_precision_digits": 65,
+          "certified_numeric_error": false
+        },
+        "integer_identity": "G.f.: x*(1 + 6*x) / ((1 - x)*(1 - 2*x)*(1 - 3*x)). [corrected by _Ray Chandler_, Jun 26 2023]\nFirst differences give A003063, 3^(n-1) - 2^n.\nFrom _Andrew Howroyd_, Mar 28 2025: (Start)\na(n) = (3^(n+1) - 2^(n+3) + 7)/2.\nE.g.f.: (3*exp(x)/2 - 1)*(exp(x) - 1)^2. (End)",
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Rooted-shape species derives exact coefficients and validates actual n>=1; finite-dimensional Vandermonde selection only.",
+        "proof_references": [
+          {
+            "url": "https://people.math.binghamton.edu/zaslav/Tpapers/clad.pdf",
+            "title": "McMorris–Zaslavsky, The number of cladistic characters, Math Biosci54(1981),3-10",
+            "scope": "Scanned primary PDF retrieved but no readable text; structural species proof supplied independently, not claimed theorem-by-theorem audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 28,
+          "range": [
+            1,
+            28
+          ],
+          "detail": "Exact species-derived exponential polynomial; no fitted identity.",
+          "passed": true
+        },
+        "uniqueness_status": "proved_in_explicit_class",
+        "admissible_function_class": "Fixed finite-dimensional span of the displayed exponentials/polynomial-exponentials, fixed logarithms; no larger-class uniqueness.",
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": [
+            {
+              "url": "https://people.math.binghamton.edu/zaslav/Tpapers/clad.pdf",
+              "title": "McMorris–Zaslavsky, The number of cladistic characters, Math Biosci54(1981),3-10",
+              "scope": "Scanned primary PDF retrieved but no readable text; structural species proof supplied independently, not claimed theorem-by-theorem audit."
+            }
+          ]
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine structural catalogue construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Substantive theorem beyond this standard construction and primary novelty audit required.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005173.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "a24cae53251d5877857d316a6848a913ef38bfbb37de082d4e2997b1b7d10e68",
+          "retained_raw": "sources/A005173.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005174",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": {
+        "real": "-0.80931195778698993131327973059",
+        "imaginary": "1.63478797220357586920578920127",
+        "exact": "Substitute z=i in explicit formula",
+        "working_precision_digits": 65,
+        "certified_numeric_error": false
+      },
+      "review_status": "SCREENED",
+      "formula": "(8*4^z-27*3^z+33*2^z-17)/3",
+      "branch_domain": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+      "evidence": "Species derivation fixes offset. Source displayed EGF coefficients are shifted by one; use rational GF and correct exponential polynomial. No novelty claimed.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005174",
+        "sequence_identity": "Number of rooted trees with 4 nodes of disjoint sets of labels with union {1..n}. If a node has an empty set of labels then it must have at least two children.",
+        "mathematical_class": "Fixed4-node set trees; exponential polynomial",
+        "explicit_continuation_formula": "(8*4^z-27*3^z+33*2^z-17)/3",
+        "analytic_domain_and_branches": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "Species derivation fixes offset. Source displayed EGF coefficients are shifted by one; use rational GF and correct exponential polynomial. No novelty claimed.",
+        "F_i": {
+          "real": "-0.80931195778698993131327973059",
+          "imaginary": "1.63478797220357586920578920127",
+          "exact": "Substitute z=i in explicit formula",
+          "working_precision_digits": 65,
+          "certified_numeric_error": false
+        },
+        "integer_identity": "The terms a(1)-a(18) are given by a(n) = (8/3)*(4^n - 4) - 9*3^n + 11*2^n + 5. - _John W. Layman_, Jul 20 1999\nFormula of Layman matches the proven formula in McMorris and Zaslavsky. - _Sean A. Irvine_, Apr 12 2016\nE.g.f.: (1/3)*(-17*exp(x) + 66*exp(2*x) - 81*exp(3*x) + 32*exp(4*x)). - _Ilya Gutkovskiy_, Apr 12 2016\nG.f.: 2*x^3*(5 + 12*x)/((1 - x)*(1 - 2*x)*(1 - 3*x)*(1 - 4*x)). - _Andrew Howroyd_, Mar 28 2025",
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Species derivation fixes offset. Source displayed EGF coefficients are shifted by one; use rational GF and correct exponential polynomial. No novelty claimed.",
+        "proof_references": [
+          {
+            "url": "https://people.math.binghamton.edu/zaslav/Tpapers/clad.pdf",
+            "title": "McMorris–Zaslavsky, The number of cladistic characters, Math Biosci54(1981),3-10",
+            "scope": "Scanned primary PDF retrieved but no readable text; structural species proof supplied independently, not claimed theorem-by-theorem audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 24,
+          "range": [
+            1,
+            24
+          ],
+          "detail": "Exact species-derived exponential polynomial; no fitted identity.",
+          "passed": true
+        },
+        "uniqueness_status": "proved_in_explicit_class",
+        "admissible_function_class": "Fixed finite-dimensional span of the displayed exponentials/polynomial-exponentials, fixed logarithms; no larger-class uniqueness.",
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": [
+            {
+              "url": "https://people.math.binghamton.edu/zaslav/Tpapers/clad.pdf",
+              "title": "McMorris–Zaslavsky, The number of cladistic characters, Math Biosci54(1981),3-10",
+              "scope": "Scanned primary PDF retrieved but no readable text; structural species proof supplied independently, not claimed theorem-by-theorem audit."
+            }
+          ]
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine structural catalogue construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Substantive theorem beyond this standard construction and primary novelty audit required.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005174.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "16e3fb638774d05ec3a083fdf76b1f75996ae7f97c64b4d1f3835b1db9ddcb03",
+          "retained_raw": "sources/A005174.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005175",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": {
+        "real": "0.456585131247769241112554190903",
+        "imaginary": "-1.8968569577265236979058569412",
+        "exact": "Substitute z=i in explicit formula",
+        "working_precision_digits": 65,
+        "certified_numeric_error": false
+      },
+      "review_status": "SCREENED",
+      "formula": "(125*5^z-512*4^z+810*3^z-608*2^z+209)/24",
+      "branch_domain": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+      "evidence": "All-index rooted-shape derivation agrees with corrected published formula; do not use old fitted offset.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005175",
+        "sequence_identity": "Number of rooted trees with 5 nodes of disjoint sets of labels with union {1..n}. If a node has an empty set of labels then it must have at least two children.",
+        "mathematical_class": "Fixed5-node set trees; exponential polynomial",
+        "explicit_continuation_formula": "(125*5^z-512*4^z+810*3^z-608*2^z+209)/24",
+        "analytic_domain_and_branches": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "All-index rooted-shape derivation agrees with corrected published formula; do not use old fitted offset.",
+        "F_i": {
+          "real": "0.456585131247769241112554190903",
+          "imaginary": "-1.8968569577265236979058569412",
+          "exact": "Substitute z=i in explicit formula",
+          "working_precision_digits": 65,
+          "certified_numeric_error": false
+        },
+        "integer_identity": "a(n+1) = 3*(3^n - 2*2^n + 1)/2 + 113*(4^n - 3*3^n + 3*2^n - 1)/6 + 625*(5^n - 4*4^n + 6*3^n - 4*2^n + 1)/24. - formula fitted by _John W. Layman_\na(n) = (125/24) * 5^n - (64/3) * 4^n + (135/4)*3^n - (76/3) * 2^n + 209/24 proven in McMorris and Zaslavsky, matches Layman's formula with an offset of 1. - _Sean A. Irvine_, Apr 12 2016\nE.g.f.: (1/24)*exp(x)*(-1 + exp(x))^2*(209 - 798*exp(x) + 625*exp(2*x)). - _Ilya Gutkovskiy_, Apr 12 2016\nG.f.: x^3*(3 + 86*x + 120*x^2)/((1 - x)*(1 - 2*x)*(1 - 3*x)*(1 - 4*x)*(1 - 5*x)). - _Andrew Howroyd_, Mar 28 2025",
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "All-index rooted-shape derivation agrees with corrected published formula; do not use old fitted offset.",
+        "proof_references": [
+          {
+            "url": "https://people.math.binghamton.edu/zaslav/Tpapers/clad.pdf",
+            "title": "McMorris–Zaslavsky, The number of cladistic characters, Math Biosci54(1981),3-10",
+            "scope": "Scanned primary PDF retrieved but no readable text; structural species proof supplied independently, not claimed theorem-by-theorem audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 23,
+          "range": [
+            1,
+            23
+          ],
+          "detail": "Exact species-derived exponential polynomial; no fitted identity.",
+          "passed": true
+        },
+        "uniqueness_status": "proved_in_explicit_class",
+        "admissible_function_class": "Fixed finite-dimensional span of the displayed exponentials/polynomial-exponentials, fixed logarithms; no larger-class uniqueness.",
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": [
+            {
+              "url": "https://people.math.binghamton.edu/zaslav/Tpapers/clad.pdf",
+              "title": "McMorris–Zaslavsky, The number of cladistic characters, Math Biosci54(1981),3-10",
+              "scope": "Scanned primary PDF retrieved but no readable text; structural species proof supplied independently, not claimed theorem-by-theorem audit."
+            }
+          ]
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine structural catalogue construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Substantive theorem beyond this standard construction and primary novelty audit required.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005175.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "2448f5379f84caa89c77f14c10fbc2415a756508451b595f7f26fc3bf5bda88d",
+          "retained_raw": "sources/A005175.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005176",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Burnside enumeration depends on integer vertex set and degree. Labelled counts or a fixed-degree asymptotic are not these unlabelled all-degree counts. No complex-size structural identity established.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005176",
+        "sequence_identity": "Number of regular graphs with n unlabeled nodes.",
+        "mathematical_class": "Unlabelled regular simple graph counts",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Burnside enumeration depends on integer vertex set and degree. Labelled counts or a fixed-degree asymptotic are not these unlabelled all-degree counts. No complex-size structural identity established.",
+        "F_i": null,
+        "integer_identity": "a(n) = A005177(n) + A068932(n). - _David Wasserman_, Mar 08 2002\nRow sums of triangle A051031.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Burnside enumeration depends on integer vertex set and degree. Labelled counts or a fixed-degree asymptotic are not these unlabelled all-degree counts. No complex-size structural identity established.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "not_independently_recomputed",
+          "exported_terms_checked": 0,
+          "detail": "Definition and source qualifications examined. No full classification/count certification."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005176.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "2bd7c03457c27e9c05db19339f8f68da186c539bd4d44f140074585db29d4f32",
+          "retained_raw": "sources/A005176.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005177",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Connectivity and regularity require integer graph size; source explicitly inserts a0=1 by vacuous convention. Euler transforms act on GF variables and do not continue coefficient index.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005177",
+        "sequence_identity": "Number of connected regular graphs with n nodes.",
+        "mathematical_class": "Connected unlabelled regular graphs",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "0,5",
+        "exceptional_term_handling": "Connectivity and regularity require integer graph size; source explicitly inserts a0=1 by vacuous convention. Euler transforms act on GF variables and do not continue coefficient index.",
+        "F_i": null,
+        "integer_identity": "a(n) = sum of the n-th row of A068934.\na(n) = A165647(n) - A165648(n).\nThis sequence is the inverse Euler transformation of A165647.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Connectivity and regularity require integer graph size; source explicitly inserts a0=1 by vacuous convention. Euler transforms act on GF variables and do not continue coefficient index.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "not_independently_recomputed",
+          "exported_terms_checked": 0,
+          "detail": "Definition and source qualifications examined. No full classification/count certification."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005177.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "b21f024b85b12a4481fdb5a090a8508d41274c5a368a0ff645e0b8d459b96d42",
+          "retained_raw": "sources/A005177.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005178",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": {
+        "real": "-3.71676366402145341262278735285",
+        "imaginary": "1.80900478099315746838426417089",
+        "exact": "Substitute z=i in explicit formula",
+        "working_precision_digits": 65,
+        "certified_numeric_error": false
+      },
+      "review_status": "SCREENED",
+      "formula": "(T(z,alpha)-T(z,beta))/(alpha-beta); alpha=(1+sqrt29)/4, beta=(1-sqrt29)/4; T(z,x)=cosh(z*acosh(x)), acosh(x)=log(x+sqrt(x-1)*sqrt(x+1)) with principal square roots/log.",
+      "branch_domain": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+      "evidence": "Indecomposable tiling GF gives quartic recurrence; Chebyshev factorization proves all n>=0 including conventional a0=0. Complex logarithm branch fixed, selection only in span of four chosen exponentials.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005178",
+        "sequence_identity": "Number of domino tilings of 4 X (n-1) board.",
+        "mathematical_class": "Domino transfer recurrence; four-root exponential polynomial",
+        "explicit_continuation_formula": "(T(z,alpha)-T(z,beta))/(alpha-beta); alpha=(1+sqrt29)/4, beta=(1-sqrt29)/4; T(z,x)=cosh(z*acosh(x)), acosh(x)=log(x+sqrt(x-1)*sqrt(x+1)) with principal square roots/log.",
+        "analytic_domain_and_branches": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Indecomposable tiling GF gives quartic recurrence; Chebyshev factorization proves all n>=0 including conventional a0=0. Complex logarithm branch fixed, selection only in span of four chosen exponentials.",
+        "F_i": {
+          "real": "-3.71676366402145341262278735285",
+          "imaginary": "1.80900478099315746838426417089",
+          "exact": "Substitute z=i in explicit formula",
+          "working_precision_digits": 65,
+          "certified_numeric_error": false
+        },
+        "integer_identity": "a(n) = a(n-1) + 5*a(n-2) + a(n-3) - a(n-4).\nG.f.: x*(1 - x^2)/(1 - x - 5*x^2 - x^3 + x^4).\nLimit_{n->oo} a(n)/a(n-1) = (1 + sqrt(29) + sqrt(14 + 2*sqrt(29)))/4 = 2.84053619409... - _Philippe Deléham_, Jun 12 2005\na(n) = (5*sqrt(29)/145)*(((1+sqrt(29)+sqrt(14+2*sqrt(29)))/4)^n+((1+sqrt(29)-sqrt(14+2*sqrt(29)))/4)^n-((1-sqrt(29)+sqrt(14-2*sqrt(29)))/4)^n-((1-sqrt(29)-sqrt(14-2*sqrt(29)))/4)^n). - _Tim Monahan_, Jul 30 2011\nFrom _Peter Bala_, Mar 31 2014: (Start)\na(n) = ( T(n,alpha) - T(n,beta) )/(alpha - beta), where alpha = (1 + sqrt(29))/4 and beta = (1 - sqrt(29))/4 and T(n,x) denotes the Chebyshev polynomial of the first kind.\na(n) = the bottom left entry of the 2 X 2 matrix T(n, M), where M is the 2 X 2 matrix [0, 7/4; 1, 1/2].\na(n) = U(n-1,i*(1 + sqrt(5))/4)*U(n-1,i*(1 - sqrt(5))/4), where U(n,x) denotes the Chebyshev polynomial of the second kind.\nSee the remarks in A100047 for the general connection between Chebyshev polynomials and 4th-order linear divisibility sequences. (End)\na(n) = A129113(n+2) - A129113(n). - _R. J. Mathar_, May 03 2021",
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Indecomposable tiling GF gives quartic recurrence; Chebyshev factorization proves all n>=0 including conventional a0=0. Complex logarithm branch fixed, selection only in span of four chosen exponentials.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 28,
+          "range": [
+            0,
+            27
+          ],
+          "detail": "Exact transfer recurrence including conventional a0=0,a1=1.",
+          "passed": true
+        },
+        "uniqueness_status": "proved_in_explicit_class",
+        "admissible_function_class": "Fixed finite-dimensional span of the displayed exponentials/polynomial-exponentials, fixed logarithms; no larger-class uniqueness.",
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine structural catalogue construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Substantive theorem beyond this standard construction and primary novelty audit required.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005178.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "fef32c8fae50d5194b2d840fd922b94889aef9094ef06b9317932fffb1053a13",
+          "retained_raw": "sources/A005178.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005179",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Prime factorization yields finite minimization over multiplicative partitions of n; subgroup formulas for n prime or squarefree do not handle all n. No index continuation; exact bounded optimization verified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005179",
+        "sequence_identity": "Smallest number with exactly n divisors.",
+        "mathematical_class": "Inverse divisor-count extremum",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Prime factorization yields finite minimization over multiplicative partitions of n; subgroup formulas for n prime or squarefree do not handle all n. No index continuation; exact bounded optimization verified.",
+        "F_i": null,
+        "integer_identity": "a(p) = 2^(p-1) for primes p: a(A000040(n)) = A061286(n); a(p^2) = 6^(p-1) for primes p: a(A001248(n)) = A061234(n); a(p*q) = 2^(q-1)*3^(p-1) for primes p<=q: a(A001358(n)) = A096932(n); a(p*m*q) = 2^(q-1) * 3^(m-1) * 5^(p-1) for primes p<m<q: A005179(A007304(n)) = A061299(n). - _Reinhard Zumkeller_, Jul 15 2004 [This can be continued to arbitrarily many distinct prime factors since no numbers in A072066 (called \"exceptional\" or \"extraordinary\") are squarefree. - _Jianing Song_, Jul 18 2025]\na(p^n) = (2*3...*p_n)^(p-1) for p > log p_n / log 2. Unpublished proof from Andrzej Schinzel. - _Thomas Ordowski_, Jul 22 2005\nIf p is a prime and n=p^k then a(p^k)=(2*3*...*s_k)^(p-1) where (s_k) is the numbers of the form q^(p^j) for every q and j>=0, according to Grost (1968), Theorem 4. For example, if p=2 then a(2^k) is the product of the first k members of the A050376 sequence: number of the form q^(2^j) for j>=0, according to Ramanujan (1915). - _Thomas Ordowski_, Aug 30 2005\na(2^k) = A037992(k). - _Thomas Ordowski_, Aug 30 2005\na(n) <= A037019(n) with equality except for n in A072066. - _M. F. Hasler_, Jun 15 2022",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Prime factorization yields finite minimization over multiplicative partitions of n; subgroup formulas for n prime or squarefree do not handle all n. No index continuation; exact bounded optimization verified.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 42,
+          "range": [
+            1,
+            42
+          ],
+          "detail": "Exact multiplicative partitions, nonincreasing exponents on increasing primes. Sentinel exceeds a(n)<=2^(n-1) in checked range.",
+          "passed": true
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005179.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "ff059d4f86809954e063b63238dac468c170db51b709a4516ec696906e364f88",
+          "retained_raw": "sources/A005179.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005180",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Actual a1=1 is explicitly nonstandard: trivial group is not simple. Classification order formulas are not sorted-index continuation; no classification audit or full-index formula established.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005180",
+        "sequence_identity": "Orders of simple groups.",
+        "mathematical_class": "Sorted orders of finite simple groups with exceptional1",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Actual a1=1 is explicitly nonstandard: trivial group is not simple. Classification order formulas are not sorted-index continuation; no classification audit or full-index formula established.",
+        "F_i": null,
+        "integer_identity": "Orders of simple groups.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Actual a1=1 is explicitly nonstandard: trivial group is not simple. Classification order formulas are not sorted-index continuation; no classification audit or full-index formula established.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "not_independently_recomputed",
+          "exported_terms_checked": 0,
+          "detail": "Definition and source qualifications examined. No full classification/count certification."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005180.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "f4a6fbe920993de7e6237430c6e934f5674e1d77f6fa8e77756ae274d3f712f0",
+          "retained_raw": "sources/A005180.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005181",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Smooth exp((z-1)/2) misses integer terms; ceilings cannot be analytically applied to z. No Fourier floor prescription with convergence/branch/selection theorem established. n1 has exact unrounded value1.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005181",
+        "sequence_identity": "a(n) = ceiling(exp((n-1)/2)).",
+        "mathematical_class": "Ceiling of exponential",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Smooth exp((z-1)/2) misses integer terms; ceilings cannot be analytically applied to z. No Fourier floor prescription with convergence/branch/selection theorem established. n1 has exact unrounded value1.",
+        "F_i": null,
+        "integer_identity": "Limit_{n->oo} a(n+1)/a(n) = sqrt(e) = 1.64872127... = A019774. - _Alois P. Heinz_, Feb 19 2019",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Smooth exp((z-1)/2) misses integer terms; ceilings cannot be analytically applied to z. No Fourier floor prescription with convergence/branch/selection theorem established. n1 has exact unrounded value1.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "numerical_uncertified",
+          "exported_terms_checked": 40,
+          "range": [
+            0,
+            39
+          ],
+          "detail": "High-precision floor/ceiling checks; numerical, not certified interval bounds.",
+          "passed": true,
+          "working_precision_digits": 65,
+          "exported_terms_checked_exact": 0
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005181.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "1602c99df94d68463c8cefa6c7799a5ef47819e13c12bac2342ce62cedb81d4b",
+          "retained_raw": "sources/A005181.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005182",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Floor applied to real exponential only defines integer samples; removing floor changes values. No full structural index continuation. n1 is exceptional exact integer exponential1.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005182",
+        "sequence_identity": "a(n) = floor(e^((n-1)/2)).",
+        "mathematical_class": "Floor of exponential",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Floor applied to real exponential only defines integer samples; removing floor changes values. No full structural index continuation. n1 is exceptional exact integer exponential1.",
+        "F_i": null,
+        "integer_identity": "a(n) = floor(e^((n-1)/2)).",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Floor applied to real exponential only defines integer samples; removing floor changes values. No full structural index continuation. n1 is exceptional exact integer exponential1.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "numerical_uncertified",
+          "exported_terms_checked": 37,
+          "range": [
+            0,
+            36
+          ],
+          "detail": "High-precision floor/ceiling checks; numerical, not certified interval bounds.",
+          "passed": true,
+          "working_precision_digits": 65,
+          "exported_terms_checked_exact": 0
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005182.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "e2001f9a4d4cae733f230744c03698dda49b7dccca627d053e96e5d87ebdafe6",
+          "retained_raw": "sources/A005182.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005183",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": {
+        "real": "0.680519361843182599424983544268",
+        "imaginary": "0.384619450681986063289164996831",
+        "exact": "Substitute z=i in explicit formula",
+        "working_precision_digits": 65,
+        "certified_numeric_error": false
+      },
+      "review_status": "SCREENED",
+      "formula": "1+z*2^(z-1)",
+      "branch_domain": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+      "evidence": "Exact defining formula extends entirely including n0=1. Finite-dimensional confluent Vandermonde selection, not unrestricted analytic uniqueness.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005183",
+        "sequence_identity": "a(n) = n*2^(n-1) + 1.",
+        "mathematical_class": "Polynomial times exponential",
+        "explicit_continuation_formula": "1+z*2^(z-1)",
+        "analytic_domain_and_branches": "Entire; all positive bases use real logarithms; A005178 uses stated fixed principal acosh constants.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": "Exact defining formula extends entirely including n0=1. Finite-dimensional confluent Vandermonde selection, not unrestricted analytic uniqueness.",
+        "F_i": {
+          "real": "0.680519361843182599424983544268",
+          "imaginary": "0.384619450681986063289164996831",
+          "exact": "Substitute z=i in explicit formula",
+          "working_precision_digits": 65,
+          "certified_numeric_error": false
+        },
+        "integer_identity": "Main diagonal of the array defined by T(0, j)=j+1 j>=0, T(i, 0)=i+1 i>=0, T(i, j)=T(i-1, j-1)+T(i-1, j)-1. - _Benoit Cloitre_, Jun 17 2003\nG.f.: (1 -3*x +3*x^2)/((1-x)*(1-2*x)^2). - _Lara Pudwell_, Jan 21 2006\nE.g.f.: exp(x) +x*exp(2*x). - _Joerg Arndt_, May 22 2013\nBinomial transform of A028310. a(n) = 1 + Sum{k=0..n} C(n, k)*k = 1 + A001787(n). - _Paul Barry_, Jul 21 2003\na(n) = Sum_{k=0..2^n} A000120(k) = A000788(2^n). - _Benoit Cloitre_, Sep 25 2003\nRow sums of triangle A134399. - _Gary W. Adamson_, Oct 23 2007\na(n) = A000788(A000079(n)). - _Reinhard Zumkeller_, Mar 04 2010\na(n) = 2*a(n-1) +2^(n-1) -1 (with a(0)=1). - _Vincenzo Librandi_, Dec 31 2010",
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Exact defining formula extends entirely including n0=1. Finite-dimensional confluent Vandermonde selection, not unrestricted analytic uniqueness.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 32,
+          "range": [
+            0,
+            31
+          ],
+          "detail": "Exact n2^(n-1)+1; removable n0 handled.",
+          "passed": true
+        },
+        "uniqueness_status": "proved_in_explicit_class",
+        "admissible_function_class": "Fixed finite-dimensional span of the displayed exponentials/polynomial-exponentials, fixed logarithms; no larger-class uniqueness.",
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine structural catalogue construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Substantive theorem beyond this standard construction and primary novelty audit required.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005183.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "b2ad2bda5a46c9319b9c9b5dc7115b6dd438e2880057aca461b27bb048be55cb",
+          "retained_raw": "sources/A005183.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005184",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Each listed term has an exact trajectory witness, but bounded exhaustive search claims are not global infinitude or indexed formula. Smoothing Collatz dynamics would not continue the enumeration index.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005184",
+        "sequence_identity": "Self-contained numbers: odd numbers k whose Collatz sequence contains a higher multiple of k.",
+        "mathematical_class": "Collatz orbit-multiple search set",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Each listed term has an exact trajectory witness, but bounded exhaustive search claims are not global infinitude or indexed formula. Smoothing Collatz dynamics would not continue the enumeration index.",
+        "F_i": null,
+        "integer_identity": "Self-contained numbers: odd numbers k whose Collatz sequence contains a higher multiple of k.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Each listed term has an exact trajectory witness, but bounded exhaustive search claims are not global infinitude or indexed formula. Smoothing Collatz dynamics would not continue the enumeration index.",
+        "proof_references": [
+          {
+            "url": "https://arxiv.org/abs/2111.02635",
+            "title": "Lagarias, The3x+1 Problem: An Overview",
+            "scope": "Primary abstract/metadata for2010 survey reposted2021; not current novelty clearance."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 7,
+          "range": [
+            1,
+            7
+          ],
+          "detail": "Exact Collatz trajectory membership witnesses only; completeness/order gaps not independently certified.",
+          "passed": true,
+          "membership_only": true
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": [
+            {
+              "url": "https://arxiv.org/abs/2111.02635",
+              "title": "Lagarias, The3x+1 Problem: An Overview",
+              "scope": "Primary abstract/metadata for2010 survey reposted2021; not current novelty clearance."
+            }
+          ]
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005184.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "ed6e0f906a43ef65b64b2a73f15f872a18807607d3396d5502614ff265dcf54c",
+          "retained_raw": "sources/A005184.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005185",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite prefix is well-defined and exactly verified. Primary diluted-recurrence literature studies related existence conditions, not proof of global existence of this Q sequence or a complex-index continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005185",
+        "sequence_identity": "Hofstadter Q-sequence: a(1) = a(2) = 1; a(n) = a(n-a(n-1)) + a(n-a(n-2)) for n > 2.",
+        "mathematical_class": "Hofstadter Q nested recurrence",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "Finite prefix is well-defined and exactly verified. Primary diluted-recurrence literature studies related existence conditions, not proof of global existence of this Q sequence or a complex-index continuation.",
+        "F_i": null,
+        "integer_identity": "Hofstadter Q-sequence: a(1) = a(2) = 1; a(n) = a(n-a(n-1)) + a(n-a(n-2)) for n > 2.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite prefix is well-defined and exactly verified. Primary diluted-recurrence literature studies related existence conditions, not proof of global existence of this Q sequence or a complex-index continuation.",
+        "proof_references": [
+          {
+            "url": "https://arxiv.org/abs/2311.13854",
+            "title": "Deane–Gentile, A diluted version of the problem of the existence of the Hofstadter sequence",
+            "scope": "Primary abstract and publisher excerpts; related diluted recurrence, not global existence theorem for Q."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 74,
+          "range": [
+            1,
+            74
+          ],
+          "detail": "Exact Q recurrence and defined backward indices on exported range only. No global existence claim.",
+          "passed": true
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": [
+            {
+              "url": "https://arxiv.org/abs/2311.13854",
+              "title": "Deane–Gentile, A diluted version of the problem of the existence of the Hofstadter sequence",
+              "scope": "Primary abstract and publisher excerpts; related diluted recurrence, not global existence theorem for Q."
+            }
+          ]
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005185.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "930da3be3e8423e9989beb6936536d3e1bb2287f4dc62882d39fcb827b75ae7f",
+          "retained_raw": "sources/A005185.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005186",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact inverse BFS defines finite layers. Heuristic exponential ratio/eigenvalue from a six-state matrix is not an exact transfer operator or exact continuation; no spectral/Mellin index formula proved.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005186",
+        "sequence_identity": "a(n) is the number of integers m which take n steps to reach 1 in '3x+1' problem.",
+        "mathematical_class": "First-hitting-time counts in inverse Collatz tree",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "0,6",
+        "exceptional_term_handling": "Exact inverse BFS defines finite layers. Heuristic exponential ratio/eigenvalue from a six-state matrix is not an exact transfer operator or exact continuation; no spectral/Mellin index formula proved.",
+        "F_i": null,
+        "integer_identity": "a(n) is the number of integers m which take n steps to reach 1 in '3x+1' problem.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact inverse BFS defines finite layers. Heuristic exponential ratio/eigenvalue from a six-state matrix is not an exact transfer operator or exact continuation; no spectral/Mellin index formula proved.",
+        "proof_references": [
+          {
+            "url": "https://arxiv.org/abs/2111.02635",
+            "title": "Lagarias, The3x+1 Problem: An Overview",
+            "scope": "Primary abstract/metadata for2010 survey reposted2021; not current novelty clearance."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 52,
+          "range": [
+            0,
+            51
+          ],
+          "detail": "Exact reverse Collatz BFS layers, excluding previously visited vertices: first-hitting time, not paths with cycles.",
+          "passed": true
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": [
+            {
+              "url": "https://arxiv.org/abs/2111.02635",
+              "title": "Lagarias, The3x+1 Problem: An Overview",
+              "scope": "Primary abstract/metadata for2010 survey reposted2021; not current novelty clearance."
+            }
+          ]
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005186.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "feb28455e5443810b02265b61252851d6343b29215c1ee9bba1dec14f349d4a1",
+          "retained_raw": "sources/A005186.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005187",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Binary expansion proves a(n)=2n-s2(n)=sum_j>=0 floor(n/2^j). Source statement n-s2(n) conflicts with a1=1 and is not used. Valuation of Gamma at a complex argument is not a complex-index valuation continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005187",
+        "sequence_identity": "a(n) = a(floor(n/2)) + n; also denominators in expansion of 1/sqrt(1-x) are 2^a(n); also 2n - number of 1's in binary expansion of 2n.",
+        "mathematical_class": "Binary digit sum; 2-regular arithmetic recurrence",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Binary expansion proves a(n)=2n-s2(n)=sum_j>=0 floor(n/2^j). Source statement n-s2(n) conflicts with a1=1 and is not used. Valuation of Gamma at a complex argument is not a complex-index valuation continuation.",
+        "F_i": null,
+        "integer_identity": "a(n) = A011371(2n+1) = A011371(n) + n, n >= 0.\nA046161(n) = 2^a(n).\nFor m>0, let q = floor(log_2(m)); a(2m+1) = 2^q + 3m + Sum_{k>=1} floor((m-2^q)/2^k); a(2m) = a(2m+1) - 1. - _Len Smiley_\na(n) = Sum_{k >= 0} floor(n/2^k) = n + A011371(n). - _Henry Bottomley_, Jul 03 2001\nG.f.: A(x) = Sum_{k>=0} x^(2^k)/((1-x)*(1-x^(2^k))). - _Ralf Stephan_, Dec 24 2002\na(n) = Sum_{k=1..n} A001511(k), sum of binary Hamming distances between consecutive integers up to n. - _Gary W. Adamson_, Jun 15 2003\nConjecture: a(n) = 2n + O(log(n)). - _Benoit Cloitre_, Oct 07 2003 [true as a(n) = 2*n - hamming_weight(2*n). _Joerg Arndt_, Jun 10 2019]\nSum_{n=2^k..2^(k+1)-1} a(n) = 3*4^k - (k+4)*2^(k-1) = A085354(k). - _Philippe Deléham_, Feb 19 2004\nFrom _Hieronymus Fischer_, Aug 14 2007: (Start)\nRecurrence: a(n) = n + a(floor(n/2)); a(2n) = 2n + a(n); a(n*2^m) = 2*n*(2^m-1) + a(n).\n  a(2^m) = 2^(m+1) - 1, m >= 0.\nAsymptotic behavior: a(n) = 2n + O(log(n)), a(n+1) - a(n) = O(log(n)); this follows from the inequalities below.\na(n) <= 2n-1; equality holds for powers of 2.\na(n) >= 2n-1-floor(log_2(n)); equality holds for n = 2^m-1, m > 0.\nlim inf (2n - a(n)) = 1, for n-->oo.\nlim sup (2n - log_2(n) - a(n)) = 0, for n-->oo.\nlim sup (a(n+1) - a(n) - log_2(n)) = 1, for n-->oo. (End)\na(n) = 2n - A000120(n). - _Paul Barry_, Oct 26 2007\nPURRS demo results: Bounds for a(n) = n + a(n/2) with initial conditions a(1) = 1: a(n) >= -2 + 2*n - log(n)*log(2)^(-1), a(n) <= 1 + 2*n for each n >= 1. - _Alexander R. Povolotsky_, Apr 06 2008\nIf n = 2^a_1 + 2^a_2 + ... + 2^a_k, then a(n) = n-k. This can be used to prove that 2^n maximally divides (2n!)/n!. - _Jon Perry_, Jul 16 2009\na(n) = Sum_{k>=0} A030308(n,k)*A000225(k+1). - _Philippe Deléham_, Oct 16 2011\na(n) = log_2(denominator(binomial(-1/2,n))). - _Peter Luschny_, Nov 25 2011\na(2n+1) = a(2n) + 1. - _M. F. Hasler_, Jan 24 2015\na(n) = A004134(n) - n. - _Cyril Damamme_, Aug 04 2015\nG.f.: (1/(1 - x))*Sum_{k>=0} (2^(k+1) - 1)*x^(2^k)/(1 + x^(2^k)). - _Ilya Gutkovskiy_, Jul 23 2017",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Binary expansion proves a(n)=2n-s2(n)=sum_j>=0 floor(n/2^j). Source statement n-s2(n) conflicts with a1=1 and is not used. Valuation of Gamma at a complex argument is not a complex-index valuation continuation.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 66,
+          "range": [
+            0,
+            65
+          ],
+          "detail": "Binary digit sum identity, not source erroneous n-popcount formula.",
+          "passed": true
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005187.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "d376320a902fc5329d02afec2b54c24f2a34c1f567e222e79443ba8f81239a57",
+          "retained_raw": "sources/A005187.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005188",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite list; membership exact for all exported terms. Bound 10^(m-1)<=m9^m excludes sufficiently large digit lengths, but finite-list polynomial/entire interpolation is arbitrary and excluded. Newly inserted zero is actual a1=0; old a1=1 comments outdated.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005188",
+        "sequence_identity": "Armstrong (or pluperfect, or Plus Perfect, or narcissistic) numbers: m-digit nonnegative numbers equal to sum of the m-th powers of their digits.",
+        "mathematical_class": "Finite decimal narcissistic-number list",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "Finite list; membership exact for all exported terms. Bound 10^(m-1)<=m9^m excludes sufficiently large digit lengths, but finite-list polynomial/entire interpolation is arbitrary and excluded. Newly inserted zero is actual a1=0; old a1=1 comments outdated.",
+        "F_i": null,
+        "integer_identity": "Armstrong (or pluperfect, or Plus Perfect, or narcissistic) numbers: m-digit nonnegative numbers equal to sum of the m-th powers of their digits.",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite list; membership exact for all exported terms. Bound 10^(m-1)<=m9^m excludes sufficiently large digit lengths, but finite-list polynomial/entire interpolation is arbitrary and excluded. Newly inserted zero is actual a1=0; old a1=1 comments outdated.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 37,
+          "range": [
+            1,
+            37
+          ],
+          "detail": "Exact digit-power membership only; all89 terms not enumerated or order-completeness independently certified.",
+          "passed": true,
+          "membership_only": true
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005188.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "7bd5c935dbcc62bfb32fa2a0c06355274ff31ac66ed90cb916fc048fc13b9752",
+          "retained_raw": "sources/A005188.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005189",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": null,
+      "review_status": "SCREENED",
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Recurrence depends on n and initial0,1,2; standard special-function mechanisms not completed through all exceptional indices. EGF/Ei variable extension alone is not index continuation; F_i remains null.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005189",
+        "sequence_identity": "Number of n-term 2-sided generalized Fibonacci sequences.",
+        "mathematical_class": "Polynomial-coefficient second-order recurrence",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Recurrence depends on n and initial0,1,2; standard special-function mechanisms not completed through all exceptional indices. EGF/Ei variable extension alone is not index continuation; F_i remains null.",
+        "F_i": null,
+        "integer_identity": "If n <= 2 then a(n) = 1 otherwise a(n) = 2*(n-1)*a(n-1)-(n-2)^2*a(n-2).\nE.g.f.: (e*Ei(1/(x-1)) - e*Ei(-1)-1)/(e^(x/(x-1))*(x-1)), where Ei is the exponential integral function. - _Jean-François Alcover_, Sep 05 2015, after Fishburn et al.\n0 = a(n)*(-24*a(n+2) + 99*a(n+3) - 78*a(n+4) + 17*a(n+5) - a(n+6)) + a(n+1)*(-15*a(n+2) + 84*a(n+3) - 51*a(n+4) + 6*a(n+5)) + a(n+2)*(-6*a(n+2) + 34*a(n+3) - 15*a(n+4)) + a(n+3)*(+10*a(n+3)) for all n in Z. - _Michael Somos_, Dec 02 2016",
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Recurrence depends on n and initial0,1,2; standard special-function mechanisms not completed through all exceptional indices. EGF/Ei variable extension alone is not index continuation; F_i remains null.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 22,
+          "range": [
+            0,
+            21
+          ],
+          "detail": "Exact P-recursive integer relation with all initial terms; EGF expression uses a shifted series.",
+          "passed": true
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": []
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored: no substantive selected mechanism and bounded novelty audit; absence of formula does not imply interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Need an exact structural index prescription, actual-index recovery and admissible selection theorem before promoting; known GF/iteration variables are separate.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005189.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "1cf41b2d1b125404977af979a0d5f21cbf3e0bcb1962eeae2737cb26e5ef51f5",
+          "retained_raw": "sources/A005189.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005190",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": {
+        "real": "0.464393272111946023806228154164",
+        "imaginary": "0.242906465308879397017562169665",
+        "exact": "Substitute z=i in explicit formula",
+        "working_precision_digits": 65,
+        "certified_numeric_error": false
+      },
+      "review_status": "SCREENED",
+      "formula": "F(z)=(1+cos(pi*z))*J0(z)/2+(1-cos(pi*z))*J1(z)/2; Jr(z)=1/pi Integral_0^pi cos(theta/2)^r * K(theta)^z dtheta; K=4cos(theta)cos(theta/2), r=0,1; upper log for negative K.",
+      "branch_domain": "Holomorphic Re z>-1. Negative real kernel uses log|t|+i*pi; zeros ignored on measure-zero set, not assigned atoms.",
+      "evidence": "Symmetric Laurent kernel K yields central coefficient for even n; odd n has additional cos(theta/2) projection. Parity projectors give full-index integral, not merely GF continuation. All zeros simple, integral holomorphic Re z>-1; no intrinsic selection of parity glue.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005190",
+        "sequence_identity": "Central quadrinomial coefficients: largest coefficient of (1 + x + x^2 + x^3)^n.",
+        "mathematical_class": "Central quadrinomial coefficients; parity integral",
+        "explicit_continuation_formula": "F(z)=(1+cos(pi*z))*J0(z)/2+(1-cos(pi*z))*J1(z)/2; Jr(z)=1/pi Integral_0^pi cos(theta/2)^r * K(theta)^z dtheta; K=4cos(theta)cos(theta/2), r=0,1; upper log for negative K.",
+        "analytic_domain_and_branches": "Holomorphic Re z>-1. Negative real kernel uses log|t|+i*pi; zeros ignored on measure-zero set, not assigned atoms.",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Symmetric Laurent kernel K yields central coefficient for even n; odd n has additional cos(theta/2) projection. Parity projectors give full-index integral, not merely GF continuation. All zeros simple, integral holomorphic Re z>-1; no intrinsic selection of parity glue.",
+        "F_i": {
+          "real": "0.464393272111946023806228154164",
+          "imaginary": "0.242906465308879397017562169665",
+          "exact": "Substitute z=i in explicit formula",
+          "working_precision_digits": 65,
+          "certified_numeric_error": false
+        },
+        "integer_identity": "Limit_{n -> infinity} a(n+1)/a(n) = 4; for n>2, a(n+1) < 4*a(n). - _Benoit Cloitre_, Sep 28 2002\na(n) ~ 4^n * sqrt(2/(5*Pi*n)). - _Vaclav Kotesovec_, Aug 09 2013\nRecurrence: 3*n*(3*n-1)*(3*n+1)*(75*n^3 - 390*n^2 + 635*n - 348)*a(n) = 12*(675*n^5 - 4095*n^4 + 8405*n^3 - 7925*n^2 + 3548*n - 664)*a(n-1) + 16*(n-1)*(2175*n^5 - 13335*n^4 + 29275*n^3 - 27707*n^2 + 11334*n - 2814)*a(n-2) - 640*(n-2)*(n-1)*(15*n^3 - 66*n^2 + 52*n - 15)*a(n-3) - 512*(n-3)*(n-2)*(n-1)*(75*n^3 - 165*n^2 + 80*n - 28)*a(n-4). - _Vaclav Kotesovec_, Aug 09 2013",
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Symmetric Laurent kernel K yields central coefficient for even n; odd n has additional cos(theta/2) projection. Parity projectors give full-index integral, not merely GF continuation. All zeros simple, integral holomorphic Re z>-1; no intrinsic selection of parity glue.",
+        "proof_references": [
+          {
+            "url": "https://doi.org/10.1016/j.disc.2015.04.001",
+            "title": "Rudolph-Lilith–Muller, On a link between Dirichlet kernels and central multinomial coefficients, Discrete Math338(2015),1567-1572",
+            "scope": "Primary abstract/formula excerpts: integer Fourier representations. Exact complex-index integral publication not verified; arXiv PDF fetch failed."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 25,
+          "range": [
+            0,
+            24
+          ],
+          "detail": "Exact central coefficient of polynomial power; parity indexing for quadrinomial.",
+          "passed": true
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": [
+            {
+              "url": "https://doi.org/10.1016/j.disc.2015.04.001",
+              "title": "Rudolph-Lilith–Muller, On a link between Dirichlet kernels and central multinomial coefficients, Discrete Math338(2015),1567-1572",
+              "scope": "Primary abstract/formula excerpts: integer Fourier representations. Exact complex-index integral publication not verified; arXiv PDF fetch failed."
+            }
+          ]
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine structural catalogue construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Substantive theorem beyond this standard construction and primary novelty audit required.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005190.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "a67c52a471b29cca68a3c4b5f6d9d0d8be8f32bc2f6cd132a2a0241610f4ecf1",
+          "retained_raw": "sources/A005190.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005191",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in bounded scope; known integer formulas/tools recorded separately, never novelty.",
+      "F_i": {
+        "real": "0.29554978083176024442129687537",
+        "imaginary": "0.168383077265155128813443298837",
+        "exact": "Substitute z=i in explicit formula",
+        "working_precision_digits": 65,
+        "certified_numeric_error": false
+      },
+      "review_status": "SCREENED",
+      "formula": "F(z)=1/pi Integral_0^pi D(theta)^z dtheta; D=1+2cos(theta)+2cos(2theta); negative-base power uses log|D|+i*pi.",
+      "branch_domain": "Holomorphic Re z>-1. Negative real kernel uses log|t|+i*pi; zeros ignored on measure-zero set, not assigned atoms.",
+      "evidence": "Constant-term integral proves full-index formula with upper negative-base log. Simple zeros give Re z>-1. Positive pushforward measure supported[-5/4,5] is moment-determinate; uniqueness only in stated fixed-branch measure class. Known Fourier kernel family, not new paper.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005191",
+        "sequence_identity": "Central pentanomial coefficients: largest coefficient of (1 + x + ... + x^4)^n.",
+        "mathematical_class": "Central pentanomial coefficients; signed-base compact moment transform",
+        "explicit_continuation_formula": "F(z)=1/pi Integral_0^pi D(theta)^z dtheta; D=1+2cos(theta)+2cos(2theta); negative-base power uses log|D|+i*pi.",
+        "analytic_domain_and_branches": "Holomorphic Re z>-1. Negative real kernel uses log|t|+i*pi; zeros ignored on measure-zero set, not assigned atoms.",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Constant-term integral proves full-index formula with upper negative-base log. Simple zeros give Re z>-1. Positive pushforward measure supported[-5/4,5] is moment-determinate; uniqueness only in stated fixed-branch measure class. Known Fourier kernel family, not new paper.",
+        "F_i": {
+          "real": "0.29554978083176024442129687537",
+          "imaginary": "0.168383077265155128813443298837",
+          "exact": "Substitute z=i in explicit formula",
+          "working_precision_digits": 65,
+          "certified_numeric_error": false
+        },
+        "integer_identity": "a(n) = Sum_{k=0..floor(2n/5)} binomial(n,k)*binomial(-n, 2n-5k); a(n) = (5^n + Sum_{j=1..2n-1} (sin(5j*Pi/(2n))/sin(j*Pi/(2n)))^n)/(2n) - 2. - _Max Alekseyev_, Mar 04 2005\nD-finite with recurrence: 2*n*(2*n-1)*(3*n-4)*a(n) - (3*n-1)*(19*n^2-38*n+18)*a(n-1) - 5*(n-1)*(3*n-4)*(2*n-1)*a(n-2) + 25*(n-1)*(n-2)*(3*n-1)*a(n-3) = 0. - _R. J. Mathar_, Feb 21 2010 [Proved using the Almkvist-Zeilberger algorithm in EKHAD. - _Doron Zeilberger_, Apr 02 2013]\nG.f.: sqrt((-5*x+2+2*sqrt(5*x^2-6*x+1))/(25*x^3-10*x^2-19*x+4)). - _Mark van Hoeij_, May 06 2013\na(n) ~ 5^n/(2*sqrt(Pi*n)). - _Vaclav Kotesovec_, Aug 09 2013\na(n) = Sum_{i=0..n/2} Sum_{j=0..n} Sum_{q=n..2*n}(f); f=( n!/((q - n)!*(j - 2*q + 2*n)!*(i - 2*j + q)!*(j - 2*i)!*i!) ); f=0 for (j - 2*q + 2*n)<0 or (i - 2*j + q)<0 or (j - 2*i)<0. Also see formula in Links section. - _Zagros Lalo_, Sep 25 2018",
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Constant-term integral proves full-index formula with upper negative-base log. Simple zeros give Re z>-1. Positive pushforward measure supported[-5/4,5] is moment-determinate; uniqueness only in stated fixed-branch measure class. Known Fourier kernel family, not new paper.",
+        "proof_references": [
+          {
+            "url": "https://doi.org/10.1016/j.disc.2015.04.001",
+            "title": "Rudolph-Lilith–Muller, On a link between Dirichlet kernels and central multinomial coefficients, Discrete Math338(2015),1567-1572",
+            "scope": "Primary abstract/formula excerpts: integer Fourier representations. Exact complex-index integral publication not verified; arXiv PDF fetch failed."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 25,
+          "range": [
+            0,
+            24
+          ],
+          "detail": "Exact central coefficient of polynomial power; parity indexing for quadrinomial.",
+          "passed": true
+        },
+        "uniqueness_status": "proved_in_explicit_class",
+        "admissible_function_class": "Positive measures on[-5/4,5] with fixed upper log and integrable negative moments locally in Re z>-1; includes moment0.",
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "known_integer_family_and_standard_tools; exact complex-index publication not verified",
+          "references": [
+            {
+              "url": "https://doi.org/10.1016/j.disc.2015.04.001",
+              "title": "Rudolph-Lilith–Muller, On a link between Dirichlet kernels and central multinomial coefficients, Discrete Math338(2015),1567-1572",
+              "scope": "Primary abstract/formula excerpts: integer Fourier representations. Exact complex-index integral publication not verified; arXiv PDF fetch failed."
+            }
+          ]
+        },
+        "search_scope": {
+          "entry": "Full pinned source definition/formulas/comments/offset/references examined.",
+          "run_record": "literature-scope.json",
+          "depth": "Bounded family/formula/author searches and cited primary abstracts/tools; not specialist novelty audit."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine structural catalogue construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "next_test": "Substantive theorem beyond this standard construction and primary novelty audit required.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005191.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-14",
+          "sha256": "0f7d0dee8ac8e531922943ad0f15466af0e1a44916255d92a20ef066804f4635",
+          "retained_raw": "sources/A005191.seq"
+        }
+      }
+    }
+  ],
+  "new_batch_counts": {
+    "screened": 20,
+    "found": 8,
+    "rigorous": 8,
+    "complete_audited": 8,
+    "distinguished": 7,
+    "no_continuation_found": 12,
+    "provisional": 12,
+    "positive_proof_audits_pending": 0,
+    "positive_intrinsic_uniqueness_unresolved": 1,
+    "new_ranked_leads": 0,
+    "manuscript_candidates": 0,
+    "exact_exported_checks": 504,
+    "numerical_uncertified_checks": 77
+  },
+  "next_untouched_accession": "A005192",
+  "master_cumulative_totals": null,
+  "earlier_gaps": {
+    "count": 106,
+    "earliest": "A002560",
+    "provenance": "inherited not recomputed"
+  },
+  "unreconciled": [
+    "Nov7 recovery",
+    "Nov8/9 supplements"
+  ],
+  "candidate_queue_update": "No additions/reranking; preserve specialist audits and prior latest queue."
+}
