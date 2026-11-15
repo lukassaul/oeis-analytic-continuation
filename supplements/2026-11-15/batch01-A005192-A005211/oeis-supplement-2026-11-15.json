@@ -1,0 +1,1630 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "run_date": "2026-11-15",
+  "run_id": "batch01-A005192-A005211",
+  "run_history": [
+    {
+      "date": "2026-11-15",
+      "start": "A005192",
+      "through": "A005211",
+      "screens": 20
+    }
+  ],
+  "mode": "supplemental_master_unreconciled",
+  "entries": [
+    {
+      "oeis": "A005192",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Only five counts at offset2. The original finite-difference model is not a formula for noninteger size; finite interpolation excluded.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005192",
+        "sequence_identity": "Finite difference measurements.",
+        "mathematical_class": "Finite combinatorial measurement counts",
+        "actual_offset": "2,2",
+        "exceptional_term_handling": "Only five counts at offset2. The original finite-difference model is not a formula for noninteger size; finite interpolation excluded.",
+        "integer_identity": "Finite difference measurements.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Only five counts at offset2. The original finite-difference model is not a formula for noninteger size; finite interpolation excluded.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "not_independently_recomputed",
+          "exported_terms_checked": 0,
+          "scope": "Five exported counts and original reference examined; precise counting model requires primary full text. No arbitrary finite interpolation."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005192.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "bc6126dc02b93ca903b806d42c7e6fef6a8374757604964a56b8e550ca8abb81",
+          "retained_raw": "sources/A005192.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005193",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite sum and parity term exact at integers. Extending j! or parity does not justify replacing floor(n/2), divergent infinite tail or moving upper bound. No full-index construction verified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005193",
+        "sequence_identity": "a(n) is the number of alpha-labelings of graphs with n edges.",
+        "mathematical_class": "Alpha-labelled graph enumeration; truncated factorial-power sum",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Finite sum and parity term exact at integers. Extending j! or parity does not justify replacing floor(n/2), divergent infinite tail or moving upper bound. No full-index construction verified.",
+        "integer_identity": "If n is even then a(n) = 2*Sum_{j=1..floor(n/2)} j!^2*j^(n-2*j), otherwise a(n) = 2*Sum_{j=1..floor(n/2)} j!^2*j^(n-2*j) + ((n+1)/2)!*((n-1)/2)!. - _Jonathan Vos Post_, Nov 13 2007",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite sum and parity term exact at integers. Extending j! or parity does not justify replacing floor(n/2), divergent infinite tail or moving upper bound. No full-index construction verified.",
+        "proof_references": [
+          {
+            "title": "Sheppard, The factorial representation of balanced labelled graphs, Discrete Math15(1976),379-388",
+            "url": "https://doi.org/10.1016/0012-365X(76)90051-0",
+            "scope": "Primary indexed abstract only; full text403; candidate formula correction not source-certified."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 25,
+          "range": [
+            1,
+            25
+          ],
+          "passed": true,
+          "scope": "Exact finite sum; does not prove an index continuation."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Sheppard, The factorial representation of balanced labelled graphs, Discrete Math15(1976),379-388",
+              "url": "https://doi.org/10.1016/0012-365X(76)90051-0",
+              "scope": "Primary indexed abstract only; full text403; candidate formula correction not source-certified."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005193.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "836134b78bd938343b756d205e91a1c554ebb0ecb5392461a2ba2d7d2b4ed9e3",
+          "retained_raw": "sources/A005193.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005194",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Printed S(n,j) exponent fails n4. Candidate floor(n/2)-j, with exceptional a1=1 retained, matches all exported values but primary proof unavailable. Candidate correction is not asserted as a proven identity or analytic continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005194",
+        "sequence_identity": "Number of balanced symmetric graphs.",
+        "mathematical_class": "Balanced symmetric graph enumeration; inconsistent displayed formula",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Printed S(n,j) exponent fails n4. Candidate floor(n/2)-j, with exceptional a1=1 retained, matches all exported values but primary proof unavailable. Candidate correction is not asserted as a proven identity or analytic continuation.",
+        "integer_identity": "Let S(n,j) = j! * j^floor((n-2)/2). If n is even, then a(n) = 2 * Sum_{j=1..n/2} S(n,j). If n is odd, and (n-1)/2 is odd, then a(n) = ((n+1)/2)! + 2 * Sum_{j=1,3,5,...,(n-1)/2} S(n, j). Otherwise, n is odd, and (n-1)/2 is even, then a(n) = ((n+1)/2)! + ((n-1)/2)! + 2 * Sum_{j=1,3,5,...,(n-1)/2-1} S(n, j) [From Sheppard paper]. - _Sean A. Irvine_, Apr 18 2016",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Printed S(n,j) exponent fails n4. Candidate floor(n/2)-j, with exceptional a1=1 retained, matches all exported values but primary proof unavailable. Candidate correction is not asserted as a proven identity or analytic continuation.",
+        "proof_references": [
+          {
+            "title": "Sheppard, The factorial representation of balanced labelled graphs, Discrete Math15(1976),379-388",
+            "url": "https://doi.org/10.1016/0012-365X(76)90051-0",
+            "scope": "Primary indexed abstract only; full text403; candidate formula correction not source-certified."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 30,
+          "range": [
+            1,
+            30
+          ],
+          "passed": true,
+          "scope": "Candidate corrected exponent floor(n/2)-j with separately retained a1=1 matches exported values exactly; not certified from inaccessible primary paper. Source printed exponent floor((n-2)/2) fails n4 (10 versus6)."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Sheppard, The factorial representation of balanced labelled graphs, Discrete Math15(1976),379-388",
+              "url": "https://doi.org/10.1016/0012-365X(76)90051-0",
+              "scope": "Primary indexed abstract only; full text403; candidate formula correction not source-certified."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005194.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "e44b29369ca852c62437d2a75c4fce10b3504e49a98c8c02e31c1769bba5fd22",
+          "retained_raw": "sources/A005194.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005195",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Forests are multisets of unrooted trees. Exact Euler product acts on generating variable; analytic continuation of x is not continuation of forest-size coefficient n.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005195",
+        "sequence_identity": "Number of forests with n unlabeled nodes.",
+        "mathematical_class": "Unlabelled forests; multiset Euler product",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Forests are multisets of unrooted trees. Exact Euler product acts on generating variable; analytic continuation of x is not continuation of forest-size coefficient n.",
+        "integer_identity": "Euler transform of A000055: Product_{n>0} (1-x^n)^(-A000055(n)). a(n) = 1/n*Sum_{k=1..n} b(k)*a(n-k), where b(k) = Sum_{d divides k} d*A000055(d). - _Vladeta Jovovic_, Sep 05 2002\nG.f.: exp(sum_{k>0} B(x^k)/k ), where B(x) = x + x^2 + x^3 + 2*x^4 + 3*x^5 + 6*x^6 + 11*x^7 + ... = C(x)-1 and C is the g.f. for A000055.\na(n) ~ c * d^n / n^(5/2), where d = A051491 = 2.9557652856519949747148..., c = 1.023158422... . - _Vaclav Kotesovec_, Nov 16 2014\nFirst differences are A144958. - _Gus Wiseman_, Apr 29 2024",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Forests are multisets of unrooted trees. Exact Euler product acts on generating variable; analytic continuation of x is not continuation of forest-size coefficient n.",
+        "proof_references": [
+          {
+            "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+            "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+            "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 33,
+          "range": [
+            0,
+            32
+          ],
+          "passed": true,
+          "scope": "Exact Euler-product/marked-component coefficient identities. Rooted tree recurrence and Otter unrooting; no coefficient-index continuation."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+              "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+              "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005195.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "e9ae0b3e22a18ed74d725a4271f95b6c66db5603b58ffd03ceb64ad84080b7e4",
+          "retained_raw": "sources/A005195.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005196",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Differentiate bivariate Euler product at marking variable1; exact integer coefficients, no index continuation. Weighted component total is not number of forests.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005196",
+        "sequence_identity": "a(n) = Sum_t t*F(n,t), where F(n,t) (see A095133) is the number of forests with n (unlabeled) nodes and exactly t trees.",
+        "mathematical_class": "Component-marked unlabelled forests",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Differentiate bivariate Euler product at marking variable1; exact integer coefficients, no index continuation. Weighted component total is not number of forests.",
+        "integer_identity": "To get a(n), take row n of the triangle in A095133, multiply successive terms by 1, 2, 3, ... and sum. E.g., a(4) = 1*2 + 2*2 + 3*1 + 4*1 = 13.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Differentiate bivariate Euler product at marking variable1; exact integer coefficients, no index continuation. Weighted component total is not number of forests.",
+        "proof_references": [
+          {
+            "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+            "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+            "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 32,
+          "range": [
+            1,
+            32
+          ],
+          "passed": true,
+          "scope": "Exact Euler-product/marked-component coefficient identities. Rooted tree recurrence and Otter unrooting; no coefficient-index continuation."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+              "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+              "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005196.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "44d4317913a3525fdae5af1bce875cfe465ac900bf9eb2c2bcbb223e57fe10c5",
+          "retained_raw": "sources/A005196.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005197",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Rooted multiset Euler product and component marking yield exact coefficient identity. Fractional derivative in size is not automatically an admissible continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005197",
+        "sequence_identity": "a(n) = Sum_t t*F(n,t), where F(n,t) (see A033185) is the number of rooted forests with n (unlabeled) nodes and exactly t rooted trees.",
+        "mathematical_class": "Component-marked rooted unlabelled forests",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Rooted multiset Euler product and component marking yield exact coefficient identity. Fractional derivative in size is not automatically an admissible continuation.",
+        "integer_identity": "To get a(n), take row n of the triangle in A033185, multiply successive terms by 1, 2, 3, ... and sum. E.g. a(4) = 1*4+2*3+3*1+4*1 = 17.\na(n) ~ c * d^n / n^(3/2), where d = A051491 = 2.955765285..., c = 2.85007275... . - _Vaclav Kotesovec_, Sep 10 2014",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Rooted multiset Euler product and component marking yield exact coefficient identity. Fractional derivative in size is not automatically an admissible continuation.",
+        "proof_references": [
+          {
+            "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+            "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+            "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 30,
+          "range": [
+            1,
+            30
+          ],
+          "passed": true,
+          "scope": "Exact Euler-product/marked-component coefficient identities. Rooted tree recurrence and Otter unrooting; no coefficient-index continuation."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+              "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+              "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005197.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "9953252d501308d9dc68ee52586e70c7d1574e30a943344c796bb41fcdcc8b0a",
+          "retained_raw": "sources/A005197.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005198",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Deleting degree1 plant gives c_k=r_(k-1), k>=2; c1=0. Actual offset1 a1=0; auxiliary empty forest at0 is not silently appended.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005198",
+        "sequence_identity": "a(n) is the number of forests with n (unlabeled) nodes in which each component tree is planted, that is, is a rooted tree in which the root has degree 1.",
+        "mathematical_class": "Planted-component unlabelled forests",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": "Deleting degree1 plant gives c_k=r_(k-1), k>=2; c1=0. Actual offset1 a1=0; auxiliary empty forest at0 is not silently appended.",
+        "integer_identity": "a(1) = 0, if n >= 2 a(n) = Sum_{P_1(n)}( Product_{k=2..n} binomial(A000081(k-1) + c_k - 1, c_k) ), where P_1(n) are the partitions of n without parts equal to 1: 2*c_2 + ... + n*c_n = n; c_2, ..., c_n >= 0. - _Washington Bomfim_, Jul 05 2020",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Deleting degree1 plant gives c_k=r_(k-1), k>=2; c1=0. Actual offset1 a1=0; auxiliary empty forest at0 is not silently appended.",
+        "proof_references": [
+          {
+            "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+            "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+            "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 32,
+          "range": [
+            1,
+            32
+          ],
+          "passed": true,
+          "scope": "Exact Euler-product/marked-component coefficient identities. Rooted tree recurrence and Otter unrooting; no coefficient-index continuation."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+              "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+              "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005198.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "f4f03f9db07939b776895dfa494e07755bf19aeaa6a730929a8c16e00aacfc15",
+          "retained_raw": "sources/A005198.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005199",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Mark planted-component Euler product. No substitution of rooted for planted counts or arbitrary entire coefficient interpolation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005199",
+        "sequence_identity": "a(n) = Sum_t t*F(n,t), where F(n,t) is the number of forests with n (unlabeled) nodes and exactly t trees, all of which are planted (that is, rooted trees in which the root has degree 1).",
+        "mathematical_class": "Component-marked planted forests",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": "Mark planted-component Euler product. No substitution of rooted for planted counts or arbitrary entire coefficient interpolation.",
+        "integer_identity": "a(n) = Sum_{t=1, floor(n/2)}( t*F(n,t) ), where F(n,t) = Sum_{P_1(n,t)} (Product_{k=2..n} binomial(A000081(k-1) + c_k - 1, c_k)), where P_1(n, t) is the set of the partitions of n with t parts greater than one: 2*c_2 + ... + n*c_n = n; c_2, ..., c_n >= 0. - _Washington Bomfim_, Jul 08 2020",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Mark planted-component Euler product. No substitution of rooted for planted counts or arbitrary entire coefficient interpolation.",
+        "proof_references": [
+          {
+            "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+            "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+            "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 33,
+          "range": [
+            1,
+            33
+          ],
+          "passed": true,
+          "scope": "Exact Euler-product/marked-component coefficient identities. Rooted tree recurrence and Otter unrooting; no coefficient-index continuation."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Palmer–Schwenk, On the number of trees in a random forest, JCT B27(1979),109-121",
+              "url": "https://doi.org/10.1016/0095-8956(79)90073-X",
+              "scope": "Pinned OEIS formula/reference trail; direct primary page inaccessible, not full theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005199.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "8b504c4d61efdb8746b15087cd9e6653e1746468fd81d7a1b0299e0e9c572ec5",
+          "retained_raw": "sources/A005199.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005200",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Formal equation A=T(1+A-A(x^2)) gives exact coefficients, not selected complex-index values. Automorphism-fixed statistic, not simply orbit count.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005200",
+        "sequence_identity": "Total number of fixed points in rooted trees with n nodes.",
+        "mathematical_class": "Fixed vertices in rooted unlabelled trees",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Formal equation A=T(1+A-A(x^2)) gives exact coefficients, not selected complex-index values. Automorphism-fixed statistic, not simply orbit count.",
+        "integer_identity": "G.f. satisfies A(x)=T(x)[ 1+A(x)-A(x^2) ], where T(x)=x+x^2+2*x^3+... is g.f. for A000081.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Formal equation A=T(1+A-A(x^2)) gives exact coefficients, not selected complex-index values. Automorphism-fixed statistic, not simply orbit count.",
+        "proof_references": [
+          {
+            "title": "Harary–Palmer, Probability that a point of a tree is fixed, MPCPS85(1979),407-415",
+            "url": "https://doi.org/10.1017/S0305004100055857",
+            "scope": "Primary metadata/search scope; direct page inaccessible; source coefficient formulas examined, not full automorphism proof audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 30,
+          "range": [
+            1,
+            30
+          ],
+          "passed": true,
+          "scope": "Exact source formal functional equation coefficients, not independent automorphism enumeration."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Harary–Palmer, Probability that a point of a tree is fixed, MPCPS85(1979),407-415",
+              "url": "https://doi.org/10.1017/S0305004100055857",
+              "scope": "Primary metadata/search scope; direct page inaccessible; source coefficient formulas examined, not full automorphism proof audit."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005200.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "fc0962d80504cfe4b63ab52092e3c45a9f3d8c33e2a6543fe3ac481f93034e29",
+          "retained_raw": "sources/A005200.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005201",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Uses rooted fixed-point series A(x^2). Exact coefficient equation is not continuation in dimension/size; no full-index formula through i verified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005201",
+        "sequence_identity": "Total number of fixed points in trees with n nodes.",
+        "mathematical_class": "Fixed vertices in unrooted trees",
+        "actual_offset": "1,5",
+        "exceptional_term_handling": "Uses rooted fixed-point series A(x^2). Exact coefficient equation is not continuation in dimension/size; no full-index formula through i verified.",
+        "integer_identity": "G.f. satisfies A(x) = T(x)*(1-F(x^2))-F(x^2), where T(x) = x + x^2 + 2*x^3 + ... is g.f. for A000081, F(x) = x + 2*x^2 + 4*x^3 + 11*x^4 + ... is the g.f. for A005200.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Uses rooted fixed-point series A(x^2). Exact coefficient equation is not continuation in dimension/size; no full-index formula through i verified.",
+        "proof_references": [
+          {
+            "title": "Harary–Palmer, Probability that a point of a tree is fixed, MPCPS85(1979),407-415",
+            "url": "https://doi.org/10.1017/S0305004100055857",
+            "scope": "Primary metadata/search scope; direct page inaccessible; source coefficient formulas examined, not full automorphism proof audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 30,
+          "range": [
+            1,
+            30
+          ],
+          "passed": true,
+          "scope": "Exact source GF coefficient identity; not a new independent proof of fixed-point classification."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Harary–Palmer, Probability that a point of a tree is fixed, MPCPS85(1979),407-415",
+              "url": "https://doi.org/10.1017/S0305004100055857",
+              "scope": "Primary metadata/search scope; direct page inaccessible; source coefficient formulas examined, not full automorphism proof audit."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005201.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "c0b1d7356560766c16d276fb0dc1ec82c09ed57cf241c3485567f759a39fd1f9",
+          "retained_raw": "sources/A005201.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005202",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Source bivariate recursion and triangle inspected; definition/normalization not replaced by a shift of A005200. No all-index complex formula independently justified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005202",
+        "sequence_identity": "Total number of fixed points in planted trees with n nodes.",
+        "mathematical_class": "Fixed-point statistic in planted trees",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": "Source bivariate recursion and triangle inspected; definition/normalization not replaced by a shift of A005200. No all-index complex formula independently justified.",
+        "integer_identity": "Total number of fixed points in planted trees with n nodes.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Source bivariate recursion and triangle inspected; definition/normalization not replaced by a shift of A005200. No all-index complex formula independently justified.",
+        "proof_references": [
+          {
+            "title": "Harary–Palmer, Probability that a point of a tree is fixed, MPCPS85(1979),407-415",
+            "url": "https://doi.org/10.1017/S0305004100055857",
+            "scope": "Primary metadata/search scope; direct page inaccessible; source coefficient formulas examined, not full automorphism proof audit."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "not_independently_recomputed",
+          "exported_terms_checked": 0,
+          "scope": "Source triangle and bivariate product program inspected. Rooted/planted fixed-point statistic normalization differs from merely shifted rooted counts; no independent all-term computation or complex-index formula."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Harary–Palmer, Probability that a point of a tree is fixed, MPCPS85(1979),407-415",
+              "url": "https://doi.org/10.1017/S0305004100055857",
+              "scope": "Primary metadata/search scope; direct page inaccessible; source coefficient formulas examined, not full automorphism proof audit."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005202.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "c9e01a8b1cd5be236f31214194575e58282d50fd0bc04868b31f4d87e7586fde",
+          "retained_raw": "sources/A005202.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005203",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Concatenation shifts by Fibonacci word lengths, exponential in a Binet quantity. Binet continuation of word length alone does not prove a continuation of word value; no branch/selection solution established.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005203",
+        "sequence_identity": "Fibonacci numbers (or rabbit sequence) converted to decimal.",
+        "mathematical_class": "Binary Fibonacci-word encoding",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Concatenation shifts by Fibonacci word lengths, exponential in a Binet quantity. Binet continuation of word length alone does not prove a continuation of word value; no branch/selection solution established.",
+        "integer_identity": "a(0) = 0, a(1) = 1, a(n) = a(n-1) * 2^F(n-1) + a(n-2).\na(n) = rewrite_0to1_1to10_n_i_times(0, n) [ Each 0->1, 1->10 in binary expansion ]",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Concatenation shifts by Fibonacci word lengths, exponential in a Binet quantity. Binet continuation of word length alone does not prove a continuation of word value; no branch/selection solution established.",
+        "proof_references": [
+          {
+            "title": "Gould–Kim–Hoggatt, Sequences associated with t-ary coding of Fibonacci rabbits, FQ15(1977),311-318",
+            "url": "https://www.fq.math.ca/Scanned/15-4/gould.pdf",
+            "scope": "Primary tables1/2 and coding recurrences, base3 section read. Table2 erroneous158022 differs from64*4937+38=316006; shifts kept explicit. No coefficient-index continuation theorem."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 13,
+          "range": [
+            0,
+            12
+          ],
+          "passed": true,
+          "scope": "Exact concatenation recurrence, actual offset0 seed0,1."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Gould–Kim–Hoggatt, Sequences associated with t-ary coding of Fibonacci rabbits, FQ15(1977),311-318",
+              "url": "https://www.fq.math.ca/Scanned/15-4/gould.pdf",
+              "scope": "Primary tables1/2 and coding recurrences, base3 section read. Table2 erroneous158022 differs from64*4937+38=316006; shifts kept explicit. No coefficient-index continuation theorem."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005203.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "e7aa9b6de54f5e94ebecd7e43644e7e17c2ce37c7ac8165b5f2aaf2fbf8a22e8",
+          "retained_raw": "sources/A005203.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005204",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Known primary coding construction with corrected arithmetic a10. Finite length/concatenation recurrence not analytically interpolated by merely extending A000930.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005204",
+        "sequence_identity": "Coding a recurrence.",
+        "mathematical_class": "Third-order rabbit-word encoding",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": "Known primary coding construction with corrected arithmetic a10. Finite length/concatenation recurrence not analytically interpolated by merely extending A000930.",
+        "integer_identity": "Coding a recurrence.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Known primary coding construction with corrected arithmetic a10. Finite length/concatenation recurrence not analytically interpolated by merely extending A000930.",
+        "proof_references": [
+          {
+            "title": "Gould–Kim–Hoggatt, Sequences associated with t-ary coding of Fibonacci rabbits, FQ15(1977),311-318",
+            "url": "https://www.fq.math.ca/Scanned/15-4/gould.pdf",
+            "scope": "Primary tables1/2 and coding recurrences, base3 section read. Table2 erroneous158022 differs from64*4937+38=316006; shifts kept explicit. No coefficient-index continuation theorem."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 17,
+          "range": [
+            0,
+            16
+          ],
+          "passed": true,
+          "scope": "Exact corrected source recurrence; a10=316006, original paper158022 rejected by arithmetic."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Gould–Kim–Hoggatt, Sequences associated with t-ary coding of Fibonacci rabbits, FQ15(1977),311-318",
+              "url": "https://www.fq.math.ca/Scanned/15-4/gould.pdf",
+              "scope": "Primary tables1/2 and coding recurrences, base3 section read. Table2 erroneous158022 differs from64*4937+38=316006; shifts kept explicit. No coefficient-index continuation theorem."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005204.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "d8c40df46df74fe767f0769c2f5910e41631dc1c0fe4dfdf5a5cf7e45855ee78",
+          "retained_raw": "sources/A005204.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005205",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Actual offset1 begins1; examples labelled a0=1 use a different convention. Correct integer concatenation retained. Base parameter continuation differs from word-index continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005205",
+        "sequence_identity": "Coding Fibonacci numbers.",
+        "mathematical_class": "Base3 Fibonacci-word encoding",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Actual offset1 begins1; examples labelled a0=1 use a different convention. Correct integer concatenation retained. Base parameter continuation differs from word-index continuation.",
+        "integer_identity": "Coding Fibonacci numbers.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Actual offset1 begins1; examples labelled a0=1 use a different convention. Correct integer concatenation retained. Base parameter continuation differs from word-index continuation.",
+        "proof_references": [
+          {
+            "title": "Gould–Kim–Hoggatt, Sequences associated with t-ary coding of Fibonacci rabbits, FQ15(1977),311-318",
+            "url": "https://www.fq.math.ca/Scanned/15-4/gould.pdf",
+            "scope": "Primary tables1/2 and coding recurrences, base3 section read. Table2 erroneous158022 differs from64*4937+38=316006; shifts kept explicit. No coefficient-index continuation theorem."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 11,
+          "range": [
+            1,
+            11
+          ],
+          "passed": true,
+          "scope": "Exact base3 word concatenation at actual offset1. Source examples use an offset0 convention; not mixed into ledger."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Gould–Kim–Hoggatt, Sequences associated with t-ary coding of Fibonacci rabbits, FQ15(1977),311-318",
+              "url": "https://www.fq.math.ca/Scanned/15-4/gould.pdf",
+              "scope": "Primary tables1/2 and coding recurrences, base3 section read. Table2 erroneous158022 differs from64*4937+38=316006; shifts kept explicit. No coefficient-index continuation theorem."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005205.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "70cddc291839e072e8ac91a4625347e02df6818392cafd2af8f4ba1cbc69d07b",
+          "retained_raw": "sources/A005205.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005206",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Dekking gives known Wythoff/Beatty structure. Exact nested recurrence agrees with floor((n+1)/phi); dropping floor fails. Finite exponential-polynomial class excluded via binary first differences, not general nonexistence.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005206",
+        "sequence_identity": "Hofstadter G-sequence: a(0) = 0; a(n) = n - a(a(n-1)) for n > 0.",
+        "mathematical_class": "Hofstadter G; irrational Beatty floor",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Dekking gives known Wythoff/Beatty structure. Exact nested recurrence agrees with floor((n+1)/phi); dropping floor fails. Finite exponential-polynomial class excluded via binary first differences, not general nonexistence.",
+        "integer_identity": "a(n) = floor((n+1)*tau) - n - 1 = A000201(n+1)-n-1, where tau = (1+sqrt(5))/2; or a(n) = floor(sigma*(n+1)) where sigma = (sqrt(5)-1)/2.\na(0)=0, a(1)=1, a(n) = n - a(floor(n/tau)). - _Benoit Cloitre_, Nov 27 2002\na(n) = A019446(n+1) - 1. - _Reinhard Zumkeller_, Feb 02 2012 [Corrected by _Alper Ferudun_, Oct 19 2026]\na(n) = n - A060144(n+1). - _Reinhard Zumkeller_, Apr 07 2012\na(n) = Sum_{k=1..A072649(m)} A000045(m)*A213676(m,k): m=A000201(n+1). - _Reinhard Zumkeller_, Mar 10 2013\nFrom _Pierre Letouzey_, Sep 09 2015: (Start)\na(n + a(n)) = n.\na(n) + a(a(n+1) - 1) = n.\na(0) = 0, a(n+1) = a(n) + d(n) and d(0) = 1, d(n+1)=1-d(n)*d(a(n)). (End)\na(n) = A293688(n)/(n+1) for n >= 0 (conjectured). - _Enrique Navarrete_, Oct 15 2017\nA generalization of Diego Torres's 2002 comment as a formula: if n = Sum_{i in S} A000045(i+1), where S is a set of positive integers, then a(n) = Sum_{i in S} A000045(i). - _Peter Munn_, Sep 28 2022\nConjectured by _Chunqing Liu_, Aug 01 2023 and proved by _Roman Le Lan_, Oct 26 2025: (Start)\na(A000201(n)-1) = n-1.\na(A001950(n)-1) = a(A001950(n)) = A000201(n). (End)",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Dekking gives known Wythoff/Beatty structure. Exact nested recurrence agrees with floor((n+1)/phi); dropping floor fails. Finite exponential-polynomial class excluded via binary first differences, not general nonexistence.",
+        "proof_references": [
+          {
+            "title": "Dekking, On Hofstadter G-sequence, JIS26(2023),23.9.2",
+            "url": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Dekking2/dek9.html",
+            "scope": "Primary PDF introduction Eq.(1) read: known global floor((n+1)/phi) theorem, with1988 references; no complex-index formula audited."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 77,
+          "range": [
+            0,
+            76
+          ],
+          "passed": true,
+          "scope": "Exact nested recurrence; also exact quadratic-irrational floor using isqrt."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": {
+          "status": "proved_in_class_only",
+          "admissible_class": "finite sums P_j(z)exp(alpha_j z)",
+          "proof": "Binary first-difference recurrence would be eventually periodic, so average rational; Beatty slope irrational. See proofs.md."
+        },
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Dekking, On Hofstadter G-sequence, JIS26(2023),23.9.2",
+              "url": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Dekking2/dek9.html",
+              "scope": "Primary PDF introduction Eq.(1) read: known global floor((n+1)/phi) theorem, with1988 references; no complex-index formula audited."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005206.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "ea4110400bb8084b9ed651bd60327c6f5e5d6bcd8c4c2e585645e196ed99cfbf",
+          "retained_raw": "sources/A005206.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005207",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": {
+        "exact": "(2/5) Sum(k=1..4, sin(pi*k/5)^2 exp(i Log_upper(1+2cos(pi*k/5))))",
+        "real": "0.61177531621174286808453593880518717",
+        "imaginary": "-0.018789202542320034313441255707740963",
+        "working_precision_digits": 65,
+        "interval_error_certified": false
+      },
+      "formula": "F(z)=(2/5) Sum(k=1..4, sin(pi*k/5)^2 exp(z L_k)), lambda_k=1+2cos(pi*k/5), L_k=log(lambda_k) for positive lambda, log|lambda_k|+i*pi for negative lambda.",
+      "branch_domain": "Entire, fixed real logs on3 positive eigenvalues and upper log on1 negative eigenvalue; no zero eigenvalues.",
+      "evidence": "Symmetric4-state transfer diagonalization gives all integers including a0=1. Fixed upper negative-eigenvalue logarithm and finite-dimensional selection only. Routine known Fourier family.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005207",
+        "sequence_identity": "a(n) = (F(2*n-1) + F(n+1))/2 where F(n) is a Fibonacci number.",
+        "mathematical_class": "Finite-state Motzkin walks; spectral exponential polynomial",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Symmetric4-state transfer diagonalization gives all integers including a0=1. Fixed upper negative-eigenvalue logarithm and finite-dimensional selection only. Routine known Fourier family.",
+        "integer_identity": "G.f.: 1-x*(1-2*x-x^2+x^3)/((x^2+x-1)*(x^2-3*x+1)).\na(n) = 4*a(n-1) - 3*a(n-2) - 2*a(n-3) + a(n-4).\na(n) = (w^(2*n-1) + w^(1-2*n) + w^(n+1) - (-w)^(-1-n))/(4*w-2) where w = (1+sqrt(5))/2.\na(n) = (2/5)*Sum_{k=1..4} ( sin(Pi*k/5)^2*(1 + 2*cos(Pi*k/5))^n ). - _Herbert Kociemba_, May 31 2004\na(-1-2*n) = A027994(2*n); a(-2*n)=A059512(2*n+1).\nLet M = an infinite tridiagonal matrix with all 1's in the super and main diagonals and [1,1,1,0,0,0,...] in the subdiagonal. Let V = vector [1,0,0,0,...]. The sequence is generated as leftmost column of M*V iterates. - _Gary W. Adamson_, Jun 07 2011\n2*a(n) = A000045(n+1) + A001519(n). - _R. J. Mathar_, Apr 14 2018\na(n) mod 2 = A131719(n+3). - _Alois P. Heinz_, Nov 24 2023",
+        "explicit_continuation_formula": "F(z)=(2/5) Sum(k=1..4, sin(pi*k/5)^2 exp(z L_k)), lambda_k=1+2cos(pi*k/5), L_k=log(lambda_k) for positive lambda, log|lambda_k|+i*pi for negative lambda.",
+        "analytic_domain_and_branches": "Entire, fixed real logs on3 positive eigenvalues and upper log on1 negative eigenvalue; no zero eigenvalues.",
+        "F_i": {
+          "exact": "(2/5) Sum(k=1..4, sin(pi*k/5)^2 exp(i Log_upper(1+2cos(pi*k/5))))",
+          "real": "0.61177531621174286808453593880518717",
+          "imaginary": "-0.018789202542320034313441255707740963",
+          "working_precision_digits": 65,
+          "interval_error_certified": false
+        },
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Symmetric4-state transfer diagonalization gives all integers including a0=1. Fixed upper negative-eigenvalue logarithm and finite-dimensional selection only. Routine known Fourier family.",
+        "proof_references": [
+          {
+            "title": "Felsner–Heldt, Lattice Path Enumeration and Toeplitz Matrices, JIS18(2015),15.1.3",
+            "url": "https://cs.uwaterloo.ca/journals/JIS/VOL18/Felsner/felsner2.pdf",
+            "scope": "Primary introduction/abstract on adjacency powers, spectra and trig sums; A005207 listed. Exact complex-index publication not asserted."
+          }
+        ],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 32,
+          "range": [
+            0,
+            31
+          ],
+          "passed": true,
+          "scope": "Exact integer4-state Motzkin transfer, includes newly prepended a0=1; no tail-only formula."
+        },
+        "uniqueness_status": "proved_in_fixed_four_exponential_span",
+        "admissible_function_class": "Span{exp(z L_k):k=1..4}, fixed displayed logs, all sample indices n>=0; no unrestricted analytic uniqueness.",
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [
+            {
+              "title": "Felsner–Heldt, Lattice Path Enumeration and Toeplitz Matrices, JIS18(2015),15.1.3",
+              "url": "https://cs.uwaterloo.ca/journals/JIS/VOL18/Felsner/felsner2.pdf",
+              "scope": "Primary introduction/abstract on adjacency powers, spectra and trig sums; A005207 listed. Exact complex-index publication not asserted."
+            }
+          ],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine finite-spectrum catalogue construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "next_test": "New growth/zero/application theorem beyond routine spectrum required before research promotion.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005207.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "e87cc2547ce929fe9ae59725c78ba4c2c704d92d2cc93a553662e1a4251f19aa",
+          "retained_raw": "sources/A005207.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005208",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact minimum over expression trees. A complex minimum, ordering of costs or merely continuing operation count is not an analytic prescription. No continuation found.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005208",
+        "sequence_identity": "Operator-oriented complexity of n, i.e., the minimum number of occurrences of +, *, and ^ needed to build n from a supply of ones.",
+        "mathematical_class": "Operator-oriented arithmetic complexity",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "Exact minimum over expression trees. A complex minimum, ordering of costs or merely continuing operation count is not an analytic prescription. No continuation found.",
+        "integer_identity": "a(n) = A025280(n) - 1.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact minimum over expression trees. A complex minimum, ordering of costs or merely continuing operation count is not an analytic prescription. No continuation found.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 80,
+          "range": [
+            1,
+            80
+          ],
+          "passed": true,
+          "scope": "Exact monotone expression-tree dynamic program over +,* and power. Trivial operands1 can be removed in a minimum."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005208.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "981f893f5e37a3dc048c6dc5695a5ebb59bc8a732177920b516e7dd107214f70",
+          "retained_raw": "sources/A005208.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005209",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Rank inverse at stage i is 2n-((n-1) mod i)-1. Integer composition proves terms; mod and number of stages cannot be complexified without another structural theorem.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005209",
+        "sequence_identity": "Multilevel sieve: at k-th step, accept k numbers, reject k, accept k, ...",
+        "mathematical_class": "Nested block sieve; integer map composition",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Rank inverse at stage i is 2n-((n-1) mod i)-1. Integer composition proves terms; mod and number of stages cannot be complexified without another structural theorem.",
+        "integer_identity": "Multilevel sieve: at k-th step, accept k numbers, reject k, accept k, ...",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Rank inverse at stage i is 2n-((n-1) mod i)-1. Integer composition proves terms; mod and number of stages cannot be complexified without another structural theorem.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 32,
+          "range": [
+            1,
+            32
+          ],
+          "passed": true,
+          "scope": "Exact inverse block-selection maps; finite integer composition, not complex n."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005209.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "60c8a6c5cd7ac0b701c15907ae3d37e1370367946c3e3fd64d41adacba610e7f",
+          "retained_raw": "sources/A005209.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005210",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Absolute value is not holomorphic; replacing it by a branch of a square root needs a coherent domain and uniqueness theorem. No such full-index prescription verified.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005210",
+        "sequence_identity": "a(n) = |a(n-1) + 2a(n-2) - n|.",
+        "mathematical_class": "Piecewise-affine absolute-value recurrence",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": "Absolute value is not holomorphic; replacing it by a branch of a square root needs a coherent domain and uniqueness theorem. No such full-index prescription verified.",
+        "integer_identity": "a(n) = |a(n-1) + 2a(n-2) - n|.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Absolute value is not holomorphic; replacing it by a branch of a square root needs a coherent domain and uniqueness theorem. No such full-index prescription verified.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 88,
+          "range": [
+            1,
+            88
+          ],
+          "passed": true,
+          "scope": "Exact actual offset1 initial1,1 absolute recurrence."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005210.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "8ebc1043d0f044367c776956472a6b0db91c38207615e0516ad0988fe6eaf516",
+          "retained_raw": "sources/A005210.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005211",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "Exact complex-index publication not verified; known integer sources separately recorded. NO never proves nonexistence or novelty.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite strict record extraction exactly checked; record index is not the original recurrence time and infinitude of records not inferred.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005211",
+        "sequence_identity": "Record values in A005210.",
+        "mathematical_class": "Record values of absolute recurrence",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Finite strict record extraction exactly checked; record index is not the original recurrence time and infinitude of records not inferred.",
+        "integer_identity": "Record values in A005210.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite strict record extraction exactly checked; record index is not the original recurrence time and infinitude of records not inferred.",
+        "proof_references": [],
+        "proof_note": "proofs.md",
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 55,
+          "range": [
+            1,
+            55
+          ],
+          "passed": true,
+          "scope": "Exact strict records of computed recurrence, no claim infinitely many records."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "No exact complex-index publication verified in bounded scope",
+          "references": [],
+          "scope": "Known integer/GF/morphic/spectral family recorded separately; missing hit not novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstracts/table/sections and formula/family searches, not specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; no verified substantive mechanism or novelty inference from missing formula.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Require exact coefficient-index prescription, proof for actual integer offset and all exceptional terms, domain through i and an admissible selection condition; GF-variable continuation is separate.",
+        "novelty": "PROVISIONAL; no novelty claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005211.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-15",
+          "sha256": "9eb7b874e467de681cf87ae3d6952aed38ea6ae1367ceb4f0adbac8ae7bf7700",
+          "retained_raw": "sources/A005211.seq"
+        }
+      }
+    }
+  ],
+  "new_batch_counts": {
+    "screened": 20,
+    "found": 1,
+    "rigorous": 1,
+    "complete_audited": 1,
+    "distinguished": 1,
+    "provisional": 19,
+    "no_continuation_found": 19,
+    "positive_proof_audits_pending": 0,
+    "restricted_class_obstructions": 1,
+    "new_ranked_leads": 0,
+    "manuscript_candidates": 0,
+    "exact_exported_checks": 680
+  },
+  "next_untouched_accession": "A005212",
+  "master_cumulative_totals": null,
+  "earlier_gaps": {
+    "count": 106,
+    "earliest": "A002560",
+    "provenance": "inherited not recomputed"
+  },
+  "unreconciled": [
+    "Nov7 recovery",
+    "Nov8/9 supplements"
+  ],
+  "candidate_queue_update": "No additions/reranking; specialist audits preserved."
+}
