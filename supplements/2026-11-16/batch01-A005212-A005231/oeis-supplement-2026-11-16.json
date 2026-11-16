@@ -1,0 +1,1676 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "run_date": "2026-11-16",
+  "run_id": "batch01-A005212-A005231",
+  "mode": "supplemental_master_unreconciled",
+  "run_history": [
+    {
+      "date": "2026-11-16",
+      "start": "A005212",
+      "through": "A005231",
+      "screens": 20
+    }
+  ],
+  "entries": [
+    {
+      "oeis": "A005212",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": {
+        "exact": "Substitute z=i in stated structural formula",
+        "real": "-2.63747934359362990905230688663",
+        "imaginary": "0.820610670711430453232624391884",
+        "working_precision_digits": 65,
+        "interval_error_certified": false
+      },
+      "formula": "F(z)=Gamma(z+1)*(1-cos(pi*z))/2",
+      "branch_domain": "Meromorphic C, holomorphic Re z>-1, contains all actual n>=0 and i; standard single-valued Gamma and cosine.",
+      "evidence": "Actual offset0 includes a0=0. Gamma/parity proves all samples. Printed -log(cos(arcsin x)) is an antiderivative of correct EGF x/(1-x^2), so not used without differentiation.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005212",
+        "sequence_identity": "a(n) = n! if n is odd otherwise 0 (from the Taylor series for sin x).",
+        "mathematical_class": "Odd factorials; Gamma times parity projector",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Actual offset0 includes a0=0. Gamma/parity proves all samples. Printed -log(cos(arcsin x)) is an antiderivative of correct EGF x/(1-x^2), so not used without differentiation.",
+        "integer_identity": "E.g.f.: -log(cos(arcsin(x))). - _Vladimir Kruchinin_, Jun 15 2011",
+        "explicit_continuation_formula": "F(z)=Gamma(z+1)*(1-cos(pi*z))/2",
+        "analytic_domain_and_branches": "Meromorphic C, holomorphic Re z>-1, contains all actual n>=0 and i; standard single-valued Gamma and cosine.",
+        "F_i": {
+          "exact": "Substitute z=i in stated structural formula",
+          "real": "-2.63747934359362990905230688663",
+          "imaginary": "0.820610670711430453232624391884",
+          "working_precision_digits": 65,
+          "interval_error_certified": false
+        },
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Actual offset0 includes a0=0. Gamma/parity proves all samples. Printed -log(cos(arcsin x)) is an antiderivative of correct EGF x/(1-x^2), so not used without differentiation.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "DLMF5.2",
+            "url": "https://dlmf.nist.gov/5.2",
+            "scope": "Gamma integral and meromorphic properties read; routine analytic tool, not exact index-publication evidence."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 30,
+          "range": [
+            0,
+            29
+          ],
+          "passed": true,
+          "scope": "Actual defining factorial/parity identity. Printed EGF is an integral of correct EGF, not used."
+        },
+        "uniqueness_status": "proved_in_explicit_prescription_class",
+        "admissible_function_class": "Fixed class Gamma(z+1)*span{1,cos(pi*z)}; selection from n0,1 only. No all-meromorphic uniqueness.",
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "DLMF5.2",
+              "url": "https://dlmf.nist.gov/5.2",
+              "scope": "Gamma integral and meromorphic properties read; routine analytic tool, not exact index-publication evidence."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine standard Gamma/parity or moment construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "next_test": "A substantive new characterization/growth/zero/application theorem beyond this routine prescription is needed.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005212.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "be619e5526b876866dd336751b864df1ecfcd20cddda4a375d076ecabebb03b0",
+          "retained_raw": "sources/A005212.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005213",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": {
+        "exact": "Substitute z=i in stated structural formula",
+        "real": "3.16688909723453524070288364228",
+        "imaginary": "-0.531392763599931938439510649277",
+        "working_precision_digits": 65,
+        "interval_error_certified": false
+      },
+      "formula": "T(s)=1/pi Integral_0^pi (1+2cos(theta))^s dtheta, upper log for negative base; F(z)=(1+cos(pi*z))*T(z/2)/2+(1-cos(pi*z))*(T((z+1)/2)-T((z-1)/2))/4",
+      "branch_domain": "Holomorphic Re z>-1, using real log on positive kernel and log|t|+i*pi on negative kernel. T is holomorphic Re s>-1; all three arguments regular including inactive sector atz0.",
+      "evidence": "Signed-base central-trinomial moment kernel gives full-index parity construction, including actual a0=1. Domain Re z>-1 and fixed upper negative log; no arbitrary interpolation.",
+      "novelty_triage": "routine",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005213",
+        "sequence_identity": "Number of symmetric, reduced unit interval schemes with n+1 intervals (n>=1).",
+        "mathematical_class": "Symmetric reduced schemes; central-trinomial parity transform",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": "Signed-base central-trinomial moment kernel gives full-index parity construction, including actual a0=1. Domain Re z>-1 and fixed upper negative log; no arbitrary interpolation.",
+        "integer_identity": "G.f.: ((1+2*z-z^2)/sqrt(1-2*z^2-3*z^4)-1)/(2*z).\na(2*n) = A002426(n), a(2*n+1) = [A002426(n+1) - A002426(n)]/2, (A002426(n) are the central trinomial coefficients).",
+        "explicit_continuation_formula": "T(s)=1/pi Integral_0^pi (1+2cos(theta))^s dtheta, upper log for negative base; F(z)=(1+cos(pi*z))*T(z/2)/2+(1-cos(pi*z))*(T((z+1)/2)-T((z-1)/2))/4",
+        "analytic_domain_and_branches": "Holomorphic Re z>-1, using real log on positive kernel and log|t|+i*pi on negative kernel. T is holomorphic Re s>-1; all three arguments regular including inactive sector atz0.",
+        "F_i": {
+          "exact": "Substitute z=i in stated structural formula",
+          "real": "3.16688909723453524070288364228",
+          "imaginary": "-0.531392763599931938439510649277",
+          "working_precision_digits": 65,
+          "interval_error_certified": false
+        },
+        "derivation_proof_status": "structurally_proved_full_index",
+        "derivation": "Signed-base central-trinomial moment kernel gives full-index parity construction, including actual a0=1. Domain Re z>-1 and fixed upper negative log; no arbitrary interpolation.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+            "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+            "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 39,
+          "range": [
+            0,
+            38
+          ],
+          "passed": true,
+          "scope": "Exact central trinomial parity identity including a0=1."
+        },
+        "uniqueness_status": "proved_in_explicit_prescription_class",
+        "admissible_function_class": "Fixed parity construction from a positive measure on[-1,3], fixed upper negative log, whose Mellin seed is holomorphic Re s>-1. Even-index values give every seed moment; compact moment uniqueness. No unrestricted analytic uniqueness.",
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+              "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+              "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine standard Gamma/parity or moment construction.",
+        "investigation_status": "complete",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": true,
+        "next_test": "A substantive new characterization/growth/zero/application theorem beyond this routine prescription is needed.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005213.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "d1eb20074fb7b00ab42bfc318fea7e3e4590826506a58cbb609db21be58c2d71",
+          "retained_raw": "sources/A005213.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005214",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Each family has polynomial parameter continuation, but sorting their union and merging coincidences changes index. Asymptotic quadratic law is not exact index continuation; no verified F(i).",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005214",
+        "sequence_identity": "Triangular numbers together with squares (excluding 0).",
+        "mathematical_class": "Ordered union of squares and triangular numbers",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Each family has polynomial parameter continuation, but sorting their union and merging coincidences changes index. Asymptotic quadratic law is not exact index continuation; no verified F(i).",
+        "integer_identity": "From _Reinhard Zumkeller_, Aug 03 2011: (Start)\nA010052(a(n)) + A010054(a(n)) > 0.\nA010052(a(A193714(n))) = 1.\nA010054(a(A193715(n))) = 1. (End)\na(n) ~ c * n^2, where c = 3 - 2*sqrt(2) = A157259 - 4 = 0.171572... . - _Amiram Eldar_, Apr 04 2025",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Each family has polynomial parameter continuation, but sorting their union and merging coincidences changes index. Asymptotic quadratic law is not exact index continuation; no verified F(i).",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+            "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+            "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 60,
+          "range": [
+            1,
+            60
+          ],
+          "passed": true,
+          "scope": "Sorted union, square-triangular coincidences counted once; complete finite prefix."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+              "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+              "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005214.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "3b6e1a52a100b0b3d205f6d50942136f5bb3f325cb7d199a895e2778cd58e436",
+          "retained_raw": "sources/A005214.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005215",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Finite labelled graph counts and Hanlon structural reference examined; no full complex-size count, no replacement by interval representations or unlabelled count.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005215",
+        "sequence_identity": "Number of labeled interval graphs with n nodes.",
+        "mathematical_class": "Labelled interval graph enumeration",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Finite labelled graph counts and Hanlon structural reference examined; no full complex-size count, no replacement by interval representations or unlabelled count.",
+        "integer_identity": "Number of labeled interval graphs with n nodes.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Finite labelled graph counts and Hanlon structural reference examined; no full complex-size count, no replacement by interval representations or unlabelled count.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+            "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+            "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+          }
+        ],
+        "integer_verification": {
+          "type": "not_independently_recomputed",
+          "exported_terms_checked": 0,
+          "scope": "Definition, actual offset and Hanlon/Robinson reference trail examined. Graph enumeration not independently certified; labelled/unlabelled/identity classes not substituted."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+              "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+              "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005215.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "4960c1a975668ace3ec02cfb5edc2ed8aaac64f3d5ba80a3f65680a69a670dfa",
+          "retained_raw": "sources/A005215.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005216",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Identity means trivial automorphism group, not all unlabelled interval graphs. No complex-index count or normalization proof established.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005216",
+        "sequence_identity": "Number of unlabeled identity interval graphs with n nodes.",
+        "mathematical_class": "Unlabelled identity interval graphs",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": "Identity means trivial automorphism group, not all unlabelled interval graphs. No complex-index count or normalization proof established.",
+        "integer_identity": "Number of unlabeled identity interval graphs with n nodes.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Identity means trivial automorphism group, not all unlabelled interval graphs. No complex-index count or normalization proof established.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+            "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+            "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+          }
+        ],
+        "integer_verification": {
+          "type": "not_independently_recomputed",
+          "exported_terms_checked": 0,
+          "scope": "Definition, actual offset and Hanlon/Robinson reference trail examined. Graph enumeration not independently certified; labelled/unlabelled/identity classes not substituted."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+              "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+              "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005216.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "17591343752f576a8076a89546d1ff8c4e9fc868acc2b6029ea22756c6246312",
+          "retained_raw": "sources/A005216.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005217",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact connected GF/Euler coefficient check, including newly prepended a0=1. Continuing GF variable or using connected counts instead does not continue coefficient index.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005217",
+        "sequence_identity": "Number of unlabeled unit interval graphs with n nodes.",
+        "mathematical_class": "Unlabelled unit interval graphs; Euler product",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": "Exact connected GF/Euler coefficient check, including newly prepended a0=1. Continuing GF variable or using connected counts instead does not continue coefficient index.",
+        "integer_identity": "G.f. exp( Sum_{k >= 1} psi(x^k)/k ), where psi(x) is the g.f. for A007123.\nEuler transform of A007123.\nFor asymptotics, see for example Finch.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact connected GF/Euler coefficient check, including newly prepended a0=1. Continuing GF variable or using connected counts instead does not continue coefficient index.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+            "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+            "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 29,
+          "range": [
+            0,
+            28
+          ],
+          "passed": true,
+          "scope": "Exact source connected-series Euler transform, includes newly prepended empty graph at0. Source-GF consistency, not independent graph isomorphism counts."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+              "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+              "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005217.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "a1eba8224b9f6d644713f049c5aa40d42368b3f7bcc8d2a7a6f8833d62e94b38",
+          "retained_raw": "sources/A005217.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005218",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact radical coefficients verified; -x transient creates actual initial zeros. A tail special-function continuation without a1=0 is not full-sequence continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005218",
+        "sequence_identity": "Number of unlabeled reduced unit interval graphs on n nodes.",
+        "mathematical_class": "Reduced unit interval graphs; radical GF and transient",
+        "actual_offset": "1,5",
+        "exceptional_term_handling": "Exact radical coefficients verified; -x transient creates actual initial zeros. A tail special-function continuation without a1=0 is not full-sequence continuation.",
+        "integer_identity": "G.f.: -z + (1/4)*(1+2z-z^2)/sqrt((1+z^2)*(1-3z^2)) - (1/4)*sqrt((1-3z)/(1+z)). - _Emeric Deutsch_, Nov 19 2004",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact radical coefficients verified; -x transient creates actual initial zeros. A tail special-function continuation without a1=0 is not full-sequence continuation.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+            "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+            "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 30,
+          "range": [
+            1,
+            30
+          ],
+          "passed": true,
+          "scope": "Exact radical GF germ, square roots normalized +1 at0; -x transient retained. No full-index continuation counted."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+              "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+              "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005218.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "03f2ce89d4843bc39f37aa0882dea9104da5e7c9c3b93934d53776dfe487cb3d",
+          "retained_raw": "sources/A005218.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005219",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Different reduced/identity classes preserved. No all-index structural continuation found from finite counts/reference trail.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005219",
+        "sequence_identity": "Number of unlabeled identity unit interval graphs.",
+        "mathematical_class": "Identity unit interval graphs",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": "Different reduced/identity classes preserved. No all-index structural continuation found from finite counts/reference trail.",
+        "integer_identity": "Number of unlabeled identity unit interval graphs.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Different reduced/identity classes preserved. No all-index structural continuation found from finite counts/reference trail.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+            "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+            "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+          }
+        ],
+        "integer_verification": {
+          "type": "not_independently_recomputed",
+          "exported_terms_checked": 0,
+          "scope": "Definition, actual offset and Hanlon/Robinson reference trail examined. Graph enumeration not independently certified; labelled/unlabelled/identity classes not substituted."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Hanlon, Counting interval graphs, Trans AMS272(1982),383-426",
+              "url": "https://doi.org/10.1090/S0002-9947-1982-0662044-8",
+              "scope": "Primary indexed abstract and pinned entry formulas/reference trail; official PDF 403, not full specialist theorem audit."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005219.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "f63359afef548379da6f3e69b66ad188eefa0f6dbf8e3f1ad6de08ff38f3b1d5",
+          "retained_raw": "sources/A005219.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005220",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact DP and quartic GF known; algebraic GF continuation does not continue coefficient number. Nonnegative-support positive-measure Mellin class excluded by a1=0,a2=1, not general analytic continuations.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005220",
+        "sequence_identity": "Number of Dyck paths of knight moves.",
+        "mathematical_class": "Nonnegative knight excursions by horizontal size",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": "Exact DP and quartic GF known; algebraic GF continuation does not continue coefficient number. Nonnegative-support positive-measure Mellin class excluded by a1=0,a2=1, not general analytic continuations.",
+        "integer_identity": "G.f.: (1+2z+sqrt(1-4z+4z^2-4z^4)-sqrt(2)*sqrt(1-4z^2-2z^4+(2z+1)sqrt(1-4z+4z^2-4z^4)))/[4z^2].\na(n) ~ (2+sqrt(3))*(sqrt(3*(7*sqrt(3)-3)/46)-sqrt((9-5*sqrt(3))/2)) * (1+sqrt(3))^n/(2*sqrt(Pi)*n^(3/2)). - _Vaclav Kotesovec_, Aug 13 2013\na(n) = Sum_{m=0..n}((Sum_{j=ceiling(m/2)..m}(binomial(j,m-j)*binomial(m+1,j)))* Sum_{k=0..n-m}((binomial(m+2*k,k)*Sum_{l=0..k}(binomial(k,l)*binomial(k-l,n-m-3*l-k)*(-1)^(n-l-k)))/(m+k+1))). - _Vladimir Kruchinin_, Mar 05 2016\n0 = x^4*y^4 - x^2*(2*x+1)*y^3 + x*(x^3+2*x+2)*y^2 - (2*x+1)*y + 1, where y is the g.f. - _Gheorghe Coserea_, Jan 16 2017",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact DP and quartic GF known; algebraic GF continuation does not continue coefficient number. Nonnegative-support positive-measure Mellin class excluded by a1=0,a2=1, not general analytic continuations.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Labelle–Yeh, Dyck paths of knight moves, Discrete Appl Math24(1989),213-221; Baril–Ramirez, Knights paths towards Catalan numbers, author PDF dated2023",
+            "url": "https://jl.baril.u-bourgogne.fr/knight.pdf",
+            "scope": "Primary sections1–2 read: size versus length, excursion quartic, height1 GF and coefficients; no coefficient-index continuation theorem asserted."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 32,
+          "range": [
+            0,
+            31
+          ],
+          "passed": true,
+          "scope": "Independent exact knight-path DP with horizontal size, nonnegative heights; includes empty path."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": {
+          "status": "proved_in_class_only",
+          "class_description": "Mellin transforms of finite positive measures on[0,infinity), actual moments and zero-index mass where applicable",
+          "proof": "proofs.md; zero mass or zero first moment contradicts a2=1",
+          "not_general_nonexistence": true
+        },
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Labelle–Yeh, Dyck paths of knight moves, Discrete Appl Math24(1989),213-221; Baril–Ramirez, Knights paths towards Catalan numbers, author PDF dated2023",
+              "url": "https://jl.baril.u-bourgogne.fr/knight.pdf",
+              "scope": "Primary sections1–2 read: size versus length, excursion quartic, height1 GF and coefficients; no coefficient-index continuation theorem asserted."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005220.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "cd81b1ad81a778b5db05d7b0d921e11ef2019621e2aa50336b66fa17c5b2ed96",
+          "retained_raw": "sources/A005220.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005221",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Primary Baril–Ramirez resolves ambiguous OEIS name: endpoint1, not excursions. DP and A1=x^2*A^2/(1-x*A) exact; a0=0 prevents a finite-positive-measure Mellin continuation with mass at0 included.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005221",
+        "sequence_identity": "Number of Dyck paths of knight moves.",
+        "mathematical_class": "Partial knight paths ending at height 1",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": "Primary Baril–Ramirez resolves ambiguous OEIS name: endpoint1, not excursions. DP and A1=x^2*A^2/(1-x*A) exact; a0=0 prevents a finite-positive-measure Mellin continuation with mass at0 included.",
+        "integer_identity": "G.f.: z^2*A^2/(1-z*A), where A = (1+2*z+sqrt(1-4*z+4*z^2-4*z^4) -sqrt(2)*sqrt(1-4*z^2-2*z^4+(2*z+1)*sqrt(1-4*z+4*z^2-4*z^4)))/(4*z^2).\na(n) ~ c * (1+sqrt(3))^n / n^(3/2), where c = 4/sqrt(Pi*(27 + 17*sqrt(3) - sqrt(2*(730 + 929*sqrt(3))/3))) = 0.5480566813380593118... - _Vaclav Kotesovec_, Feb 29 2016\na(n) = Sum_{m=2..n} (m*Sum_{i=0..n-m }((Sum_{j=0..i+m }(binomial(i+m,j)*binomial(j,i-j)))*Sum_{k=0..n-i-m }((binomial(2*k+i+m-1,k)*Sum_{l=0..k}(binomial(k,l)*binomial(k-l,n-3*l-k-i-m)*(-1)^(n-l-k-m)))/(k+i+m)))). - _Vladimir Kruchinin_, Mar 06 2016\nA(x) = x^2*A005220(x)^2/(1-x*A005220(x)). - _Gheorghe Coserea_, Jan 16 2017",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Primary Baril–Ramirez resolves ambiguous OEIS name: endpoint1, not excursions. DP and A1=x^2*A^2/(1-x*A) exact; a0=0 prevents a finite-positive-measure Mellin continuation with mass at0 included.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Labelle–Yeh, Dyck paths of knight moves, Discrete Appl Math24(1989),213-221; Baril–Ramirez, Knights paths towards Catalan numbers, author PDF dated2023",
+            "url": "https://jl.baril.u-bourgogne.fr/knight.pdf",
+            "scope": "Primary sections1–2 read: size versus length, excursion quartic, height1 GF and coefficients; no coefficient-index continuation theorem asserted."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 32,
+          "range": [
+            0,
+            31
+          ],
+          "passed": true,
+          "scope": "Independent exact DP for paths ending at height 1; source name lacks endpoint qualification, primary paper resolves it."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": {
+          "status": "proved_in_class_only",
+          "class_description": "Mellin transforms of finite positive measures on[0,infinity), actual moments and zero-index mass where applicable",
+          "proof": "proofs.md; zero mass or zero first moment contradicts a2=1",
+          "not_general_nonexistence": true
+        },
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Labelle–Yeh, Dyck paths of knight moves, Discrete Appl Math24(1989),213-221; Baril–Ramirez, Knights paths towards Catalan numbers, author PDF dated2023",
+              "url": "https://jl.baril.u-bourgogne.fr/knight.pdf",
+              "scope": "Primary sections1–2 read: size versus length, excursion quartic, height1 GF and coefficients; no coefficient-index continuation theorem asserted."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005221.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "a3137fb986517bfa16ab7280be6a065e0edf12c6308c67a52f546b25ba949d1b",
+          "retained_raw": "sources/A005221.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005222",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Known transform of excursion/height1 series checked, without inventing an endpoint interpretation. Nonnegative-support positive Mellin class excluded by a1=0,a2=1 only.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005222",
+        "sequence_identity": "Number of Dyck paths of knight moves.",
+        "mathematical_class": "Algebraic knight-path transform",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": "Known transform of excursion/height1 series checked, without inventing an endpoint interpretation. Nonnegative-support positive Mellin class excluded by a1=0,a2=1 only.",
+        "integer_identity": "G.f.: A+z^4A^3/(1-zA)^2, where A=(1+2z+sqrt(1-4z+4z^2-4z^4)-sqrt(2)*sqrt(1-4z^2-2z^4+(2z+1)sqrt(1-4z+4z^2-4z^4)))/[4z^2].\na(n) ~ c * (1+sqrt(3))^n / n^(3/2), where c = sqrt(341*sqrt(3) - 225 + 3*sqrt(46*(197*sqrt(3) - 22))) / (4*sqrt(23*Pi)) = 0.794168381329... - _Vaclav Kotesovec_, Feb 29 2016\nA(x) = x^2*A005220(x)*A005221(x) + x*A005221(x)^2 + A005220(x). - _Gheorghe Coserea_, Jan 16 2017",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Known transform of excursion/height1 series checked, without inventing an endpoint interpretation. Nonnegative-support positive Mellin class excluded by a1=0,a2=1 only.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Labelle–Yeh, Dyck paths of knight moves, Discrete Appl Math24(1989),213-221; Baril–Ramirez, Knights paths towards Catalan numbers, author PDF dated2023",
+            "url": "https://jl.baril.u-bourgogne.fr/knight.pdf",
+            "scope": "Primary sections1–2 read: size versus length, excursion quartic, height1 GF and coefficients; no coefficient-index continuation theorem asserted."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 32,
+          "range": [
+            0,
+            31
+          ],
+          "passed": true,
+          "scope": "Exact source GF transforms A+x^2AB+xB^2, algebraically A+x^4A^3/(1-xA)^2. Independent endpoint model not asserted."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": {
+          "status": "proved_in_class_only",
+          "class_description": "Mellin transforms of finite positive measures on[0,infinity), actual moments and zero-index mass where applicable",
+          "proof": "proofs.md; zero mass or zero first moment contradicts a2=1",
+          "not_general_nonexistence": true
+        },
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Labelle–Yeh, Dyck paths of knight moves, Discrete Appl Math24(1989),213-221; Baril–Ramirez, Knights paths towards Catalan numbers, author PDF dated2023",
+              "url": "https://jl.baril.u-bourgogne.fr/knight.pdf",
+              "scope": "Primary sections1–2 read: size versus length, excursion quartic, height1 GF and coefficients; no coefficient-index continuation theorem asserted."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005222.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "5d2a6b5a04394be10026f7d3e2ef5c6ef5b42b644877d443b126aeef65801329",
+          "retained_raw": "sources/A005222.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005223",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "P=1-1/A and exact checks. a0=0,a2=1 exclude finite-positive-measure Mellin class with moment0 equal mass. No general impossibility.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005223",
+        "sequence_identity": "Number of Dyck paths of knight moves.",
+        "mathematical_class": "Primitive knight excursions; first-return transform",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": "P=1-1/A and exact checks. a0=0,a2=1 exclude finite-positive-measure Mellin class with moment0 equal mass. No general impossibility.",
+        "integer_identity": "G.f.=1-1/A, where A=(1+2z+sqrt(1-4z+4z^2-4z^4)-sqrt(2)*sqrt(1-4z^2-2z^4+(2z+1)sqrt(1-4z+4z^2-4z^4)))/[4z^2].\na(n) ~ (23*sqrt(2*(9-5*sqrt(3))) + sqrt(138*(7*sqrt(3)-3))) * (1+sqrt(3))^n / (184*sqrt(Pi)*n^(3/2)). - _Vaclav Kotesovec_, Mar 10 2014\nA(x) = 1 - 1/A005220(x). - _Gheorghe Coserea_, Jan 16 2017",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "P=1-1/A and exact checks. a0=0,a2=1 exclude finite-positive-measure Mellin class with moment0 equal mass. No general impossibility.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Labelle–Yeh, Dyck paths of knight moves, Discrete Appl Math24(1989),213-221; Baril–Ramirez, Knights paths towards Catalan numbers, author PDF dated2023",
+            "url": "https://jl.baril.u-bourgogne.fr/knight.pdf",
+            "scope": "Primary sections1–2 read: size versus length, excursion quartic, height1 GF and coefficients; no coefficient-index continuation theorem asserted."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 33,
+          "range": [
+            0,
+            32
+          ],
+          "passed": true,
+          "scope": "Exact first-return/primitive-excursion identity P=1-1/A; no Cauchy interpolation counted."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": {
+          "status": "proved_in_class_only",
+          "class_description": "Mellin transforms of finite positive measures on[0,infinity), actual moments and zero-index mass where applicable",
+          "proof": "proofs.md; zero mass or zero first moment contradicts a2=1",
+          "not_general_nonexistence": true
+        },
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Labelle–Yeh, Dyck paths of knight moves, Discrete Appl Math24(1989),213-221; Baril–Ramirez, Knights paths towards Catalan numbers, author PDF dated2023",
+              "url": "https://jl.baril.u-bourgogne.fr/knight.pdf",
+              "scope": "Primary sections1–2 read: size versus length, excursion quartic, height1 GF and coefficients; no coefficient-index continuation theorem asserted."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005223.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "a3a64d21f8684401ee1584767c15e702d2eeee8b2034e2187defdd8fdf383e0f",
+          "retained_raw": "sources/A005223.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005224",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Spelling/convention-dependent self-description, no structural complex ordinal or index formula verified. Numerical analogues are different sequences.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005224",
+        "sequence_identity": "T is the first, fourth, eleventh, ... letter in this sentence, not counting spaces or commas (Aronson's sequence).",
+        "mathematical_class": "English self-referential ordinal sentence",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Spelling/convention-dependent self-description, no structural complex ordinal or index formula verified. Numerical analogues are different sequences.",
+        "integer_identity": "T is the first, fourth, eleventh, ... letter in this sentence, not counting spaces or commas (Aronson's sequence).",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Spelling/convention-dependent self-description, no structural complex ordinal or index formula verified. Numerical analogues are different sequences.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Cloitre–Sloane–Vandermast, Numerical Analogues of Aronson sequence, JIS6(2003),03.2.2",
+            "url": "https://cs.uwaterloo.ca/journals/JIS/VOL6/Cloitre/cloitre2.html",
+            "scope": "Primary abstract: English sequence and distinct numerical analogues; no complex-index result."
+          }
+        ],
+        "integer_verification": {
+          "type": "not_independently_recomputed",
+          "exported_terms_checked": 0,
+          "scope": "English ordinal self-reference source definition/examples examined; spelling conventions not silently changed. Prefix generator not independently executed."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Cloitre–Sloane–Vandermast, Numerical Analogues of Aronson sequence, JIS6(2003),03.2.2",
+              "url": "https://cs.uwaterloo.ca/journals/JIS/VOL6/Cloitre/cloitre2.html",
+              "scope": "Primary abstract: English sequence and distinct numerical analogues; no complex-index result."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005224.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "b51471194ad6a3383a26350c16be55a48006392af56c5b129f6ff96d075d931b",
+          "retained_raw": "sources/A005224.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005225",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Cycle-type counting proves integer formula and infinite EGF. Divisor sum and GF-variable continuation are not full-index continuation; no arbitrary complex divisor convention.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005225",
+        "sequence_identity": "Number of permutations of length n with equal cycles.",
+        "mathematical_class": "Permutations whose cycle lengths are all equal; divisor sum",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Cycle-type counting proves integer formula and infinite EGF. Divisor sum and GF-variable continuation are not full-index continuation; no arbitrary complex divisor convention.",
+        "integer_identity": "a(n) = n!*sum(((n/k)!*k^(n/k))^(-1)) where sum is over all divisors k of n. Exponential generating function [for a(1) through a(n)]= sum(exp(t^k/k)-1, k=1..n).\na(n) = (n-1)! + 1 iff n is a prime.",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Cycle-type counting proves integer formula and infinite EGF. Divisor sum and GF-variable continuation are not full-index continuation; no arbitrary complex divisor convention.",
+        "proof_note": "proofs.md",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 23,
+          "range": [
+            1,
+            23
+          ],
+          "passed": true,
+          "scope": "Exact equal-cycle permutations by n!/(k^m m!), n=k*m. Divisors of complex n not defined by this sum."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005225.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "05df554fdc8a60c47fad71fad87f89d6c2a72e761417f25c242b9f4f4ffc1d9c",
+          "retained_raw": "sources/A005225.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005226",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Inverse Euler transform of pinned subgroup counts checked. Species size and symmetric-group degree discrete; coefficient/Dirichlet transforms do not justify analytic rank continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005226",
+        "sequence_identity": "Number of atomic species of degree n; also number of connected permutation groups of degree n.",
+        "mathematical_class": "Atomic species; connected permutation groups",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Inverse Euler transform of pinned subgroup counts checked. Species size and symmetric-group degree discrete; coefficient/Dirichlet transforms do not justify analytic rank continuation.",
+        "integer_identity": "Inverse Euler transform of A000638. Define b(n), c(n), d(): b(1)=d(1)=0. b(k)=A005227(k), k>1. c(k)=A000638(k), k>0. d(k)=a(k), k>1. d is Dirichlet convolution of b and c. - _Christian G. Bower_, Feb 23 2006",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Inverse Euler transform of pinned subgroup counts checked. Species size and symmetric-group degree discrete; coefficient/Dirichlet transforms do not justify analytic rank continuation.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Naughton–Pfeiffer, Integer sequences realized by subgroup pattern, JIS16(2013),13.5.8",
+            "url": "https://cs.uwaterloo.ca/journals/JIS/VOL16/Naughton/naughton2.html",
+            "scope": "Primary abstract/sequence list read. arXiv endpoint disabled; exact full-species enumeration and novelty audit not completed."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 22,
+          "range": [
+            0,
+            21
+          ],
+          "passed": true,
+          "scope": "Exact inverse Euler transform of freshly pinned A000638; source identity check, not independent subgroup enumeration."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Naughton–Pfeiffer, Integer sequences realized by subgroup pattern, JIS16(2013),13.5.8",
+              "url": "https://cs.uwaterloo.ca/journals/JIS/VOL16/Naughton/naughton2.html",
+              "scope": "Primary abstract/sequence list read. arXiv endpoint disabled; exact full-species enumeration and novelty audit not completed."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005226.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "15856a70854da237ebc84f9dc924d73db4a5ec7b611a9950f190c903cc3b0b7a",
+          "retained_raw": "sources/A005226.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005227",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Auxiliary b1=d1=0 deconvolution checked, with actual a0=0,a1=1 restored separately; not promoted to analytic continuation in degree, nor replaced by all atomic species.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005227",
+        "sequence_identity": "Number of atomic species of degree n which are not nontrivial substitutions.",
+        "mathematical_class": "Substitution-indecomposable atomic species",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": "Auxiliary b1=d1=0 deconvolution checked, with actual a0=0,a1=1 restored separately; not promoted to analytic continuation in degree, nor replaced by all atomic species.",
+        "integer_identity": "Define b(n), c(n), d(n): b(1)=d(1)=0. b(k)=a(k), k>1. c(k)=A000638(k), k>0, d(k)=A005226(k), k>1. d is Dirichlet convolution of b and c. - _Christian G. Bower_, Feb 23 2006",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Auxiliary b1=d1=0 deconvolution checked, with actual a0=0,a1=1 restored separately; not promoted to analytic continuation in degree, nor replaced by all atomic species.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Naughton–Pfeiffer, Integer sequences realized by subgroup pattern, JIS16(2013),13.5.8",
+            "url": "https://cs.uwaterloo.ca/journals/JIS/VOL16/Naughton/naughton2.html",
+            "scope": "Primary abstract/sequence list read. arXiv endpoint disabled; exact full-species enumeration and novelty audit not completed."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 19,
+          "range": [
+            0,
+            18
+          ],
+          "passed": true,
+          "scope": "Exact stated Dirichlet deconvolution uses auxiliary b1=d1=0. Actual exported a1=1 is a separate convention, restored only after deconvolution; independent species enumeration not asserted."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Naughton–Pfeiffer, Integer sequences realized by subgroup pattern, JIS16(2013),13.5.8",
+              "url": "https://cs.uwaterloo.ca/journals/JIS/VOL16/Naughton/naughton2.html",
+              "scope": "Primary abstract/sequence list read. arXiv endpoint disabled; exact full-species enumeration and novelty audit not completed."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005227.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "03339a79ff00d24fcc6c159e3347f43628dcefca7d971b73d2bf4fbae48e5279",
+          "retained_raw": "sources/A005227.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005228",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact complement prefix. Jubin proves asymptotic expansions, not an exact analytic index identity or selection theorem; growth alone not continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005228",
+        "sequence_identity": "Sequence and first differences (A030124) together list all positive numbers exactly once.",
+        "mathematical_class": "Hofstadter figure-figure complement-greedy sequence",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": "Exact complement prefix. Jubin proves asymptotic expansions, not an exact analytic index identity or selection theorem; growth alone not continuation.",
+        "integer_identity": "a(n) = a(n-1) + c(n-1) for n >= 2, where a(1)=1, a( ) increasing, c( ) = complement of a( ) (c is the sequence A030124).\nLet a(n) = this sequence, b(n) = A030124 prefixed by 0. Then b(n) = mex{ a(i), b(i) : 0 <= i < n}, a(n) = a(n-1) + b(n) + 1. (Fraenkel)\na(1) = 1, a(2) = 3; a( ) increasing; for n >= 3, if a(q) = a(n-1)-a(n-2)+1 for some q < n then a(n) = a(n-1) + (a(n-1)-a(n-2)+2), otherwise a(n) = a(n-1) + (a(n-1)-a(n-2)+1). - Albert Neumueller (albert.neu(AT)gmail.com), Jul 29 2006\na(n) = n^2/2 + n^(3/2)/(3*sqrt(2)) + O(n^(5/4)) [proved in Jubin link]. - _Benoit Jubin_, May 13 2015\nFor all n >= 1, A232746(a(n)) = n and A232747(a(n)) = n. [Both sequences work as left inverses of this sequence.] - _Antti Karttunen_, May 14 2015",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact complement prefix. Jubin proves asymptotic expansions, not an exact analytic index identity or selection theorem; growth alone not continuation.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Jubin, Asymptotic series for Hofstadter figure-figure sequences, JIS17(2014),14.7.2",
+            "url": "https://cs.uwaterloo.ca/journals/JIS/VOL17/Jubin/jubin2.html",
+            "scope": "Primary abstract and arXiv metadata; known asymptotic work not exact continuation."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 53,
+          "range": [
+            1,
+            53
+          ],
+          "passed": true,
+          "scope": "Exact complement-greedy prefix; asymptotic expansion not exact continuation."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Jubin, Asymptotic series for Hofstadter figure-figure sequences, JIS17(2014),14.7.2",
+              "url": "https://cs.uwaterloo.ca/journals/JIS/VOL17/Jubin/jubin2.html",
+              "scope": "Primary abstract and arXiv metadata; known asymptotic work not exact continuation."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005228.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "3712c87070d1681ef56d806e1e388c1280610e244391639da55ddea722be7d5d",
+          "retained_raw": "sources/A005228.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005229",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact finite nested recurrence; not confused with original Conway sequence or other lags. Newly cited asymptotic n/psi theorem was not fully audited and is not index continuation.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005229",
+        "sequence_identity": "a(1) = a(2) = 1; for n > 2, a(n) = a(a(n-2)) + a(n - a(n-2)).",
+        "mathematical_class": "Nested Mallows-type recurrence with lag2",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "Exact finite nested recurrence; not confused with original Conway sequence or other lags. Newly cited asymptotic n/psi theorem was not fully audited and is not index continuation.",
+        "integer_identity": "a(n) = n/psi + O(n/sqrt(log(n))), where psi = 1.4655712318... (A092526) is the supergolden ratio, the real root of x^3 = x^2 + 1. In particular a(n)/n -> 1/psi = 0.6823278038.... See link. - _Benoit Cloitre_, Oct 10 2026",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact finite nested recurrence; not confused with original Conway sequence or other lags. Newly cited asymptotic n/psi theorem was not fully audited and is not index continuation.",
+        "proof_note": "proofs.md",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 67,
+          "range": [
+            1,
+            67
+          ],
+          "passed": true,
+          "scope": "Exact nested recurrence with defined backward arguments on checked range; asymptotic source claim not audited."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005229.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "f1e5bb104801bd06b7def7be6b816fd0edd14531bd4ea100d2db26f90f48420b",
+          "retained_raw": "sources/A005229.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005230",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact variable-memory integer recurrence. Blocks are indexed by triangular thresholds; replacing ceil(sqrt) changes samples and no analytic sewing/selection proof established.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005230",
+        "sequence_identity": "Stern's sequence: a(1) = 1, a(n+1) is the sum of the m preceding terms, where m*(m-1)/2 < n <= m*(m+1)/2 or equivalently m = ceiling((sqrt(8*n+1)-1)/2) = A002024(n).",
+        "mathematical_class": "Stern triangular-lookback recurrence",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": "Exact variable-memory integer recurrence. Blocks are indexed by triangular thresholds; replacing ceil(sqrt) changes samples and no analytic sewing/selection proof established.",
+        "integer_identity": "Partial sums give Conway-Guy sequence A005318. Cf. A066777.\n2*a(n*(n+1)/2 + 1) = a(n*(n+1)/2 + 2) for n>=1; lim_{n->oo} a(n+1)/a(n) = 2. - _Paul D. Hanna_, Aug 28 2006",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact variable-memory integer recurrence. Blocks are indexed by triangular thresholds; replacing ceil(sqrt) changes samples and no analytic sewing/selection proof established.",
+        "proof_note": "proofs.md",
+        "proof_references": [],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 35,
+          "range": [
+            1,
+            35
+          ],
+          "passed": true,
+          "scope": "Exact triangular-block lookback lengths; not the different Stern diatomic sequence."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005230.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "bcaf4ce4b204228b316f17fc66926694ff2ce65e8d6b82d8c40ac76609212edb",
+          "retained_raw": "sources/A005230.seq"
+        }
+      }
+    },
+    {
+      "oeis": "A005231",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "NO",
+      "literature_flag_scope": "No exact full-index publication verified in stated scope; known integer/GF sources separate, NO not novelty/nonexistence.",
+      "F_i": null,
+      "formula": null,
+      "branch_domain": null,
+      "evidence": "Exact divisor-sum sieve verifies complete exported prefix. Positive density/inverse-linear asymptotic does not continue enumeration index; odd perfect/weird questions not used as assumptions.",
+      "novelty_triage": "unresolved",
+      "journal_viability": "not a manuscript candidate",
+      "research_record": {
+        "oeis_identifier": "A005231",
+        "sequence_identity": "Odd abundant numbers (odd numbers m whose sum of divisors exceeds 2m).",
+        "mathematical_class": "Odd abundant integers in sorted order",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": "Exact divisor-sum sieve verifies complete exported prefix. Positive density/inverse-linear asymptotic does not continue enumeration index; odd perfect/weird questions not used as assumptions.",
+        "integer_identity": "a(n) ~ k*n for some constant k (perhaps around 500). - _Charles R Greathouse IV_, Apr 21 2022\n482.8 < k < 489.8 (based on density bounds by Kobayashi et al., 2009). - _Amiram Eldar_, Jul 17 2022",
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "F_i": null,
+        "derivation_proof_status": "no_full_index_continuation_established",
+        "derivation": "Exact divisor-sum sieve verifies complete exported prefix. Positive density/inverse-linear asymptotic does not continue enumeration index; odd perfect/weird questions not used as assumptions.",
+        "proof_note": "proofs.md",
+        "proof_references": [
+          {
+            "title": "Ross, A Perfect Number Generalization and Some Euclid-Euler Type Results, JIS27(2024),24.7.5",
+            "url": "https://cs.uwaterloo.ca/journals/JIS/VOL27/Ross/ross3.html",
+            "scope": "Primary abstract; generalized perfect numbers not sorted odd-abundant index continuation or proof of conditional odd-perfect statements."
+          }
+        ],
+        "integer_verification": {
+          "type": "exact",
+          "exported_terms_checked": 38,
+          "range": [
+            1,
+            38
+          ],
+          "passed": true,
+          "scope": "Exact exhaustive odd divisor-sum sieve through largest exported term; omissions checked, not membership only."
+        },
+        "uniqueness_status": "unresolved",
+        "admissible_function_class": null,
+        "restricted_class_obstruction": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "status": "Exact complex-index publication not verified in bounded scope",
+          "references": [
+            {
+              "title": "Ross, A Perfect Number Generalization and Some Euclid-Euler Type Results, JIS27(2024),24.7.5",
+              "url": "https://cs.uwaterloo.ca/journals/JIS/VOL27/Ross/ross3.html",
+              "scope": "Primary abstract; generalized perfect numbers not sorted odd-abundant index continuation or proof of conditional odd-perfect statements."
+            }
+          ],
+          "scope": "Known integer/GF constructions separately recorded; missing hit never novelty."
+        },
+        "search_scope": {
+          "record": "literature-scope.json",
+          "entry": "Full pinned definition/formulas/comments/offset/reference trail examined.",
+          "depth": "Bounded primary abstract/selected sections and family/formula searches, no specialist novelty clearance."
+        },
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; missing formula/search hit does not imply mathematical promise.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "next_test": "Need a structurally selected coefficient-index formula matching every actual integer and exceptional term, with a domain through i; GF-variable extension and asymptotic fits are insufficient.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "Not a manuscript candidate",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A005/A005231.seq",
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "retrieved": "2026-11-16",
+          "sha256": "beb8bfcc2221cc0c62b28df6c92f4b763ccb7035cb3195ec1f8cb5ffe8d7c2c3",
+          "retained_raw": "sources/A005231.seq"
+        }
+      }
+    }
+  ],
+  "new_batch_counts": {
+    "screened": 20,
+    "found": 2,
+    "rigorous": 2,
+    "complete_audited": 2,
+    "distinguished": 2,
+    "provisional": 18,
+    "no_continuation_found": 18,
+    "positive_proof_audits_pending": 0,
+    "restricted_class_obstructions": 4,
+    "new_ranked_leads": 0,
+    "manuscript_candidates": 0,
+    "exact_exported_checks": 574,
+    "source_exports": 21,
+    "supporting_not_newly_screened": [
+      "A000638"
+    ]
+  },
+  "next_untouched_accession": "A005232",
+  "master_cumulative_totals": null,
+  "earlier_gaps": {
+    "count": 106,
+    "earliest": "A002560",
+    "provenance": "inherited, not recomputed"
+  },
+  "unreconciled": [
+    "Nov7 recovery",
+    "Nov8/9 supplements"
+  ],
+  "candidate_queue_update": "No additions/reranking; specialist audits preserved."
+}
