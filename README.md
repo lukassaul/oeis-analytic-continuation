@@ -13,6 +13,10 @@ Private research survey of A000001–A010000, seeking structurally justified com
 - [Run summaries](data/run-summary.jsonl): concise outcomes without repeated embedded scripts.
 - [Recovery and storage](docs/RECOVERY.md): exact original-file references and restoration commands.
 
+## Current screening strategy
+
+Use the [breadth-first screening protocol](docs/BREADTH_FIRST.md) for new reviews. The initial pilot targets about 100 actual screens per daily run within a 30-minute budget, with verified GitHub saves in bounded batches. Hard cases retain their structural clues and next tests in a follow-up queue. Detailed literature, obstruction proofs, expensive enumeration and numerical evaluations are deferred. Candidate, unresolved, verified and fully audited outcomes remain separate; difficulty does not determine mathematical interest. The new screening scope is labeled `breadth-first-v1` so its statistics can be distinguished from earlier deeper reviews.
+
 ## Which state is available?
 
 The attached checkpoint matches the repository's original backup byte for byte. It is dated **October 30, 2026**, with **4,925 screened**, **1,257 selected continuations**, **1,053 audited rigorous records**, and **204 positive proof audits outstanding**. Earliest pending is **A002560**; next untouched is **A005032**. These are historical totals, not a claim about today's live survey state.
