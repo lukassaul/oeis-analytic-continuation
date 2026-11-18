@@ -1,0 +1,94 @@
+{
+  "head": "5c96c20921766c436e08832596cd2be78a32a3f1",
+  "tree": "4dfd28736a54e115de8e893641917e01bf2bb290",
+  "visibility": "private",
+  "pointer": {
+    "latest_run_id": "batch03-A005332-A005356",
+    "latest_ledger": "supplements/2026-11-17/batch03-A005332-A005356/ledger.json",
+    "latest_resume_metadata": "supplements/2026-11-17/batch03-A005332-A005356/resume.json",
+    "next_untouched_supplemental_cursor": "A005357",
+    "ledger_sha256": "9aa61091dd4bf0cac620740039b50244c271d5109c5264ca702077dc0ab302bc",
+    "unreconciled_master": true,
+    "earliest_inherited_pending": "A002560",
+    "screening_protocol": "breadth-first-v1",
+    "counts_this_batch": {
+      "first_pass_screens": 25,
+      "verified_positives": 0,
+      "found": 0,
+      "rigorous": 0,
+      "candidate_formulas_awaiting_proof": 5,
+      "unresolved_screens": 20,
+      "fully_audited_analyses": 0,
+      "distinguished": 0,
+      "pending_source_failures": 0,
+      "unaudited_literature_and_selection": 25,
+      "exact_diagnostic_checks": 0,
+      "new_manuscript_candidates": 0
+    }
+  },
+  "policy": "# Breadth-first continuation screening\n\nAdopted November 16, 2026. Protocol identifier: `breadth-first-v1`. Mathematical methodology 2, scoring policy 2 and existing proof gates remain in force. This changes the scope and effort of initial screening; report its results separately from earlier deeper reviews.\n\n## Objective and workload\n\nPrioritize wider coverage of the existing A000001–A010000 frame. Pilot approximately 100 actual first-pass screens per scheduled run, replacing the habitual 20-entry block. This is a measured target, never a completion quota. Use a 30-minute total working budget, reserving the final five minutes for GitHub persistence, verification and reporting. Save bounded checkpoints of roughly 25–50 actual screens, adjusted for evidence size and time. Continue after a checkpoint while useful work and saving fit the remaining budget. Do not expand the accession frame or change the daily schedule.\n\n## Initial screen\n\nFor each accessible entry, inspect its definition, actual offset, exceptional initial terms, formulas and references. Identify its structural family and check applicable standard continuation routes. Mere retrieval does not count as screening. Use pinned bulk exports, cached shared sources and reusable family handlers where available; avoid writing a bespoke generator for every entry.\n\nFor routine positives, reference a reusable all-index structural argument with the actual sequence parameters, domain, branches and exceptional-term handling checked. Small exact sample checks diagnose indexing errors; they do not prove a continuation. Mark a formula as a candidate, with proof audit deferred, whenever the structural argument is not established. Never promote a candidate to found/rigorous/complete from numerical agreement alone.\n\nFor unresolved entries, make a bounded initial attempt rather than pursuing every possible route. Roughly one minute of additional analysis on a difficult entry is a soft stopping guide, not a minimum entitlement or proof of exhaustion. Preserve the concrete foothold, attempted mechanism, failure or ambiguity, and a falsifiable next test where one is available; then move on. A source-access failure or an entry not actually inspected remains pending. State the small search scope of a screened unresolved result. Deferred work never becomes a mathematical negative.\n\n## Defer expensive work\n\nDefer extensive family/formula literature searches, new obstruction theorems, independent combinatorial enumeration, high-precision F(i), intrinsic uniqueness investigations and individual research notes. Reuse family-level references; retain links in the entry without implying that their contents were read. Literature not checked is unresolved/not assessed, not NO. Keep exact F(i) expressions where immediately available, with numerical evaluation marked deferred as needed. Queue exceptional-term mismatches and source inconsistencies instead of repairing them during the first pass.\n\nDifficult or unresolved cases can be important. Record evidence and research priority separately from success at finding a continuation. Preserve existing specialist audits and rankings; do not rerank by ease, failure or missing search hits. Scores remain provisional, and unscored remains null. Dedicated deep investigations can follow the broad pass or a later explicit instruction.\n\n## Records, statistics and persistence\n\nRetain standardized per-sequence fields, with null/deferred/unknown values and reasons for work not performed. Add the screening protocol identifier and explicit audit scope. Share template proofs, common search scope and provenance once per batch/family, linking each row to the shared record. Do not replace detailed historical records with shallow screening defaults.\n\nReport actual first-pass screens, candidates awaiting proof, verified positives, unresolved screens and inaccessible/unexamined entries separately. Give explicit denominators and the unaudited counts. Distinguish screening coverage from fully audited analysis; do not interpret a lower observed yield under this cheaper protocol as a change in the mathematical population. Preserve older method cohorts and unreconciled historical totals.\n\nGitHub commits remain mandatory. Read the current private repository head and `supplements/resume.json` dynamically. Atomically save the actual new evidence, dated status, checksums and resume metadata, update main with expected-head checking and no force, and verify saved content before advancing the durable cursor. Retain earlier pending gaps and recovery reconciliation. If saving fails, stop further processing and report unsaved work. Do not run expensive generated HTML reports; retain compact summaries and reproducible evidence.\n\nRecord measured retrieval, analysis, verification and persistence time, actual screened count, and deferred work. Compare throughput with the previous 20-entry approach without promising a speedup in advance. No new sequence reviews or progress claims are created by adopting this policy.\n",
+  "methodology": {
+    "methodology": {
+      "version": 2,
+      "primary_objective": "A reproducible corpus study of structurally justified complex-index continuations in OEIS; individual papers arise from substantive results discovered within that study.",
+      "population": "The accession frame A000001–A010000. This frame is not a random sample of OEIS or of integer sequences. Deleted, duplicate and obsolete accessions must be identified separately when audited.",
+      "target_argument": "i = sqrt(-1)",
+      "negative_results": "no_continuation_found records search failure under a specified scope. nonexistence_proved is allowed only with a theorem for an explicitly defined admissible function class. No global impossibility is inferred.",
+      "selection_and_uniqueness": "A branch prescription selects a formula but does not prove uniqueness. Record admissible domain, growth, recurrence or normalization hypotheses and the applicable theorem. Unconstrained integer interpolation is nonunique.",
+      "proof_gate": "A rigorous-established flag requires a checkable all-index derivation, analytic-domain and branch justification, offset and exceptional-term handling. Numerical samples alone do not qualify. Legacy positive flags remain selected constructions awaiting this audit.",
+      "literature_gate": "Separate the existence of a known construction from publication of the exact complex-index formula. Record equivalent forms, family/author/formula searches, source URLs and search scope; an absent hit is not novelty.",
+      "completion_gate": "Complete means all applicable standardized fields have evidence and their remaining limitations are explicit. A screened row may still be provisional. Retrieval alone is not analysis.",
+      "statistics": {
+        "screening_coverage": "screened accessions / all accessions in the declared target frame",
+        "complete_analysis_coverage": "fully audited complete records / all accessions in the target frame",
+        "continuation_yield": "found / screened, with pending and no-found counts separate",
+        "rigorous_yield": "rigorously established / screened; also show established / found and all unaudited cases",
+        "distinguished_yield": "continuations with an audited selection theorem / screened; also show the numerator and unaudited cases",
+        "interpretation": "Report only corpus properties at a stated methodology version. Do not generalize to integer sequences or attribute changes in discovery rate to the corpus without controlling method changes.",
+        "dependence": "Report entry-level results and, after explicit clustering, family-level results. Assign family IDs with evidence for duplicates, transforms and shared recurrences; do not infer independence.",
+        "sampling": "Accession order is a convenience frame. Broader claims require an explicitly designed stratified or randomized OEIS sample with documented exclusions. No binomial confidence intervals treating related entries as independent.",
+        "missingness": "Keep missing classifications, unaudited proof/uniqueness, unresolved literature, retrieval gaps and pending records visible; do not remove them silently from denominators."
+      },
+      "score_rubric": {
+        "0": "Reviewed and no specific further-investigation value identified; never infer from a failed search alone.",
+        "1": "Routine structural continuation useful for the corpus catalogue.",
+        "2": "Concrete feasibility lead, probably routine; normalization or representation needs work.",
+        "3": "Specific substantial mathematical question worth investigating; no novelty established.",
+        "4": "Substantive result with supporting proof and a documented primary-literature audit; novelty provisional.",
+        "5": "Strong manuscript candidate with proof and specialist novelty review; still not a guarantee of publication.",
+        "null": "Unscored, including pending entries; null must not be plotted as zero."
+      },
+      "two_outputs": [
+        "oeis-research-candidates.html: ranked investigative leads with next mathematical test, evidence and novelty limits",
+        "oeis-survey-statistics.html: explicit denominators, unresolved evidence, distributions and method version"
+      ],
+      "publication_streams": [
+        "Individual sequence papers with substantive new results",
+        "OEIS corpus survey paper",
+        "Potential openly available machine-readable formula catalogue; public release requires a separate user request"
+      ],
+      "next_work": "Resume screening at the latest progress.next_accession; in parallel within the run, backfill missing classification and audit proof/uniqueness of legacy positive records without silently promoting them.",
+      "created_at": "2026-10-08T04:09:41.485846+00:00"
+    },
+    "criteria": {
+      "continuation_YES": "An exact structural formula with verified indexing, a stated domain containing all listed integer indices and i, and a branch/summation prescription. Exclude arbitrary entire interpolation. Numeric sample checks supplement a structural identity; they are not proof.",
+      "continuation_NO": "no_continuation_found records search failure under a specified scope. nonexistence_proved is allowed only with a theorem for an explicitly defined admissible function class. No global impossibility is inferred.",
+      "literature_YES": "Separate the existence of a known construction from publication of the exact complex-index formula. Record equivalent forms, family/author/formula searches, source URLs and search scope; an absent hit is not novelty.",
+      "literature_NO": "No relevant source located in a documented bounded search; not evidence of novelty.",
+      "pending": "Not yet examined. Never substitute NO for pending.",
+      "writeup_candidate": "A substantive theorem, useful new identity, characterization, asymptotic/zero result, or other nontrivial consequence beyond standard substitutions, partial fractions, Fourier synthesis, or F(i). Novelty remains provisional until specialist review.",
+      "numerics": "State error/precision and branch; match offsets and exceptional initial terms.",
+      "literature_search": "Search by the formula, sequence family, author/reference trails, and equivalent transformations—not only OEIS accession. Use primary sources. Record checked sources, exact scope, and strongest preceding work.",
+      "proof": "A rigorous-established flag requires a checkable all-index derivation, analytic-domain and branch justification, offset and exceptional-term handling. Numerical samples alone do not qualify. Legacy positive flags remain selected constructions awaiting this audit."
+    },
+    "publication_goal": {
+      "recorded_on": "2026-10-29",
+      "requested_on": "2026-10-27",
+      "milestone": "10,000 screened accessions",
+      "intended_output": "Proposed blog series and reproducible catalogue preserving formulas, sources, proof/uniqueness qualifications, unresolved outcomes and method-versioned statistics.",
+      "authorization": "Preparation only; public posting and data release require a separate user-directed action.",
+      "remaining_audits_must_be_reported": true
+    }
+  },
+  "started_epoch": 1795003586.578
+}
