@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-18",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "new_counts": {
+    "candidate_formulas_awaiting_proof": 11,
+    "distinguished": 0,
+    "exact_diagnostic_checks": 168,
+    "failed_obsolete_records": 1,
+    "first_pass_screens": 150,
+    "found": 33,
+    "fully_audited_analyses": 0,
+    "new_manuscript_candidates": 0,
+    "pending_source_failures": 0,
+    "rigorous": 33,
+    "unaudited_literature_and_selection": 150,
+    "unresolved_screens": 105,
+    "verified_positives": 33
+  },
+  "scope": "Only new150 entries; no master cumulative merge or family-level independence inference.",
+  "verified_checkpoints": [
+    {
+      "commit": "5b59d4ee9c7d70c1de007946becb11f3a98e326d",
+      "changed_blobs": 69,
+      "persistence_and_readback_seconds": 31.951
+    },
+    {
+      "commit": "491a86e6bdcd19c914ae330b2e94be3f1892809b",
+      "changed_blobs": 69,
+      "persistence_and_readback_seconds": 37.194
+    },
+    {
+      "commit": "788b3087c79302762f27c8825bc88273e5e2b70d",
+      "changed_blobs": 70,
+      "persistence_and_readback_seconds": 38.028,
+      "total_elapsed_seconds": 873.584
+    }
+  ],
+  "next_durable_untouched_cursor": "A005507",
+  "remaining": {
+    "untouched_suffix_accessions": 4494,
+    "earlier_inherited_gaps": 106,
+    "earliest_inherited_pending": "A002560",
+    "current_master_totals": null,
+    "reconciliation": "Nov7 recovery and Nov8/9 full records outstanding"
+  },
+  "timing": {
+    "total_wall_through_last_batch_verification_seconds": 873.584,
+    "retrieval_seconds_by_unique_source_group": [
+      87.65696787834167,
+      55.824721574783325
+    ],
+    "diagnostic_verification_compute_seconds": [
+      0.0041961669921875,
+      0.013118505477905273,
+      0.003728628158569336
+    ],
+    "persistence_and_readback_seconds": 107.173,
+    "analysis_setup_reporting_residual_wall_seconds": 622.9082672462463,
+    "analysis_measurement": "Residual allocation after timed retrieval, diagnostics and Git publication/readback; retrieval and analysis overlap. Individual batch analysis/setup files contain cumulative windows, not additive per-batch durations. Not a CPU-time measurement.",
+    "screens_per_elapsed_minute": 10.302386490595067,
+    "comparability": "Previous deep20-entry runs have no verified comparable phase timing baseline here. Increased scope does not establish speedup or a population yield difference."
+  },
+  "literature_depth": "Pinned OEIS reference trails inspected; publication contents and exact-publication/novelty/uniqueness audits unassessed for all150.",
+  "new_manuscript_candidates": [],
+  "new_ranked_theorem_leads": []
+}
