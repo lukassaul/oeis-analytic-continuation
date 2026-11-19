@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-19",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "accessions": "A005507-A005731",
+  "counts": {
+    "first_pass_screens": 225,
+    "verified_positives": 70,
+    "found": 70,
+    "rigorous": 70,
+    "candidate_formulas_awaiting_proof": 11,
+    "unresolved_screens": 143,
+    "failed_obsolete_records": 1,
+    "fully_audited_analyses": 0,
+    "distinguished": 0,
+    "pending_source_failures": 0,
+    "unaudited_literature_and_selection": 225,
+    "exact_diagnostic_checks": 350,
+    "new_manuscript_candidates": 0
+  },
+  "ratios": {
+    "found_screened": "70/225",
+    "rigorous_screened": "70/225",
+    "rigorous_found": "70/70",
+    "distinguished_screened": "0/225",
+    "distinguished_found": "0/70",
+    "fully_audited_screened": "0/225",
+    "new_screens_frame": "225/10000 (increment only, not cumulative coverage)"
+  },
+  "next_durable_cursor": "A005732",
+  "untouched_suffix": 4269,
+  "suffix_is_not_total_pending": true,
+  "current_master_cumulative_totals": null,
+  "inherited_gaps": "106 earlier gaps reported, earliest A002560; do not infer full current pending count",
+  "reconciliation": "November7 recovery and November8/9 full records still require conflict-checked reconciliation; specialist audits preserved",
+  "checkpoints": [
+    {
+      "commit": "c16d802dfb7f0b787bcc384e259d4e1b91f3a852",
+      "files": 70,
+      "preserved": 630,
+      "publication_readback_seconds": 48.523,
+      "verified_epoch": 1795091049.556
+    },
+    {
+      "commit": "59d61eeb6dcb5ceb8000b5be90361bf39d434597",
+      "files": 70,
+      "preserved": 699,
+      "publication_readback_seconds": 45.754,
+      "verified_epoch": 1795091122.852
+    },
+    {
+      "commit": "650cb620b363346319e20e847e0bf249b03c861c",
+      "files": 74,
+      "preserved": 768,
+      "publication_readback_seconds": 49.314,
+      "verified_epoch": 1795091418.055
+    },
+    {
+      "commit": "0a7c41534f856c90b116a488ece196204dd951df",
+      "files": 78,
+      "preserved": 841,
+      "publication_readback_seconds": 50.646,
+      "verified_epoch": 1795091690.487
+    },
+    {
+      "commit": "d6ee6c1af7a1686b4fe0c2d6ab94876f1064c099",
+      "files": 57,
+      "preserved": 918,
+      "publication_readback_seconds": 59.328,
+      "verified_epoch": 1795091891.963
+    }
+  ],
+  "timing": {
+    "retrieval_wall_seconds_by_group": [
+      151.82839369773865,
+      79.49872279167175,
+      87.63239192962646,
+      49.20907139778137
+    ],
+    "retrieval_source_counts": [
+      100,
+      50,
+      50,
+      25
+    ],
+    "verification_compute_seconds": 4.466575384140015,
+    "publication_readback_seconds_by_batch": [
+      48.523,
+      45.754,
+      49.314,
+      50.646,
+      59.328
+    ],
+    "total_elapsed_through_final_batch_verification_seconds": 1479.393000125885,
+    "residual_setup_analysis_connector_and_reporting_seconds": 1221.361424741745,
+    "phase_scope": "Retrieval overlaps analysis/setup; durations must not be summed. Residual includes source inspection, mathematical reasoning, record/script preparation and connector/tool overhead; it is not CPU analysis time. Verification compute is exact small diagnostics, not independent enumeration. Final summary publication occurs after this cutoff.",
+    "screens_per_elapsed_minute": 9.125364253346646,
+    "old_cohort_comparison": "No verified comparable timing baseline for earlier20-entry deep reviews; no speedup or population-yield claim."
+  },
+  "literature_scope": "Pinned full OEIS definitions, offsets, exceptional terms, formulas, reference trails; no external publication contents or specialist novelty searches.",
+  "access_failures": {
+    "source_failures": 0,
+    "library_master_schema_read_version_guards": "Unavailable; original identities unchanged"
+  },
+  "research": {
+    "new_ranked_leads": [],
+    "new_manuscript_candidates": [],
+    "prior_ranked_queue": "Preserved unchanged; new candidates are deferred routine feasibility items, not ranked theorem leads."
+  },
+  "qualifications": [
+    "70 structural routine continuations with exactF(i) prescriptions; numerical evaluation deferred.",
+    "11 candidate formulas/normalizations awaiting proof,143 bounded unresolved,1 failed obsoleteA005693. No general nonexistence theorem claimed.",
+    "All225 literature and uniqueness/selection investigations deferred;0 full audits or distinguished positives is an audit status, not lack of mathematical proofs.",
+    "350 small exact diagnostics verify indexing only; source integer identities and shared proofs carry positive claims.",
+    "Explicit initial mismatches: A005517 at2, A005554 initial/branch, A005560-62 shifts, A005649 zero atom. FittedA005567 andconjecturalA005685 unpromoted.",
+    "A005612 full actualoffset1 recovered including exceptionalfirst2 by ordered-Bell positive-index moment difference.",
+    "No public release, manuscript submission, messages to others, fitting-project edits or schedule change."
+  ]
+}
