@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-20",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "accessions": "A005732-A005981",
+  "counts": {
+    "first_pass_screens": 250,
+    "verified_positives": 51,
+    "found": 51,
+    "rigorous": 51,
+    "candidate_formulas_awaiting_proof": 22,
+    "unresolved_screens": 171,
+    "failed_obsolete_records": 6,
+    "fully_audited_analyses": 0,
+    "distinguished": 0,
+    "pending_source_failures": 0,
+    "unaudited_literature_and_selection": 250,
+    "exact_diagnostic_checks": 266,
+    "new_manuscript_candidates": 0
+  },
+  "ratios": {
+    "found_screened": "51/250",
+    "rigorous_screened": "51/250",
+    "rigorous_found": "51/51",
+    "distinguished_screened": "0/250",
+    "distinguished_found": "0/51",
+    "fully_audited_screened": "0/250",
+    "incremental_screens_frame": "250/10000; increment only, NOT cumulative screening coverage"
+  },
+  "next_durable_cursor": "A005982",
+  "untouched_suffix": 4019,
+  "suffix_is_not_total_pending": true,
+  "current_master_cumulative_totals": null,
+  "inherited_gaps": "106 user-reported earlier gaps, earliestA002560",
+  "reconciliation": "November7 recovery andNovember8/9 full records remain unreconciled; preserve specialist audits",
+  "checkpoints": [
+    {
+      "commit": "e04a6e93d92892ab55e5bee5df276695bebdc65a",
+      "changed_blobs": 71,
+      "publication_readback_seconds": 35.506,
+      "epoch": 1795178833.494
+    },
+    {
+      "commit": "b0160e451960da7829934b9737bfe45b22a9b871",
+      "changed_blobs": 73,
+      "publication_readback_seconds": 33.855,
+      "epoch": 1795179021.358
+    },
+    {
+      "commit": "782042d5ab96c3d2a208ac41f17846135b3adea0",
+      "changed_blobs": 52,
+      "publication_readback_seconds": 33.285,
+      "epoch": 1795179124.7
+    },
+    {
+      "commit": "5122f4e3d6a3cf4f6bce6f1b8c07f9a50014d10c",
+      "changed_blobs": 81,
+      "publication_readback_seconds": 34.927,
+      "epoch": 1795179293.922
+    },
+    {
+      "commit": "cb2637287755766c5a2ce9bc50499989b71c4ee6",
+      "changed_blobs": 60,
+      "publication_readback_seconds": 33.005,
+      "epoch": 1795179401.21
+    },
+    {
+      "commit": "7bc0d5883d3aa06ac27b8cb7158060e1a0b80a2e",
+      "changed_blobs": 89,
+      "publication_readback_seconds": 31.872,
+      "epoch": 1795179597.597
+    }
+  ],
+  "timing": {
+    "retrieval_wall_seconds_by_group": [
+      68.07327127456665,
+      26.23467755317688,
+      43.54370617866516,
+      22.531606674194336,
+      43.393611907958984
+    ],
+    "retrieval_group_sizes": [
+      100,
+      25,
+      50,
+      25,
+      50
+    ],
+    "retrieval_status_counts": [
+      {
+        "retrieved": 100
+      },
+      {
+        "retrieved": 25
+      },
+      {
+        "retrieved": 50
+      },
+      {
+        "retrieved": 25
+      },
+      {
+        "retrieved": 50
+      }
+    ],
+    "initial_attempt_wall_seconds": 94.8165340423584,
+    "initial_attempt_note": "An initial fetch began before the destination sources directory existed. It overlapped the corrected retry and reported72 retrieved; final group retrieval and all250 retained raw exports/checksums verified. Do not add overlapping fetch wall times or treat recovered rows as pending.",
+    "verification_compute_seconds": 16.434558391571045,
+    "publication_readback_seconds_by_batch": [
+      35.506,
+      33.855,
+      33.285,
+      34.927,
+      33.005,
+      31.872
+    ],
+    "total_elapsed_through_final_batch_verification_seconds": 1035.2619998455048,
+    "residual_setup_analysis_connector_seconds": 816.3774414539337,
+    "phase_scope": "Source retrieval overlaps analysis/setup. Residual includes mathematical inspection, source reads, code/record preparation and tool overhead, not isolated CPU analysis time. Publication/readback is measured separately. Summary save occurs later.",
+    "screens_per_elapsed_minute": 14.489085856757512,
+    "old_cohort_comparison": "No verified comparable old20-entry timing baseline; no speedup or population-yield inference."
+  },
+  "literature_scope": "Pinned complete OEIS definitions, actual offsets, exceptional terms, formulas and reference trails only; no external publication contents or specialist novelty checks.",
+  "limitations": [
+    "All250 literature and selection audits deferred;0 full audits/distinguished is audit status, not mathematical absence of proof.",
+    "51 routine structural continuations have exactF(i) prescriptions, numerical evaluation deferred;266 small exact diagnostics are indexing checks, not proof or independent enumeration.",
+    "22 candidates,171 bounded unresolved screens,6 failed/obsolete source records; no general nonexistence claimed.",
+    "A005769 Gamma/rational formula is valid for every actualn>=6; adjacentA005768 remains candidate because low indices/transient need audit.",
+    "A005774 Bessel Fourier moment covers actuala0=0; shiftedA005775 EGF not promoted.",
+    "Coordination tails A005893/5897/5899/5901/5903/5905/5911/5914/5918/5919 missrequiredorigin1; no arbitrary finite-support repair.",
+    "A005921/5922 factorialFibonacci formulas miss requiredinitialterms; no fullF(i).",
+    "A005790 EGFminus1 rejected at0; defining factorial formula used.",
+    "A005818 linear tail misses first3; candidate. ConjecturalA005777/5908 andeventualA005943 not promoted.",
+    "A005981 is only unranked spectralpole/Mellin mechanism candidate withdomain, residue/regularization andinitialproof deferred.",
+    "Existing ranked research priorities preserved; no new ranked/manuscript candidate.",
+    "Master/schema live read/version guards unavailable; original Library identities unchanged.",
+    "No public release, submission, messages to others, fitting edits or schedule change."
+  ],
+  "source_failures_remaining": 0,
+  "new_ranked_leads": [],
+  "new_manuscript_candidates": []
+}
