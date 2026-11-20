@@ -1,0 +1,48 @@
+%I A005933 M5430 #29 Jul 11 2026 18:35:49
+%S A005933 1,0,272,256,3058,2048,11232,7168,32848,16384,67936,32512,139040,
+%T A005933 59392,217408,95232,385266,147456,528752,226048,819424,315392,1075040,
+%U A005933 429056,1572192,589824,1888672,756736,2719616,964608,3159616,1251328,4244048,1523712,4957888
+%N A005933 Theta series of laminated lattice LAMBDA_9.
+%C A005933 The g.f. identity in the Formula section is proven: multiplying both sides by theta_3(q)^3, where theta_3(q) = A2^5/(A1^2*A4^2) is the theta series of sqrt(2)Z in this q^(norm/2) convention, turns both sides into modular forms of weight 6 on Gamma_0(16) with trivial character (the left side is the theta series of the even 12-dimensional lattice LAMBDA_9 + sqrt(2)Z^3 of determinant 4096, by Schoeneberg's theorem; each right-side term by Ligozat's criteria), and the two sides agree for all n <= 20000 (b-file) as well as for n <= 100 by direct lattice-vector enumeration from the Nebe-Sloane Gram matrix, far beyond the Sturm bound of 96 for Gamma_1(16). - _Steven Kotlarz_, Jun 13 2026
+%D A005933 J. H. Conway and N. J. A. Sloane, "Sphere Packings, Lattices and Groups", Springer-Verlag, p. 157.
+%D A005933 N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).
+%H A005933 Andy Huchala, <a href="/A005933/b005933.txt">Table of n, a(n) for n = 0..20000</a>
+%F A005933 G.f.: 9*A2^12*A4^10/(A1^8*A8^3*A16^2) - 6*A2^7*A4^10*A8^2/(A1^6*A16^4) - 28*q*A2^11*A8^10/(A1^6*A4^2*A16^4) + 40*q^2*A2^11*A8^4/A1^6 + 62*A2^2*A4^10*A8^7/(A1^4*A16^6) - 256*q^5*A2^10*A8^5*A16^6/(A1^4*A4^8) - 64*A4^10*A8^12/(A1^2*A2^3*A16^8) - 128*q*A4^12*A8^11/(A2^8*A16^6), where A_k = Product_{m>=1} (1 - q^(k*m)). - _Steven Kotlarz_, Jun 13 2026
+%F A005933 G.f.: theta_3(q)^9 - theta_3(q)^5*theta_4(q)^4 + (theta_3(q)*theta_4(q)^8 + theta_4(q)^9)/2, where theta_3(q) = Sum_{k in Z} q^(k^2) and theta_4(q) = Sum_{k in Z} (-1)^k*q^(k^2). - _Steven Kotlarz_, Jul 10 2026
+%e A005933 G.f.: 1 + 272*q^2 + 256*q^3 + 3058*q^4 + 2048*q^5 + ...
+%e A005933 The theta series itself is 1 + 272*x^4 + 256*x^6 + 3058*x^8 + ...; i.e., a(n) is the number of lattice vectors of squared norm 2*n.
+%o A005933 (Magma)
+%o A005933 L := Lattice("Lambda", 9);
+%o A005933 B := Basis(ThetaSeriesModularFormSpace(L),20);
+%o A005933 Coefficients(B[1]+272*B[3]+256*B[4]+3058*B[5]+2048*B[6]+11232*B[7]+7168*B[8]+32848*B[9]+16384*B[10]); // _Andy Huchala_, Jun 16 2021
+%o A005933 (PARI) a(n) = my(q='q+O('q^(n+1)), L=sqrtint(n)+1, t3=1+2*sum(k=1, L, q^(k^2)), t4=1+2*sum(k=1, L, (-1)^k*q^(k^2))); polcoef(t3^9 - t3^5*t4^4 + (t3*t4^8 + t4^9)/2, n) \\ _Steven Kotlarz_, Jul 10 2026
+%o A005933 (Python)
+%o A005933 def A005933(n):
+%o A005933     N = n + 1
+%o A005933     t3 = [0]*N
+%o A005933     t4 = [0]*N
+%o A005933     t3[0] = t4[0] = 1
+%o A005933     k = 1
+%o A005933     while k*k < N:
+%o A005933         t3[k*k] = 2
+%o A005933         t4[k*k] = -2 if k % 2 else 2
+%o A005933         k += 1
+%o A005933     def mul(a, b):
+%o A005933         c = [0]*N
+%o A005933         for i, x in enumerate(a):
+%o A005933             if x:
+%o A005933                 for j in range(N - i):
+%o A005933                     if b[j]:
+%o A005933                         c[i+j] += x*b[j]
+%o A005933         return c
+%o A005933     def pw(a, e):
+%o A005933         r = [1] + [0]*(N-1)
+%o A005933         for _ in range(e):
+%o A005933             r = mul(r, a)
+%o A005933         return r
+%o A005933     tail = [(u + v)//2 for u, v in zip(mul(t3, pw(t4, 8)), pw(t4, 9))]
+%o A005933     return pw(t3, 9)[n] - mul(pw(t3, 5), pw(t4, 4))[n] + tail[n]  # _Steven Kotlarz_, Jul 10 2026
+%Y A005933 Cf. A006909.
+%K A005933 nonn
+%O A005933 0,3
+%A A005933 _N. J. A. Sloane_
