@@ -1,0 +1,15 @@
+# Shared first-pass arguments, November20
+
+Protocol breadth-first-v1, methodology2/scoring2. Structural transformations below use the exact unconditional integer identities or definitions in the full pinned source exports. They do not independently reprove every alternate enumeration. Conjectural/fitted expressions do not qualify. All literature/selection audits are deferred, all investigations provisional except obsolete records; no novelty or intrinsic uniqueness claimed.
+
+## polynomial
+Fixed-lower binomials are finite falling factorial products divided by factorials. Substitution of z into A005732's DEFINING sum gives an entire polynomial, whose values equal the definition for every actualinteger n>=3, includinga3=1. Numerical diagnostics are indexing checks only.
+
+## rational
+For any recorded proper rational H with denominator nonzero at0, perform the unique exact partial-fraction decomposition H(x)=sum_{lambda,j} c(lambda,j)/(1-lambda*x)^j. Define R_H(w)=sum c(lambda,j)*Product_{r=1..j-1}(w+r)/(j-1)!*exp(w*Log(lambda)), empty product1. Roots lambda are nonzero reciprocal poles, with logs fixedArg(-pi,pi], upper negative log. Repeated poles are allowed. Binomial theorem gives R_H(m)=[x^m]H for EVERY m>=0. Entire in w. Remove the actual onset factor x^s FIRST, then prove H proper; a polynomial part cannot be silently discarded. Source rational identities are unconditional, including correctedA005746. Domain/branch prescription selects a construction, not a uniqueness theorem.
+
+## rational-gamma
+A005769 pairs (1-2sqrtx)^2(1+2sqrtx)^2=(1-4x)^2 and(1+sqrtx-x)^2(1-sqrtx-x)^2=(1-3x+x²)^2, so the statedGF is x^4 H(x)-2x^4(1-4x)^(-3/2), with proper H specified in ledger. All required n>=6 have m=n-4>=2. Generalized binomial theorem gives[x^m](1-4x)^(-3/2)=4^m Gamma(m+3/2)/(Gamma(3/2)Gamma(m+1)). The recorded Gamma expression therefore recovers ALL actual indices, not just a tail excluding required terms. Numerator poles are z=5/2-m,m>=0, all half integers; exclude this discrete set. Its complement is a connected holomorphic domain containing i and all n>=6. log4 real; Gamma single-valued. A005768, whose shifted rational part is improper and requires lower indices2,3, remains a candidate rather than receiving this argument by analogy.
+
+## fourier
+Bessel's Fourier identity I_j(2t)=(1/pi)Integral_0^pi exp(2t cos theta)cos(j theta)dtheta follows by Laurent expansion exp(t(x+x^-1)) and coefficient extraction. Hence exp(t)(I1(2t)+I2(2t)) has nth exponential coefficient (1/pi)Integral(cos theta+cos2theta)(1+2cos theta)^n dtheta. This is precisely the unconditional A005774 EGF, including n0 coefficient0 and n1 coefficient1. Complex powers use positive real log and upper log on negative bases. At theta2pi/3 the base has a simple zero. Thus the integral and all z derivatives converge locally uniformly on Re z>-1; it is holomorphic there, containing i and every n>=0. This is coefficient INDEX continuation derived from the EGF, not merely analytic EGF-variable substitution. The shifted EGF ofA005775 is not promoted by this argument.
