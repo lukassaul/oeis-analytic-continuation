@@ -1,0 +1,48 @@
+from pathlib import Path
+import json
+R=Path(__file__).parent;p=R/'notes.json';d=json.loads(p.read_text())
+a={
+6183:'Actual offset1 list1,2,6 differs from literal printed recurrence (n2 predicts3). Displayed GF is exponent n-1 encoding. Positive-index moment tail2*Integral exp(-t)*t*(t+1)^(z-2)dt misses a1=1; no full continuation. Next resolve source recurrence and canonical initial correction.',
+6184:'Path-complement cycle inclusion-exclusion triple sum, a0 through a4 all0. Asymptotic factorial not identity. Next derive fixed-k cycle polynomial summation and convergent index kernel with five initial zeros.',
+6185:'Exact source six-residue quadratic formulas, actual offset3 first1, synthesized by finite Fourier residue projectors; entire with no finite exceptional patch.',
+6186:'Block-size4 minimum pair-coverings, actual offset4 first1. Old rational GF explicitly incorrect; no fit promoted. Next retrieve covering theorem and exact residue/exception structure.',
+6187:'Block-size5 pair-coverings, offset5 first1, no formula. Next separate covering optimum from bounds and derive residue-family law; no arbitrary interpolation.',
+6189:'Fixed-width3 corner-walk proper rational GF, squarefree denominator, a0=1. Shared exact partial fractions yield entire fixed-log formula, not a fitted recurrence.',
+6190:'Defining recurrence3a(n-1)+a(n-2), initials0,1; Binet roots(3+-sqrt13)/2 and upper negative log prove full sequence including0.',
+6191:'Proper rational GF and path partial-sum identity, actual offset1 first1; partial fractions at fixed denominator roots prove every coefficient x^n.',
+6192:'Proper rational GF for width3 rook paths, actual offset1 first1, optional a0=0 compatible. Exact partial fractions, squarefree denominator checked.',
+6193:'Cubic-lattice animal counts, a0=0. No exact GF; lattice orientation/convention must be checked before transfer mechanism. Next inspect directed-animal reference and exact cluster equation, no exponentiating asymptotic.',
+6194:'FCC-lattice animals related by INVERT to A007199, offset1 first1. Transform variable is not animal-size index; next recover exact base relation and normalized kernel.',
+6195:'Theta3 formal series reversion and product functional equation, a0=1. Reversion variable is not coefficient index. Next Lagrange inversion with fixed branch then index kernel; signed asymptotic not proof.',
+6196:'Leftist-tree GF satisfies nested composition/reversion relations, a0=0. Fractional GF iteration does not continue coefficients. Next derive structural contour kernel with fixed admissible selection.',
+6197:'Least nondivisor of central binomial coefficient, offset1 first3; Gamma continuation of binomial alone does not preserve divisibility minimum. Next characterize p-adic threshold blocks then selected index prescription.',
+6198:'Pair-partition factorial finite sum and EGF with two offset encodings, a1=1. Next Tricomi/Bessel-polynomial continuation with lower-parameter cancellation and initial-index checks; no raw divergent series.',
+6199:'Bessel-polynomial derivative name conflicts with standard y1 derivative and initial0; source hypergeometric programs have shifted/inconsistent indexing. Candidate1F1 expression only, lower parameter -2z singular at integers and exact normalization unresolved. Next audit original Riordan convention.',
+6200:'Pair-partition Maple recurrence defines initials a0=0,a1=1; first actual index1. Program gives factorial*1F1(1-n;-1-2n;-2)/(3*2^n*(n-1)!), a plausible continuation with moving denominator singularities. Proof, domain and integer-limit convention deferred.',
+6201:'Exactly3 graph-color count weightedEGF (E-1)^3/48, actual first0,0,1. Source expansion writes640*x^6 with5! denominator; actual n5=640 requires x5. Next extract normalized multinomial/q-kernel, not weightedGF variable continuation.',
+6202:'Exactly4 graph-color count divided by4!*2^6, actual firstthree0 then1. Next derive Read multinomial sum and selected index transform; no dimension interpolation.',
+6203:'Finite complete list of16 negated fundamental discriminants with class number3, offset1 first23; do not interpolate finite list or conflate with arbitrary radicands Q(sqrt(-n)). Next audit exact finiteness/class-number classification if needed.',
+6204:'Cyclic-group starters equivalent to involutive complete mappings of Z_(2n+1), first1. Group order cannot be simply complexified. Next derive representation/cycle-index formula independent of variable group size.',
+6205:'Inequivalent strong starters in cyclic group order2n+1, initial0,0,1. Next determine equivalence action and exact orbit sum before analytic size prescription.',
+6206:'Aperiodic Fibonacci necklaces have exact divisor-Mobius Lucas formula, a1=1 excludes necklace0. Fixed Lucas Binet is not enough to continue changing divisors. Next selected orbit-count Mellin/Dirichlet inversion; no GF-variable continuation.',
+6212:'Exact Euler zigzag identity E(n+2)-E(n), a0=0. Shared sec/tan partial-fraction parity continuation E(z) is holomorphic Re(z)>-1/2 after removable z0 pole; shifted difference includes every actual n and i.',
+6213:'Entringer moving-start down-up permutations; finite alternating sum of Euler numbers, a0=0. Next derive bivariate Entringer kernel and a convergent index prescription, no substitution into moving finite upper bound.',
+6214:'Entringer near-diagonal T(n+4,n), initial0; finite sum has floor upper bound. Next fixed-defect EGF differential form and selected Euler-shift formula, proof deferred.',
+6215:'Entringer near-diagonal T(n+5,n), first0; finite alternating Euler sum. Next derive finite Euler-shift identity from Entringer recurrence and check onset, not fit samples.',
+6216:'Exact3E(n+2)-E(n), a0=2, shared holomorphic Euler parity continuation on Re(z)>-1/2; no merely asymptotic formula used.',
+6217:'Tail4E(n+3)-4E(n+1) valid n>=1 yields4 at0, required5. Candidate only with explicit mismatch; no full F(i), next structurally justified initial normalization.',
+6218:'Divisor summatory floor/Lambert identities, actual a0=0. Perron boundary values can give midpoint convention at integers, not full a(n) automatically. Next investigate defined contour/endpoint prescription and holomorphic domain; no new divisor-problem theorem attempted.',
+6221:'Defining Apery continued-fraction cubic34n^3+51n^2+27n+5, a0=5; polynomial identity, routine continuation.',
+6222:'Defining quadratic11n^2+11n+3, a0=3; polynomial continuation.',
+6223:'Register3 rooted-tree count actual offset7 first1. Displayed rational program is called conjectured correctly, while comment verifies only18 terms; all-index theorem and exponent shift deferred. Candidate rational handler not promoted from finite agreement.',
+6224:'Concatenated Fibonacci binary strings grouped as Rabbytes, a0=0. Example gives cumulative bit prefixes0,01,011,01110, not simple F(n) numeric formula; next formalize byte/block boundary convention then digital kernel.',
+6225:'Reverse individual Fibonacci binary strings before grouping, first0; example differs atF3 string10->01, giving01101=13. Next define cumulative bit lengths/rank blocks and selected index transform.',
+6226:'Abstract crystallographic point-group isomorphism classes by dimension, a0=1; not number of matrix realizations. Next audit integral representation dimension constraints and exact finite subgroup classification kernel.',
+6227:'Space-group counts include enantiomorphs, a0=1; relation to enantiomorphic additions is integer classification, not dimensional continuation. Next inspect CARAT enumeration and structurally selected analytic family.',
+6228:'Displayed Gamma/parity formula satisfies step2 recurrence and initial0/1 but has an uncancelled pole at z=i: Gamma((z-i)/2) diverges and exponential prefactor is nonzero there. Retain meromorphic structural formula as candidate evidence, not continuation YES under domain-containing-i gate; F_i=null. Next test a naturally selected pole-free prescription, no arbitrary sin(pi*z) repair.',
+6229:'EGF exp(tan x), a0=1, moving combinatorial/Bell sums and recurrence inspected. Next use tangent spectral/complex-moment kernel with summability and initial0 control; GF-variable continuation insufficient.',
+6230:'Fixed Stirling column formula12*S(n-2,3)+1 gives7-6*2^(n-2)+2*3^(n-2) for all actual n>=4; first1. Entire positive-log exponential polynomial despite improper GF caused by unused early indices.',
+6231:'Pure-cycle permutation count finite falling-factorial/k sum, a1=0. Displayed3F1 terminates at integers but diverges generically; candidate Borel/Tricomi prescription needs branch and integer-limit proof. No raw3F1 noninteger sum promoted.'}
+for k,m in [(6207,2),(6208,3),(6209,4)]:a[k]=f'Primary Du1989/arXiv0706.2421 Theorem4 and Remark1 define A_(r,{m})=Phi1(2r-1,phi_{m})/(2r-1), with finite-state b recurrence; Table1 matches actual initial1,1,0. Divisor-Mobius operation, not merely generalized Fibonacci Binet. Next continue orbit-rank divisor transform in selected class; no complex-index formula verified.'
+for k,m in [(6210,2),(6211,3)]:a[k]=f'Primary Du Theorem5 and Remark2 define D_(r,{m})=Phi2(r,psi_{m})/(2r); Phi2 uses odd-prime inclusion-exclusion, pure2-powers subtract1. Table2 and actual offset1 retained. Next selected symmetric-orbit index transform; fixed-state eigenvalues alone do not continue divisors.'
+d.update({str(k):v for k,v in a.items()});p.write_text(json.dumps(d,indent=2)+'\n')
