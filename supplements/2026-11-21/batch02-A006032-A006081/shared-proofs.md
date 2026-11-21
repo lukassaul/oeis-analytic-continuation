@@ -1,0 +1,36 @@
+# Shared all-index arguments, breadth-first-v1
+
+Proof scope: exact continuation of source integer identities; independent enumeration, literature and intrinsic uniqueness deferred. Small checks diagnose offsets only.
+
+## rational-parity
+For a polynomial p(n), sum p(n)y^n is obtained by applying p(y d/dy) to 1/(1-y). Replace y by -y for (-1)^n q(n). Subtract any terms below actual offset, divide by y^shift when the displayed GF has shifted exponents. header.py verifies these rational identities exactly, not by samples. Thus equality of Taylor coefficients proves every integer identity. Replace parity by exp(i*pi*z); resulting finite exponential polynomial is entire. This includes repeated poles without simple-pole assumptions.
+
+## defining-polynomial
+Use the exact defining polynomial, finite-binomial algebra, or source finite sum. Products of finitely many linear factors define polynomial binomials. For A006008 the twelve rotations of a tetrahedron have cycle index (x1^4+8*x1*x3+3*x2^2)/12, giving (n^4+11n^2)/12 by Burnside. A006007/A006011 displayed GFs are shifted; the defining polynomials retain initial zeros.
+
+## cube-trail
+Q_n has n*2^(n-1) edges. Even n gives even degrees and a connected Euler circuit. For odd n all 2^n vertices are odd; leaving a trail with at most two odd endpoints requires deletion of at least 2^(n-1)-1 edges. Delete all but one edge in a coordinate perfect matching: two even-degree Q_(n-1) copies joined by a bridge remain, connected with exactly two odd vertices. Euler's criterion attains the bound, including n1. Q_0 singleton separately gives length0, also the displayed formula value. This proves the full parity expression in header.py.
+
+## gamma
+Gamma(m+1)=m! proves the displayed factorial and binomial ratios at every actual nonnegative integer. A005990 actual offset1 and first0; A006013 offset0 and first1. Domains stated avoid numerator Gamma poles and contain all actual indices and i; no logarithm branch introduced.
+
+## binet
+The two roots 2+-sqrt2 are positive and solve r^2-4r+2=0. Their averaged nth powers satisfy recurrence and both initial values; induction gives all n>=0. Real logarithms give entire z-dependence. No unrestricted uniqueness claim.
+
+## gaussian-factorial
+For T normal with mean mu and variance v>0, X=exp(T), E[X^k]=exp(k*mu+k^2*v/2). Expanding (X)_n=sum_k signedStirling1(n,k) X^k proves the OEIS finite sum at every n>=0. Gamma(X+1)/Gamma(X-z+1) is entire in z for each X>0. On every compact z-set, the uniform Gamma-ratio bound for large positive X is at most C(1+X)^M, integrable for a lognormal X; bounded X is controlled by reciprocal-Gamma continuity. Dominated holomorphic integration therefore proves the Gaussian integral entire in z. At n0 integrand1 and expectation1. v=log2,mu=-v/2 gives A006024; v=2log2,mu=-v/2 gives A006025. Moment-indeterminacy/intrinsic selection is not resolved by this construction.
+
+## gamma-tail
+For actual n>=0, the defining sum is (n!)^2 sum_{j=0..n}1/(j!)^2. Subtract the tail sum_{k>=0}1/Gamma(n+2+k)^2 from I0(2)=sum_{j>=0}1/(j!)^2. Reciprocal-Gamma tail is entire in z by locally uniform factorial decay; multiplication by Gamma(z+1)^2 is holomorphic Re(z)>-1. In particular n0 gives1, not a shifted value. No rounded Bessel approximation is used as proof.
+
+## elementary-exp
+Coefficients of 2/(1-3x)^3 are (n+1)(n+2)3^n. For A006044 the defining expression is already a polynomial times4^(n-4); actual offset4 first6. Fix positive-base real logs; both are entire.
+
+## recurrence
+For a_n=A*a_(n-1)-a_(n-2)+B, c=B/(2-A) makes b_n=a_n-c homogeneous. Nonzero distinct roots r+/-=(A+-sqrt(A^2-4))/2 are positive for the listed A>2. With u=a1-c,v=a2-c, C=(v-r-*u)/(r+-r-),D=(r+*u-v)/(r+-r-), formula c+C*r+^(n-1)+D*r-^(n-1) agrees with initials and induction proves all n>=1. This is source recurrence plus exact algebra, not fitted spectrum.
+
+## cubic-spectral
+For monic P(r)=r^3-A*r^2-B*r+1 with distinct nonzero roots, partial fractions give x^2/(1-A*x-B*x^2+x^3)=sum_r (1/Pprime(r))/(1-r*x). Thus coefficients are sum r^n/Pprime(r), including initial0,0,1. header.py checks no repeated/zero roots. Fixed logarithms yield entire functions; negative roots choose upper log. Source recurrence proves all actual indices without requiring trigonometric/radical expressions.
+
+## hypergeometric
+A006077: (-z/3)_k*((1-z)/3)_k*((2-z)/3)_k = (-z)_(3k)/27^k. At n>=0 one of three upper parameters is a nonpositive integer, so the series terminates at floor(n/3); (-n)_(3k)=(-1)^k*n!/(n-3k)!. After multiplying by3^n, the terms equal exactly the source (-1)^k*3^(n-3k)*C(n,3k)*C(2k,k)*C(3k,k). Parametric excess sum(bottom)-sum(top)=1+z; defining 3F2 at1 converges locally uniformly on Re(z)>-1 and is holomorphic there, including i and every n>=0. No claim of intrinsic uniqueness or new special function.
