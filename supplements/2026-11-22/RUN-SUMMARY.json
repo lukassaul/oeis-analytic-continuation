@@ -1,0 +1,194 @@
+{
+  "run_date": "2026-11-22",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "accession_block": [
+    "A006257",
+    "A006431"
+  ],
+  "source_exports_retrieved": 175,
+  "counts": {
+    "first_pass_screens": 162,
+    "found": 55,
+    "rigorous": 55,
+    "candidate_formulas_awaiting_proof": 11,
+    "unresolved_screens": 95,
+    "failed_obsolete_records": 1,
+    "fully_audited_analyses": 0,
+    "distinguished": 0,
+    "pending_source_failures": 13,
+    "unaudited_literature_and_selection": 162,
+    "new_ranked_leads": 0,
+    "new_manuscript_candidates": 0,
+    "exact_diagnostic_checks": 125
+  },
+  "pending_definition_gaps_this_run": [
+    "A006258",
+    "A006259",
+    "A006264",
+    "A006270",
+    "A006272",
+    "A006291",
+    "A006292",
+    "A006293",
+    "A006302",
+    "A006303",
+    "A006312",
+    "A006326",
+    "A006329"
+  ],
+  "pending_definition_gap_count_this_run": 13,
+  "pending_definition_gaps_accumulated": [
+    "A006142",
+    "A006143",
+    "A006144",
+    "A006182",
+    "A006188",
+    "A006219",
+    "A006220",
+    "A006258",
+    "A006259",
+    "A006264",
+    "A006270",
+    "A006272",
+    "A006291",
+    "A006292",
+    "A006293",
+    "A006302",
+    "A006303",
+    "A006312",
+    "A006326",
+    "A006329"
+  ],
+  "next_durable_untouched_cursor": "A006432",
+  "untouched_suffix_count": 3569,
+  "untouched_suffix_is_total_pending": false,
+  "ratios": {
+    "screens_among_attempted": "162/175",
+    "found_among_screened": "55/162",
+    "rigorous_among_screened": "55/162",
+    "rigorous_among_found": "55/55",
+    "distinguished_among_screened": "0/162",
+    "distinguished_among_found": "0/55",
+    "fully_audited_among_screened": "0/162"
+  },
+  "audit_scope": "Pinned official export definitions, offsets, initial terms, formulas, comments and reference trails; routine structural all-index proof gates where promoted. Literature and intrinsic-selection audits unassessed for all 162. No primary publication contents read, specialist novelty clearance, independent enumeration or new obstruction theorem.",
+  "diagnostics": {
+    "batch_ledger_exact_small_checks": 125,
+    "additional_exact_GF_shift_checks": 10,
+    "total_exact_small_checks": 135,
+    "additional_script": "batch04-A006382-A006431/verify.py",
+    "qualification": "Indexing diagnostics only; not all-index proofs or independent enumeration."
+  },
+  "mathematical_highlights": [
+    "Cubic cotangent conjugacy uses defining recurrences and actual initial terms; conflicting shifted printed exponents rejected.",
+    "Shifted algebraic GF coefficients A006295/6296 require n-1/n-2; shared Gamma proof retains actual starts.",
+    "A006318 Gauss hypergeometric integer finite sum includes a0=1; A006319 tail misses origin and remains candidate.",
+    "A006347/6348 incomplete Gamma constructions fix upper negative logarithm i*pi, with domains containing i.",
+    "A006360-6363 fixed-poset order polynomials proved by naturally labelled linear extensions, without empirical GF assumptions.",
+    "Rooted map polynomial formulas separated from unrooted Burnside counts; conjectural and exceptional-term mismatches remain candidates."
+  ],
+  "timing": {
+    "retrieval_wall_seconds_by_group": [
+      91.60366010665894,
+      26.603079795837402,
+      48.36150288581848
+    ],
+    "retrieval_wall_seconds_total": 166.56824278831482,
+    "batch_windows": [
+      {
+        "batch": "batch01-A006257-A006306",
+        "elapsed_start": 0,
+        "elapsed_end": 303.978,
+        "publication_readback_seconds": 43.768,
+        "analysis_setup_and_other_residual_seconds": 260.21,
+        "verification_and_record_render_seconds": 0.016936063766479492
+      },
+      {
+        "batch": "batch02-A006307-A006356",
+        "elapsed_start": 303.978,
+        "elapsed_end": 477.673,
+        "publication_readback_seconds": 42.152,
+        "analysis_setup_and_other_residual_seconds": 131.543,
+        "verification_and_record_render_seconds": 0.4616382122039795
+      },
+      {
+        "batch": "batch03-A006357-A006381",
+        "elapsed_start": 477.673,
+        "elapsed_end": 634.339,
+        "publication_readback_seconds": 44.777,
+        "analysis_setup_and_other_residual_seconds": 111.889,
+        "verification_and_record_render_seconds": 0.5141153335571289
+      },
+      {
+        "batch": "batch04-A006382-A006431",
+        "elapsed_start": 634.339,
+        "elapsed_end": 846.617,
+        "publication_readback_seconds": 46.782,
+        "analysis_setup_and_other_residual_seconds": 165.496,
+        "verification_and_record_render_seconds": 0.25608134269714355
+      }
+    ],
+    "elapsed_through_last_batch_verification": 846.617,
+    "screens_per_minute_through_last_batch_verification": 11.480988451684764,
+    "scope": "Retrieval overlaps analysis. Residual windows include reading, reasoning, notes, setup and non-publication operations; not an exclusive pure-analysis timer. Code verification/render time is included within residual windows. Summary preparation and publication follow the last checkpoint. No comparable old 20-entry baseline."
+  },
+  "verification": {
+    "checkpoints": [
+      {
+        "commit": "11ef40b25672737141f764f7d2490f915ee4a5a4",
+        "files_verified": 68,
+        "unrelated_preserved": 1848,
+        "publication_readback_seconds": 43.768,
+        "elapsed_seconds": 303.978
+      },
+      {
+        "commit": "be702edf20fef950c8f74045247aba6caf1e1fab",
+        "files_verified": 69,
+        "unrelated_preserved": 1915,
+        "publication_readback_seconds": 42.152,
+        "elapsed_seconds": 477.673
+      },
+      {
+        "commit": "01ff0b471b12ed510a9ce4051f7f0ef9f2e5d31f",
+        "files_verified": 48,
+        "unrelated_preserved": 1983,
+        "publication_readback_seconds": 44.777,
+        "elapsed_seconds": 634.339
+      },
+      {
+        "commit": "5a62b849da25913ab5fd295ba0db54b01803b596",
+        "files_verified": 77,
+        "unrelated_preserved": 2030,
+        "publication_readback_seconds": 46.782,
+        "elapsed_seconds": 846.617
+      }
+    ],
+    "ledger_and_local_and_canonical_resume_byte_exact": true,
+    "all_changed_blob_hashes_verified": true,
+    "unrelated_blobs_preserved": true,
+    "expected_head_checking": true,
+    "force": false,
+    "persistence_failures": []
+  },
+  "preserved_backlog": {
+    "inherited_earlier_gaps_user_reported": 106,
+    "earliest_inherited_pending": "A002560",
+    "previous_supplemental_definition_gaps": 7,
+    "master_cumulative_totals": null,
+    "reconciliation": "November 7/8/9 full records, old proof/selection/classification audits and specialist priorities preserved. No unreconciled global totals aggregated.",
+    "master_schema_access": "No approved live Library master/schema read or version guards; original identities unchanged."
+  },
+  "research_candidates": {
+    "new_ranked_leads": 0,
+    "new_manuscript_candidates": 0,
+    "prior_specialist_queue": "preserved"
+  },
+  "source_provenance": {
+    "official_repository": "oeis/oeisdata",
+    "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+    "checksums": "Each batch retains full exports and source checksums; all 175 retrieved. Thirteen definitions insufficiently specified remain pending, not screened/NO."
+  },
+  "changes_outside_survey": "None: no public release, submission, messages, fitting-project edits or schedule changes."
+}
