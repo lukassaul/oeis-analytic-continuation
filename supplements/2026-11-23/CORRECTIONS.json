@@ -1,0 +1,21 @@
+{
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-11-23",
+  "audit_scope": "Two source-note arithmetic corrections; no new screens, continuation outcomes unchanged, no full literature/selection audit. These supersede the specific contrary sentences in historical batch02 notes/ledger.",
+  "corrections": [
+    {
+      "oeis": "A006499",
+      "prior_ledger": "batch02-A006482-A006531/ledger.json",
+      "incorrect_claim": "First alleged finite-power expression has incorrect imaginary signs.",
+      "correction": "The quoted symmetric formula Lucas(n+2)-i^n-(-i)^n-(i^(n-1)+(-i)^(n-1))/2 agrees with the retained rational GF. Indeed its Fourier correction has GF -(2+x)/(1+x^2); adding Lucas(n+2) GF (3+x)/(1-x-x^2) yields (1+2x+6x^2+2x^3)/((1+x^2)(1-x-x^2)). Remove the unsupported rejection. Fixed-log rational positive unchanged.",
+      "proof_status": "Exact rational identity; no novelty or uniqueness claim."
+    },
+    {
+      "oeis": "A006516",
+      "prior_ledger": "batch02-A006482-A006531/ledger.json",
+      "incorrect_claim": "Alternative binomial/Catalan expression fails n3 with6 versus28.",
+      "correction": "Atn3 it gives C(8,4)-Catalan(5)=70-42=28, matching. It first fails atn5: C(12,6)-Catalan(7)=924-429=495, versus defining(4^5-2^5)/2=496 and actuala5=496. Rejection remains justified at corrected index; defining exponential formula positive unchanged.",
+      "proof_status": "Exact arithmetic mismatch diagnostic, not a general obstruction."
+    }
+  ]
+}
