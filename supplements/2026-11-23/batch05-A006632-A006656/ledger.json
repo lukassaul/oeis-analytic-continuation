@@ -1,0 +1,1428 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-11-23",
+  "entries": [
+    {
+      "oeis": "A006632",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Gamma(4*z-1)/(Gamma(z+1)*Gamma(3*z))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A006632",
+        "sequence_identity": "a(n) = 3*binomial(4*n-1, n-1)/(4*n-1).",
+        "mathematical_class": "gamma",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            3,
+            15,
+            91,
+            612,
+            4389,
+            32890,
+            254475
+          ],
+          "scope": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted."
+        },
+        "explicit_continuation_formula": "Gamma(4*z-1)/(Gamma(z+1)*Gamma(3*z))",
+        "analytic_domain_and_branches": "Holomorphic C excluding z=(1-k)/4, k>=0 integer; contains actual n>=1 and i.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted.",
+        "proof_references": [
+          "shared-proofs.md#gamma"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006632.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Gamma(4*z-1)/(Gamma(z+1)*Gamma(3*z))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006632.seq",
+          "sha256": "6c95f72e1c68f868d10bbd47a95810cad19a88f85089085fa79de65450810315"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006633",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in 2*Gamma(4*z+6)/((z+2)*Gamma(z+1)*Gamma(3*z+6))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A006633",
+        "sequence_identity": "Expansion of hypergeom([3/2, 7/4, 2, 9/4], [7/3, 8/3, 3], (256/27)*x).",
+        "mathematical_class": "gamma",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            6,
+            39,
+            272,
+            1995,
+            15180,
+            118755,
+            949344
+          ],
+          "scope": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted."
+        },
+        "explicit_continuation_formula": "2*Gamma(4*z+6)/((z+2)*Gamma(z+1)*Gamma(3*z+6))",
+        "analytic_domain_and_branches": "Holomorphic Re z>-1; allactual n>=0 and i included.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted.",
+        "proof_references": [
+          "shared-proofs.md#gamma"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006633.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in 2*Gamma(4*z+6)/((z+2)*Gamma(z+1)*Gamma(3*z+6))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006633.seq",
+          "sha256": "4046aa6390456b040d8940ddbc5c8385ae36dd742ffa1251c57f8c7151a6f0a3"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006634",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in 3*Gamma(4*z+9)/((z+3)*Gamma(z+1)*Gamma(3*z+9))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A006634",
+        "sequence_identity": "a(n) = 3*binomial(4*n+8, n)/(n+3).",
+        "mathematical_class": "gamma",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            9,
+            72,
+            570,
+            4554,
+            36855,
+            302064,
+            2504304
+          ],
+          "scope": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted."
+        },
+        "explicit_continuation_formula": "3*Gamma(4*z+9)/((z+3)*Gamma(z+1)*Gamma(3*z+9))",
+        "analytic_domain_and_branches": "Holomorphic Re z>-1; allactual n>=0 and i included.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted.",
+        "proof_references": [
+          "shared-proofs.md#gamma"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006634.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in 3*Gamma(4*z+9)/((z+3)*Gamma(z+1)*Gamma(3*z+9))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006634.seq",
+          "sha256": "6ec301a145b10f731d3761ef7312baf2a00665d0cc902e8e4ad975f640427983"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006635",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in 4*Gamma(4*z+12)/((z+4)*Gamma(z+1)*Gamma(3*z+12))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A006635",
+        "sequence_identity": "a(n) = 4*binomial(4*n+11, n)/(n+4).",
+        "mathematical_class": "gamma",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            12,
+            114,
+            1012,
+            8775,
+            75516,
+            649264,
+            5593068
+          ],
+          "scope": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted."
+        },
+        "explicit_continuation_formula": "4*Gamma(4*z+12)/((z+4)*Gamma(z+1)*Gamma(3*z+12))",
+        "analytic_domain_and_branches": "Holomorphic Re z>-1; allactual n>=0 and i included.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted.",
+        "proof_references": [
+          "shared-proofs.md#gamma"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006635.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in 4*Gamma(4*z+12)/((z+4)*Gamma(z+1)*Gamma(3*z+12))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Defining/known generalized Catalan binomial coefficient identity gives Gamma ratio, includingactualoffset1 for6632 andoffset0 forothers.6632 Γ(4z-1)/(Γ(z+1)Γ(3z)) omits numerator-pole preimages but contains i and allactualn>=1.6633/34/35 domain Re z>-1 includesa0=1. Source reversion/Lagrange formulas are integer evidence; no GF-variable continuation counted.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006635.seq",
+          "sha256": "014905f22f4207cec7b6a0753ba8d9cf370a2cdc6e9b145525380a973c95f885"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006636",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in (z+1)*(z+2)*(z+4)*(z+8)*(z+15)/120",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A006636",
+        "sequence_identity": "a(n) = (n + 1)*(n + 2)*(n + 4)*(n + 8)*(n + 15)/120.",
+        "mathematical_class": "polynomial",
+        "actual_offset": "0,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            8,
+            36,
+            102,
+            231,
+            456,
+            819,
+            1372,
+            2178
+          ],
+          "scope": "Exact source polynomial and rational GF yield finite falling-binomial polynomial, actuala0=8/16.6637 sum(k0..4)C(4,k)C(z+k+3,k+3) is polynomial with fixed lowerindices. Entire, sample diagnostics verify indexing only."
+        },
+        "explicit_continuation_formula": "(z+1)*(z+2)*(z+4)*(z+8)*(z+15)/120",
+        "analytic_domain_and_branches": "Entire polynomial.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Exact source polynomial and rational GF yield finite falling-binomial polynomial, actuala0=8/16.6637 sum(k0..4)C(4,k)C(z+k+3,k+3) is polynomial with fixed lowerindices. Entire, sample diagnostics verify indexing only.",
+        "proof_references": [
+          "shared-proofs.md#polynomial"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006636.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in (z+1)*(z+2)*(z+4)*(z+8)*(z+15)/120",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exact source polynomial and rational GF yield finite falling-binomial polynomial, actuala0=8/16.6637 sum(k0..4)C(4,k)C(z+k+3,k+3) is polynomial with fixed lowerindices. Entire, sample diagnostics verify indexing only.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006636.seq",
+          "sha256": "4f6d2fff91bcc0d337e81d4450e658b8bec7bc8735f88d32e35afa5d8afce8cb"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006637",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Sum(k=0..4,binomial(4,k)*binomial(z+k+3,k+3))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A006637",
+        "sequence_identity": "Expansion of (2 - x)^4/(1 - x)^8.",
+        "mathematical_class": "polynomial",
+        "actual_offset": "0,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            16,
+            96,
+            344,
+            952,
+            2241,
+            4712,
+            9108,
+            16488
+          ],
+          "scope": "Exact source polynomial and rational GF yield finite falling-binomial polynomial, actuala0=8/16.6637 sum(k0..4)C(4,k)C(z+k+3,k+3) is polynomial with fixed lowerindices. Entire, sample diagnostics verify indexing only."
+        },
+        "explicit_continuation_formula": "Sum(k=0..4,binomial(4,k)*binomial(z+k+3,k+3))",
+        "analytic_domain_and_branches": "Entire polynomial; binomial fixed lower finite product.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Exact source polynomial and rational GF yield finite falling-binomial polynomial, actuala0=8/16.6637 sum(k0..4)C(4,k)C(z+k+3,k+3) is polynomial with fixed lowerindices. Entire, sample diagnostics verify indexing only.",
+        "proof_references": [
+          "shared-proofs.md#polynomial"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006637.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Sum(k=0..4,binomial(4,k)*binomial(z+k+3,k+3))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exact source polynomial and rational GF yield finite falling-binomial polynomial, actuala0=8/16.6637 sum(k0..4)C(4,k)C(z+k+3,k+3) is polynomial with fixed lowerindices. Entire, sample diagnostics verify indexing only.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006637.seq",
+          "sha256": "69b797e94fe1236f1211a00e5fd5a482b4403755c0b254ee34d92aeb82d8cddc"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006638",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006638",
+        "sequence_identity": "Restricted postage stamp problem with n denominations and 2 stamps.",
+        "mathematical_class": "Restricted postage stamp problem with n denominations and 2 stamps.",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            4,
+            8,
+            12,
+            16,
+            20,
+            26,
+            32
+          ],
+          "scope": "Restricted additive2-basis span exactly twice maximal denomination is specified in comment, index counts nonzero denominations. Extremal search not a polynomial formula; next derive structural optimal basis classification including n1span2. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Restricted additive2-basis span exactly twice maximal denomination is specified in comment, index counts nonzero denominations. Extremal search not a polynomial formula; next derive structural optimal basis classification including n1span2. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006638.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Restricted additive2-basis span exactly twice maximal denomination is specified in comment, index counts nonzero denominations. Extremal search not a polynomial formula; next derive structural optimal basis classification including n1span2. Bounded screen unresolved.",
+        "next_test": "Restricted additive2-basis span exactly twice maximal denomination is specified in comment, index counts nonzero denominations. Extremal search not a polynomial formula; next derive structural optimal basis classification including n1span2. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006638.seq",
+          "sha256": "89d07fefbeb5766acea729a8f3cd3557575a555458ab211cead6f146681abd7c"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006641",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006641",
+        "sequence_identity": "Class number of forms with discriminant -A003657(n), or equivalently class number of imaginary quadratic field with discriminant -A003657(n).",
+        "mathematical_class": "Class number of forms with discriminant -A003657(n), or equivalently class number of imaginary quadratic field with discriminant -A003657(n).",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "scope": "Imaginary quadratic class numbers indexed by ordered fundamental discriminant family, not modular variable or s in L(s,chi_D).6643 squarefree1/2mod4 restriction explicit. Next normalize discriminant-rank and seek coefficient-index kernel; Dirichlet class-number formula alone insufficient. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Imaginary quadratic class numbers indexed by ordered fundamental discriminant family, not modular variable or s in L(s,chi_D).6643 squarefree1/2mod4 restriction explicit. Next normalize discriminant-rank and seek coefficient-index kernel; Dirichlet class-number formula alone insufficient. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006641.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Imaginary quadratic class numbers indexed by ordered fundamental discriminant family, not modular variable or s in L(s,chi_D).6643 squarefree1/2mod4 restriction explicit. Next normalize discriminant-rank and seek coefficient-index kernel; Dirichlet class-number formula alone insufficient. Bounded screen unresolved.",
+        "next_test": "Imaginary quadratic class numbers indexed by ordered fundamental discriminant family, not modular variable or s in L(s,chi_D).6643 squarefree1/2mod4 restriction explicit. Next normalize discriminant-rank and seek coefficient-index kernel; Dirichlet class-number formula alone insufficient. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006641.seq",
+          "sha256": "2ab3c0ad2169f4b4151eeca1df1118fadfc0887e930d9d5aadc38b211439c3fa"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006643",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006643",
+        "sequence_identity": "Class number of quadratic field with discriminant -4n as n runs through A089269: squarefree numbers congruent to 1 or 2 mod 4.",
+        "mathematical_class": "Class number of quadratic field with discriminant -4n as n runs through A089269: squarefree numbers congruent to 1 or 2 mod 4.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            4,
+            4
+          ],
+          "scope": "Imaginary quadratic class numbers indexed by ordered fundamental discriminant family, not modular variable or s in L(s,chi_D).6643 squarefree1/2mod4 restriction explicit. Next normalize discriminant-rank and seek coefficient-index kernel; Dirichlet class-number formula alone insufficient. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Imaginary quadratic class numbers indexed by ordered fundamental discriminant family, not modular variable or s in L(s,chi_D).6643 squarefree1/2mod4 restriction explicit. Next normalize discriminant-rank and seek coefficient-index kernel; Dirichlet class-number formula alone insufficient. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006643.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Imaginary quadratic class numbers indexed by ordered fundamental discriminant family, not modular variable or s in L(s,chi_D).6643 squarefree1/2mod4 restriction explicit. Next normalize discriminant-rank and seek coefficient-index kernel; Dirichlet class-number formula alone insufficient. Bounded screen unresolved.",
+        "next_test": "Imaginary quadratic class numbers indexed by ordered fundamental discriminant family, not modular variable or s in L(s,chi_D).6643 squarefree1/2mod4 restriction explicit. Next normalize discriminant-rank and seek coefficient-index kernel; Dirichlet class-number formula alone insufficient. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006643.seq",
+          "sha256": "92a099ab1ca6d29e785cdd96df9b15fe49519b69c13d8424bb2a693b5366a023"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006644",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006644",
+        "sequence_identity": "Indices of records in Landau's function A000793.",
+        "mathematical_class": "Indices of records in Landau's function A000793.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "scope": "Record positions in Landau permutation-order function include0; continuation of Landau itself would not analytically invert record ranking. Next classify extremal prime-power transition/counting mechanism. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Record positions in Landau permutation-order function include0; continuation of Landau itself would not analytically invert record ranking. Next classify extremal prime-power transition/counting mechanism. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006644.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Record positions in Landau permutation-order function include0; continuation of Landau itself would not analytically invert record ranking. Next classify extremal prime-power transition/counting mechanism. Bounded screen unresolved.",
+        "next_test": "Record positions in Landau permutation-order function include0; continuation of Landau itself would not analytically invert record ranking. Next classify extremal prime-power transition/counting mechanism. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006644.seq",
+          "sha256": "8ef367a814ecbbdbaf5128959fe462372a5c0c9c47e6817371e39dbb2825c5c9"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006645",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Sum(r: Q(r)=0, Sum(j=1..m_r, c(r,j)*binomial(z-0+j-1,j-1)*exp(-(z-0)*Log(r)))); Q(x)=(-x**2 - 2*x + 1)**2; N(x)=x**2; H_r(x)=(1-x/r)^m_r*N(x)/Q(x); c(r,j)=(-r)^(m_r-j)*H_r^(m_r-j)(r)/(m_r-j)!",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A006645",
+        "sequence_identity": "Self-convolution of Pell numbers (A000129).",
+        "mathematical_class": "rational",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            1,
+            4,
+            14,
+            44,
+            131,
+            376
+          ],
+          "scope": "Pell self-convolution has exact proper rational GF x²/(1-2x-x²)², repeated poles and a0=a1=0 retained. Partial-fraction coefficient proof is all-index, not an assumed convolution for complex upper limits."
+        },
+        "explicit_continuation_formula": "Sum(r: Q(r)=0, Sum(j=1..m_r, c(r,j)*binomial(z-0+j-1,j-1)*exp(-(z-0)*Log(r)))); Q(x)=(-x**2 - 2*x + 1)**2; N(x)=x**2; H_r(x)=(1-x/r)^m_r*N(x)/Q(x); c(r,j)=(-r)^(m_r-j)*H_r^(m_r-j)(r)/(m_r-j)!",
+        "analytic_domain_and_branches": "Entire; binomial has fixed nonnegative lower index; Log(r)=log|r|+i*Arg(r), Arg in(-pi,pi], including upper negative log.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Pell self-convolution has exact proper rational GF x²/(1-2x-x²)², repeated poles and a0=a1=0 retained. Partial-fraction coefficient proof is all-index, not an assumed convolution for complex upper limits.",
+        "proof_references": [
+          "shared-proofs.md#rational"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 6,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006645.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Sum(r: Q(r)=0, Sum(j=1..m_r, c(r,j)*binomial(z-0+j-1,j-1)*exp(-(z-0)*Log(r)))); Q(x)=(-x**2 - 2*x + 1)**2; N(x)=x**2; H_r(x)=(1-x/r)^m_r*N(x)/Q(x); c(r,j)=(-r)^(m_r-j)*H_r^(m_r-j)(r)/(m_r-j)!",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pell self-convolution has exact proper rational GF x²/(1-2x-x²)², repeated poles and a0=a1=0 retained. Partial-fraction coefficient proof is all-index, not an assumed convolution for complex upper limits.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006645.seq",
+          "sha256": "61627f42e15654f47755a3cefc452e43a0323134d509bd4f397829dfa58ee4ae"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006646",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in (exp(z*log(2+sqrt(8)))+exp(z*(log(sqrt(8)-2)+i*pi))-2*exp(z*log(2)))/8",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A006646",
+        "sequence_identity": "Exponential self-convolution of Pell numbers.",
+        "mathematical_class": "binet",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            2,
+            12,
+            64,
+            320,
+            1568,
+            7616
+          ],
+          "scope": "Exponential convolution of Pell numbers follows binomial theorem on fixed Binet roots, giving((2+sqrt8)^z+(2-sqrt8)^z-2^(z+1))/8. Entire fixed logs including upper negative base; actuala0=a1=0 retained."
+        },
+        "explicit_continuation_formula": "(exp(z*log(2+sqrt(8)))+exp(z*(log(sqrt(8)-2)+i*pi))-2*exp(z*log(2)))/8",
+        "analytic_domain_and_branches": "Entire; positive real logs and upper negative log.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Exponential convolution of Pell numbers follows binomial theorem on fixed Binet roots, giving((2+sqrt8)^z+(2-sqrt8)^z-2^(z+1))/8. Entire fixed logs including upper negative base; actuala0=a1=0 retained.",
+        "proof_references": [
+          "shared-proofs.md#binet"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006646.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in (exp(z*log(2+sqrt(8)))+exp(z*(log(sqrt(8)-2)+i*pi))-2*exp(z*log(2)))/8",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exponential convolution of Pell numbers follows binomial theorem on fixed Binet roots, giving((2+sqrt8)^z+(2-sqrt8)^z-2^(z+1))/8. Entire fixed logs including upper negative base; actuala0=a1=0 retained.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006646.seq",
+          "sha256": "dee5fc3f813d8775ea09a129d190bfa15bffc173f3302afa7ac25d10d029a41b"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006647",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006647",
+        "sequence_identity": "Number of graphs with n nodes, n-2 edges and no isolated vertices.",
+        "mathematical_class": "Number of graphs with n nodes, n-2 edges and no isolated vertices.",
+        "actual_offset": "4,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            1,
+            3,
+            6,
+            15,
+            33,
+            83,
+            202
+          ],
+          "scope": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006647.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "next_test": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006647.seq",
+          "sha256": "9a025181b21a60f9a2c82518ccaf1e1003005af0a3a86939a0d14be65f84e2d3"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006648",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006648",
+        "sequence_identity": "Number of graphs with n nodes, n-1 edges and no isolated vertices.",
+        "mathematical_class": "Number of graphs with n nodes, n-1 edges and no isolated vertices.",
+        "actual_offset": "2,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            1,
+            1,
+            2,
+            4,
+            9,
+            20,
+            50,
+            124
+          ],
+          "scope": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006648.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "next_test": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006648.seq",
+          "sha256": "5a9a848dd2fa3b4d53c77c5d5f4fe6b005e8560b1642b62aa115190f07d29f38"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006649",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006649",
+        "sequence_identity": "Number of graphs with n nodes, n edges and no isolated vertices.",
+        "mathematical_class": "Number of graphs with n nodes, n edges and no isolated vertices.",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            0,
+            1,
+            2,
+            5,
+            15,
+            41
+          ],
+          "scope": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006649.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "next_test": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006649.seq",
+          "sha256": "70b6f481940664367e26d358956965b70c718d3997b23db368a9561db45e12d9"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006650",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006650",
+        "sequence_identity": "Number of graphs with n nodes, n+1 edges and no isolated vertices.",
+        "mathematical_class": "Number of graphs with n nodes, n+1 edges and no isolated vertices.",
+        "actual_offset": "4,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            5,
+            20,
+            73,
+            271,
+            974,
+            3507,
+            12487
+          ],
+          "scope": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006650.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "next_test": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006650.seq",
+          "sha256": "7a7f89a5b7d4dc62ab5a15a588b0c9c9cda6ff96a7257474cf2c1d7e7ea90a5a"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006651",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006651",
+        "sequence_identity": "Number of graphs with n nodes, n+2 edges and no isolated vertices.",
+        "mathematical_class": "Number of graphs with n nodes, n+2 edges and no isolated vertices.",
+        "actual_offset": "4,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            4,
+            22,
+            110,
+            515,
+            2272,
+            9777,
+            40752
+          ],
+          "scope": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006651.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "next_test": "Unlabeled sparse graphs with no isolated vertices distinguished by fixed edge excess -2,-1,0,1,2. Source difference identities remove isolated vertices but do not supply size-index kernel. Next derive excess-bivariate species/Burnside transform with actual loweroffset and empty graph convention6649a0=1. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006651.seq",
+          "sha256": "400f558fe2108cb9502c79877a84018639d5528a4485bc12a0e0cf0fb78f9fd8"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006656",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006656",
+        "sequence_identity": "Denominators of expansion of sinh x / sin x.",
+        "mathematical_class": "Denominators of expansion of sinh x / sin x.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            3,
+            3,
+            21,
+            9,
+            11,
+            21,
+            9
+          ],
+          "scope": "Source code specifies denominators of factorial-scaled even EGF coefficients (2n)!*[x^(2n)]sinh(x)/sin(x), not unscaled ordinary expansion. Reduced denominators are arithmetic, even though rational coefficient kernel may have residue continuation. Next separate coefficient-index meromorphic continuation from denominator extraction, retaininga0=1. Bounded screen unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Source code specifies denominators of factorial-scaled even EGF coefficients (2n)!*[x^(2n)]sinh(x)/sin(x), not unscaled ordinary expansion. Reduced denominators are arithmetic, even though rational coefficient kernel may have residue continuation. Next separate coefficient-index meromorphic continuation from denominator extraction, retaininga0=1. Bounded screen unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A006656.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Source code specifies denominators of factorial-scaled even EGF coefficients (2n)!*[x^(2n)]sinh(x)/sin(x), not unscaled ordinary expansion. Reduced denominators are arithmetic, even though rational coefficient kernel may have residue continuation. Next separate coefficient-index meromorphic continuation from denominator extraction, retaininga0=1. Bounded screen unresolved.",
+        "next_test": "Source code specifies denominators of factorial-scaled even EGF coefficients (2n)!*[x^(2n)]sinh(x)/sin(x), not unscaled ordinary expansion. Reduced denominators are arithmetic, even though rational coefficient kernel may have residue continuation. Next separate coefficient-index meromorphic continuation from denominator extraction, retaininga0=1. Bounded screen unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006656.seq",
+          "sha256": "618dbfe39e90bff40b91893e1ee1b9eacb42dc4133e441d4fa3a6ee3d1516912"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "pending_source_records": [
+    {
+      "oeis": "A006639",
+      "review_status": "PENDING",
+      "sequence_identity": "Restricted postage stamp problem.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        3,
+        6,
+        15,
+        24,
+        33,
+        48,
+        63,
+        90
+      ],
+      "reason": "Restricted postage stamp problem omits stamp budget and exact span/parameter definition. Pending Wagstaff table identification; not inferred as3/4stamp cases from firstvalues.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006639.seq",
+        "sha256": "6b402fdbb70505f9a449f3c5b7c36978c56d7f4bf8673f18b81419d19749aa69"
+      }
+    },
+    {
+      "oeis": "A006640",
+      "review_status": "PENDING",
+      "sequence_identity": "Restricted postage stamp problem.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        4,
+        8,
+        24,
+        40,
+        60,
+        88
+      ],
+      "reason": "Restricted postage stamp problem omits stamp budget and exact span/parameter definition. Pending Wagstaff table identification; not inferred as3/4stamp cases from firstvalues.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006640.seq",
+        "sha256": "87a2ae500e9b693fc3d0efc4e3633c864d6a81b0039544c2a8336156efbd4a10"
+      }
+    },
+    {
+      "oeis": "A006642",
+      "review_status": "PENDING",
+      "sequence_identity": "Class number of quadratic field with discriminant -4n+1.",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        3,
+        3,
+        2
+      ],
+      "reason": "Name says field discriminant -4n+1, but not all such integers are fundamental, and actuala7=3 conflicts with interpreting n7 as-27. Pending squarefree/reindexing or order convention from Buell; no screenedNO from vague family.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006642.seq",
+        "sha256": "bb6cdeee42afc4d413d16b5d8b4bcc2290503e3ae98f660ad059aff7e57bedd8"
+      }
+    },
+    {
+      "oeis": "A006652",
+      "review_status": "PENDING",
+      "sequence_identity": "From the graph reconstruction problem.",
+      "actual_offset": "4,2",
+      "first_terms": [
+        1,
+        2,
+        5,
+        11,
+        27,
+        62,
+        152,
+        373
+      ],
+      "reason": "From graph reconstruction problem lacks exact counted property/invariant. Pending Kocay table identification, not screened from finite graph-count-like values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006652.seq",
+        "sha256": "d512267315dae6d6af498c4052d9d6be1f73406b5e9102ea91ba4709fbbcbe45"
+      }
+    },
+    {
+      "oeis": "A006653",
+      "review_status": "PENDING",
+      "sequence_identity": "From the graph reconstruction problem.",
+      "actual_offset": "3,2",
+      "first_terms": [
+        1,
+        2,
+        6,
+        14,
+        36,
+        89,
+        229,
+        599
+      ],
+      "reason": "From graph reconstruction problem lacks exact counted property/invariant. Pending Kocay table identification, not screened from finite graph-count-like values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006653.seq",
+        "sha256": "ee80f64e83245c0ab7dd19add9a86f908f9bf65c0d6728a60a07185794ccf1c0"
+      }
+    },
+    {
+      "oeis": "A006654",
+      "review_status": "PENDING",
+      "sequence_identity": "From the graph reconstruction problem.",
+      "actual_offset": "3,1",
+      "first_terms": [
+        2,
+        6,
+        14,
+        38,
+        97,
+        264,
+        728,
+        2084
+      ],
+      "reason": "From graph reconstruction problem lacks exact counted property/invariant. Pending Kocay table identification, not screened from finite graph-count-like values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006654.seq",
+        "sha256": "2aa2c190c44b30af23a3e27a3777a29801bc026172e8fffd3e611e265ba184a1"
+      }
+    },
+    {
+      "oeis": "A006655",
+      "review_status": "PENDING",
+      "sequence_identity": "From the graph reconstruction problem.",
+      "actual_offset": "4,1",
+      "first_terms": [
+        11,
+        32,
+        87,
+        247,
+        716,
+        2155,
+        6694,
+        21461
+      ],
+      "reason": "From graph reconstruction problem lacks exact counted property/invariant. Pending Kocay table identification, not screened from finite graph-count-like values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006655.seq",
+        "sha256": "0e78963ed491d0efeaf40a9d45813af65650bc2b4d39cefd09104c4ba31334e5"
+      }
+    }
+  ],
+  "new_batch_counts": {
+    "first_pass_screens": 18,
+    "found": 8,
+    "rigorous": 8,
+    "candidate_formulas_awaiting_proof": 0,
+    "unresolved_screens": 10,
+    "failed_obsolete_records": 0,
+    "fully_audited_analyses": 0,
+    "distinguished": 0,
+    "pending_source_failures": 7,
+    "unaudited_literature_and_selection": 18,
+    "new_ranked_leads": 0,
+    "new_manuscript_candidates": 0,
+    "exact_diagnostic_checks": 6
+  },
+  "next_untouched_accession": "A006657",
+  "master_cumulative_totals": null
+}
