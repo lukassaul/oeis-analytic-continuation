@@ -1,0 +1,41 @@
+# Structural proof scope
+
+## polynomial-fourier
+For an exact rational GF with denominator (1-x)^m and possibly (1+x), coefficient extraction uses [x^n](1-x)^-m=binom(n+m-1,m-1), and the latterfactor adds (-1)^n. For A007202 recorded cubic plusparity and A007204 recordedquartic, the reusable symbolic identity sum n^k x^n=(x d/dx)^k(1/(1-x)) simplifies exactly to the sourceGF, proving every n>=0, includingorigin1. Replace (-1)^n byexp(i*pi*z), entire withfixedupperlog. Five coefficient comparisons perrow are indexingdiagnostics, notproofs orindependentlatticeenumeration. No uniquenessclaim.
+
+## gamma-binomial
+B(u,v)=Gamma(u+1)/(Gamma(v+1)Gamma(u-v+1)) matchesbinomial(u,v) atnonnegativeinteger u,v inrange; reciprocalGamma treatsbinomialzero cases byanalytic zeros. For perforationpatterns source exactintegerformula is a(n)=1/n sum_{d|gcd(n,m)}phi(d)binom(qn/d,(n+m)/d). Becausegcd(n,m) dividesfixedm, sum overfixeddivisorsd|m and insert I_d(n)=1/d sum_{j=0}^{d-1}exp(2pi*i*j*n/d). FiniteFourierorthogonality gives1exactlywhen d|n and0otherwise. For allactualn>0 the numeratorGammaargumentsqn/d+1 arepositive; inactive sectors arefinite, with reciprocalGamma zerosallowed. Thus everyinteger identity is preserved, not inferredfromsamples. Gamma numeratorpoles lieamongnonpositive multiples1/24 for q=2,3,4 andd|m,m<=4; removeall suchpoints, including rationalpole0. Thisdomaincontainsi andallactualpositiveindices. FiniteFourierexponentials areentire andrequire no additionalvariablelog. Theprogram's divisor conventionk|b retained evenwhere7229 discussesanalternativetheoreticalcount; no exactpublication ornoveltyclaim.
+
+A007226/7228 separately haveexplicitfull-indexformula(q-1)*binom(qn,n)/(n+1),q=3,4, includingn0=2or3. Gamma quotient(q-1)Gamma(qz+1)/(Gamma(z+2)Gamma((q-1)z+1)) holomorphicRe z>-1/q, no powersorbranches, agreesbyfactorialidentity foralln>=0. This doesnotpatchthe1/zpatternformula at0 or relyonemptydeterminantnormalization.
+
+Allnewrecords remainprovisional forliterature/selection. No arbitraryentireinterpolation, generalnonexistence ormanuscriptclaim. Sources arepinnedfullOEISexports; primaryreferencecontentsnotread unless explicitlynoted.
+
+## super-ballot
+For A007272 duplicationGamma(2z+1)=4^z Gamma(z+1/2)Gamma(z+1)/sqrtpi convertsdefiningfactorialratio to60*4^z Gamma(z+1/2)/(sqrtpi Gamma(z+4)). All n>=0 preserved including10at0;Re z>-1/2 containsi andalln, real log4 fixed. Beta-integralrepresentationisconsistentbut intrinsicselectionnotaudited.
+
+## cyclotomic
+Phi1155hasdistinctprimitive1155throots r_k, gcd(k,1155)=1,constant1,positive degree480. Thus1/Phi1155 properpartialfractions=sum c_k/(1-x/r_k) with c_k=-1/(r_k Phi1155prime(r_k)). Formalgeometriccoefficientidentity provesEVERY n>=0, notonlythe6diagnostics. UsefixedLogr_k=2pi*i*k/1155 and exp(-zLogr_k), finiteentiresumwithF0=1. No zero roots orrepeatedpoles; polynomialgcdcheckedexactly. This is a structuralrational continuation, not arbitraryfiniteFourierfit.
+
+## elementary
+A007283 followsdefining3*2^n, use3exp(zlog2); no secondaryincorrectbinomialsumneeded. A007290 factorialcancellation2binom(n,3)=n(n-1)(n-2)/3 covers requiredn0,1,2zeros. A007291 polynomialp(n)=n(n-1)(11n²-13n+3)/6 coversactualn>=2; exactsum p(n+2)x^n computed by(xd/dx)^k(1/(1-x)) equalsshiftedGF(7+28x+9x²)/(1-x)^5. ThusGFconstant7mapsactualn2, not0. A007310 n=2k+1 gives6k+1,n=2k+2 gives6k+5; these enumerateallpositive1or5mod6 in order. Entireparityexpressionwithfixedupperlog(-1) followsallindices.
+
+## shifted-sech
+X densitysech(pi*t/6)/6 hasMGFsec(3u) for|Re u|<pi/6 byEulerbetaintegral substitution exp(pi*t/3). Complexshifts X+-ia multiplyMGFbyexp(+-iau). Hence difference/(2i) gives sin(au)sec(3u), sum/2 givescos(bu)sec(3u). The recordedmomentfunctional with(a,b)=(1,2) or(2,1) equals eachdefiningEGF atEVERYinteger derivative, includingn0=1 andn1=a. For complexz useexp(zLog(t+-ia)) withprincipalLog, well-definedoffrealaxis, |base|>=a>=1. Oncompactz sets absolutevalueboundedbyconstant*(1+|t|)^M; logarithmicderivativesabsorbedbyslightlyhigherpolynomial. Exponentialsechdecay givesuniformintegrabledominants, soentireF. This is a structuralcomplexmoment, not the nonholomorphic Re/Imofproposedcomplexformula and not arbitraryinterpolation. No uniquenessaudit.
+
+## rational
+Definingorder3recurrence forA007307/7309 witha0=0,a1=1,a2=c givesGFx(1+cx)/(1-x²-x³), c2/4. Denominator simple nonzeroroots (gcdchecked), numeratorproper. Partialfractionsc_r=-P(r)/(rQ'(r)) proveallcoefficientsforalln>=0; finitefixedLogrootpowersgiveentireextension. Initialvaluesandrecurrencealsocharacterizetheintegersequencebyinduction.
+
+## noncrossing-gamma
+ForA007297 sourceexacttwo-steprecurrence is A(n)a(n)+36(n-1)a(n-1)-B(n)a(n-2)=0, A=n(n-1)(3n-4), B=12(3n-8)(3n-1)(3n-7). SetU(n)=4^(n-1)Gamma(3n/2-1)/(Gamma(n/2+1)Gamma(n)), V(n)=4^(n-1)Gamma((3n-1)/2)/(Gamma((n+1)/2)Gamma(n+1)). Gammafunctionalrelationsgive U(n-1)=nV(n)/(3(3n-5)), V(n-1)=nU(n)/(4(3n-4)), U(n-2)=n(n-1)U(n)/(12(3n-4)(3n-8)), V(n-2)=n(n-1)V(n)/(12(3n-5)(3n-7)). Substitution shows coefficients ofU andV vanishidentically (checkedasrationalidentities). Forn>=3 denominatorsnonzero; U(1)-V(1)=1 andU(2)-V(2)=1. Thusallintegersequencevaluesfollowbyrecurrenceinduction, nofit. PossibleGamma numeratorpoles are amongz=k/3,k<=2; reciprocalGammasentire. Removingthesepoints givesholomorphicdomainincludingi andallactualpositiveintegers, real log4.
+
+## shifted-catalan
+ForA007317, Catalanmoments ofMarchenko-PasturY on[0,4] shiftedtoX=1+Y give J(k)=sum_j=0^k binom(k,j)Catalan(j), densitysqrt((5-t)/(t-1))/(2pi) on[1,5]. Sourceactualoffset1 means a(n)=J(n-1), also shownbyGF xM(x)=(1-sqrt((1-5x)/(1-x)))/2; auxiliaryGFadds1 atunused0. RecordedF(z)=J(z-1) matchesa1=1,a2=2, allindicesbybinomialtheorem. Sincepositivecompactintervalboundedaway0 andendpointdensityintegrable, logarithmicparameterderivatives uniformlyboundedoncompactz sets: entire. Sourceoffset0momentformula not blindlyusedatn1.
+
+## quartic-residues
+A007333's four source formulas specify all integer residues, with actual n>=1. The finite Fourier projector I_r(n)=1 if n=r mod4 and 0 otherwise, by the geometric sum. Therefore its polynomial-Fourier sum equals the appropriate quartic at every actual integer. Each summand is entire. No eventual recurrence or initial-value interpolation is needed: the formulas give zero at actual n=1 through8 and 4 at9. These are routine formulas from the pinned entry, not a new proof of Owens' graph bound or a primary-publication audit.
+
+## contracted-cayley
+A007334 defines a(n)=2 n^(n-3) for n>=2 via contracted complete-graph spanning trees. The fixed principal logarithm is analytic on C\(-infinity,0], contains i and every actual integer, and equals real log n at positive n. Thus 2exp((z-3)Log z) recovers every actual term, including n2=1. Offset-zero forest/EGF descriptions use a reindexed sequence and are not imposed here. No uniqueness assertion.
+
+## factorial-subtraction
+A007339 is n!-n^3 for all n>=0. Gamma(z+1)-z^3 is holomorphic in Re z>-1, and Gamma(n+1)=n! by its recurrence and Gamma(1)=1. It recovers a0=1 and all later terms. This is a routine full-index formula with no variable branch or exceptional patch; no selection or novelty audit.
