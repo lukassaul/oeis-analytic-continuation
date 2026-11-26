@@ -1,0 +1,32 @@
+z,x=s.symbols('z x')
+add(7202,'7*(2*z+1)*(2*z^2+2*z+1)/8+exp(i*pi*z)/8','Entire; fixedupperlog(-1)=i*pi.','polynomial-fourier')
+add(7204,'(2*z^2+2*z+1)^2','Entire polynomial.','polynomial-fourier')
+for n,q in [(7226,3),(7228,4)]:add(n,f'{q-1}*Gamma({q}*z+1)/(Gamma(z+2)*Gamma({q-1}*z+1))',f'Holomorphic Re z>-1/{q}; no variablepowerbranch.','gamma-binomial')
+for n,q,m in [(7223,2,2),(7224,2,3),(7225,2,4),(7227,3,2),(7229,4,2)]:
+ ds=s.divisors(m);add(n,f'Sum(d in {ds},phi(d)*I_d(z)*Gamma({q}*z/d+1)/(Gamma((z+{m})/d+1)*Gamma(({q-1}*z-{m})/d+1)))/z; I_d(z)=Sum(j=0..d-1,exp(2*pi*i*j*z/d))/d','Holomorphic C excluding {-k/24:k>=0integer}; containsi andallactualpositiveindices. FixedentireFourierexponentials, Gammaquotients.','gamma-binomial')
+if lo<=7202<=hi:
+ e=7*(2*z+1)*(2*z*z+2*z+1)/8;f=(2*z*z+2*z+1)**2
+ def pgf(p):
+  v=1/(1-x);g=p.expand().coeff(z,0)*v
+  for k in range(1,s.degree(p,z)+1):v=s.cancel(x*s.diff(v,x));g+=p.expand().coeff(z,k)*v
+  return g
+ assert s.cancel(pgf(e)+1/(8*(1+x))-(x**4+10*x**3+20*x*x+10*x+1)/((1-x)**4*(1+x)))==0
+ assert s.cancel(pgf(f)-(1+20*x+54*x*x+20*x**3+x**4)/(1-x)**5)==0
+ for n in [7202,7204,7223,7224,7225,7226,7227,7228,7229]:
+  raw=(R/'sources'/f'A{n:06}.seq').read_text();st=int(next(l[11:] for l in raw.splitlines() if l.startswith('%O')).split(',')[0]);vs=[int(t) for l in raw.splitlines() if l.startswith('%S') for t in l[11:].strip(',').split(',') if t][:5];out=[]
+  for k in range(st,st+len(vs)):
+   if n==7202:a=e.subs(z,k)+s.Rational((-1)**k,8)
+   elif n==7204:a=f.subs(z,k)
+   elif n in [7226,7228]:q=3 if n==7226 else 4;a=(q-1)*s.binomial(q*k,k)/(k+1)
+   else:
+    q,m={7223:(2,2),7224:(2,3),7225:(2,4),7227:(3,2),7229:(4,2)}[n];a=sum(s.totient(d)*s.binomial(q*k//d,(k+m)//d) for d in s.divisors(m) if k%d==0)/k
+   out.append(a)
+  assert out==vs,(n,out,vs);checks[n]=len(vs)
+add(7272,'60*exp(z*log4)*Gamma(z+1/2)/(sqrt(pi)*Gamma(z+4))','Holomorphic Re z>-1/2; real log4.','super-ballot')
+add(7273,'Sum(k=1..1155,gcd(k,1155)=1, -exp(-2*pi*i*k*z/1155)/(r_k*Phi1155prime(r_k))); r_k=exp(2*pi*i*k/1155)','Entire; fixedLog(r_k)=2*pi*i*k/1155, allprimitive roots once.','cyclotomic')
+if lo<=7272<=hi:
+ xx=s.symbols('xx');q=s.cyclotomic_poly(1155,xx);assert s.gcd(q,s.diff(q,xx))==1 and q.subs(xx,0)==1;inv=[s.Integer(1)]
+ for k in range(1,8):inv.append(-sum(q.expand().coeff(xx,j)*inv[k-j] for j in range(1,k+1)))
+ ser=sum(inv[k]*xx**k for k in range(8))
+ for n in [7272,7273]:
+  raw=(R/'sources'/f'A{n:06}.seq').read_text();v=[int(t) for l in raw.splitlines() if l.startswith('%S') for t in l[11:].strip(',').split(',') if t][:6];out=[60*s.factorial(2*k)/(s.factorial(k)*s.factorial(k+3)) if n==7272 else ser.coeff(xx,k) for k in range(6)];assert out==v;checks[n]=6
