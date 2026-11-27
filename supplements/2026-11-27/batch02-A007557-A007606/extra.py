@@ -1,0 +1,31 @@
+z,x=s.symbols('z x')
+add(7518,'z*(z+2)*(2*z-1)/8-3*(1-exp(i*pi*z))/16','Entire; fixed upper negative phase. Actualoffset1.','parity-cubic')
+add(7526,'Integral(t=0..infinity,(exp(z*log(1+t))-1)*exp(-t)dt)','Entire; real log(1+t), supportbase>=1.','shifted-exponential')
+add(7531,'z*(z-1)*(z-2)','Entire polynomial.','polynomial')
+add(7533,'25*z^2+14*z+2','Entire polynomial.','polynomial')
+add(7555,'Sum(k>=0,(k+1)*q^k/A^2*exp(z*log(sqrt2*(k+1)-1))); A=(1+sqrt2)/2,q=(sqrt2-1)^2','Entire; positive real bases >=sqrt2-1; real logarithms.','geometric-moments')
+add(7556,'Gamma(8*z+1)/(Gamma(z+1)*Gamma(7*z+2))','Holomorphic Re z>-1/8; no variable powers.','fuss-catalan')
+for a in [7518,7526,7531,7533,7556]:
+ if not lo<=a<=hi:continue
+ raw=(R/'sources'/f'A{a:06}.seq').read_text();st=int(next(l[11:] for l in raw.splitlines() if l.startswith('%O')).split(',')[0]);vs=[int(t) for l in raw.splitlines() if l.startswith('%S') for t in l[11:].strip(',').split(',') if t][:5];out=[]
+ for n in range(st,st+len(vs)):
+  v=n*(n+2)*(2*n-1)//8 if a==7518 else sum(s.binomial(n,k)*s.factorial(k) for k in range(1,n+1)) if a==7526 else n*(n-1)*(n-2) if a==7531 else 25*n*n+14*n+2 if a==7533 else s.binomial(8*n,n)/(7*n+1)
+  out.append(v)
+ assert out==vs,(a,out,vs);checks[a]=len(vs)
+B='B(w)=(exp(w*log(phi))-exp(w*(log(-psi)+i*pi)))/sqrt5, phi=(1+sqrt5)/2, psi=(1-sqrt5)/2'
+add(7559,'exp(z*log3)*Gamma(z+1/3)/Gamma(1/3)','Holomorphic Re z>-1/3; real log3.','gamma-product')
+add(7566,'2*Integral(t=0..infinity,exp(-t)*exp(z*log(1+2*t))dt)-2*z-1','Entire; positivebase>=1, real log.','affine-exponential')
+add(7570,'B(B(z)); '+B,'Entire; samefixeduppernegativeBinetlog inbothcompositions.','binet')
+add(7572,'(7*exp(z*log4)+18*exp(i*pi*z))/5','Entire; real log4, fixeduppernegativephase.','finite-powers')
+add(7574,'Sum(r:Q(r)=0,Sum(j=1..m_r,c_rj*binom(z+j-1,j-1)*exp(-z*Log(r)))); Q=(x-1)^2*(x²+x-1)^2,N=-x*(-1+x+x²-x³-x4+2*x5), P=N+2Q; P/Q=Sum c_rj/(1-x/r)^j','Entire; fixedprincipalLogroots; m_r=2; actualn>=1, quotientconstantignoredonlyatauxiliary0.','repeated-rational')
+for a,f in [(7581,'(exp(z*log2)+1)*(exp(z*log2)+2)/6'),(7582,'exp((z-1)*log2)*(1+exp(z*log2))'),(7583,'(2*exp(z*log4)+1)/3')]:add(a,f,'Entire; realpositivebaselogs.','finite-powers')
+for a,f in [(7584,'z*(z+1)*(7*z-4)/6'),(7585,'z*(z+1)*(8*z-5)/6'),(7586,'z*(z+1)*(3*z-2)/2'),(7587,'z*(z+1)*(10*z-7)/6'),(7588,'z*(2*z²-1)'),(7590,'(2*z²+exp(i*pi*z)-1)/4')]:add(a,f,'Entire polynomial orfixedparityFourier; actuala0=0.','figurate')
+add(7595,'(C(z)+(1-exp(i*pi*z))*C((z-1)/2)/2)/2; C(w)=exp(w*log4)*Gamma(w+1/2)/(sqrt(pi)*Gamma(w+2))','Holomorphic C minus nonpositive realaxis; containsi/allactualn>=1, real log4.','catalan-parity')
+add(7598,'B(z)^2; '+B,'Entire; fixeduppernegativeBinetlog.','binet')
+if lo<=7559<=hi:
+ for a in [7559,7566,7570,7572,7581,7582,7583,7584,7585,7586,7587,7588,7590,7595,7598]:
+  raw=(R/'sources'/f'A{a:06}.seq').read_text();st=int(next(l[11:] for l in raw.splitlines() if l.startswith('%O')).split(',')[0]);vs=[int(t) for l in raw.splitlines() if l.startswith('%S') for t in l[11:].strip(',').split(',') if t][:5];out=[]
+  for n in range(st,st+len(vs)):
+   v=s.prod(3*k+1 for k in range(n)) if a==7559 else 2*sum(s.binomial(n,k)*2**k*s.factorial(k) for k in range(n+1))-2*n-1 if a==7566 else s.fibonacci(s.fibonacci(n)) if a==7570 else s.Rational(7*4**n+18*(-1)**n,5) if a==7572 else s.Rational((2**n+1)*(2**n+2),6) if a==7581 else s.Rational(2)**(n-1)*(1+2**n) if a==7582 else s.Rational(2*4**n+1,3) if a==7583 else s.Rational(n*(n+1)*((a-7577)*n-(a-7580)),6) if a in [7584,7585,7586,7587] else n*(2*n*n-1) if a==7588 else n*n//2 if a==7590 else (s.catalan(n)+(s.catalan((n-1)//2) if n%2 else 0))/2 if a==7595 else s.fibonacci(n)**2
+   out.append(v)
+  assert out==vs,(a,out,vs);checks[a]=5
