@@ -1,0 +1,62 @@
+# Shared structural arguments — breadth-first-v1
+These arguments extend exact identities in the pinned official entries, not independent combinatorial enumeration. Literature and intrinsic selection remain unassessed.
+
+## parity-cubic
+For n even, n(n+2)(2n-1) is divisible by8. For odd n it is3 modulo8 (checking n modulo8 suffices). Subtracting3(1-(-1)^n)/16 therefore gives exactly the defining floor for every integer n>=1. Replace(-1)^n with exp(i*pi*z); the polynomial/Fourier formula is entire and gives a1=0. The printed GF has an offset issue and is not used.
+
+## shifted-exponential
+The integral for A007526 is locally normally convergent for all z: base1+t>=1 and the exponential density dominates every fixed power and log derivative. Finite binomial expansion gives int((1+t)^n-1)e^-t dt=sum_(k=1..n)binom(n,k)k!, exactly the source formula, including n0=0. No isolated initial adjustment. Equivalently integration by parts gives the defining recurrence with origin0.
+
+## polynomial
+A007531 and A007533 are defined by the recorded polynomials at every actual index; algebraic expansion proves equality. A007531 includes zeros0,1,2; its correct GF is6x³/(1-x)^4, not the shifted printed6x². A007533 includes a0=2. Both are entire.
+
+## geometric-moments
+For A007555 write cosh(x/sqrt2)-sqrt2*sinh(x/sqrt2)=A exp(-x/sqrt2)(1-q exp(sqrt2*x)), A=(1+sqrt2)/2,q=(sqrt2-1)^2. Its EGF is A^-2 exp((sqrt2-1)x) sum_(k>=0)(k+1)q^k exp(sqrt2*k*x). This expansion is locally uniform near0, so differentiation proves every integer moment, including n0=1 since A(1-q)=1. Each base sqrt2(k+1)-1 is positive and bounded below by sqrt2-1>0. Geometric decay in k dominates all powers/log derivatives on compact z sets, proving an entire complex-index moment sum with real logs. Branch prescription does not imply uniqueness.
+
+## fuss-catalan
+For A007556 the exact defining count is binom(8n,n)/(7n+1). Factorial cancellation gives Gamma(8n+1)/(Gamma(n+1)Gamma(7n+2)) for all n>=0, including origin1. Gamma numerator has no poles in Re z>-1/8 and reciprocal Gamma factors are entire. Hence the recorded quotient is holomorphic there, containing i and every actual integer. No claim of intrinsic selection.
+
+## gamma-product
+A007559 product of3k+1 is3^n Gamma(n+1/3)/Gamma(1/3) by Gamma recurrence, including emptyproduct1. Real log3; no numerator poles Re z>-1/3.
+
+## affine-exponential
+For A007566 letu=(a+2n+1)/2. Its source recurrence givesu_n=2n*u_(n-1)+1, u0=1. Integration by parts shows int_0inf e^-t(1+2t)^n dt has precisely these initials and recurrence. Compact domination by exp(-t) times fixed powers/logs of1+2t proves entire dependence. Hence2u(z)-2z-1 matches every n>=0, includinga0=1, with no floor or arbitrary patch.
+
+## binet
+Fix B(z) with phi positive real log and psi negative log=log(-psi)+i*pi. It is entire and matches all nonnegative Fibonacci integers by the recurrence/initials. CompositionB(B(z)) for A007570 and squareB(z)^2 for A007598 are entire and recover all actual integers, includinga0=0. No uniqueness asserted.
+
+## finite-powers
+A007572,7581,7582,7583 defining exact expressions are finite sums/products of positive-base powers and fixed(-1)^n phase. Replace these by exp(z real-log-base) or exp(i*pi*z). Algebraic equality at all integers proves matching, including actual origins5,1,1,1 respectively. Entire, no transient.
+
+## repeated-rational
+A007574 source exact rational GF has numeratorN and denominatorQ ofequal degree6, quotient-2. Subtracting this constant leavesP=N+2Q proper. All actual indices>=1 are therefore unchanged. Q has three distinct nonzero roots, each multiplicity2. Partial fractions define constantsc_rj uniquely by P/Q=sum c_rj/(1-x/r)^j. The binomial series gives coefficients c_rj binom(n+j-1,j-1)r^-n for every n>=0. Its binomial is a polynomial inj-1=0or1; fixedprincipalrootlogs give an entire sum. No required initial term is discarded because the only affected coefficient is auxiliaryn0 outside the actual sequence.
+
+## figurate
+A007584–7587 are defined by the recorded cubic polynomials for all n>=0; A007588 is n(2n²-1). Algebraic substitution therefore proves all-index matching, including origin0. A007590 floor(n²/2) equals(2n²+(-1)^n-1)/4 since squares are0or1mod2. Replace its parity factor by fixedexp(i*pi*z); all functions are entire. Samples do not supply proof.
+
+## catalan-parity
+C(w)=4^w Gamma(w+1/2)/(sqrt(pi)Gamma(w+2)) equals Catalan(k) for every k>=0. A007595 has actualn>=1; the factor(1-exp(i*pi*z))/2 selects odd n and kills even n. At all positive integers bothC(n)andC((n-1)/2)are finite, so the sourceparityidentity yields the recorded formula exactly. All possible numerator poles of theseGamma terms lie on the nonpositive realaxis; remove that ray to obtain a domain containingi and every actual positive index. Real log4 fixes powers. No selection theorem.
+
+## gamma-plus
+A007611 is exactlyn!+2^n for all n>=0. Gamma recurrence givesGamma(n+1)=n!, so the recorded expression matches all integer indices including origin2. HolomorphicRe z>-1, real log2; includesi. No uniqueness audit.
+
+## digital-cycle
+For A007612 iteration residuesmod9 are1,2,4,8,7,5andreturn1after6steps, with digitalroots those exactnonzeroresidues. Sum of increments27, divisibleby9, so induction proves a(6k+r+1)=27k+c_r, c=[1,2,4,8,16,23]for allk>=0. The fixed6-Fourier projectors equal residueindicators at integers by geometric sums. Therefore their affine combination is entire and matches every actual index>=1, includingseed1; this is an exactfinite-stateproof, not a fittedperiod. Digitalrootnever0or9onthisorbit. No interpolationtransient.
+
+## multifactorial
+For m=3or4, n=mk+r. At r0, n!_m=m^k Gamma(k+1), including n0=1. At r>0 the product r(r+m)...(r+mk)=m^(k+1)Gamma(k+1+r/m)/Gamma(r/m). In both cases this is Gamma(n/m+1)m^(n/m)d_r with recordedd0=1,dr=m^(1-r/m)/Gamma(r/m). FiniteFourierprojectors select the exact residue for every integern>=0. All sectors share numeratorGamma(z/m+1), so are regular Re z>-m, includingi and actualintegerseeds. Real logm; no arbitrary zero-sector patch.
+
+## pell-powers
+A007667's exact source exponential formula uses positive reciprocal bases sqrt3+-sqrt2. It is entire with real logs. Equivalently its characteristic roots are1,98+-sqrt(9600); the stated recurrence99(a(n-1)-a(n-2))+a(n-3) and the same first threevalues prove all actualindices>=1 by induction. It is not applied at an invented requiredn0.
+
+## gamma-polynomial
+A007680/81 are exactly(2n+1)^r n!,r=1,2, alln>=0. Gammafunctionalidentity gives the recorded polynomialGamma holomorphic Re z>-1, includingorigin1andi.
+
+## barnes-product
+Usebinom(2k,k)=4^kGamma(k+1/2)/(sqrtpi Gamma(k+1)). Multiplyingk1..n and BarnesG(w+1)=Gamma(w)G(w),G(1)=G(2)=1 gives2^(n(n+1))pi^(-n/2)G(n+3/2)/(G(3/2)G(n+2)), including emptyproduct1. G(z+2)hasnozeros Re z>-2; constantspositive and logsreal. This meromorphic quotient is holomorphicthere and containsi/allactualn>=0. No fractional square root ofGornewuniqueness theorem.
+
+## gamma-product-four
+A007696 product(4k+1),k0..n-1 is4^nGamma(n+1/4)/Gamma(1/4) byGamma recurrence, includingempty1. Holomorphic Re z>-1/4; real log4. This is different from quadruplefactorial over allresidues.
+
+## rational-four
+A007698 exactrecurrence and firstfouractualterms imply its sourceGF N/Q. DegreeN=degreeQ=4, quotient-5/11, soP=N+5Q/11proper and affects onlyauxiliaryn0. Q(0)=1 andexactgcd(Q,Q')=1, so simple nonzeropolesr. Partialfractions yieldcoefficient -P(r)/(rQ'(r))*r^-n for every actualn>=1. FixedprincipalLogroots yieldentireformula. ThisdoesnotapplyA007699, explicitlydifferentafter1402agreements. No fitted recurrencepromotion.
