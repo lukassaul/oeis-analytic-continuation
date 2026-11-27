@@ -1,0 +1,2825 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-11-27",
+  "entries": [
+    {
+      "oeis": "A007857",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in 2*Gamma(3*z-2)/(Gamma(z+1)*Gamma(2*z-1))-Gamma(2*z-1)/(Gamma(z)*Gamma(z+1))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007857",
+        "sequence_identity": "Number of independent sets in rooted plane trees on n nodes.",
+        "mathematical_class": "plane-gamma",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            8,
+            37,
+            184,
+            959,
+            5172,
+            28641
+          ],
+          "scope": "Exact source a(n+1)=2 binom(3n,n)/(n+1)-Catalan(n) gives Gamma quotients at actual offset1; domain slit real<=2/3 contains i and all required indices. All-index factorial identity, first1 retained, routine."
+        },
+        "explicit_continuation_formula": "2*Gamma(3*z-2)/(Gamma(z+1)*Gamma(2*z-1))-Gamma(2*z-1)/(Gamma(z)*Gamma(z+1))",
+        "analytic_domain_and_branches": "Holomorphic C minus realray(-infinity,2/3]; includesi andactualn>=1.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Exact source a(n+1)=2 binom(3n,n)/(n+1)-Catalan(n) gives Gamma quotients at actual offset1; domain slit real<=2/3 contains i and all required indices. All-index factorial identity, first1 retained, routine.",
+        "proof_references": [
+          "shared-proofs.md#plane-gamma"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007857.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in 2*Gamma(3*z-2)/(Gamma(z+1)*Gamma(2*z-1))-Gamma(2*z-1)/(Gamma(z)*Gamma(z+1))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exact source a(n+1)=2 binom(3n,n)/(n+1)-Catalan(n) gives Gamma quotients at actual offset1; domain slit real<=2/3 contains i and all required indices. All-index factorial identity, first1 retained, routine.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007857.seq",
+          "sha256": "67bfc1b0c7bf7b3c51b2baca334af9a4eb3d6f5a6bb60404a97bc9d7a3916d42"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007858",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007858",
+        "sequence_identity": "G.f. is 1 - 1/f(x), where f(x) = 1+x+3*x^2+9*x^3+32*x^4+... is 1/x times g.f. for A063020.",
+        "mathematical_class": "G.f. is 1 - 1/f(x), where f(x) = 1+x+3*x^2+9*x^3+32*x^4+... is 1/x times g.f. for A063020.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            4,
+            13,
+            44,
+            164,
+            636,
+            2559
+          ],
+          "scope": "Exact reciprocal-GF and polynomial-coefficient recurrence supply integer definition with first1,2,4,13. D-finite GF variable not coefficient index. Tried rational/Gamma templates; next selected reciprocal-kernel/Hankel index representation including actual offset1, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Exact reciprocal-GF and polynomial-coefficient recurrence supply integer definition with first1,2,4,13. D-finite GF variable not coefficient index. Tried rational/Gamma templates; next selected reciprocal-kernel/Hankel index representation including actual offset1, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007858.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exact reciprocal-GF and polynomial-coefficient recurrence supply integer definition with first1,2,4,13. D-finite GF variable not coefficient index. Tried rational/Gamma templates; next selected reciprocal-kernel/Hankel index representation including actual offset1, bounded unresolved.",
+        "next_test": "Exact reciprocal-GF and polynomial-coefficient recurrence supply integer definition with first1,2,4,13. D-finite GF variable not coefficient index. Tried rational/Gamma templates; next selected reciprocal-kernel/Hankel index representation including actual offset1, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007858.seq",
+          "sha256": "9787bfc9714bdbf062f6220687c016889b6a5b023b7f22850f5d1740b1d59bee"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007860",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007860",
+        "sequence_identity": "Maximal matchings in rooted plane trees on n nodes.",
+        "mathematical_class": "Maximal matchings in rooted plane trees on n nodes.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            4,
+            12,
+            44,
+            175,
+            718,
+            3052
+          ],
+          "scope": "Maximal-matchings plane trees have explicit degree7 algebraic GF with branch fixed by initial1. Candidate algebraic coefficient Mellin/Hankel kernel; branch cuts, domain and full-index proof deferred, noFi."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Maximal-matchings plane trees have explicit degree7 algebraic GF with branch fixed by initial1. Candidate algebraic coefficient Mellin/Hankel kernel; branch cuts, domain and full-index proof deferred, noFi.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007860.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "G.f. f(x) satisfies f(x)^7 - (6+x) * f(x)^6 + (15+6*x) * f(x)^5 + (x^2-15*x-20) * f(x)^4 - (2*x^2-20*x-15) * f(x)^3 - (15*x+6) * f(x)^2 + (2*x^2+6*x+1) * f(x) + x^4 - x^2 - x = 0 [from Klazar]. - _Sean A. Irvine_, Feb 07 2018; Maximal-matchings plane trees have explicit degree7 algebraic GF with branch fixed by initial1. Candidate algebraic coefficient Mellin/Hankel kernel; branch cuts, domain and full-index proof deferred, noFi.",
+        "attempted_methods": "Maximal-matchings plane trees have explicit degree7 algebraic GF with branch fixed by initial1. Candidate algebraic coefficient Mellin/Hankel kernel; branch cuts, domain and full-index proof deferred, noFi.",
+        "next_test": "Maximal-matchings plane trees have explicit degree7 algebraic GF with branch fixed by initial1. Candidate algebraic coefficient Mellin/Hankel kernel; branch cuts, domain and full-index proof deferred, noFi.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007860.seq",
+          "sha256": "1bde92b9378f2f646215fbd2eb40f9acc31199c6aa1a4e37cb4c56ac1941b56b"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007861",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007861",
+        "sequence_identity": "Mahonian statistics on S_n which split (a(n)=n!.a(n-1)^n).",
+        "mathematical_class": "Mahonian statistics on S_n which split (a(n)=n!.a(n-1)^n).",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            48,
+            127401984,
+            4027747178726102955105561756869669557370880
+          ],
+          "scope": "Mahonian-statistic recurrence a(n)=n!*a(n-1)^n, seed1, implies log(a(n))/n!=sum log(k!)/k! over finite range. Nonlinear size recurrence not Gamma interpolation. Next selected incomplete factorial-log kernel with seed, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Mahonian-statistic recurrence a(n)=n!*a(n-1)^n, seed1, implies log(a(n))/n!=sum log(k!)/k! over finite range. Nonlinear size recurrence not Gamma interpolation. Next selected incomplete factorial-log kernel with seed, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007861.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Mahonian-statistic recurrence a(n)=n!*a(n-1)^n, seed1, implies log(a(n))/n!=sum log(k!)/k! over finite range. Nonlinear size recurrence not Gamma interpolation. Next selected incomplete factorial-log kernel with seed, bounded unresolved.",
+        "next_test": "Mahonian-statistic recurrence a(n)=n!*a(n-1)^n, seed1, implies log(a(n))/n!=sum log(k!)/k! over finite range. Nonlinear size recurrence not Gamma interpolation. Next selected incomplete factorial-log kernel with seed, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007861.seq",
+          "sha256": "35bf685bdce67d14545fc8b9f2a41ff1ba08c5250e1de6f2de2d5632c62b8127"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007862",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007862",
+        "sequence_identity": "Number of triangular numbers that divide n.",
+        "mathematical_class": "Number of triangular numbers that divide n.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "scope": "Triangular divisors of n; exact divisor-pair condition d divides2n and d+1 divides2n gives foothold, a1=1. Divisor/GF parameter not integer argument. Next selected Perron kernel with divisibility and first1, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Triangular divisors of n; exact divisor-pair condition d divides2n and d+1 divides2n gives foothold, a1=1. Divisor/GF parameter not integer argument. Next selected Perron kernel with divisibility and first1, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007862.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Triangular divisors of n; exact divisor-pair condition d divides2n and d+1 divides2n gives foothold, a1=1. Divisor/GF parameter not integer argument. Next selected Perron kernel with divisibility and first1, bounded unresolved.",
+        "next_test": "Triangular divisors of n; exact divisor-pair condition d divides2n and d+1 divides2n gives foothold, a1=1. Divisor/GF parameter not integer argument. Next selected Perron kernel with divisibility and first1, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007862.seq",
+          "sha256": "633959f50fbdcba5c7283789aeabbae2f3666a2eeff42ee6bbf30ab0eafe543c"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007863",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007863",
+        "sequence_identity": "Number of hybrid binary trees with n internal nodes.",
+        "mathematical_class": "Number of hybrid binary trees with n internal nodes.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            2,
+            7,
+            31,
+            154,
+            820,
+            4575,
+            26398
+          ],
+          "scope": "Hybrid binary trees cubic GF and terminating 3F2(-n,n+1,n+2;1,3/2;-1/4) supply candidate. Complex nonterminating series domain and analytic parameter singularities require audit including a0=1. No verified continuation/Fi from finite termination alone."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Hybrid binary trees cubic GF and terminating 3F2(-n,n+1,n+2;1,3/2;-1/4) supply candidate. Complex nonterminating series domain and analytic parameter singularities require audit including a0=1. No verified continuation/Fi from finite termination alone.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007863.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "G.f. A(x) satisfies: x^2*A(x)^3 + x*A(x)^2 + (-1+x)*A(x) + 1 = 0.\na(n) = 3F2({-n, n+1, n+2 } ; {1, 3/2})( -(1/4) ). - _Olivier Gérard_, Apr 23 2009\na(n) = (1/(n+1))*Sum_{k=0..n} binomial(n+k,n)*binomial(n+k+1,n-k). - _Vladimir Kruchinin_, Dec 24 2010\nG.f.: A(x) = exp( Sum_{n>=1} [Sum_{k=0..n} C(n,k)^2*A(x)^k] * x^n/n ). - _Paul D. Hanna_, Feb 13 2011\nThe formal inverse of the g.f. A(x) is (sqrt(5*x^2 - 2*x + 1) - (1+x))/(2*x^2). - _Paul D. Hanna_, Aug 21 2012\nThe radius of convergence of g.f. A(x) is r = 0.1407810125... with A(r) = 2.1107712092... such that y=A(r) satisfies 5*y^3 - 12*y^2 + 4*y - 2 = 0. - _Paul D. Hanna_, Aug 21 2012\nD-finite with recurrence: 45*n*(n+1)*a(n) - 2*n*(157*n-71)*a(n-1) + 12*(-3*n^2+15*n-14)*a(n-2) + 2*(-14*n^2+43*n-21)*a(n-3) - 4*(n-3)*(2*n-7)*a(n-4) = 0. - _R. J. Mathar_, Jun 03 2014\nRecurrence (of order 3): 5*n*(n+1)*(35*n-62)*a(n) = 6*n*(210*n^2 - 477*n + 181)*a(n-1) - 4*n*(35*n^2 - 132*n + 115)*a(n-2) + 2*(n-2)*(2*n-5)*(35*n-27)*a(n-3). - _Vaclav Kotesovec_, Jul 11 2014\na(n) ~ sqrt((s*(1+s+2*r*s^2))/(1+3*r*s)) / (2*sqrt(Pi) * r^n * n^(3/2)), where r = 52/(3*(181 + 105*sqrt(105))^(1/3)) - 1/6*(181 + 105*sqrt(105))^(1/3) + 1/3 = 0.1407810125885522212..., s = 1/15*(12 + (1323 - 105*sqrt(105))^(1/3) + (21*(63 + 5*sqrt(105)))^(1/3)) = 2.110771209224758867... . - _Vaclav Kotesovec_, Jul 11 2014; Hybrid binary trees cubic GF and terminating 3F2(-n,n+1,n+2;1,3/2;-1/4) supply candidate. Complex nonterminating series domain and analytic parameter singularities require audit including a0=1. No verified continuation/Fi from finite termination alone.",
+        "attempted_methods": "Hybrid binary trees cubic GF and terminating 3F2(-n,n+1,n+2;1,3/2;-1/4) supply candidate. Complex nonterminating series domain and analytic parameter singularities require audit including a0=1. No verified continuation/Fi from finite termination alone.",
+        "next_test": "Hybrid binary trees cubic GF and terminating 3F2(-n,n+1,n+2;1,3/2;-1/4) supply candidate. Complex nonterminating series domain and analytic parameter singularities require audit including a0=1. No verified continuation/Fi from finite termination alone.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007863.seq",
+          "sha256": "9585ce2b1fcc77cf3d4a62e5a56b50134aed38cc401db09de50d18876c2da4f2"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007865",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007865",
+        "sequence_identity": "Number of sum-free subsets of {1, ..., n}.",
+        "mathematical_class": "Number of sum-free subsets of {1, ..., n}.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            2,
+            3,
+            6,
+            9,
+            16,
+            24,
+            42
+          ],
+          "scope": "Sum-free subsets of1..n, including repeated summands in forbidden x+y=z, empty subset counted at0. Parity exponential asymptotics not identity. Next exact subset/cluster kernel with a0=1, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Sum-free subsets of1..n, including repeated summands in forbidden x+y=z, empty subset counted at0. Parity exponential asymptotics not identity. Next exact subset/cluster kernel with a0=1, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007865.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Sum-free subsets of1..n, including repeated summands in forbidden x+y=z, empty subset counted at0. Parity exponential asymptotics not identity. Next exact subset/cluster kernel with a0=1, bounded unresolved.",
+        "next_test": "Sum-free subsets of1..n, including repeated summands in forbidden x+y=z, empty subset counted at0. Parity exponential asymptotics not identity. Next exact subset/cluster kernel with a0=1, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007865.seq",
+          "sha256": "dbfef1b924f2058971646a0673653dc48b1aa85b709b90629c132c9d84637d3d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007868",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in (Gamma(z+1)+Integral(t in R,exp(z*Log(1+t))*exp(-t²/2)/sqrt(2*pi)dt))/2",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007868",
+        "sequence_identity": "Number of inverse pairs of elements in symmetric group S_n, or pairs of total orders on n nodes (average of A000085 and A000142).",
+        "mathematical_class": "involution-normal",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            2,
+            5,
+            17,
+            73,
+            398,
+            2636
+          ],
+          "scope": "Inversion Burnside gives half(n!+involutions(n)); normal MGF exp(t+t²/2) supplies involutions as E(1+X)^n. Fixed upper logarithm for negative bases gives holomorphic Re z>-1, origin1; all-index moment/Burnside proof, routine."
+        },
+        "explicit_continuation_formula": "(Gamma(z+1)+Integral(t in R,exp(z*Log(1+t))*exp(-t²/2)/sqrt(2*pi)dt))/2",
+        "analytic_domain_and_branches": "Holomorphic Re z>-1; fixeduppernegativeLog, zero null set.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Inversion Burnside gives half(n!+involutions(n)); normal MGF exp(t+t²/2) supplies involutions as E(1+X)^n. Fixed upper logarithm for negative bases gives holomorphic Re z>-1, origin1; all-index moment/Burnside proof, routine.",
+        "proof_references": [
+          "shared-proofs.md#involution-normal"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007868.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in (Gamma(z+1)+Integral(t in R,exp(z*Log(1+t))*exp(-t²/2)/sqrt(2*pi)dt))/2",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Inversion Burnside gives half(n!+involutions(n)); normal MGF exp(t+t²/2) supplies involutions as E(1+X)^n. Fixed upper logarithm for negative bases gives holomorphic Re z>-1, origin1; all-index moment/Burnside proof, routine.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007868.seq",
+          "sha256": "c0ba2aba24af8580100996691351a80febce221fdabda50a62d10a30c1240ae9"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007869",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007869",
+        "sequence_identity": "Number of complementary pairs of graphs on n nodes. Also number of unlabeled graphs with n nodes and an even number of edges.",
+        "mathematical_class": "Number of complementary pairs of graphs on n nodes. Also number of unlabeled graphs with n nodes and an even number of edges.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            6,
+            18,
+            78,
+            522,
+            6178
+          ],
+          "scope": "Unlabeled graphs paired with complement use Burnside average all graphs and self-complementary graphs, actual offset1 first1. Dimension-dependent symmetric-group sum not fixed finite spectrum. Next selected graph-orbit kernel with initialcases, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Unlabeled graphs paired with complement use Burnside average all graphs and self-complementary graphs, actual offset1 first1. Dimension-dependent symmetric-group sum not fixed finite spectrum. Next selected graph-orbit kernel with initialcases, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007869.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Unlabeled graphs paired with complement use Burnside average all graphs and self-complementary graphs, actual offset1 first1. Dimension-dependent symmetric-group sum not fixed finite spectrum. Next selected graph-orbit kernel with initialcases, bounded unresolved.",
+        "next_test": "Unlabeled graphs paired with complement use Burnside average all graphs and self-complementary graphs, actual offset1 first1. Dimension-dependent symmetric-group sum not fixed finite spectrum. Next selected graph-orbit kernel with initialcases, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007869.seq",
+          "sha256": "78fb6d778833c2bae1ef8abadd438111ad976f1db77769b58dbb278367b0ff71"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007870",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007870",
+        "sequence_identity": "Determinant of character table of symmetric group S_n.",
+        "mathematical_class": "Determinant of character table of symmetric group S_n.",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            2,
+            6,
+            96,
+            2880,
+            9953280,
+            100329062400
+          ],
+          "scope": "Character-table determinant magnitude equals product of all parts of all partitions; empty product at0 is1. Weighted partition logarithm is exact integer foothold, variable partition frame not fixed Barnes product. Next partition/Hankel log kernel, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Character-table determinant magnitude equals product of all parts of all partitions; empty product at0 is1. Weighted partition logarithm is exact integer foothold, variable partition frame not fixed Barnes product. Next partition/Hankel log kernel, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007870.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Character-table determinant magnitude equals product of all parts of all partitions; empty product at0 is1. Weighted partition logarithm is exact integer foothold, variable partition frame not fixed Barnes product. Next partition/Hankel log kernel, bounded unresolved.",
+        "next_test": "Character-table determinant magnitude equals product of all parts of all partitions; empty product at0 is1. Weighted partition logarithm is exact integer foothold, variable partition frame not fixed Barnes product. Next partition/Hankel log kernel, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007870.seq",
+          "sha256": "c9d9dc51174fc5407ee9c8ba7755d1f8264e0085b425ffac6f35603a38909740"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007875",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007875",
+        "sequence_identity": "Number of ways of writing n as p*q, with p <= q, gcd(p, q) = 1.",
+        "mathematical_class": "Number of ways of writing n as p*q, with p <= q, gcd(p, q) = 1.",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1
+          ],
+          "scope": "Unordered coprime factor pairs: n>1 gives2^(omega(n)-1), but at1 that expression1/2 misses actual1. Arithmetic omega and Dirichlet-series variables not complex index. Next selected divisor-pair kernel with unit exception, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Unordered coprime factor pairs: n>1 gives2^(omega(n)-1), but at1 that expression1/2 misses actual1. Arithmetic omega and Dirichlet-series variables not complex index. Next selected divisor-pair kernel with unit exception, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007875.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Unordered coprime factor pairs: n>1 gives2^(omega(n)-1), but at1 that expression1/2 misses actual1. Arithmetic omega and Dirichlet-series variables not complex index. Next selected divisor-pair kernel with unit exception, bounded unresolved.",
+        "next_test": "Unordered coprime factor pairs: n>1 gives2^(omega(n)-1), but at1 that expression1/2 misses actual1. Arithmetic omega and Dirichlet-series variables not complex index. Next selected divisor-pair kernel with unit exception, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007875.seq",
+          "sha256": "2b4010adc29224778e86daa500becd87728fe97036e51ed33f0a52b16f62f14e"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007876",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007876",
+        "sequence_identity": "a(2n-1) = n*a(2n-2), a(2n) = n*a(2n-1) + 1.",
+        "mathematical_class": "a(2n-1) = n*a(2n-2), a(2n) = n*a(2n-1) + 1.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            4,
+            9,
+            27,
+            82,
+            328,
+            1313
+          ],
+          "scope": "Recurrences a(2n-1)=n*a(2n-2), a(2n)=n*a(2n-1)+1 give even subsequence (n!)² sum(j=0..n)1/(j!)² with auxiliary b0=1. Candidate Bessel/incomplete-product moment with parity; full branches/domain and actual offset1 proof deferred, noFi."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Recurrences a(2n-1)=n*a(2n-2), a(2n)=n*a(2n-1)+1 give even subsequence (n!)² sum(j=0..n)1/(j!)² with auxiliary b0=1. Candidate Bessel/incomplete-product moment with parity; full branches/domain and actual offset1 proof deferred, noFi.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007876.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "; Recurrences a(2n-1)=n*a(2n-2), a(2n)=n*a(2n-1)+1 give even subsequence (n!)² sum(j=0..n)1/(j!)² with auxiliary b0=1. Candidate Bessel/incomplete-product moment with parity; full branches/domain and actual offset1 proof deferred, noFi.",
+        "attempted_methods": "Recurrences a(2n-1)=n*a(2n-2), a(2n)=n*a(2n-1)+1 give even subsequence (n!)² sum(j=0..n)1/(j!)² with auxiliary b0=1. Candidate Bessel/incomplete-product moment with parity; full branches/domain and actual offset1 proof deferred, noFi.",
+        "next_test": "Recurrences a(2n-1)=n*a(2n-2), a(2n)=n*a(2n-1)+1 give even subsequence (n!)² sum(j=0..n)1/(j!)² with auxiliary b0=1. Candidate Bessel/incomplete-product moment with parity; full branches/domain and actual offset1 proof deferred, noFi.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007876.seq",
+          "sha256": "4d8af90275cd018be4cd6706a072c060eec2c1338749aa169a32f6787652616d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007877",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in 1-cos(pi*z/2)",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007877",
+        "sequence_identity": "Period 4 zigzag sequence: repeat [0,1,2,1].",
+        "mathematical_class": "clock-fourier",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "scope": "Period4 defining word0,1,2,1 gives1-cos(pi*z/2), entire including origin0. Finite Fourier identity all integers; inconsistent multiplicative secondary formula not used."
+        },
+        "explicit_continuation_formula": "1-cos(pi*z/2)",
+        "analytic_domain_and_branches": "Entire.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Period4 defining word0,1,2,1 gives1-cos(pi*z/2), entire including origin0. Finite Fourier identity all integers; inconsistent multiplicative secondary formula not used.",
+        "proof_references": [
+          "shared-proofs.md#clock-fourier"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007877.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in 1-cos(pi*z/2)",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Period4 defining word0,1,2,1 gives1-cos(pi*z/2), entire including origin0. Finite Fourier identity all integers; inconsistent multiplicative secondary formula not used.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007877.seq",
+          "sha256": "5c563a516adea10369bf2da2d082a6febf174d78c52294aca0f99b6ce7b67424"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007878",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007878",
+        "sequence_identity": "Number of terms in discriminant of generic polynomial of degree n.",
+        "mathematical_class": "Number of terms in discriminant of generic polynomial of degree n.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            5,
+            16,
+            59,
+            246,
+            1103,
+            5247
+          ],
+          "scope": "Number of nonzero monomials in generic polynomial discriminant, not degree of discriminant. Explicitly false rook-sequence comparison differs beyond prefix (degree6 246 versus247). Next Newton-polytope/support noncancellation kernel, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Number of nonzero monomials in generic polynomial discriminant, not degree of discriminant. Explicitly false rook-sequence comparison differs beyond prefix (degree6 246 versus247). Next Newton-polytope/support noncancellation kernel, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007878.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Number of nonzero monomials in generic polynomial discriminant, not degree of discriminant. Explicitly false rook-sequence comparison differs beyond prefix (degree6 246 versus247). Next Newton-polytope/support noncancellation kernel, bounded unresolved.",
+        "next_test": "Number of nonzero monomials in generic polynomial discriminant, not degree of discriminant. Explicitly false rook-sequence comparison differs beyond prefix (degree6 246 versus247). Next Newton-polytope/support noncancellation kernel, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007878.seq",
+          "sha256": "eb1381d1ac5780bd3c5ededad5a029568eb1592e210b4b8303daf291ffd86f44"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007879",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Sum(r=0..23,d_r*Sum(j=0..23,exp(2*pi*i*j*(z-0-r)/24))/24); d=[1, 1, 1, 2, 1, 3, 1, 4, 1, 5, 1, 6, 1, 7, 1, 8, 1, 9, 1, 10, 1, 11, 1, 12]",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007879",
+        "sequence_identity": "Chimes made by clock striking the hour and half-hour.",
+        "mathematical_class": "clock-fourier",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            1,
+            4
+          ],
+          "scope": "Half-hour clock word interleaves1 with hours1..12; exact 24-period word at offset0. Fourier projector construction entire, including first1. Clock-cycle argument rather than extrapolation of finite samples."
+        },
+        "explicit_continuation_formula": "Sum(r=0..23,d_r*Sum(j=0..23,exp(2*pi*i*j*(z-0-r)/24))/24); d=[1, 1, 1, 2, 1, 3, 1, 4, 1, 5, 1, 6, 1, 7, 1, 8, 1, 9, 1, 10, 1, 11, 1, 12]",
+        "analytic_domain_and_branches": "Entire finite Fourier; actualoffset0.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Half-hour clock word interleaves1 with hours1..12; exact 24-period word at offset0. Fourier projector construction entire, including first1. Clock-cycle argument rather than extrapolation of finite samples.",
+        "proof_references": [
+          "shared-proofs.md#clock-fourier"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007879.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Sum(r=0..23,d_r*Sum(j=0..23,exp(2*pi*i*j*(z-0-r)/24))/24); d=[1, 1, 1, 2, 1, 3, 1, 4, 1, 5, 1, 6, 1, 7, 1, 8, 1, 9, 1, 10, 1, 11, 1, 12]",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Half-hour clock word interleaves1 with hours1..12; exact 24-period word at offset0. Fourier projector construction entire, including first1. Clock-cycle argument rather than extrapolation of finite samples.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007879.seq",
+          "sha256": "8617a9221b923becc59a0969560196b95c61afb8694578ffcd652bf366c2b7c3"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007881",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007881",
+        "sequence_identity": "Erroneous version of A001357 printed by mistake on back cover of Encyclopedia of Integer Sequences.",
+        "mathematical_class": "Erroneous version of A001357 printed by mistake on back cover of Encyclopedia of Integer Sequences.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            2,
+            4,
+            8,
+            18,
+            71
+          ],
+          "scope": "Source explicitly erroneous, directs to A001357. Failed obsolete source record, no claim of analytic nonexistence; no arbitrary finite interpolation."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "source_obsolete",
+        "derivation": "Source explicitly erroneous, directs to A001357. Failed obsolete source record, no claim of analytic nonexistence; no arbitrary finite interpolation.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007881.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "failed",
+        "continuation_outcome": "source_obsolete",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Source explicitly erroneous, directs to A001357. Failed obsolete source record, no claim of analytic nonexistence; no arbitrary finite interpolation.",
+        "next_test": "Source explicitly erroneous, directs to A001357. Failed obsolete source record, no claim of analytic nonexistence; no arbitrary finite interpolation.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007881.seq",
+          "sha256": "24bb5e8430a9a02dcb353766c7065c972c6ce566982a7a58f4ecdde1fd2fe52d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007882",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007882",
+        "sequence_identity": "Number of lattice points inside circle of radius n is 4*(a(n)+n)-3.",
+        "mathematical_class": "Number of lattice points inside circle of radius n is 4*(a(n)+n)-3.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            4,
+            8,
+            13,
+            22,
+            30,
+            41
+          ],
+          "scope": "Gauss circle strict-interior lattice count transformed as4(a(n)+n)-3, first radius1 count1 givesa1=0. Theta/GF variable separate from integer radius; next selected strict-threshold Perron kernel including boundary lattice points, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Gauss circle strict-interior lattice count transformed as4(a(n)+n)-3, first radius1 count1 givesa1=0. Theta/GF variable separate from integer radius; next selected strict-threshold Perron kernel including boundary lattice points, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007882.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Gauss circle strict-interior lattice count transformed as4(a(n)+n)-3, first radius1 count1 givesa1=0. Theta/GF variable separate from integer radius; next selected strict-threshold Perron kernel including boundary lattice points, bounded unresolved.",
+        "next_test": "Gauss circle strict-interior lattice count transformed as4(a(n)+n)-3, first radius1 count1 givesa1=0. Theta/GF variable separate from integer radius; next selected strict-threshold Perron kernel including boundary lattice points, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007882.seq",
+          "sha256": "4f75c74fbfd7b72f84c3ad2b937e18d3afce42254d0309b0d9d26d0b5459389c"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007883",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Sum(r=0..47,d_r*Sum(j=0..47,exp(2*pi*i*j*(z-1-r)/48))/48); d=[4, 8, 12, 17, 4, 8, 12, 18, 4, 8, 12, 19, 4, 8, 12, 20, 4, 8, 12, 21, 4, 8, 12, 22, 4, 8, 12, 23, 4, 8, 12, 24, 4, 8, 12, 25, 4, 8, 12, 26, 4, 8, 12, 27, 4, 8, 12, 28]",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007883",
+        "sequence_identity": "Westminster chimes at 15-minute intervals (2).",
+        "mathematical_class": "clock-fourier",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            4,
+            8,
+            12,
+            17,
+            4,
+            8,
+            12,
+            18
+          ],
+          "scope": "Westminster quarter-hour chimes examples define4,8,12 and16+hour1..12, repeating12hour cycle. Exact48-period word at actualoffset1; finite Fourier entire continuation, not empirical fit."
+        },
+        "explicit_continuation_formula": "Sum(r=0..47,d_r*Sum(j=0..47,exp(2*pi*i*j*(z-1-r)/48))/48); d=[4, 8, 12, 17, 4, 8, 12, 18, 4, 8, 12, 19, 4, 8, 12, 20, 4, 8, 12, 21, 4, 8, 12, 22, 4, 8, 12, 23, 4, 8, 12, 24, 4, 8, 12, 25, 4, 8, 12, 26, 4, 8, 12, 27, 4, 8, 12, 28]",
+        "analytic_domain_and_branches": "Entire finite Fourier; actualoffset1.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Westminster quarter-hour chimes examples define4,8,12 and16+hour1..12, repeating12hour cycle. Exact48-period word at actualoffset1; finite Fourier entire continuation, not empirical fit.",
+        "proof_references": [
+          "shared-proofs.md#clock-fourier"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007883.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Sum(r=0..47,d_r*Sum(j=0..47,exp(2*pi*i*j*(z-1-r)/48))/48); d=[4, 8, 12, 17, 4, 8, 12, 18, 4, 8, 12, 19, 4, 8, 12, 20, 4, 8, 12, 21, 4, 8, 12, 22, 4, 8, 12, 23, 4, 8, 12, 24, 4, 8, 12, 25, 4, 8, 12, 26, 4, 8, 12, 27, 4, 8, 12, 28]",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Westminster quarter-hour chimes examples define4,8,12 and16+hour1..12, repeating12hour cycle. Exact48-period word at actualoffset1; finite Fourier entire continuation, not empirical fit.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007883.seq",
+          "sha256": "fc61f2b347e6cd3e24442bd5f3ec7267116a0c2e4cf4b5b28fc3524f21d0f1fd"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007884",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Sum(r=0..47,d_r*Sum(j=0..47,exp(2*pi*i*j*(z-0-r)/48))/48); d=[1, 2, 3, 1, 1, 2, 3, 2, 1, 2, 3, 3, 1, 2, 3, 4, 1, 2, 3, 5, 1, 2, 3, 6, 1, 2, 3, 7, 1, 2, 3, 8, 1, 2, 3, 9, 1, 2, 3, 10, 1, 2, 3, 11, 1, 2, 3, 12]",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007884",
+        "sequence_identity": "Chimes made by clock striking quarter-hours.",
+        "mathematical_class": "clock-fourier",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            3,
+            2
+          ],
+          "scope": "Source explicitly period48 and program interleaving1,2,3 withhours1..12, actualoffset0. Exact finite-Fourier construction entire and initial1 retained."
+        },
+        "explicit_continuation_formula": "Sum(r=0..47,d_r*Sum(j=0..47,exp(2*pi*i*j*(z-0-r)/48))/48); d=[1, 2, 3, 1, 1, 2, 3, 2, 1, 2, 3, 3, 1, 2, 3, 4, 1, 2, 3, 5, 1, 2, 3, 6, 1, 2, 3, 7, 1, 2, 3, 8, 1, 2, 3, 9, 1, 2, 3, 10, 1, 2, 3, 11, 1, 2, 3, 12]",
+        "analytic_domain_and_branches": "Entire finite Fourier; actualoffset0.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Source explicitly period48 and program interleaving1,2,3 withhours1..12, actualoffset0. Exact finite-Fourier construction entire and initial1 retained.",
+        "proof_references": [
+          "shared-proofs.md#clock-fourier"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007884.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Sum(r=0..47,d_r*Sum(j=0..47,exp(2*pi*i*j*(z-0-r)/48))/48); d=[1, 2, 3, 1, 1, 2, 3, 2, 1, 2, 3, 3, 1, 2, 3, 4, 1, 2, 3, 5, 1, 2, 3, 6, 1, 2, 3, 7, 1, 2, 3, 8, 1, 2, 3, 9, 1, 2, 3, 10, 1, 2, 3, 11, 1, 2, 3, 12]",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Source explicitly period48 and program interleaving1,2,3 withhours1..12, actualoffset0. Exact finite-Fourier construction entire and initial1 retained.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007884.seq",
+          "sha256": "dd2c70ac87c0bd77fadc4e9ca475a2d5383f91fa221a8782e4152196519e7337"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007886",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007886",
+        "sequence_identity": "Number of cycles induced by iterating the Gray-coding of an n-bit number: a(n+1) = a(n) + 2^n/C_n, where C_n = least power of 2 >= n (C_n is the length of the cycle), with a(0) = 1.",
+        "mathematical_class": "Number of cycles induced by iterating the Gray-coding of an n-bit number: a(n+1) = a(n) + 2^n/C_n, where C_n = least power of 2 >= n (C_n is the length of the cycle), with a(0) = 1.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            12,
+            20
+          ],
+          "scope": "Gray-prefix XOR cycles give dyadic rank formula with least power2>=n; a0=1 separately. Ceiling/digital rank is not analytic index. Next dyadic matrix/Perron or Mellin kernel with origin, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Gray-prefix XOR cycles give dyadic rank formula with least power2>=n; a0=1 separately. Ceiling/digital rank is not analytic index. Next dyadic matrix/Perron or Mellin kernel with origin, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007886.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Gray-prefix XOR cycles give dyadic rank formula with least power2>=n; a0=1 separately. Ceiling/digital rank is not analytic index. Next dyadic matrix/Perron or Mellin kernel with origin, bounded unresolved.",
+        "next_test": "Gray-prefix XOR cycles give dyadic rank formula with least power2>=n; a0=1 separately. Ceiling/digital rank is not analytic index. Next dyadic matrix/Perron or Mellin kernel with origin, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007886.seq",
+          "sha256": "7fae4f6a6bee7f80cebd79ad160ccc6b68f918bd56d48524db3094c881b2b5ab"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007887",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Sum(r=0..23,d_r*Sum(j=0..23,exp(2*pi*i*j*(z-0-r)/24))/24); d=[0, 1, 1, 2, 3, 5, 8, 4, 3, 7, 1, 8, 0, 8, 8, 7, 6, 4, 1, 5, 6, 2, 8, 1]",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007887",
+        "sequence_identity": "a(n) = Fibonacci(n) mod 9.",
+        "mathematical_class": "clock-fourier",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            1,
+            1,
+            2,
+            3,
+            5,
+            8,
+            4
+          ],
+          "scope": "Fibonacci mod9 deterministic pair recurrence returns(0,1) at indices24,25. Thus period24 by all-index induction, no minimal-period assertion needed; Fourier24 entire including a0=0."
+        },
+        "explicit_continuation_formula": "Sum(r=0..23,d_r*Sum(j=0..23,exp(2*pi*i*j*(z-0-r)/24))/24); d=[0, 1, 1, 2, 3, 5, 8, 4, 3, 7, 1, 8, 0, 8, 8, 7, 6, 4, 1, 5, 6, 2, 8, 1]",
+        "analytic_domain_and_branches": "Entire finite Fourier; actualoffset0.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Fibonacci mod9 deterministic pair recurrence returns(0,1) at indices24,25. Thus period24 by all-index induction, no minimal-period assertion needed; Fourier24 entire including a0=0.",
+        "proof_references": [
+          "shared-proofs.md#clock-fourier"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007887.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Sum(r=0..23,d_r*Sum(j=0..23,exp(2*pi*i*j*(z-0-r)/24))/24); d=[0, 1, 1, 2, 3, 5, 8, 4, 3, 7, 1, 8, 0, 8, 8, 7, 6, 4, 1, 5, 6, 2, 8, 1]",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Fibonacci mod9 deterministic pair recurrence returns(0,1) at indices24,25. Thus period24 by all-index induction, no minimal-period assertion needed; Fourier24 entire including a0=0.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007887.seq",
+          "sha256": "fa64f089569bd44be1d71dc381f0189cb8c28f9c4413f40b85ead36119f665f2"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007889",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007889",
+        "sequence_identity": "Number of intransitive (or alternating, or Stanley) trees: vertices are [0,n] and for no i<j<k are both (i,j) and (j,k) edges.",
+        "mathematical_class": "Number of intransitive (or alternating, or Stanley) trees: vertices are [0,n] and for no i<j<k are both (i,j) and (j,k) edges.",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            2,
+            7,
+            36,
+            246,
+            2104,
+            21652
+          ],
+          "scope": "Intransitive trees on vertices0..n have no increasing two-edge path; finite binomial/power identity and Lambert EGF give structural foothold. GF parameter not coefficient index; next selected Lagrange/Hankel index kernel including a0=1, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Intransitive trees on vertices0..n have no increasing two-edge path; finite binomial/power identity and Lambert EGF give structural foothold. GF parameter not coefficient index; next selected Lagrange/Hankel index kernel including a0=1, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007889.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Intransitive trees on vertices0..n have no increasing two-edge path; finite binomial/power identity and Lambert EGF give structural foothold. GF parameter not coefficient index; next selected Lagrange/Hankel index kernel including a0=1, bounded unresolved.",
+        "next_test": "Intransitive trees on vertices0..n have no increasing two-edge path; finite binomial/power identity and Lambert EGF give structural foothold. GF parameter not coefficient index; next selected Lagrange/Hankel index kernel including a0=1, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007889.seq",
+          "sha256": "46f98b3cec9ce0e7c5bffe7eff43c9a94624165ad9623531c49a441655e38fa9"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007890",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007890",
+        "sequence_identity": "Summarize the previous term! (in decreasing order).",
+        "mathematical_class": "Summarize the previous term! (in decreasing order).",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            11,
+            21,
+            1211,
+            1231,
+            131221,
+            132231,
+            232221
+          ],
+          "scope": "Descending inventory sequence eventually constant14233221 from13 but full transient retained. Candidate rational-tail normalization needs structurally selected full-index analytic prescription, no arbitrary interpolation/Fi."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Descending inventory sequence eventually constant14233221 from13 but full transient retained. Candidate rational-tail normalization needs structurally selected full-index analytic prescription, no arbitrary interpolation/Fi.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007890.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "From _Seiichi Manyama_, Aug 18 2020: (Start)\na(1) = 1 and a(n) = A244112(a(n-1)) for n > 1.\na(n) = 14233221 for n >= 13. (End); Descending inventory sequence eventually constant14233221 from13 but full transient retained. Candidate rational-tail normalization needs structurally selected full-index analytic prescription, no arbitrary interpolation/Fi.",
+        "attempted_methods": "Descending inventory sequence eventually constant14233221 from13 but full transient retained. Candidate rational-tail normalization needs structurally selected full-index analytic prescription, no arbitrary interpolation/Fi.",
+        "next_test": "Descending inventory sequence eventually constant14233221 from13 but full transient retained. Candidate rational-tail normalization needs structurally selected full-index analytic prescription, no arbitrary interpolation/Fi.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007890.seq",
+          "sha256": "f126c51867707241e8ade085323903ecfaa7431784e849adf699e6cd245a7dcc"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007891",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Sum(r=0..2,((z+2*r)/3)²*Sum(j=0..2,exp(2*pi*i*j*(z-r)/3))/3)",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007891",
+        "sequence_identity": "A Kutz sequence.",
+        "mathematical_class": "kutz-fourier",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            4,
+            1,
+            4,
+            9,
+            4,
+            9,
+            16
+          ],
+          "scope": "Defining a(n)=(n-(m-1)floor(n/m))², m=3,4,5 respectively. On residue r, equals((n+(m-1)r)/m)². Exact residue projectors give entire finite polynomial Fourier formula at every required n>=1 including multiplesm, routine."
+        },
+        "explicit_continuation_formula": "Sum(r=0..2,((z+2*r)/3)²*Sum(j=0..2,exp(2*pi*i*j*(z-r)/3))/3)",
+        "analytic_domain_and_branches": "Entire polynomial Fourier; actualoffset1.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Defining a(n)=(n-(m-1)floor(n/m))², m=3,4,5 respectively. On residue r, equals((n+(m-1)r)/m)². Exact residue projectors give entire finite polynomial Fourier formula at every required n>=1 including multiplesm, routine.",
+        "proof_references": [
+          "shared-proofs.md#kutz-fourier"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007891.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Sum(r=0..2,((z+2*r)/3)²*Sum(j=0..2,exp(2*pi*i*j*(z-r)/3))/3)",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Defining a(n)=(n-(m-1)floor(n/m))², m=3,4,5 respectively. On residue r, equals((n+(m-1)r)/m)². Exact residue projectors give entire finite polynomial Fourier formula at every required n>=1 including multiplesm, routine.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007891.seq",
+          "sha256": "0aeed97bf6f9a44dec584e31126b97f3b46ee3681ae05698a3dbe9f0ffe2f608"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007892",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Sum(r=0..3,((z+3*r)/4)²*Sum(j=0..3,exp(2*pi*i*j*(z-r)/4))/4)",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007892",
+        "sequence_identity": "A Kutz sequence.",
+        "mathematical_class": "kutz-fourier",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            4,
+            9,
+            1,
+            4,
+            9,
+            16,
+            4
+          ],
+          "scope": "Defining a(n)=(n-(m-1)floor(n/m))², m=3,4,5 respectively. On residue r, equals((n+(m-1)r)/m)². Exact residue projectors give entire finite polynomial Fourier formula at every required n>=1 including multiplesm, routine."
+        },
+        "explicit_continuation_formula": "Sum(r=0..3,((z+3*r)/4)²*Sum(j=0..3,exp(2*pi*i*j*(z-r)/4))/4)",
+        "analytic_domain_and_branches": "Entire polynomial Fourier; actualoffset1.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Defining a(n)=(n-(m-1)floor(n/m))², m=3,4,5 respectively. On residue r, equals((n+(m-1)r)/m)². Exact residue projectors give entire finite polynomial Fourier formula at every required n>=1 including multiplesm, routine.",
+        "proof_references": [
+          "shared-proofs.md#kutz-fourier"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007892.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Sum(r=0..3,((z+3*r)/4)²*Sum(j=0..3,exp(2*pi*i*j*(z-r)/4))/4)",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Defining a(n)=(n-(m-1)floor(n/m))², m=3,4,5 respectively. On residue r, equals((n+(m-1)r)/m)². Exact residue projectors give entire finite polynomial Fourier formula at every required n>=1 including multiplesm, routine.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007892.seq",
+          "sha256": "3400c296a1290662065a9441349725faf38e0a46c1c6bb360f2bfc214df15cf9"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007893",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in Sum(r=0..4,((z+4*r)/5)²*Sum(j=0..4,exp(2*pi*i*j*(z-r)/5))/5)",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007893",
+        "sequence_identity": "A Kutz sequence.",
+        "mathematical_class": "kutz-fourier",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            4,
+            9,
+            16,
+            1,
+            4,
+            9,
+            16
+          ],
+          "scope": "Defining a(n)=(n-(m-1)floor(n/m))², m=3,4,5 respectively. On residue r, equals((n+(m-1)r)/m)². Exact residue projectors give entire finite polynomial Fourier formula at every required n>=1 including multiplesm, routine."
+        },
+        "explicit_continuation_formula": "Sum(r=0..4,((z+4*r)/5)²*Sum(j=0..4,exp(2*pi*i*j*(z-r)/5))/5)",
+        "analytic_domain_and_branches": "Entire polynomial Fourier; actualoffset1.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Defining a(n)=(n-(m-1)floor(n/m))², m=3,4,5 respectively. On residue r, equals((n+(m-1)r)/m)². Exact residue projectors give entire finite polynomial Fourier formula at every required n>=1 including multiplesm, routine.",
+        "proof_references": [
+          "shared-proofs.md#kutz-fourier"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007893.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in Sum(r=0..4,((z+4*r)/5)²*Sum(j=0..4,exp(2*pi*i*j*(z-r)/5))/5)",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Defining a(n)=(n-(m-1)floor(n/m))², m=3,4,5 respectively. On residue r, equals((n+(m-1)r)/m)². Exact residue projectors give entire finite polynomial Fourier formula at every required n>=1 including multiplesm, routine.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007893.seq",
+          "sha256": "8ed407545143272734beb864b0cf17f654f9f04a7971058a7d68d9b0a0ec28c3"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007894",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007894",
+        "sequence_identity": "Number of fullerenes with 2n vertices (or carbon atoms).",
+        "mathematical_class": "Number of fullerenes with 2n vertices (or carbon atoms).",
+        "actual_offset": "10,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 10,
+          "first_terms": [
+            1,
+            0,
+            1,
+            1,
+            2,
+            3,
+            6,
+            6
+          ],
+          "scope": "Fullerenes on2n vertices, n10=1 and n11=0. Sigma9 term is asymptotic with error, not all-index identity. Next planar5/6face lattice/cone kernel with exceptional small sizes, bounded unresolved, no independent generation or conjectural count promotion."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Fullerenes on2n vertices, n10=1 and n11=0. Sigma9 term is asymptotic with error, not all-index identity. Next planar5/6face lattice/cone kernel with exceptional small sizes, bounded unresolved, no independent generation or conjectural count promotion.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007894.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Fullerenes on2n vertices, n10=1 and n11=0. Sigma9 term is asymptotic with error, not all-index identity. Next planar5/6face lattice/cone kernel with exceptional small sizes, bounded unresolved, no independent generation or conjectural count promotion.",
+        "next_test": "Fullerenes on2n vertices, n10=1 and n11=0. Sigma9 term is asymptotic with error, not all-index identity. Next planar5/6face lattice/cone kernel with exceptional small sizes, bounded unresolved, no independent generation or conjectural count promotion.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007894.seq",
+          "sha256": "a129e6398b4fdc0f2700957abb334174b6f0d1a746626d437b20b9cb6171e480"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007895",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007895",
+        "sequence_identity": "Number of terms in the Zeckendorf representation of n (write n as a sum of non-consecutive distinct Fibonacci numbers).",
+        "mathematical_class": "Number of terms in the Zeckendorf representation of n (write n as a sum of non-consecutive distinct Fibonacci numbers).",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            2
+          ],
+          "scope": "Zeckendorf weight with distinct nonadjacent Fibonacci summands, origin0. Infinite-alphabet morphism/digital floor identities not finite Fourier. Next selected Fibonacci-digital kernel with origin, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Zeckendorf weight with distinct nonadjacent Fibonacci summands, origin0. Infinite-alphabet morphism/digital floor identities not finite Fourier. Next selected Fibonacci-digital kernel with origin, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007895.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Zeckendorf weight with distinct nonadjacent Fibonacci summands, origin0. Infinite-alphabet morphism/digital floor identities not finite Fourier. Next selected Fibonacci-digital kernel with origin, bounded unresolved.",
+        "next_test": "Zeckendorf weight with distinct nonadjacent Fibonacci summands, origin0. Infinite-alphabet morphism/digital floor identities not finite Fourier. Next selected Fibonacci-digital kernel with origin, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007895.seq",
+          "sha256": "461fe4ecea9a2508f0e75448852cb4b6b59196c1b9f409454414876a6a21753d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007896",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007896",
+        "sequence_identity": "Psi_c(n), where Product_{k>1} 1/(1-1/k^s)^phi(k) = Sum_{k>0} psi_c(k)/k^s.",
+        "mathematical_class": "Psi_c(n), where Product_{k>1} 1/(1-1/k^s)^phi(k) = Sum_{k>0} psi_c(k)/k^s.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            4,
+            6,
+            7
+          ],
+          "scope": "Dirichlet product over all integers k>1, not just primes; exponents phi(k) or A007897(k). Multiplicative-partition coefficient extraction is integer foothold, Dirichlet variable not coefficient index. Next selected multiplicative-partition Perron kernel with a1=1, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Dirichlet product over all integers k>1, not just primes; exponents phi(k) or A007897(k). Multiplicative-partition coefficient extraction is integer foothold, Dirichlet variable not coefficient index. Next selected multiplicative-partition Perron kernel with a1=1, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007896.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Dirichlet product over all integers k>1, not just primes; exponents phi(k) or A007897(k). Multiplicative-partition coefficient extraction is integer foothold, Dirichlet variable not coefficient index. Next selected multiplicative-partition Perron kernel with a1=1, bounded unresolved.",
+        "next_test": "Dirichlet product over all integers k>1, not just primes; exponents phi(k) or A007897(k). Multiplicative-partition coefficient extraction is integer foothold, Dirichlet variable not coefficient index. Next selected multiplicative-partition Perron kernel with a1=1, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007896.seq",
+          "sha256": "2e5686fe35ec99e03d5ff18563c86fc624503db081aaaaa9bcc46fde7ada450f"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007897",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007897",
+        "sequence_identity": "a(n) is multiplicative with a(2) = 1; a(4) = 2; a(2^i) = 2^(i-2)+2 if i>2; a(p^i) = 1+(p-1)*p^(i-1)/2 if prime p>2 and i>0.",
+        "mathematical_class": "a(n) is multiplicative with a(2) = 1; a(4) = 2; a(2^i) = 2^(i-2)+2 if i>2; a(p^i) = 1+(p-1)*p^(i-1)/2 if prime p>2 and i>0.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            2,
+            3,
+            2,
+            4,
+            4
+          ],
+          "scope": "Multiplicative prime-power rule has explicit p=2 exceptions e1=1,e2=2,e>2=2^(e-2)+2. Exact arithmetic foothold and unit1 retained; next selected Euler/Perron index kernel, bounded unresolved, no complex divisibility assumed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Multiplicative prime-power rule has explicit p=2 exceptions e1=1,e2=2,e>2=2^(e-2)+2. Exact arithmetic foothold and unit1 retained; next selected Euler/Perron index kernel, bounded unresolved, no complex divisibility assumed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007897.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Multiplicative prime-power rule has explicit p=2 exceptions e1=1,e2=2,e>2=2^(e-2)+2. Exact arithmetic foothold and unit1 retained; next selected Euler/Perron index kernel, bounded unresolved, no complex divisibility assumed.",
+        "next_test": "Multiplicative prime-power rule has explicit p=2 exceptions e1=1,e2=2,e>2=2^(e-2)+2. Exact arithmetic foothold and unit1 retained; next selected Euler/Perron index kernel, bounded unresolved, no complex divisibility assumed.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007897.seq",
+          "sha256": "d07598c8ed59f330931787b740de0f3f683ac249d82e4dc0f513d2f9717fc3a5"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007898",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007898",
+        "sequence_identity": "a(n) = psi_c(n), where Product_{k>1} 1/(1-1/k^s)^A007897(k) = Sum_{k>0} psi_c(k)/k^s.",
+        "mathematical_class": "a(n) = psi_c(n), where Product_{k>1} 1/(1-1/k^s)^A007897(k) = Sum_{k>0} psi_c(k)/k^s.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            3,
+            3,
+            4,
+            4,
+            7
+          ],
+          "scope": "Dirichlet product over all integers k>1, not just primes; exponents phi(k) or A007897(k). Multiplicative-partition coefficient extraction is integer foothold, Dirichlet variable not coefficient index. Next selected multiplicative-partition Perron kernel with a1=1, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Dirichlet product over all integers k>1, not just primes; exponents phi(k) or A007897(k). Multiplicative-partition coefficient extraction is integer foothold, Dirichlet variable not coefficient index. Next selected multiplicative-partition Perron kernel with a1=1, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007898.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Dirichlet product over all integers k>1, not just primes; exponents phi(k) or A007897(k). Multiplicative-partition coefficient extraction is integer foothold, Dirichlet variable not coefficient index. Next selected multiplicative-partition Perron kernel with a1=1, bounded unresolved.",
+        "next_test": "Dirichlet product over all integers k>1, not just primes; exponents phi(k) or A007897(k). Multiplicative-partition coefficient extraction is integer foothold, Dirichlet variable not coefficient index. Next selected multiplicative-partition Perron kernel with a1=1, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007898.seq",
+          "sha256": "5258809b5bb01a203159f9afee9e74ae61f689b846bd3d18d52833aae7b91708"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007899",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007899",
+        "sequence_identity": "Coordination sequence for hexagonal close-packing.",
+        "mathematical_class": "Coordination sequence for hexagonal close-packing.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            12,
+            44,
+            96,
+            170,
+            264,
+            380,
+            516
+          ],
+          "scope": "Hcp coordination tail floor(21n²/2)+2 gives2 at0 versus actual1. Equivalent formula contains discrete0^n correction, not analytic at0. Candidate polynomial-parity tail only; full normalization/domain deferred, noFi."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Hcp coordination tail floor(21n²/2)+2 gives2 at0 versus actual1. Equivalent formula contains discrete0^n correction, not analytic at0. Candidate polynomial-parity tail only; full normalization/domain deferred, noFi.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007899.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "a(n) = floor( 21*n^2 / 2 ) + 2, for n>= 1.\nG.f.: (x^4 +10*x^3 +20*x^2 +10*x +1)/((1+x)*(1-x)^3).\na(0)=1, a(1)=12, a(2)=44, a(3)=96, a(4)=170, a(n)=2*a(n-1)-2*a(n-3)+ a(n-4). - _Harvey P. Dale_, Feb 15 2014\na(n) = (21/2)*n^2 + 7/4 + (1/4)*(-1)^n - 0^n. - _Eric Simon Jacob_, Feb 12 2023\nE.g.f.: ((4 + 21*x + 21*x^2)*cosh(x) + 3*(1 + 7*x + 7*x^2)*sinh(x) - 2)/2. - _Stefano Spezia_, Mar 14 2024; Hcp coordination tail floor(21n²/2)+2 gives2 at0 versus actual1. Equivalent formula contains discrete0^n correction, not analytic at0. Candidate polynomial-parity tail only; full normalization/domain deferred, noFi.",
+        "attempted_methods": "Hcp coordination tail floor(21n²/2)+2 gives2 at0 versus actual1. Equivalent formula contains discrete0^n correction, not analytic at0. Candidate polynomial-parity tail only; full normalization/domain deferred, noFi.",
+        "next_test": "Hcp coordination tail floor(21n²/2)+2 gives2 at0 versus actual1. Equivalent formula contains discrete0^n correction, not analytic at0. Candidate polynomial-parity tail only; full normalization/domain deferred, noFi.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007899.seq",
+          "sha256": "6950a238bd6a91279375aa6894b8d3b3c69f755dd4f3b37686e56b68fefd4df6"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007900",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007900",
+        "sequence_identity": "Coordination sequence for D_4 lattice.",
+        "mathematical_class": "Coordination sequence for D_4 lattice.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            24,
+            144,
+            456,
+            1056,
+            2040,
+            3504,
+            5544
+          ],
+          "scope": "D4 coordination rational GF has numerator/denominator same degree, constant polynomial quotient changes origin only. Polynomial tail misses actuala0=1. Candidate full-origin prescription deferred, no finite-prefix arbitrary patch orFi."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "D4 coordination rational GF has numerator/denominator same degree, constant polynomial quotient changes origin only. Polynomial tail misses actuala0=1. Candidate full-origin prescription deferred, no finite-prefix arbitrary patch orFi.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007900.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "G.f.: (1+54*x^2+20*x+20*x^3+x^4)/(1-x)^4 = 1+24*x*(x+1)^2/(x-1)^4.\nG.f. for coordination sequence of D_n lattice: (Sum(binomial(2*n, 2*i)*z^i, i=0..n)-2*n*z*(1+z)^(n-2))/(1-z)^n.; D4 coordination rational GF has numerator/denominator same degree, constant polynomial quotient changes origin only. Polynomial tail misses actuala0=1. Candidate full-origin prescription deferred, no finite-prefix arbitrary patch orFi.",
+        "attempted_methods": "D4 coordination rational GF has numerator/denominator same degree, constant polynomial quotient changes origin only. Polynomial tail misses actuala0=1. Candidate full-origin prescription deferred, no finite-prefix arbitrary patch orFi.",
+        "next_test": "D4 coordination rational GF has numerator/denominator same degree, constant polynomial quotient changes origin only. Polynomial tail misses actuala0=1. Candidate full-origin prescription deferred, no finite-prefix arbitrary patch orFi.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007900.seq",
+          "sha256": "d46ce435ee152471826cc15901d65612894eac398dd0ad7094311311654689a0"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007901",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007901",
+        "sequence_identity": "Number of minimal unavoidable n-celled pebbling configurations.",
+        "mathematical_class": "Number of minimal unavoidable n-celled pebbling configurations.",
+        "actual_offset": "1,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            4,
+            22,
+            98,
+            412
+          ],
+          "scope": "Minimal unavoidable pebbling sets have explicit algebraic GF foothold with initial2. Candidate coefficient-index algebraic contour/moment construction requires branch/domain and integer matching proof; noGF-variable promotion."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Minimal unavoidable pebbling sets have explicit algebraic GF foothold with initial2. Candidate coefficient-index algebraic contour/moment construction requires branch/domain and integer matching proof; noGF-variable promotion.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007901.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "G.f.: x^3*((1-3*x+x^2)*sqrt(1-4*x)-1+5*x-x^2-6*x^3)/(1-7*x+14*x^2-9*x^3) [from the Stanley reference]. - _Joerg Arndt_, Apr 20 2011\nConjecture: (n-3)*(n-8)*a(n) +(-11*n^2+127*n-324)*a(n-1) +42*(n^2-12*n+34)*a(n-2) +(-65*n^2+799*n-2400)*a(n-3) +18*(n-6)*(2*n-13)*a(n-4)=0. - _R. J. Mathar_, Aug 14 2012; Minimal unavoidable pebbling sets have explicit algebraic GF foothold with initial2. Candidate coefficient-index algebraic contour/moment construction requires branch/domain and integer matching proof; noGF-variable promotion.",
+        "attempted_methods": "Minimal unavoidable pebbling sets have explicit algebraic GF foothold with initial2. Candidate coefficient-index algebraic contour/moment construction requires branch/domain and integer matching proof; noGF-variable promotion.",
+        "next_test": "Minimal unavoidable pebbling sets have explicit algebraic GF foothold with initial2. Candidate coefficient-index algebraic contour/moment construction requires branch/domain and integer matching proof; noGF-variable promotion.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007901.seq",
+          "sha256": "ed93bcb5c8439052915b598ca506039673053ac20767a9aa797d9fa1c58948d3"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007904",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "Substitute z=i in (10*z³+15*z²+26*z+12)/12-(1-cos(pi*z))/8",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A007904",
+        "sequence_identity": "Crystal ball sequence for diamond.",
+        "mathematical_class": "diamond-parity",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            5,
+            17,
+            41,
+            83,
+            147,
+            239,
+            363
+          ],
+          "scope": "Exact proper rational GF with poles +/-1 gives cubic parity polynomial, including actualorigin1. Partial fractions all-index proof; tentative Promislow Cayley identification not required and not promoted."
+        },
+        "explicit_continuation_formula": "(10*z³+15*z²+26*z+12)/12-(1-cos(pi*z))/8",
+        "analytic_domain_and_branches": "Entire cubic parity polynomial.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Exact proper rational GF with poles +/-1 gives cubic parity polynomial, including actualorigin1. Partial fractions all-index proof; tentative Promislow Cayley identification not required and not promoted.",
+        "proof_references": [
+          "shared-proofs.md#diamond-parity"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007904.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "Substitute z=i in (10*z³+15*z²+26*z+12)/12-(1-cos(pi*z))/8",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exact proper rational GF with poles +/-1 gives cubic parity polynomial, including actualorigin1. Partial fractions all-index proof; tentative Promislow Cayley identification not required and not promoted.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007904.seq",
+          "sha256": "b2985ab0b4d440564295146c39adb2866dab1cb698627a50708f0fb2d60535ce"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007905",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007905",
+        "sequence_identity": "Conflicts during insertions into exchange trees on n nodes.",
+        "mathematical_class": "Conflicts during insertions into exchange trees on n nodes.",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            1,
+            4,
+            30,
+            216,
+            1440,
+            11040
+          ],
+          "scope": "PARI defines b(n)=b(floor(n/2))+b(floor((n-1)/2))+(n-1)/n with b0=b1=0, a(n)=n!*b(n). Exact digital divide/conquer recurrence, first0,0,1 retained. Next selected dyadic Mellin solution multipliedGamma with full-origin audit, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "PARI defines b(n)=b(floor(n/2))+b(floor((n-1)/2))+(n-1)/n with b0=b1=0, a(n)=n!*b(n). Exact digital divide/conquer recurrence, first0,0,1 retained. Next selected dyadic Mellin solution multipliedGamma with full-origin audit, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007905.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "PARI defines b(n)=b(floor(n/2))+b(floor((n-1)/2))+(n-1)/n with b0=b1=0, a(n)=n!*b(n). Exact digital divide/conquer recurrence, first0,0,1 retained. Next selected dyadic Mellin solution multipliedGamma with full-origin audit, bounded unresolved.",
+        "next_test": "PARI defines b(n)=b(floor(n/2))+b(floor((n-1)/2))+(n-1)/n with b0=b1=0, a(n)=n!*b(n). Exact digital divide/conquer recurrence, first0,0,1 retained. Next selected dyadic Mellin solution multipliedGamma with full-origin audit, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007905.seq",
+          "sha256": "3b0b94947392fcd08a76d738ec729728e3e46d93def08fd78dda5aec4c9de0dc"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007906",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007906",
+        "sequence_identity": "Number of steps for aliquot sequence for n to converge to 0, or -1 if it never reaches 0.",
+        "mathematical_class": "Number of steps for aliquot sequence for n to converge to 0, or -1 if it never reaches 0.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            2,
+            3,
+            2,
+            -1,
+            2,
+            3
+          ],
+          "scope": "Aliquot stopping time to0 with nontermination assigned-1. Global termination not assumed or independently certified. Next exact orbit certificates and selected stopping-time kernel with actualoffset1, bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Aliquot stopping time to0 with nontermination assigned-1. Global termination not assumed or independently certified. Next exact orbit certificates and selected stopping-time kernel with actualoffset1, bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A007906.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Aliquot stopping time to0 with nontermination assigned-1. Global termination not assumed or independently certified. Next exact orbit certificates and selected stopping-time kernel with actualoffset1, bounded unresolved.",
+        "next_test": "Aliquot stopping time to0 with nontermination assigned-1. Global termination not assumed or independently certified. Next exact orbit certificates and selected stopping-time kernel with actualoffset1, bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007906.seq",
+          "sha256": "a8fa9ffcc6f1c7fcfbac63424b00e401b33a94c5e5a2708cf98110ddeb60d73b"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "pending_source_records": [
+    {
+      "oeis": "A007859",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of matchings in rooted plane trees on n nodes.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        0,
+        1,
+        4,
+        18,
+        84,
+        405,
+        2002,
+        10101
+      ],
+      "reason": "Matching rooted-plane trees start0 at n1 despite empty matching convention. Need precise whether empty matchings excluded and root/size grading; pending definition, not a negative continuation outcome.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007859.seq",
+        "sha256": "1bd74478694f955c7c5f45a3c50a03a477c87af9ac47e68890636394169fd1d2"
+      }
+    },
+    {
+      "oeis": "A007864",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of matrix bundles of codimension n (Euler transform of A001156).",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        4,
+        7,
+        11,
+        19,
+        30,
+        49
+      ],
+      "reason": "Matrix-bundle codimension count needs exact bundle equivalence and grading; Euler transform of unexamined A001156 is clue only. Pending precise definition, no fabricated secondary source.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007864.seq",
+        "sha256": "3b552e84b4e452a0996341b70b65e37c5f05c7c868eb9ff8ab1329c17d2ee66c"
+      }
+    },
+    {
+      "oeis": "A007866",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of `homogenized' N-free graphs with n nodes.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        4,
+        14,
+        44,
+        164,
+        614
+      ],
+      "reason": "Homogenized N-free graph/complement-pair counts require exact homogenization and isomorphism model absent in export. Pending definition; graph enumeration source trail retained.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007866.seq",
+        "sha256": "5fab796b3b957d20b562db5f2f1805de18d914804a8a6771e08b97522f5923e7"
+      }
+    },
+    {
+      "oeis": "A007867",
+      "review_status": "PENDING",
+      "sequence_identity": "Complementary pairs of `homogenized' N-free graphs with n nodes.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        2,
+        7,
+        22,
+        82,
+        307
+      ],
+      "reason": "Homogenized N-free graph/complement-pair counts require exact homogenization and isomorphism model absent in export. Pending definition; graph enumeration source trail retained.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007867.seq",
+        "sha256": "4a9640eadc7d3550bfe48dcea62acac98f26baeebd40d5d364b82d924bcb33ca"
+      }
+    },
+    {
+      "oeis": "A007871",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of simple juggling patterns of n balls.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        3,
+        12,
+        66,
+        420,
+        3200,
+        27144
+      ],
+      "reason": "Simple juggling patterns described as cycles through base state of ones; exact state-space/throw bound and simple-cycle equivalence needed for finite count. Pending precise convention, no assumed finite transfer matrix.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007871.seq",
+        "sha256": "975adbfc969274b90b44da47e8cf2a7555d59229d99472cf63ad6aa2fb41352c"
+      }
+    },
+    {
+      "oeis": "A007872",
+      "review_status": "PENDING",
+      "sequence_identity": "Sum of indices of windows of trapezoidal maps.",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        1,
+        1,
+        4,
+        9,
+        27,
+        89,
+        304
+      ],
+      "reason": "Indices/window lengths for last trapezoidal-map attractor need precise map and index numbering absent in export. Pending definition with first terms retained.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007872.seq",
+        "sha256": "267734b9461933fdc7c523dba913976dac5f09fc141b8ecedcab6462dbbb5a91"
+      }
+    },
+    {
+      "oeis": "A007873",
+      "review_status": "PENDING",
+      "sequence_identity": "Indices of last windows of trapezoidal maps.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        3,
+        5,
+        11,
+        21,
+        45,
+        85
+      ],
+      "reason": "Indices/window lengths for last trapezoidal-map attractor need precise map and index numbering absent in export. Pending definition with first terms retained.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007873.seq",
+        "sha256": "ba60183b3ad3dc0a420d203caafb0b3fad46de40eeca8aaae15da05ee99b7c31"
+      }
+    },
+    {
+      "oeis": "A007874",
+      "review_status": "PENDING",
+      "sequence_identity": "Distinct perimeter lengths of polygons with regularly spaced vertices.",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        10,
+        24,
+        63
+      ],
+      "reason": "Distinct perimeters on regular n-gon vertices; cyclotomic segment lengths and composition/path bounds give clues but polygon admissibility/crossing convention needs source. Pending precise geometric counting model, next exact cyclotomic equality test; bounds not continuation.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007874.seq",
+        "sha256": "9acf201ffe6e2e953df1fc215a7456b7908ee1cd975228b71ac3608256af6c32"
+      }
+    },
+    {
+      "oeis": "A007880",
+      "review_status": "PENDING",
+      "sequence_identity": "Westminster chimes at 15-minute intervals (1).",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        2,
+        3,
+        5,
+        1,
+        2,
+        3,
+        6
+      ],
+      "reason": "Westminster variant program interleaves1,2,3 with5..16, but precise phase/hour-counter semantics differ from ordinary12hour clock. Pending exact defining convention, not arbitrary Fourier fitting to two printed copies.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007880.seq",
+        "sha256": "ee99a0574a07c2872d4d8cead9bd1a73a254f330df0d50bac9e56052618286ed"
+      }
+    },
+    {
+      "oeis": "A007885",
+      "review_status": "PENDING",
+      "sequence_identity": "Numbers n such that balanced sequences exist with n distinct elements.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        11,
+        13
+      ],
+      "reason": "Existence of balanced sequences on n distinct elements requires precise balance predicate absent in export; pending definition, no forced negative.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007885.seq",
+        "sha256": "2035301946453474c2bec519faa90e77f07c70609bc3f4ed435126f4f9555112"
+      }
+    },
+    {
+      "oeis": "A007888",
+      "review_status": "PENDING",
+      "sequence_identity": "Euler characteristic of mapping class group Gamma_n.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        3,
+        2,
+        3,
+        4,
+        1,
+        -6
+      ],
+      "reason": "Euler characteristic of Gamma_n mapping-class groups needs exact marked/genus group and ordinary versus orbifold characteristic convention; pending definition, no automatic Bernoulli/Gamma substitution.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007888.seq",
+        "sha256": "fe9dcb2075b0ee25beee12b5685a7c0384f40255a6fc5bccd5cd1ca7f6cbceb5"
+      }
+    },
+    {
+      "oeis": "A007902",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of pebbling configurations with n pebbles.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        2,
+        4,
+        9,
+        20,
+        46,
+        105
+      ],
+      "reason": "Pebbling chessboard configurations need exact moves and equivalence from cited source, not defined in export. Pending definition, no assumed standard pebbling model.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007902.seq",
+        "sha256": "969ca7ed29dbeba6a25bac0bf2c34e9fc10e7c6193870a37a1e47ea39f8c8777"
+      }
+    },
+    {
+      "oeis": "A007903",
+      "review_status": "PENDING",
+      "sequence_identity": "The number of distinct principal ideals in the semigroup of binary relations on an n-set.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        2,
+        4,
+        11,
+        60,
+        877,
+        42944,
+        7339704
+      ],
+      "reason": "Principal ideals in binary-relation semigroup: D-class clue but left/right/two-sided choice not specified. Pending precise ideal convention; next finite semigroup Green relation definition audit.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007903.seq",
+        "sha256": "02df3153399661b8a3d679845a325b02b7b78e42712277af715bbd23edeed0fe"
+      }
+    }
+  ],
+  "new_batch_counts": {
+    "first_pass_screens": 37,
+    "found": 11,
+    "rigorous": 11,
+    "candidate_formulas_awaiting_proof": 7,
+    "unresolved_screens": 18,
+    "failed_obsolete_records": 1,
+    "fully_audited_analyses": 0,
+    "distinguished": 0,
+    "pending_source_failures": 13,
+    "unaudited_literature_and_selection": 37,
+    "new_ranked_leads": 0,
+    "new_manuscript_candidates": 0,
+    "exact_diagnostic_checks": 55
+  },
+  "next_untouched_accession": "A007907",
+  "master_cumulative_totals": null
+}
