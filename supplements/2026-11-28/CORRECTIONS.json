@@ -1,0 +1,17 @@
+{
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-11-28",
+  "scope": "One corrected routine formula, no new screen or fully audited record; positive count unchanged.",
+  "prior_corrections": "supplements/2026-11-23/CORRECTIONS.json",
+  "corrections": [
+    {
+      "oeis": "A007911",
+      "supersedes": "batch01-A007907-A007956/ledger.json Gamma expression and exact Fi expression",
+      "error": "Odd sector incorrectly used Gamma((w+1)/2).",
+      "correct_formula": "D(z-1)-D(z-2); D(w)=exp(w*log2/2)*Gamma(w/2+1)*((1+cos(pi*w))/2+sqrt(2/pi)*(1-cos(pi*w))/2)",
+      "proof": "For even w=2k, w!!=2^k Gamma(k+1). For odd w=2k-1, w!!=2^k Gamma(k+1/2)/sqrt(pi). Thus the common Gamma(w/2+1) expression is exact in both sectors. Holomorphic slit C minus real<=1 after shifts, contains i and all actualn>=3.",
+      "diagnostic_scope": "10 exact corrected-formula checks n3..12; diagnostics supplement parity proof.",
+      "record": "A007911-corrected-record.json"
+    }
+  ]
+}

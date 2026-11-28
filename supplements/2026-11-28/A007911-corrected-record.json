@@ -1,0 +1,74 @@
+{
+  "oeis": "A007911",
+  "review_status": "SCREENED",
+  "continuation": "YES",
+  "literature": "UNRESOLVED",
+  "F_i": {
+    "exact_expression": "Substitute z=i in D(z-1)-D(z-2); D(w)=exp(w*log2/2)*Gamma(w/2+1)*((1+cos(pi*w))/2+sqrt(2/pi)*(1-cos(pi*w))/2)",
+    "numerical_evaluation": "deferred"
+  },
+  "research_record": {
+    "oeis_identifier": "A007911",
+    "sequence_identity": "a(n) = (n-1)!! - (n-2)!!.",
+    "mathematical_class": "double-factorial",
+    "actual_offset": "3,3",
+    "exceptional_term_handling": {
+      "first_actual_index": 3,
+      "first_terms": [
+        1,
+        1,
+        5,
+        7,
+        33,
+        57,
+        279,
+        561
+      ],
+      "scope": "Difference of defining double factorials at actual offset3. Exact even/odd Gamma formulas combined with cosine parity give full-index meromorphic expression, holomorphic on slit excluding real<=1, containing i and all actual n>=3. First1 retained, routine structural identity."
+    },
+    "explicit_continuation_formula": "D(z-1)-D(z-2); D(w)=exp(w*log2/2)*Gamma(w/2+1)*((1+cos(pi*w))/2+sqrt(2/pi)*(1-cos(pi*w))/2)",
+    "analytic_domain_and_branches": "Holomorphic C minus realray(-infinity,1]; actualn>=3, includesi.",
+    "derivation_proof_status": "structural_all_index_verified",
+    "derivation": "Difference of defining double factorials at actual offset3. Exact even/odd Gamma formulas combined with cosine parity give full-index meromorphic expression, holomorphic on slit excluding real<=1, containing i and all actual n>=3. First1 retained, routine structural identity.",
+    "proof_references": [
+      "shared-proofs.md#double-factorial"
+    ],
+    "integer_verification": {
+      "exact_diagnostic_terms": 6,
+      "independent_enumeration": false,
+      "samples_are_not_proof": true,
+      "corrected_formula_exact_checks": 10
+    },
+    "integer_identity_source": "sources/A007911.seq:%N,%F",
+    "uniqueness_status": "deferred",
+    "admissible_function_class": null,
+    "literature_status": "unresolved",
+    "exact_publication_evidence": null,
+    "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+    "provisional_research_interest_score": 1,
+    "score_rationale": "Routine catalogue construction, not a standalone paper.",
+    "investigation_status": "provisional",
+    "continuation_outcome": "continuation_found",
+    "rigorous_continuation": true,
+    "distinguished_continuation": false,
+    "F_i": {
+      "exact_expression": "Substitute z=i in D(z-1)-D(z-2); D(w)=exp(w*log2/2)*Gamma(w/2+1)*((1+cos(pi*w))/2+sqrt(2/pi)*(1-cos(pi*w))/2)",
+      "numerical_evaluation": "deferred"
+    },
+    "candidate_formula_or_mechanism": null,
+    "attempted_methods": "Difference of defining double factorials at actual offset3. Exact even/odd Gamma formulas combined with cosine parity give full-index meromorphic expression, holomorphic on slit excluding real<=1, containing i and all actual n>=3. First1 retained, routine structural identity.",
+    "next_test": "Full literature and selection audit; no substantive paper claim.",
+    "novelty": "PROVISIONAL; none claimed",
+    "journal_viability": "not a manuscript candidate",
+    "screening_protocol": "breadth-first-v1",
+    "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+    "method_version": 2,
+    "scoring_policy_version": 2,
+    "retrieval_provenance": {
+      "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+      "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007911.seq",
+      "sha256": "aa32237ab5fd3edd799c65c8b6cec3b71a3d6184ba112bcde166853df0e8a2b3"
+    }
+  },
+  "screening_protocol": "breadth-first-v1"
+}
