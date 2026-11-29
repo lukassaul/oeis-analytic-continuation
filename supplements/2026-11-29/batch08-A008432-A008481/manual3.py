@@ -1,0 +1,28 @@
+from pathlib import Path
+import json,re,sympy as s
+R=Path(__file__).parent;notes=json.load(open(R/'notes.json'));candidates=json.load(open(R/'candidates.json'));pending=json.load(open(R/'pending.json'))
+def put(ns,t):
+ for n in ns:notes[str(n)]=t
+put([8332,8333,8334,8335], 'Sigma or distinct-prime-divisor count atprime(n) plus/minus1, actualoffset1 andfirstterms retained. Exact prime-index arithmetic foothold, summatoryasymptotic notpointwiseidentity. Next selectedprime-rank/divisor kernel withp2/unit exceptionalcase; bounded unresolved, no zeta-variable promotion.')
+put([8336,8338,8339,8341], 'Divisibility-conditioned iteration with integer/factorial/Fibonacci driving factors; lcm/gcd ratio hasvaluationupdateabsolute difference. Initial1 retained; nonlinearbranch selection notGamma/Barnes product merely because firstprefix resemblesfactorial. Next exactvaluation-state orselecteddynamical kernel respecting divisibility andseed; bounded unresolved.')
+put([8337,8350,8369,8370,8371,8372,8373,8374,8375], 'Lattice orbitcount needs exact actinggroup and graph-step metric versusnorm convention fromprimaryreference. Name/firstterms/reftrail retained, but precise orbitmodel notread. Pending definition; next fundamentalchamber/rationalcone model withactualorigin1, not guessfromsmallprefix.')
+put([8342], 'Minimal shift/add/subtract multiplication program cost, input1 andactualfirstcost0. Finite addition-chain/straightline optimization foothold; n-dependentprogramsearch not fixedspectrum. Next exactprogrammodel/threshold counting andselectedinverse withsmallcostchecks, bounded unresolved.')
+put([8343,8344,8345,8348], 'Thresholdsign iterations with integer/triangular/prime driving input; sourcepiecewise ormodrecurrence defines branch. Fixed-log valuecontinuation doesnotresolveiterationindex threshold. Next selectedbranch/digitalstate kernel withactualseed0/1;8344ternaryblock formula givesfoothold butvariableblock count notfiniteFourier. 8348secondarylinear-signformula has opposite inequality/sign fromdefinition, notused. Bounded unresolved; no nontermination/positivityconjecture assumed.')
+put([8346], 'Defining Fibonacci(n)+(-1)^n extends by Binet fixedupperlognegative root andexp(i*pi*z), entireincludingactuala0=1. ExactBinet recurrence proof allintegers, routine; no uniqueness.')
+put([8347], 'Alternatingprime prefix sums, actualorigin0, recurrence a(n)=prime(n)-a(n-1). GFrationalfilter multipliesprimeGF, not coefficientindexcontinuation. Next selectedprime-rank difference-equation solution withorigin, bounded unresolved; conjecturaldistribution notidentity.')
+put([8351,8352], 'Fibonacci-word decimalconcatenation inoppositeorders, actualoffset1/0 seeds1,2. Binet continueswordLENGTH but decimalencodedwordvalue hasnonconstantcoefficients10^Fib andmorphiccarry. Next selectednonautonomousdifference/wordkernel withorderandactualoffset; bounded unresolved, no length/indexconfusion.')
+put([8353], 'Defining2^n*(2^(n+1)-n-1) isentire exponentialpolynomial, origin1. All-indexidentity source definition, exactdiagnostics indexingonly, routine.')
+put([8354], 'Defining quartic(5n²+1)n²/6 isentire polynomialincludinga0=0; all-indexdirectidentity, routine.')
+put([8349,8356,8358,8360,8362,8377,8379], 'Exact crystal-ball properGF numerator degree strictlybelow pure(1-x)^d denominator. Finite sum ofpolynomialbinom(z+d-j-1,d-1) yieldsentirefullindex polynomial; sourceGF formalcoefficient identity includingorigin1. No shelltailconfusion, branchfree, routine. Primary latticeenumeration notindependentlyreproved.')
+put([8363,8381], 'Defining floor-products withmodulus5 (ceilingfor8363) splitintofive polynomialsectors; fixedfiniteFourier residueprojectors entireincludingactualorigin0/fiveinitialzeros. Structuralall-indexdivision identity, routine.')
+put([8364,8365,8366], 'Roughnumbers includingunit1 are exact integers coprime to M=210,2310,30030 respectively. Sorted reducedresiduesgivecomplete recurring blocks ofphi(M), offset1. FiniteFourier affine-sector construction entirematchesallindices bycoprimalityperiodicity, not conjectural powercongruence. Routine, no prime enumeration.')
+put([8367], 'Composite17-rough filter excludesprimes andunit; arithmeticprogressionsforcoprimeintegers alone cannotcontinue filteredcomposite rank. Exactfirst289 retained, next filteredcount/selectedinverse withleastprimefactorconstraint; bounded unresolved.')
+put([8368], 'Fcc orbitGF isexplicitlyconjectured; rationalpartialfractions onlycandidate untilgroup/metric andall-indexidentity proved. Candidateproofdeferred, noFi, no promotionfromprefix.')
+put([8380], 'Defining4(2n-1)!H(2n), actualoffset1 first6, extends4Gamma(2z)*(digamma(2z+1)+EulerGamma). SlitCminusreal<=0 avoidspoles andcontainsi/allrequiredpositiveintegers. Exactharmonicdigamma factorialidentity, routine.')
+pending +=[8337,8350,8369,8370,8371,8372,8373,8374,8375];candidates +=[8368]
+balls={}
+x=s.symbols('x')
+for n in [8349,8356,8358,8360,8362,8377,8379]:
+ ls=(R/'sources'/f'A{n:06}.seq').read_text().splitlines();fs=' '.join(l[11:] for l in ls if l.startswith('%F'));f=re.findall(r'G.f.:?\s*(.*?)(?=G.f.:|$)',fs)[-1].split('. -')[0].split('. [')[0].split('. (End)')[0].split('. a(')[0].rstrip('.').strip();g=s.cancel(s.sympify(f.replace('^','**'),locals={'x':x}));num,den=s.fraction(g);den=s.Poly(den,x);d=den.degree();assert s.cancel(g*(1-x)**d).is_polynomial(x);num=s.expand(s.cancel(g*(1-x)**d));assert s.degree(num,x)<d;coeff=[int(num.coeff(x,j)) for j in range(d)];balls[str(n)]={'d':d,'coefficients':coeff,'gf':f}
+(R/'ball-handlers.json').write_text(json.dumps(balls,indent=2))
+for name,v in [('notes.json',notes),('candidates.json',sorted(set(candidates))),('pending.json',sorted(set(pending)))]: (R/name).write_text(json.dumps(v,indent=2))
