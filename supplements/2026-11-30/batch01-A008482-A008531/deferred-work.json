@@ -1,0 +1,237 @@
+[
+  {
+    "oeis": "A008482",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Flattened signed Pascal triangle, actual a0=0, next row (-1,1). Defining (x-1)(1+x)^(r-1) gives T(r,k)=C(r-1,k-1)-C(r-1,k); printed C(r,k-1)-C(r,k) gives 0 rather than 1 at row1,column1. Bounded binomial/row-kernel triage finds no selected flattened-index continuation. Next test triangular row-boundary kernel with corrected shift, including initial zero; fixed-row Gamma is not accession-index continuation."
+  },
+  {
+    "oeis": "A008483",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Partitions into parts >= 3; actual a0=1 and initial zeros checked. Exact Euler product and finite differences of partition numbers provide an integer foothold. Bounded partition/Rademacher route only: complex coefficient-index kernel and negative shifted-index conventions not established. Next test a selected Rademacher-type kernel recovering every required initial zero and origin; GF-variable continuation alone does not suffice."
+  },
+  {
+    "oeis": "A008484",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Partitions into parts >= 4; actual a0=1 and initial zeros checked. Exact Euler product and finite differences of partition numbers provide an integer foothold. Bounded partition/Rademacher route only: complex coefficient-index kernel and negative shifted-index conventions not established. Next test a selected Rademacher-type kernel recovering every required initial zero and origin; GF-variable continuation alone does not suffice."
+  },
+  {
+    "oeis": "A008485",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Diagonal n-coloured partition polynomial b(n,n), actual a0=1. Euler product with colour n, partition-log derivative and Lagrange inversion are exact integer mechanisms. Bounded diagonal/coefficient-kernel triage does not give selected complex n; next test a diagonal contour prescription independent of arbitrary contour with origin normalization. Continuing colour alone does not continue both indices."
+  },
+  {
+    "oeis": "A008486",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1+x+x^2)/(1-x)^2 has polynomial quotient 1, proper tail 3n for n>=1. Actual a0=1 but tail value0=0. Normalization unresolved, no arbitrary finite patch or full F(i); next test a structurally selected origin-compatible mechanism."
+  },
+  {
+    "oeis": "A008487",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1-x^5)/(1-x)^5 reduces to (1+...+x^4)/(1-x)^4. Polynomial quotient (-1)^4; positive-index polynomial C(z+4,4)-C(z-1,4) gives origin 0 versus actual1. Integer coefficient identity valid for n>=1 since the second binomial polynomial vanishes for 1<=n<m. All-index origin gate fails. Next test selected normalization beyond the rational tail; no arbitrary finite correction."
+  },
+  {
+    "oeis": "A008488",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1-x^6)/(1-x)^6 reduces to (1+...+x^5)/(1-x)^5. Polynomial quotient (-1)^5; positive-index polynomial C(z+5,5)-C(z-1,5) gives origin 2 versus actual1. Integer coefficient identity valid for n>=1 since the second binomial polynomial vanishes for 1<=n<m. All-index origin gate fails. Next test selected normalization beyond the rational tail; no arbitrary finite correction."
+  },
+  {
+    "oeis": "A008489",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1-x^7)/(1-x)^7 reduces to (1+...+x^6)/(1-x)^6. Polynomial quotient (-1)^6; positive-index polynomial C(z+6,6)-C(z-1,6) gives origin 0 versus actual1. Integer coefficient identity valid for n>=1 since the second binomial polynomial vanishes for 1<=n<m. All-index origin gate fails. Next test selected normalization beyond the rational tail; no arbitrary finite correction."
+  },
+  {
+    "oeis": "A008490",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1-x^8)/(1-x)^8 reduces to (1+...+x^7)/(1-x)^7. Polynomial quotient (-1)^7; positive-index polynomial C(z+7,7)-C(z-1,7) gives origin 2 versus actual1. Integer coefficient identity valid for n>=1 since the second binomial polynomial vanishes for 1<=n<m. All-index origin gate fails. Next test selected normalization beyond the rational tail; no arbitrary finite correction."
+  },
+  {
+    "oeis": "A008491",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1-x^9)/(1-x)^9 reduces to (1+...+x^8)/(1-x)^8. Polynomial quotient (-1)^8; positive-index polynomial C(z+8,8)-C(z-1,8) gives origin 0 versus actual1. Integer coefficient identity valid for n>=1 since the second binomial polynomial vanishes for 1<=n<m. All-index origin gate fails. Next test selected normalization beyond the rational tail; no arbitrary finite correction."
+  },
+  {
+    "oeis": "A008492",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1-x^10)/(1-x)^10 reduces to (1+...+x^9)/(1-x)^9. Polynomial quotient (-1)^9; positive-index polynomial C(z+9,9)-C(z-1,9) gives origin 2 versus actual1. Integer coefficient identity valid for n>=1 since the second binomial polynomial vanishes for 1<=n<m. All-index origin gate fails. Next test selected normalization beyond the rational tail; no arbitrary finite correction."
+  },
+  {
+    "oeis": "A008493",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1-x^11)/(1-x)^11 reduces to (1+...+x^10)/(1-x)^10. Polynomial quotient (-1)^10; positive-index polynomial C(z+10,10)-C(z-1,10) gives origin 0 versus actual1. Integer coefficient identity valid for n>=1 since the second binomial polynomial vanishes for 1<=n<m. All-index origin gate fails. Next test selected normalization beyond the rational tail; no arbitrary finite correction."
+  },
+  {
+    "oeis": "A008494",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1-x^12)/(1-x)^12 reduces to (1+...+x^11)/(1-x)^11. Polynomial quotient (-1)^11; positive-index polynomial C(z+11,11)-C(z-1,11) gives origin 2 versus actual1. Integer coefficient identity valid for n>=1 since the second binomial polynomial vanishes for 1<=n<m. All-index origin gate fails. Next test selected normalization beyond the rational tail; no arbitrary finite correction."
+  },
+  {
+    "oeis": "A008495",
+    "status": "candidate_proof_deferred",
+    "next_test": "GF (1-x^13)/(1-x)^13 reduces to (1+...+x^12)/(1-x)^12. Polynomial quotient (-1)^12; positive-index polynomial C(z+12,12)-C(z-1,12) gives origin 0 versus actual1. Integer coefficient identity valid for n>=1 since the second binomial polynomial vanishes for 1<=n<m. All-index origin gate fails. Next test selected normalization beyond the rational tail; no arbitrary finite correction."
+  },
+  {
+    "oeis": "A008496",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008497",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008498",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008499",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008500",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008501",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008502",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008503",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008504",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008505",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008506",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008507",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Actual offset1 and a1=a2=a3=0. Identity (prime(n+1)-1)/2-n counts odd composites below odd prime. Bounded prime-index/inverse-count triage gives no selected index continuation; next test exact prime-count inverse prescription with branch/initial checks. Prime-value variable continuation would not determine nth-prime index."
+  },
+  {
+    "oeis": "A008508",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Actual offset1 first3. Count pi(c_n)-1 with c_n nth odd composite; exact inverse-count relation is a foothold. Bounded prime/composite inverse-count route unproved, next test complex inverse counting prescription including plateaus and a1=3; no full F(i)."
+  },
+  {
+    "oeis": "A008509",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Actual offset1 begins1,2,3. Ordered decimal-palindromic triangular-index membership (additionally palindromic k for A008510) is precise but digit predicate has no selected complex index in bounded digital/enumeration triage. Next test a digit-length decomposition and exact rank inversion retaining the first three values. Trigg/De Geest trails unexamined; no proof of nonexistence."
+  },
+  {
+    "oeis": "A008510",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Actual offset1 begins1,2,3. Ordered decimal-palindromic triangular-index membership (additionally palindromic k for A008510) is precise but digit predicate has no selected complex index in bounded digital/enumeration triage. Next test a digit-length decomposition and exact rank inversion retaining the first three values. Trigg/De Geest trails unexamined; no proof of nonexistence."
+  },
+  {
+    "oeis": "A008511",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008512",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008513",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008514",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008515",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008516",
+    "status": "structural_all_index_verified",
+    "next_test": "Full literature and selection audit; no substantive paper claim."
+  },
+  {
+    "oeis": "A008517",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Flattened second-order Eulerian triangle offset1, first row1 then1,2; recurrence and Lambert-W bivariate EGF are concrete structural footholds. Bounded row/diagonal/reversion triage does not continue flattened accession index. Next test a selected triangular-boundary kernel consistent with row shifts (literature uses offset0 alternatives), not merely Lambert-W argument continuation."
+  },
+  {
+    "oeis": "A008518",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Flattened Eulerian triangle times1+x offset0 begins rows1;1,1;1,2,1. Bivariate EGF and adjacent Eulerian sums supply exact row identities. Bounded Fourier/row-index routes do not remove triangular floor boundaries; next test a selected flattened-index contour and verify row ends/origin. Primary Comtet/Riordan and coordination paper not read."
+  },
+  {
+    "oeis": "A008519",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Ordered English-name letter predicate o, actual offset1; source first terms and string-filter programs inspected. Bounded digital/regular-language rank-inversion triage yields no index continuation. Next test a fully specified naming grammar (American name versus GB implementation, scale names at large indices) and exact length/rank decomposition. Initial zero retained where present. Source naming packages not primary analytic-continuation literature."
+  },
+  {
+    "oeis": "A008520",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Ordered English-name letter predicate e, actual offset1; source first terms and string-filter programs inspected. Bounded digital/regular-language rank-inversion triage yields no index continuation. Next test a fully specified naming grammar (American name versus GB implementation, scale names at large indices) and exact length/rank decomposition. Initial zero retained where present. Source naming packages not primary analytic-continuation literature."
+  },
+  {
+    "oeis": "A008521",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Actual offset1 starts3,5,6; fini/full word list with exactly454 oban numbers per source. English-name filtering programs inspected. Bounded finite-list/digital triage supplies no substantive selected continuation; arbitrary interpolation of a finite list excluded. Next test precise naming convention and finite structural description, not an invented infinite sequence."
+  },
+  {
+    "oeis": "A008522",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Ordered English-name letter predicate t, actual offset1; source first terms and string-filter programs inspected. Bounded digital/regular-language rank-inversion triage yields no index continuation. Next test a fully specified naming grammar (American name versus GB implementation, scale names at large indices) and exact length/rank decomposition. Initial zero retained where present. Source naming packages not primary analytic-continuation literature."
+  },
+  {
+    "oeis": "A008523",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Ordered English-name letter predicate t, actual offset1; source first terms and string-filter programs inspected. Bounded digital/regular-language rank-inversion triage yields no index continuation. Next test a fully specified naming grammar (American name versus GB implementation, scale names at large indices) and exact length/rank decomposition. Initial zero retained where present. Source naming packages not primary analytic-continuation literature."
+  },
+  {
+    "oeis": "A008527",
+    "status": "candidate_proof_deferred",
+    "next_test": "Coordination GF/polynomial foothold: positive-index tail 8*z^2+2 (check against pinned GF), tail at0=2 vs required actual a0=1. Full origin gate fails; candidate only, Fi null. Next test a selected graph-derived moment/kernel with correct origin. Eventual recurrence or GF continuation is not full-index continuation. O Keeffe/Beck trails unexamined."
+  },
+  {
+    "oeis": "A008528",
+    "status": "candidate_proof_deferred",
+    "next_test": "Coordination GF/polynomial foothold: positive-index tail z*(11*z^2+7) (check against pinned GF), tail at0=0 vs required actual a0=1. Full origin gate fails; candidate only, Fi null. Next test a selected graph-derived moment/kernel with correct origin. Eventual recurrence or GF continuation is not full-index continuation. O Keeffe/Beck trails unexamined."
+  },
+  {
+    "oeis": "A008529",
+    "status": "candidate_proof_deferred",
+    "next_test": "Coordination GF/polynomial foothold: positive-index tail (20*z^3+22*z)/3 (check against pinned GF), tail at0=0 vs required actual a0=1. Full origin gate fails; candidate only, Fi null. Next test a selected graph-derived moment/kernel with correct origin. Eventual recurrence or GF continuation is not full-index continuation. O Keeffe/Beck trails unexamined."
+  },
+  {
+    "oeis": "A008530",
+    "status": "candidate_proof_deferred",
+    "next_test": "Coordination GF/polynomial foothold: positive-index tail 6*z^3+6*z (check against pinned GF), tail at0=0 vs required actual a0=1. Full origin gate fails; candidate only, Fi null. Next test a selected graph-derived moment/kernel with correct origin. Eventual recurrence or GF continuation is not full-index continuation. O Keeffe/Beck trails unexamined."
+  },
+  {
+    "oeis": "A008531",
+    "status": "candidate_proof_deferred",
+    "next_test": "Coordination GF/polynomial foothold: positive-index tail 5*z^3+5*z (check against pinned GF), tail at0=0 vs required actual a0=1. Full origin gate fails; candidate only, Fi null. Next test a selected graph-derived moment/kernel with correct origin. Eventual recurrence or GF continuation is not full-index continuation. O Keeffe/Beck trails unexamined."
+  }
+]
