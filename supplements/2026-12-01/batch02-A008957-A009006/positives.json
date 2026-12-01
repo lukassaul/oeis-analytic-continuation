@@ -1,0 +1,77 @@
+{
+  "8911": {
+    "formula": "z^2*(z^2-1)/6",
+    "domain": "Entire C; polynomial, no branches",
+    "proof": "polynomial"
+  },
+  "8922": {
+    "formula": "(35+37*z+679*z^2+392*z^3+280*z^4+518*z^5-14*z^6+68*z^7)/35",
+    "domain": "Entire C, polynomial",
+    "proof": "polynomial"
+  },
+  "8931": {
+    "formula": "exp(z*log(36))*Gamma(z+1/6)*Gamma(z+2/3)*Gamma(4/3)/(Gamma(1/6)*Gamma(2/3)*Gamma(z+4/3)*Gamma(z+1))",
+    "domain": "Holomorphic Re z>-1/6; real log36, single-valued Gamma quotient",
+    "proof": "gamma"
+  },
+  "8937": {
+    "formula": "Sum_{lambda,j} c(lambda,j)*binom_poly(z+j-1,j-1)*exp(z*Log(lambda)), c defined by x/((1-x)*(1-x-x^2-x^3))=Sum c/(1-lambda*x)^j",
+    "domain": "Entire C; fixed principal Log for each nonzero lambda, polynomial binomial factors",
+    "proof": "rational"
+  },
+  "8954": {
+    "formula": "(1/20)*Sum_{r=0..19} d_r*Sum_{k=0..19} exp(2*pi*i*k*(z-r)/20), d_r=(r*(r+1)/2) mod10",
+    "domain": "Entire C, finite Fourier exponentials",
+    "proof": "residue"
+  },
+  "8959": {
+    "formula": "(1/10)*Sum_{r=0..9} (r^2 mod10)*Sum_{k=0..9} exp(2*pi*i*k*(z-r)/10)",
+    "domain": "Entire C, fixed finite Fourier",
+    "proof": "residue"
+  },
+  "8960": {
+    "formula": "(1/10)*Sum_{r=0..9} (r^3 mod10)*Sum_{k=0..9} exp(2*pi*i*k*(z-r)/10)",
+    "domain": "Entire C, fixed finite Fourier",
+    "proof": "residue"
+  },
+  "8972": {
+    "formula": "exp(2*z^2*Log(z))",
+    "domain": "Principal Log on C minus nonpositive real ray, contains i and actualn>=1",
+    "proof": "power"
+  },
+  "8974": {
+    "formula": "exp((z*(z+1)/2)*(Log(z)+Log(z+1)-log(2)))",
+    "domain": "Principal logs on C minus nonpositive real ray, contains i and all actualn>=1",
+    "proof": "power"
+  },
+  "8977": {
+    "formula": "Gamma(4*z+1)/Gamma(z+1)^4",
+    "domain": "Holomorphic Re z>-1/4, single-valued Gamma quotient; containsi and n>=0",
+    "proof": "gamma-factorial"
+  },
+  "8978": {
+    "formula": "Gamma(5*z+1)/Gamma(z+1)^5",
+    "domain": "Holomorphic Re z>-1/5, single-valued Gamma quotient; containsi and n>=0",
+    "proof": "gamma-factorial"
+  },
+  "8979": {
+    "formula": "Gamma(6*z+1)/Gamma(z+1)^6",
+    "domain": "Holomorphic Re z>-1/6, single-valued Gamma quotient; containsi and n>=0",
+    "proof": "gamma-factorial"
+  },
+  "8998": {
+    "formula": "Sum_{lambda,j} c(lambda,j)*binom_poly(z+j-1,j-1)*exp(z*Log(lambda)), 1/(1-2*x-x^3)=Sum c/(1-lambda*x)^j",
+    "domain": "Entire C, one fixed principal Log per nonzero lambda",
+    "proof": "rational"
+  },
+  "8999": {
+    "formula": "Sum_{lambda,j} c(lambda,j)*binom_poly(z+j-1,j-1)*exp(z*Log(lambda)), 1/(1-2*x-x^4)=Sum c/(1-lambda*x)^j",
+    "domain": "Entire C, one fixed principal Log per nonzero lambda",
+    "proof": "rational"
+  },
+  "9001": {
+    "formula": "cos(pi*z/2)+z*sin(pi*z/2)",
+    "domain": "Entire C, trigonometric polynomial timesz",
+    "proof": "polynomial"
+  }
+}
