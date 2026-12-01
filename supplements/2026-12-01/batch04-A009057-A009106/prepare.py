@@ -1,0 +1,17 @@
+from pathlib import Path
+import json
+R=Path(__file__).parent
+notes={};P={};cand=[];pending=[]
+def N(n,t):notes[str(n)]=t
+def C(n,t):cand.append(n);N(n,t)
+def Y(n,f,d,proof,t):P[str(n)]={'formula':f,'domain':d,'proof':proof};N(n,t)
+N(8907,'Finite legal tic-tac-toe position orbit counts after0..9plays, a0=1. Bounded Burnside/finite transfer triage: precise game stop-at-win convention and finite horizon matter; arbitrary finite interpolation or extending positions past9 excluded. Next test a justified game-state operator parameter recovering every listed play count, not an invented infinite game.')
+N(8908,'Actualoffset1 a1=1, total stopping time plus1, or-1 for nontermination. Exact integer Collatz iteration supplies foothold. Bounded parity/Abel/Mellin route no selected complex starting-value index; no Collatz convergence assumed. Next test admissible complex map and stopping-time boundary prescription including n1, rather than iteration-time continuation.')
+C(8909,'Path intersection graphs of arc matchings, offset1 first1,1,3. Both continued fraction and algebraicGF explicitly conjectural. Candidate coefficient-kernel route only; next prove integer GF via recursive path decomposition, verify n1, then domain/branches and coefficient index, not GF argument. Fi null.')
+N(8910,'Reflection-symmetric arc intersection graphs without isolated nodes, offset1 first0,1,2. Bounded Burnside/noncrossing decomposition supplies graph foothold but no exact index formula. Next specify reflection on endpoints versus abstract graph automorphism and derive marked matching recurrence; no exclusion or arbitrary interpolation.')
+Y(8911,'z^2*(z^2-1)/6','Entire C; polynomial, no branches','polynomial','Defining polynomial identity holds every n>=0; binomial coefficient GF2x^2(1+x)/(1-x)^5 gives same polynomial by finite binomial extraction. Required a0=a1=0 retained; no fit to samples.')
+N(8912,'Ordered distinct truncated-triangular values from quadratic two-parameter form, offset1 first1,3,6,7. Bounded lattice/quadratic-form/inverse-rank route does not continue ordered index; polynomial in row/column is separate. Next exact representation multiplicity/count function and selected inversion including first1.')
+for n in range(8913,8917):N(n,'Chevalley group order over prime-power field sizes, actualoffset1 begins q2. Pinned product programs inspected; universal versus simple central gcd quotients retained. Bounded polynomial/Gamma route continues field size q, not nth prime-power accession index. Next selected prime-power counting inversion then quotient conventions, no complex-field-size formula promoted as index continuation. Carter/ATLAS trails unexamined.')
+N(8917,'Ordered integers with multiple representations as3positive cubes, offset1 first251. Bounded theta/Diophantine inverse-rank route: unordered positive triples and multiplicity threshold provide foothold, not index continuation. Next exact representation-count function and rank inversion with first251, no independent enumeration or novelty audit.')
+N(8918,'Decimal reverse multiple4, offset1 first2178. Wilson relation2*A001232 and Young-graph digit language are structural footholds. Bounded automaton/digit-rank route yields no selected complex ordered index; next derive exact digit-length counts and rank inversion retaining leading-zero conventions and all firstterms. Kendrick/Van Cott trails only.')
+for file,v in [('notes.json',notes),('positives.json',P),('candidates.json',cand),('pending.json',pending)]: (R/file).write_text(json.dumps(v,indent=2)+'\n')
