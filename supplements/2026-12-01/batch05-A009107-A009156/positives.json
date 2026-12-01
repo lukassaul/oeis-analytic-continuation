@@ -1,0 +1,137 @@
+{
+  "8911": {
+    "formula": "z^2*(z^2-1)/6",
+    "domain": "Entire C; polynomial, no branches",
+    "proof": "polynomial"
+  },
+  "8922": {
+    "formula": "(35+37*z+679*z^2+392*z^3+280*z^4+518*z^5-14*z^6+68*z^7)/35",
+    "domain": "Entire C, polynomial",
+    "proof": "polynomial"
+  },
+  "8931": {
+    "formula": "exp(z*log(36))*Gamma(z+1/6)*Gamma(z+2/3)*Gamma(4/3)/(Gamma(1/6)*Gamma(2/3)*Gamma(z+4/3)*Gamma(z+1))",
+    "domain": "Holomorphic Re z>-1/6; real log36, single-valued Gamma quotient",
+    "proof": "gamma"
+  },
+  "8937": {
+    "formula": "Sum_{lambda,j} c(lambda,j)*binom_poly(z+j-1,j-1)*exp(z*Log(lambda)), c defined by x/((1-x)*(1-x-x^2-x^3))=Sum c/(1-lambda*x)^j",
+    "domain": "Entire C; fixed principal Log for each nonzero lambda, polynomial binomial factors",
+    "proof": "rational"
+  },
+  "8954": {
+    "formula": "(1/20)*Sum_{r=0..19} d_r*Sum_{k=0..19} exp(2*pi*i*k*(z-r)/20), d_r=(r*(r+1)/2) mod10",
+    "domain": "Entire C, finite Fourier exponentials",
+    "proof": "residue"
+  },
+  "8959": {
+    "formula": "(1/10)*Sum_{r=0..9} (r^2 mod10)*Sum_{k=0..9} exp(2*pi*i*k*(z-r)/10)",
+    "domain": "Entire C, fixed finite Fourier",
+    "proof": "residue"
+  },
+  "8960": {
+    "formula": "(1/10)*Sum_{r=0..9} (r^3 mod10)*Sum_{k=0..9} exp(2*pi*i*k*(z-r)/10)",
+    "domain": "Entire C, fixed finite Fourier",
+    "proof": "residue"
+  },
+  "8972": {
+    "formula": "exp(2*z^2*Log(z))",
+    "domain": "Principal Log on C minus nonpositive real ray, contains i and actualn>=1",
+    "proof": "power"
+  },
+  "8974": {
+    "formula": "exp((z*(z+1)/2)*(Log(z)+Log(z+1)-log(2)))",
+    "domain": "Principal logs on C minus nonpositive real ray, contains i and all actualn>=1",
+    "proof": "power"
+  },
+  "8977": {
+    "formula": "Gamma(4*z+1)/Gamma(z+1)^4",
+    "domain": "Holomorphic Re z>-1/4, single-valued Gamma quotient; containsi and n>=0",
+    "proof": "gamma-factorial"
+  },
+  "8978": {
+    "formula": "Gamma(5*z+1)/Gamma(z+1)^5",
+    "domain": "Holomorphic Re z>-1/5, single-valued Gamma quotient; containsi and n>=0",
+    "proof": "gamma-factorial"
+  },
+  "8979": {
+    "formula": "Gamma(6*z+1)/Gamma(z+1)^6",
+    "domain": "Holomorphic Re z>-1/6, single-valued Gamma quotient; containsi and n>=0",
+    "proof": "gamma-factorial"
+  },
+  "8998": {
+    "formula": "Sum_{lambda,j} c(lambda,j)*binom_poly(z+j-1,j-1)*exp(z*Log(lambda)), 1/(1-2*x-x^3)=Sum c/(1-lambda*x)^j",
+    "domain": "Entire C, one fixed principal Log per nonzero lambda",
+    "proof": "rational"
+  },
+  "8999": {
+    "formula": "Sum_{lambda,j} c(lambda,j)*binom_poly(z+j-1,j-1)*exp(z*Log(lambda)), 1/(1-2*x-x^4)=Sum c/(1-lambda*x)^j",
+    "domain": "Entire C, one fixed principal Log per nonzero lambda",
+    "proof": "rational"
+  },
+  "9001": {
+    "formula": "cos(pi*z/2)+z*sin(pi*z/2)",
+    "domain": "Entire C, trigonometric polynomial timesz",
+    "proof": "polynomial"
+  },
+  "9014": {
+    "formula": "-Gamma(z+1)*(exp((z+1)*L_plus)+exp((z+1)*L_minus)), L_plus=-log(2)/2+3*pi*i/4, L_minus=-log(2)/2-3*pi*i/4",
+    "domain": "Holomorphic Re z>-1, fixed logs of(-1+/-i)/2; containsi and n>=0",
+    "proof": "Gamma-spectrum"
+  },
+  "9024": {
+    "formula": "(z/2)*(Gamma(1+i)/Gamma(2+i-z)+Gamma(1-i)/Gamma(2-i-z))",
+    "domain": "Entire C; reciprocal Gamma is entire, constant Gamma factors finite, no variablelog",
+    "proof": "falling-Gamma"
+  },
+  "9056": {
+    "formula": "z+2",
+    "domain": "Entire C, polynomial",
+    "proof": "polynomial"
+  },
+  "9059": {
+    "formula": "Sum_{r in Z} (-1)^r*I_(2*abs(r))(1)*exp(z*L_r), L_r=log(abs(2*r-1))+(i*pi if 2*r-1<0 else0); I_j(1)=Sum_{m>=0} (1/2)^(2*m+j)/(m!*(m+j)!)",
+    "domain": "Entire C; fixed upper logarithm on negative real bases, all bases2r-1 nonzero",
+    "proof": "shifted-Laurent"
+  },
+  "9102": {
+    "formula": "exp(i*pi*z)*(exp(i)*Gamma(z+1,i)+exp(-i)*Gamma(z+1,-i))/2",
+    "domain": "Entire C in z; upper incomplete Gamma with fixed nonzero endpoints+/-i and principalLog paths +/-i to1 topositiveinfinity",
+    "proof": "incomplete-Gamma"
+  },
+  "9098": {
+    "formula": "(1/2)*Sum_{r in Z} (-1)^r I_(2*abs(r))(1)*(exp(2*z*Log(2*r+i))+exp(2*z*Log(2*r-i)))",
+    "domain": "Entire C, fixed principal Log at each nonzero base2r+/-i; I_j defined in A009059 proof",
+    "proof": "shifted-Laurent"
+  },
+  "9116": {
+    "formula": "(exp(z*(log(2)/2+3*pi*i/4))+exp(z*(log(2)/2-3*pi*i/4)))/2",
+    "domain": "Entire C, fixed logs of-1+/-i",
+    "proof": "rational"
+  },
+  "9120": {
+    "formula": "Gamma(4*z+1)/Gamma(2*z+1)",
+    "domain": "Holomorphic Re z>-1/4, single-valued Gamma quotient",
+    "proof": "gamma-factorial"
+  },
+  "9128": {
+    "formula": "(cos(pi*z/2)+z*sin(pi*z/2)+H(z))/2, H(z)=exp(i*pi*z)*(exp(i)*Gamma(z+1,i)+exp(-i)*Gamma(z+1,-i))/2",
+    "domain": "Entire C; same fixed incomplete-Gamma paths and parity logs asA009102",
+    "proof": "incomplete-Gamma"
+  },
+  "9132": {
+    "formula": "exp(i*pi*z)*(1-z+exp(1)*Gamma(z+1,1))/2",
+    "domain": "Entire C; Gamma(s,1) integral on positive ray, fixed exp(i*pi*z)",
+    "proof": "incomplete-Gamma"
+  },
+  "9145": {
+    "formula": "Sum_{r in Z} (-1)^r*I_(2*abs(r))(1)*exp(z*Log(-1+2*r*i))",
+    "domain": "Entire C, fixed principalLog at nonzero bases-1+2ri",
+    "proof": "shifted-Laurent"
+  },
+  "9152": {
+    "formula": "Sum_{r in Z} J_(2*abs(r))(1)*exp(z*L_r), L_r=log(abs(2*r-1))+(i*pi if 2*r-1<0 else0), J_j(1)=Sum_{m>=0}(-1)^m*2^(-2*m-j)/(m!*(m+j)!)",
+    "domain": "Entire C; fixed upper log on nonzero odd real bases",
+    "proof": "shifted-Laurent"
+  }
+}
