@@ -1,0 +1,16 @@
+{
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-02",
+  "prior_corrections": "supplements/2026-11-28/CORRECTIONS.json",
+  "scope": "One formula correction; no new screen/full audit; positive count unchanged.",
+  "corrections": [
+    {
+      "oeis": "A009175",
+      "supersedes": "supplements/2026-12-02/batch01-A009157-A009206/ledger.json formula and cosine Fourier sentence in shared-proofs.md",
+      "error": "cos(sin x) incorrectly assigned modified-I weights for cosh(sin x).",
+      "correct_formula": "(1/2)*sum_{r in Z} J_(2|r|)(1)*(exp(2*z*Log(1+2*r*i))+exp(2*z*Log(-1+2*r*i)))",
+      "record": "A009175-corrected-record.json",
+      "proof": "Ordinary Jacobi-Anger double exponential identity; even modes J_(2|r|)(1), shift cosh x, exact all-index derivative extraction including origin. See shared-proofs.md odd-laurent."
+    }
+  ]
+}
