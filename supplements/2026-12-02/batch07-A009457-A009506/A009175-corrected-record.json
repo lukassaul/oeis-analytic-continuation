@@ -1,0 +1,74 @@
+{
+  "oeis": "A009175",
+  "review_status": "SCREENED",
+  "continuation": "YES",
+  "literature": "UNRESOLVED",
+  "F_i": {
+    "exact_expression": "F(i) = (1/2)*sum_{r in Z} J_(2|r|)(1)*(exp(2*i*Log(1+2*r*i))+exp(2*i*Log(-1+2*r*i)))",
+    "numerical_evaluation": "deferred"
+  },
+  "research_record": {
+    "oeis_identifier": "A009175",
+    "sequence_identity": "Expansion of cosh(x)*cos(sin(x)).",
+    "mathematical_class": "laurent",
+    "actual_offset": "0,4",
+    "exceptional_term_handling": {
+      "first_actual_index": 0,
+      "first_terms": [
+        1,
+        0,
+        0,
+        24,
+        -256,
+        5632,
+        -156032,
+        4761600
+      ],
+      "scope": "Actual offset0, a0=1,a1=0; program confirms even derivatives (2n)! of cosh(x)cos(sin x). Set c_r=(-1)^r I_(2|r|)(1). Formula is half sum_r c_r[(1+2ri)^(2z)+(-1+2ri)^(2z)]. Fixed principal logs, no zero bases. Laurent identity and factorial decay prove all integer indices and entire parameter dependence, including origin sum c_r=1; see shared Laurent proof."
+    },
+    "explicit_continuation_formula": "(1/2)*sum_{r in Z} J_(2|r|)(1)*(exp(2*z*Log(1+2*r*i))+exp(2*z*Log(-1+2*r*i)))",
+    "analytic_domain_and_branches": "Entire; principal Log of each nonzero base, including Log(-1)=i*pi.",
+    "derivation_proof_status": "structural_all_index_verified",
+    "derivation": "Corrected ordinary J even-mode Fourier expansion of cos(sin x), factorial normal convergence; actual even derivatives2n, a0=1,a1=0. Fixed principal shifted-base powers. See shared-proofs.md odd-laurent and CORRECTIONS.json.",
+    "proof_references": [
+      "shared-proofs.md#laurent"
+    ],
+    "integer_verification": {
+      "exact_diagnostic_terms": 0,
+      "independent_enumeration": false,
+      "samples_are_not_proof": true
+    },
+    "integer_identity_source": "sources/A009175.seq:%N,%F",
+    "uniqueness_status": "deferred",
+    "admissible_function_class": null,
+    "literature_status": "unresolved",
+    "exact_publication_evidence": null,
+    "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+    "provisional_research_interest_score": 1,
+    "score_rationale": "Routine catalogue construction, not a standalone paper.",
+    "investigation_status": "provisional",
+    "continuation_outcome": "continuation_found",
+    "rigorous_continuation": true,
+    "distinguished_continuation": false,
+    "F_i": {
+      "exact_expression": "F(i) = (1/2)*sum_{r in Z} J_(2|r|)(1)*(exp(2*i*Log(1+2*r*i))+exp(2*i*Log(-1+2*r*i)))",
+      "numerical_evaluation": "deferred"
+    },
+    "candidate_formula_or_mechanism": null,
+    "attempted_methods": "Actual offset0, a0=1,a1=0; program confirms even derivatives (2n)! of cosh(x)cos(sin x). Set c_r=(-1)^r I_(2|r|)(1). Formula is half sum_r c_r[(1+2ri)^(2z)+(-1+2ri)^(2z)]. Fixed principal logs, no zero bases. Laurent identity and factorial decay prove all integer indices and entire parameter dependence, including origin sum c_r=1; see shared Laurent proof.",
+    "next_test": "Full literature and selection audit; no substantive paper claim.",
+    "novelty": "PROVISIONAL; none claimed",
+    "journal_viability": "not a manuscript candidate",
+    "screening_protocol": "breadth-first-v1",
+    "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+    "method_version": 2,
+    "scoring_policy_version": 2,
+    "retrieval_provenance": {
+      "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+      "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009175.seq",
+      "sha256": "5635c5e8ae9326b40bde31ef5d529b499159146ca270204153723e5cff16e710"
+    }
+  },
+  "screening_protocol": "breadth-first-v1",
+  "correction_scope": "Formula correction only, no new screen, no fully audited analysis, positive count unchanged."
+}
