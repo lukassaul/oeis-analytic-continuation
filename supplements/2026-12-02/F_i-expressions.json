@@ -1,0 +1,344 @@
+{
+  "A009175": {
+    "exact_expression": "(1/2)*sum_{r in Z} J_(2|r|)(1)*(exp(2*i*Log(1+2*r*i))+exp(2*i*Log(-1+2*r*i)))",
+    "definitions_domain_and_branches": "Entire; principal Log of each nonzero base, including Log(-1)=i*pi.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009178": {
+    "exact_expression": "(C(i)+i*C(i-1)+H(i))/2",
+    "definitions_domain_and_branches": "Entire; C(z)=(1+exp(i*pi*z))/2; H is A009179 upper-path expression.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009179": {
+    "exact_expression": "H(i)",
+    "definitions_domain_and_branches": "Entire; H(z)=exp(i*pi*z)*(exp(1)*Gamma(z+1,1)+exp(-1)*Gamma(z+1,-1))/2. Fixed upper path from -1 to1 avoiding0, then positive ray.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009184": {
+    "exact_expression": "(1/2)*sum_{k in Z} I_|k|(1)*i^k*(exp(i*Log(1+k*i))+exp(i*Log(-1+k*i)))",
+    "definitions_domain_and_branches": "Entire; principal fixed logs, Log(-1)=i*pi; bases nonzero.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009209": {
+    "exact_expression": "sum_{k in Z} I_|k|(1)*(-i)^k*exp(i*Log(-1+k*i))",
+    "definitions_domain_and_branches": "Entire; principal fixed logs, Log(-1)=i*pi.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009281": {
+    "exact_expression": "(1+i+G(i))/2",
+    "definitions_domain_and_branches": "Entire; G(z)=exp(i*pi*z-1)*Gamma(z+1,-1), upper path avoiding0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009282": {
+    "exact_expression": "sum_{k in Z} I_|k|(1)*(-i)^k*exp(i*Log(1+k*i))",
+    "definitions_domain_and_branches": "Entire; fixed principal logs of nonzero bases.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009294": {
+    "exact_expression": "sum_{j=1,2} A_j*exp(i*Log(lambda_j)+1/lambda_j)*Gamma(i+1,1/lambda_j)",
+    "definitions_domain_and_branches": "Entire; lambda1=(-1+i)/2,A1=(1-i)/2, lambda2/A2 conjugates; fixed principal logs/paths for arguments -1±i avoid0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009405": {
+    "exact_expression": "(d_alpha B(alpha,i)|_(alpha=i)+d_alpha B(alpha,i)|_(alpha=-i))/2",
+    "definitions_domain_and_branches": "Entire; B(alpha,z)=Gamma(alpha+1)/Gamma(alpha+1-z), reciprocal-Gamma derivative, analytic near alpha=±i.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009445": {
+    "exact_expression": "Gamma(2*i+2)",
+    "definitions_domain_and_branches": "Holomorphic Re z>-1, contains i and all actual n>=0; no branch.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009454": {
+    "exact_expression": "(Gamma(1+i)/Gamma(1+i-i)-Gamma(1-i)/Gamma(1-i-i))/(2*i)",
+    "definitions_domain_and_branches": "Entire; reciprocal Gamma functions, no branch.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009458": {
+    "exact_expression": "(d_alpha B(alpha,i)|_(alpha=i)-d_alpha B(alpha,i)|_(alpha=-i))/(2*i)",
+    "definitions_domain_and_branches": "Entire; B(alpha,z)=Gamma(alpha+1)/Gamma(alpha+1-z), alpha derivatives near ±i.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009469": {
+    "exact_expression": "sum_{k odd in Z} (J_k(1)/i)*B(k*i,i)",
+    "definitions_domain_and_branches": "Entire; B(alpha,z)=Gamma(alpha+1)/Gamma(alpha+1-z), signed J_-k=(-1)^k*J_k; no zero k.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009476": {
+    "exact_expression": "sum_{k odd in Z} (J_k(1)/(2*i))*(exp((2*i+1)*Log(1+k*i))+exp((2*i+1)*Log(-1+k*i)))",
+    "definitions_domain_and_branches": "Entire; principal logs of nonzero bases, signed J_k.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009477": {
+    "exact_expression": "sum_{k odd in Z} (J_k(1)/i)*exp(i*Log(1+k*i))",
+    "definitions_domain_and_branches": "Entire; principal logs, signed J_k.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009478": {
+    "exact_expression": "2*i*sum_{k odd in Z} (J_k(1)/i)*exp((2*i-1)*Log(k*i))",
+    "definitions_domain_and_branches": "Entire; principal logs, signed J_k, nonzero odd k.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009481": {
+    "exact_expression": "sum_{k odd in Z} (J_k(1/2)/i)*exp((2*i+1)*Log(2*k*i))",
+    "definitions_domain_and_branches": "Entire; principal logs, signed J_k.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009491": {
+    "exact_expression": "sum_{k odd in Z} (i^(k-1)*I_|k|(1)/2)*(exp((2*i+1)*Log(k+i))+exp((2*i+1)*Log(k-i)))",
+    "definitions_domain_and_branches": "Entire; principal logs, all odd real k plus/minus i nonzero.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009493": {
+    "exact_expression": "2*i*sum_{k odd in Z} i^(k-1)*I_|k|(1)*exp((2*i-1)*Log(k))",
+    "definitions_domain_and_branches": "Entire; Log(k)=log|k|+i*pi for negative odd k, real log positive.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009531": {
+    "exact_expression": "sin(pi*i/2)-i*cos(pi*i/2)",
+    "definitions_domain_and_branches": "Entire; no branch.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009533": {
+    "exact_expression": "sum_{r in Z} (J_(2|r|)(1)/(2*i))*(exp((2*i+1)*Log((2*r+1)*i))-exp((2*i+1)*Log((2*r-1)*i)))",
+    "definitions_domain_and_branches": "Entire; principal logs, nonzero odd frequencies.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009534": {
+    "exact_expression": "sum_{r in Z} ((-1)^r*I_(2|r|)(1)/(2*i))*(exp((2*i+1)*Log(2*r+i))-exp((2*i+1)*Log(2*r-i)))",
+    "definitions_domain_and_branches": "Entire; principal logs, nonzero bases.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009537": {
+    "exact_expression": "(S(i)+i*S(i-1)+T(i))/2",
+    "definitions_domain_and_branches": "Entire; S(z)=sin(pi*z/2); T(z)=exp(i*pi*z)*(exp(-i)*Gamma(z+1,-i)-exp(i)*Gamma(z+1,i))/(2*i), fixed principal paths.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009538": {
+    "exact_expression": "sum_{r in Z} ((-1)^r*I_(2|r|)(1)/(2*i))*(exp((2*i+1)*Log((2*r+1)*i))-exp((2*i+1)*Log((2*r-1)*i)))",
+    "definitions_domain_and_branches": "Entire; principal logs, nonzero odd frequencies.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009542": {
+    "exact_expression": "sum_{k in Z} (J_k(1)/(2*i))*(exp(i*Log(k+i))-exp(i*Log(k-i)))",
+    "definitions_domain_and_branches": "Entire; principal logs, signed J_k, nonzero bases.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009545": {
+    "exact_expression": "exp(i*log(2)/2)*sin(pi*i/4)",
+    "definitions_domain_and_branches": "Entire; real log2.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009547": {
+    "exact_expression": "sum_{k odd in Z} (i^(k-1)*I_|k|(1)/(2*i))*(exp(2*i*Log(k+i))-exp(2*i*Log(k-i)))",
+    "definitions_domain_and_branches": "Entire; principal logs, nonzero bases.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009551": {
+    "exact_expression": "(exp(i)*Gamma(i+1,i)-exp(-i)*Gamma(i+1,-i))/(2*i)",
+    "definitions_domain_and_branches": "Entire; fixed principal endpoint paths ±i to positive ray avoiding0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009557": {
+    "exact_expression": "sum_{j=1,2} A_j*(T(i,lambda_j,i)-T(-i,lambda_j,i))/(2*i)",
+    "definitions_domain_and_branches": "Entire; T(c,l,z)=exp(z*Log(l)+c/l)*Gamma(z+1,c/l); lambda1=(-1+i)/2,A1=(1-i)/2, conjugates second; principal paths/logs avoid0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009564": {
+    "exact_expression": "exp(i*pi*i)*Gamma(4*i+3)/(2*Gamma(2*i+2))",
+    "definitions_domain_and_branches": "Holomorphic Re z>-3/4; exp(i*pi*z) fixes upper log(-1), no other branches.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009572": {
+    "exact_expression": "(C(i)+i*C(i-1)-(K(i,i)+K(-i,i))/2)/2",
+    "definitions_domain_and_branches": "Entire; C(z)=cos(pi*z/2); K(c,z)=exp(i*pi*z-c)*Gamma(z+1,-c), principal paths ±i.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009573": {
+    "exact_expression": "(C(i)+i*C(i-1)-H(i))/2",
+    "definitions_domain_and_branches": "Entire; C(z)=(1+exp(i*pi*z))/2; H(z)=exp(i*pi*z)*(exp(1)*Gamma(z+1,1)+exp(-1)*Gamma(z+1,-1))/2, upper path at -1.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009574": {
+    "exact_expression": "(1+i-exp(i*pi*i-1)*Gamma(i+1,-1))/2",
+    "definitions_domain_and_branches": "Entire; fixed upper path at -1 avoids0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009578": {
+    "exact_expression": "exp(i*pi*i)*(1-i-exp(1)*Gamma(i+1,1))/2",
+    "definitions_domain_and_branches": "Entire; positive argument1, fixed log(-1)=i*pi.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009586": {
+    "exact_expression": "sum_{k odd in Z} I_|k|(1)*(-i)^k*B(k*i,i)",
+    "definitions_domain_and_branches": "Entire; B(alpha,z)=Gamma(alpha+1)/Gamma(alpha+1-z), nonzero odd k.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009590": {
+    "exact_expression": "sum_{k odd in Z} I_|k|(1)*(-i)^k*exp(i*Log(1+k*i))",
+    "definitions_domain_and_branches": "Entire; principal logs of nonzero bases.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009593": {
+    "exact_expression": "sum_{k odd in Z} I_|k|(1/2)*(-i)^k*exp((2*i+1)*Log(2*k*i))",
+    "definitions_domain_and_branches": "Entire; principal logs of nonzero odd imaginary bases.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009619": {
+    "exact_expression": "sum_{r in Z} (J_(2|r|)(1)/2)*(exp((2*i+1)*Log(1+2*r*i))-exp((2*i+1)*Log(-1+2*r*i)))",
+    "definitions_domain_and_branches": "Entire; principal logs of nonzero bases.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009621": {
+    "exact_expression": "(E(i)+i*E(i-1)+V(i))/2",
+    "definitions_domain_and_branches": "Entire; E(z)=(1-exp(i*pi*z))/2; V(z)=(K(1,z)-K(-1,z))/2, K(c,z)=exp(i*pi*z-c)*Gamma(z+1,-c), upper path at -1.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009622": {
+    "exact_expression": "sum_{k in Z} (I_|k|(1)*(-i)^k/2)*(exp(i*Log(1+k*i))-exp(i*Log(-1+k*i)))",
+    "definitions_domain_and_branches": "Entire; principal logs, nonzero bases.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009626": {
+    "exact_expression": "sum_{k odd in Z} (J_k(1)/(2*i))*(exp(2*i*Log(1+k*i))-exp(2*i*Log(-1+k*i)))",
+    "definitions_domain_and_branches": "Entire; principal logs, signed J_k.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009628": {
+    "exact_expression": "exp(i*pi*i)*(exp(-1)*Gamma(i+1,-1)-exp(1)*Gamma(i+1,1))/2",
+    "definitions_domain_and_branches": "Entire; fixed upper path at -1 and positive path at1.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009632": {
+    "exact_expression": "sum_{j=1,2} A_j*(T(1,lambda_j,i)-T(-1,lambda_j,i))/2",
+    "definitions_domain_and_branches": "Entire; T(c,l,z)=exp(z*Log(l)+c/l)*Gamma(z+1,c/l); lambda1=(-1+i)/2,A1=(1-i)/2, conjugates second; principal paths/logs avoid0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009641": {
+    "exact_expression": "sum_{r=0..6} delta_r(i)*((i-r)/7)^(7-r)*((i-r)/7+1)^r",
+    "definitions_domain_and_branches": "Entire; delta_r(z)=(1/7)*sum_{k=0..6} exp(2*pi*i*k*(z-r)/7); integer polynomial powers, no branch.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009694": {
+    "exact_expression": "sum_{r=0..7} delta_r(i)*((i-r)/8)^(8-r)*((i-r)/8+1)^r",
+    "definitions_domain_and_branches": "Entire; delta_r(z)=(1/8)*sum_{k=0..7} exp(2*pi*i*k*(z-r)/8); polynomial powers.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009714": {
+    "exact_expression": "sum_{r=0..8} delta_r(i)*((i-r)/9)^(9-r)*((i-r)/9+1)^r",
+    "definitions_domain_and_branches": "Entire; delta_r(z)=(1/9)*sum_{k=0..8} exp(2*pi*i*k*(z-r)/9); polynomial powers.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009744": {
+    "exact_expression": "integral_(0,infinity) t^(2*i)*sech(pi*t/2) dt-cos(pi*i)",
+    "definitions_domain_and_branches": "Holomorphic Re z>-1/2; real logarithm t>0, contains i and all actual n>=0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009752": {
+    "exact_expression": "2*Gamma(2*i+1)*exp(-2*i*log(pi))*(exp(i*log(4))-1)*zeta(2*i)",
+    "definitions_domain_and_branches": "Holomorphic Re z>-1/2 excluding z=1/2; real logs pi,4. Connected domain contains i/all actual integers, F(0)=0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009759": {
+    "exact_expression": "((1+sqrt(2))*exp(i*log(3+2*sqrt(2)))+(1-sqrt(2))*exp(i*log(3-2*sqrt(2)))-14)/4",
+    "definitions_domain_and_branches": "Entire; real logs of positive Pell-square bases.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009767": {
+    "exact_expression": "Gamma(4*i+3)*(exp((i+1)*log(4))-1)*zeta(2*i+2)*exp(-(2*i+2)*log(pi))",
+    "definitions_domain_and_branches": "Holomorphic Re z>-1/2; real logs4,pi, contains i/allactualn>=0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009769": {
+    "exact_expression": "-Gamma(i+1)*(((-1+i)*exp(i*Log(-1+i)))+((-1-i)*exp(i*Log(-1-i))))/2",
+    "definitions_domain_and_branches": "Holomorphic Re z>-1; fixed principal logs.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009776": {
+    "exact_expression": "(W(i,i)+W(-i,i))/2",
+    "definitions_domain_and_branches": "Entire; W(c,z)=exp(z*Log(c))-sum_j D_j*T(c,lambda_j,z); lambda1=(-1+i)/2,D1=(1+i)/2, conjugates second; T(c,l,z)=exp(z*Log(l)+c/l)*Gamma(z+1,c/l), fixed principal paths/logs.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009777": {
+    "exact_expression": "(W(1,i)+W(-1,i))/2",
+    "definitions_domain_and_branches": "Entire; W(c,z)=exp(z*Log(c))-sum_j D_j*T(c,lambda_j,z); lambda1=(-1+i)/2,D1=(1+i)/2, conjugates second; T(c,l,z)=exp(z*Log(l)+c/l)*Gamma(z+1,c/l); principal logs/paths, upper log(-1).",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009778": {
+    "exact_expression": "W(1,i)",
+    "definitions_domain_and_branches": "Entire; W(c,z)=exp(z*Log(c))-sum_j D_j*T(c,lambda_j,z); lambda1=(-1+i)/2,D1=(1+i)/2, conjugates second; T(c,l,z)=exp(z*Log(l)+c/l)*Gamma(z+1,c/l); fixed principal paths/logs.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009782": {
+    "exact_expression": "W(-1,i)",
+    "definitions_domain_and_branches": "Entire; W(c,z)=exp(z*Log(c))-sum_j D_j*T(c,lambda_j,z); lambda1=(-1+i)/2,D1=(1+i)/2, conjugates second; T(c,l,z)=exp(z*Log(l)+c/l)*Gamma(z+1,c/l); fixed principal paths/logs, upper log(-1).",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009832": {
+    "exact_expression": "1-cos(pi*i/2)*integral_(0,infinity) t^i*sech(pi*t/2) dt",
+    "definitions_domain_and_branches": "Holomorphic Re z>-1; real logt, contains i and allactualn>=0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  },
+  "A009843": {
+    "exact_expression": "(2*i+1)*integral_(0,infinity) t^(2*i)*sech(pi*t/2) dt",
+    "definitions_domain_and_branches": "Holomorphic Re z>-1/2; real logt, contains i and allactualn>=0.",
+    "numerical_evaluation": "deferred",
+    "scope": "Substitute z=i in the structural formula with its fixed definitions; no new screen."
+  }
+}
