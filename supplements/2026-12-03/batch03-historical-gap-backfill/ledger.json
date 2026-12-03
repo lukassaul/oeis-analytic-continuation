@@ -1,0 +1,3416 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-03",
+  "entries": [
+    {
+      "oeis": "A002887",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002887",
+        "sequence_identity": "The minimum number of nodes of a tree with a cutting center of n nodes.",
+        "mathematical_class": "The minimum number of nodes of a tree with a cutting center of n nodes.",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            3,
+            4,
+            7,
+            10,
+            50
+          ],
+          "scope": "Precise cutting-center extremum: deleting vertex v gives component sizes s_j and cutting number sum_{j<k}s_j*s_k; center is the maximizer set. Actual offset1 and first3 retained. Bounded test of polynomial/spectral/moment templates yields no formula. Next derive feasible component-size constraints for a center of prescribed cardinality, then an all-index extremal characterization; no independent extremal enumeration or nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Precise cutting-center extremum: deleting vertex v gives component sizes s_j and cutting number sum_{j<k}s_j*s_k; center is the maximizer set. Actual offset1 and first3 retained. Bounded test of polynomial/spectral/moment templates yields no formula. Next derive feasible component-size constraints for a center of prescribed cardinality, then an all-index extremal characterization; no independent extremal enumeration or nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A002887.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Precise cutting-center extremum: deleting vertex v gives component sizes s_j and cutting number sum_{j<k}s_j*s_k; center is the maximizer set. Actual offset1 and first3 retained. Bounded test of polynomial/spectral/moment templates yields no formula. Next derive feasible component-size constraints for a center of prescribed cardinality, then an all-index extremal characterization; no independent extremal enumeration or nonexistence claim.",
+        "next_test": "Precise cutting-center extremum: deleting vertex v gives component sizes s_j and cutting number sum_{j<k}s_j*s_k; center is the maximizer set. Actual offset1 and first3 retained. Bounded test of polynomial/spectral/moment templates yields no formula. Next derive feasible component-size constraints for a center of prescribed cardinality, then an all-index extremal characterization; no independent extremal enumeration or nonexistence claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002887.seq",
+          "sha256": "56124622bf5f8fffa4553c98e9a20e84f51e4729ed8eac2326d222c63e3c32c6"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003055",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003055",
+        "sequence_identity": "Number of connected graphs, up to homeomorphism, that can be drawn in the plane using unit-length edges.",
+        "mathematical_class": "Number of connected graphs, up to homeomorphism, that can be drawn in the plane using unit-length edges.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            3,
+            5,
+            10,
+            19,
+            39,
+            84
+          ],
+          "scope": "Unit-length planar connected graphs counted up to topological homeomorphism; edge-size convention inferred explicitly from five-edge example. Subdivision can preserve type, so this is not usual graph isomorphism count. Actual offset1 first1 retained. No index continuation found within bounded graph-count/GF templates. Next recover minimal-unit-edge realization classification and verify edge-size normalization before any theorem; enumeration not independently certified."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Unit-length planar connected graphs counted up to topological homeomorphism; edge-size convention inferred explicitly from five-edge example. Subdivision can preserve type, so this is not usual graph isomorphism count. Actual offset1 first1 retained. No index continuation found within bounded graph-count/GF templates. Next recover minimal-unit-edge realization classification and verify edge-size normalization before any theorem; enumeration not independently certified.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003055.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Unit-length planar connected graphs counted up to topological homeomorphism; edge-size convention inferred explicitly from five-edge example. Subdivision can preserve type, so this is not usual graph isomorphism count. Actual offset1 first1 retained. No index continuation found within bounded graph-count/GF templates. Next recover minimal-unit-edge realization classification and verify edge-size normalization before any theorem; enumeration not independently certified.",
+        "next_test": "Unit-length planar connected graphs counted up to topological homeomorphism; edge-size convention inferred explicitly from five-edge example. Subdivision can preserve type, so this is not usual graph isomorphism count. Actual offset1 first1 retained. No index continuation found within bounded graph-count/GF templates. Next recover minimal-unit-edge realization classification and verify edge-size normalization before any theorem; enumeration not independently certified.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003055.seq",
+          "sha256": "3fe234a4e3c829dbe028761beddf95463bd7866e8f91a1d5e0143f7e04b0eab9"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003093",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003093",
+        "sequence_identity": "Number of planar 2-trees with n nodes.",
+        "mathematical_class": "Number of planar 2-trees with n nodes.",
+        "actual_offset": "3,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            2,
+            10,
+            83,
+            690,
+            6412,
+            61842,
+            617025
+          ],
+          "scope": "Source gives explicit P,T composition GF with factorial coefficients. P as printed starts k=1 with negative factorials and needs its exceptional coefficient convention; offset3 first1 retained and source correction at n10 retained. Candidate: expand fixed residue contributions and seek Gamma/hypergeometric kernels after resolving P low indices. GF-variable continuation is separate; coefficient-index all-index proof/branches deferred, no Fi."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Source gives explicit P,T composition GF with factorial coefficients. P as printed starts k=1 with negative factorials and needs its exceptional coefficient convention; offset3 first1 retained and source correction at n10 retained. Candidate: expand fixed residue contributions and seek Gamma/hypergeometric kernels after resolving P low indices. GF-variable continuation is separate; coefficient-index all-index proof/branches deferred, no Fi.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003093.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "G.f.: P(x) + (1/2) * x^2 * ((1 - T(x^2))^(-1) - 1) + (2/3) * x^3 * (1 - T(x^3))^(-2) where P(x) = Sum_{k>=1} ((k * (k - 1) * (5*k-10)! / (4*k-6)!) * x^k / k!) is the e.g.f. of A003092 and T(x) = Sum_{k>=1} (((5 * k - 2)!/ (4 * k - 1)!) * x^k / k!) is the e.g.f. of A120348. - _Sean A. Irvine_, Feb 12 2016; Source gives explicit P,T composition GF with factorial coefficients. P as printed starts k=1 with negative factorials and needs its exceptional coefficient convention; offset3 first1 retained and source correction at n10 retained. Candidate: expand fixed residue contributions and seek Gamma/hypergeometric kernels after resolving P low indices. GF-variable continuation is separate; coefficient-index all-index proof/branches deferred, no Fi.",
+        "attempted_methods": "Source gives explicit P,T composition GF with factorial coefficients. P as printed starts k=1 with negative factorials and needs its exceptional coefficient convention; offset3 first1 retained and source correction at n10 retained. Candidate: expand fixed residue contributions and seek Gamma/hypergeometric kernels after resolving P low indices. GF-variable continuation is separate; coefficient-index all-index proof/branches deferred, no Fi.",
+        "next_test": "Source gives explicit P,T composition GF with factorial coefficients. P as printed starts k=1 with negative factorials and needs its exceptional coefficient convention; offset3 first1 retained and source correction at n10 retained. Candidate: expand fixed residue contributions and seek Gamma/hypergeometric kernels after resolving P low indices. GF-variable continuation is separate; coefficient-index all-index proof/branches deferred, no Fi.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003093.seq",
+          "sha256": "bcec19c59758bd763e7e1770dc9422c9b51300bdcbcd56e8c2593b8d84e63f05"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003125",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003125",
+        "sequence_identity": "Value of an urn with n balls of type -1 and n+2 balls of type +1.",
+        "mathematical_class": "Value of an urn with n balls of type -1 and n+2 balls of type +1.",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            9,
+            36,
+            142,
+            558,
+            2189,
+            8594,
+            33796
+          ],
+          "scope": "Exact two-array recurrence A(m,p), B(m,p)=max(0,A+B(m-1,p)+B(m,p-1)) in pinned A003125 defines diagonal B(n,n+2); offset1 first2 retained. Bounded recurrence/moment screening gives no index formula. Next characterize stopping boundary so the max can be removed or represented by a canonical kernel. No arbitrary interpolation; no nonexistence claim. INDEXING MISMATCH: literal printed B(n,n+2) at actual n=1 gives 9 versus listed 2. Shifted B(n-1,n-1+2) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Exact two-array recurrence A(m,p), B(m,p)=max(0,A+B(m-1,p)+B(m,p-1)) in pinned A003125 defines diagonal B(n,n+2); offset1 first2 retained. Bounded recurrence/moment screening gives no index formula. Next characterize stopping boundary so the max can be removed or represented by a canonical kernel. No arbitrary interpolation; no nonexistence claim. INDEXING MISMATCH: literal printed B(n,n+2) at actual n=1 gives 9 versus listed 2. Shifted B(n-1,n-1+2) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 9,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003125.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exact two-array recurrence A(m,p), B(m,p)=max(0,A+B(m-1,p)+B(m,p-1)) in pinned A003125 defines diagonal B(n,n+2); offset1 first2 retained. Bounded recurrence/moment screening gives no index formula. Next characterize stopping boundary so the max can be removed or represented by a canonical kernel. No arbitrary interpolation; no nonexistence claim. INDEXING MISMATCH: literal printed B(n,n+2) at actual n=1 gives 9 versus listed 2. Shifted B(n-1,n-1+2) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation.",
+        "next_test": "Exact two-array recurrence A(m,p), B(m,p)=max(0,A+B(m-1,p)+B(m,p-1)) in pinned A003125 defines diagonal B(n,n+2); offset1 first2 retained. Bounded recurrence/moment screening gives no index formula. Next characterize stopping boundary so the max can be removed or represented by a canonical kernel. No arbitrary interpolation; no nonexistence claim. INDEXING MISMATCH: literal printed B(n,n+2) at actual n=1 gives 9 versus listed 2. Shifted B(n-1,n-1+2) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003125.seq",
+          "sha256": "d0a231f46b515424e93c348b583f6651962b6f5bd5a7a14e661c0c6653b8fe29"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003126",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003126",
+        "sequence_identity": "Value of an urn with n balls of type -1 and n+1 balls of type +1.",
+        "mathematical_class": "Value of an urn with n balls of type -1 and n+1 balls of type +1.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            4,
+            15,
+            58,
+            226,
+            882,
+            3457,
+            13606
+          ],
+          "scope": "Same exact urn recurrence as A003125, but diagonal B(n,n+1), actual offset1 first1 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous kernel; probability/diagonal/GF variables must not be confused. INDEXING MISMATCH: literal printed B(n,n+1) at actual n=1 gives 4 versus listed 1. Shifted B(n-1,n-1+1) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Same exact urn recurrence as A003125, but diagonal B(n,n+1), actual offset1 first1 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous kernel; probability/diagonal/GF variables must not be confused. INDEXING MISMATCH: literal printed B(n,n+1) at actual n=1 gives 4 versus listed 1. Shifted B(n-1,n-1+1) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 9,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003126.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Same exact urn recurrence as A003125, but diagonal B(n,n+1), actual offset1 first1 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous kernel; probability/diagonal/GF variables must not be confused. INDEXING MISMATCH: literal printed B(n,n+1) at actual n=1 gives 4 versus listed 1. Shifted B(n-1,n-1+1) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation.",
+        "next_test": "Same exact urn recurrence as A003125, but diagonal B(n,n+1), actual offset1 first1 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous kernel; probability/diagonal/GF variables must not be confused. INDEXING MISMATCH: literal printed B(n,n+1) at actual n=1 gives 4 versus listed 1. Shifted B(n-1,n-1+1) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003126.seq",
+          "sha256": "6ae84f33bcf93c27e36ff6310af2af5b1138dd081b179b4b64daf95169d8f79e"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003127",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003127",
+        "sequence_identity": "Value of an urn with n balls of type -1 and n balls of type +1.",
+        "mathematical_class": "Value of an urn with n balls of type -1 and n balls of type +1.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            4,
+            17,
+            70,
+            282,
+            1136,
+            4583
+          ],
+          "scope": "Same exact urn recurrence as A003125, diagonal B(n,n), actual offset1 first0 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous diagonal kernel; no general impossibility claim. INDEXING MISMATCH: literal printed B(n,n+0) at actual n=1 gives 1 versus listed 0. Shifted B(n-1,n-1+0) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Same exact urn recurrence as A003125, diagonal B(n,n), actual offset1 first0 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous diagonal kernel; no general impossibility claim. INDEXING MISMATCH: literal printed B(n,n+0) at actual n=1 gives 1 versus listed 0. Shifted B(n-1,n-1+0) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 9,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003127.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Same exact urn recurrence as A003125, diagonal B(n,n), actual offset1 first0 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous diagonal kernel; no general impossibility claim. INDEXING MISMATCH: literal printed B(n,n+0) at actual n=1 gives 1 versus listed 0. Shifted B(n-1,n-1+0) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation.",
+        "next_test": "Same exact urn recurrence as A003125, diagonal B(n,n), actual offset1 first0 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous diagonal kernel; no general impossibility claim. INDEXING MISMATCH: literal printed B(n,n+0) at actual n=1 gives 1 versus listed 0. Shifted B(n-1,n-1+0) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003127.seq",
+          "sha256": "4df639660f319e8fd9460e9259ce7398d711a21c53fa637b306fd0b2aea009d1"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003142",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003142",
+        "sequence_identity": "Largest subset of 3 X 3 X ... X 3 cube (in n dimensions) with no 3 points collinear.",
+        "mathematical_class": "Largest subset of 3 X 3 X ... X 3 cube (in n dimensions) with no 3 points collinear.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            2,
+            6,
+            16,
+            43,
+            124,
+            353
+          ],
+          "scope": "Extremum for real collinearity in {0,1,2}^n, not automatically a cap set in F3^n. Actual offset0 value0 is a convention: literal zero-dimensional singleton maximum would1. Retain this exceptional initial0; known bounds are not an index identity. No continuation found in bounded structural screen. Next seek exact recursion/selection mechanism with this convention; no new extremal theorem or independent enumeration."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Extremum for real collinearity in {0,1,2}^n, not automatically a cap set in F3^n. Actual offset0 value0 is a convention: literal zero-dimensional singleton maximum would1. Retain this exceptional initial0; known bounds are not an index identity. No continuation found in bounded structural screen. Next seek exact recursion/selection mechanism with this convention; no new extremal theorem or independent enumeration.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003142.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Extremum for real collinearity in {0,1,2}^n, not automatically a cap set in F3^n. Actual offset0 value0 is a convention: literal zero-dimensional singleton maximum would1. Retain this exceptional initial0; known bounds are not an index identity. No continuation found in bounded structural screen. Next seek exact recursion/selection mechanism with this convention; no new extremal theorem or independent enumeration.",
+        "next_test": "Extremum for real collinearity in {0,1,2}^n, not automatically a cap set in F3^n. Actual offset0 value0 is a convention: literal zero-dimensional singleton maximum would1. Retain this exceptional initial0; known bounds are not an index identity. No continuation found in bounded structural screen. Next seek exact recursion/selection mechanism with this convention; no new extremal theorem or independent enumeration.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003142.seq",
+          "sha256": "052a19f9fcf374a2805532cde7e439e62b90a3d9788ac5e983560287adcbe9ee"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003155",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003155",
+        "sequence_identity": "Number of ways to halve an n X n chessboard.",
+        "mathematical_class": "Number of ways to halve an n X n chessboard.",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            6,
+            15,
+            255,
+            1897,
+            92263
+          ],
+          "scope": "Grid-line cuts into identical pieces, modulo rotation/reflection; remove central square for odd n. Actual offset1 first1 retained. Source even-subsequence relation is not a full-index formula. No continuation found in bounded parity/Burnside/GF screen. Next derive separate even/odd orbit kernels with connectivity/boundary conventions and test all initial terms."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Grid-line cuts into identical pieces, modulo rotation/reflection; remove central square for odd n. Actual offset1 first1 retained. Source even-subsequence relation is not a full-index formula. No continuation found in bounded parity/Burnside/GF screen. Next derive separate even/odd orbit kernels with connectivity/boundary conventions and test all initial terms.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003155.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Grid-line cuts into identical pieces, modulo rotation/reflection; remove central square for odd n. Actual offset1 first1 retained. Source even-subsequence relation is not a full-index formula. No continuation found in bounded parity/Burnside/GF screen. Next derive separate even/odd orbit kernels with connectivity/boundary conventions and test all initial terms.",
+        "next_test": "Grid-line cuts into identical pieces, modulo rotation/reflection; remove central square for odd n. Actual offset1 first1 retained. Source even-subsequence relation is not a full-index formula. No continuation found in bounded parity/Burnside/GF screen. Next derive separate even/odd orbit kernels with connectivity/boundary conventions and test all initial terms.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003155.seq",
+          "sha256": "43714712829fc4bc8480ea6278ca53ae5395f9a1453ce0f38d79c2c44b9c9eab"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003178",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003178",
+        "sequence_identity": "Number of indecomposable self-dual binary codes of length 2n.",
+        "mathematical_class": "Number of indecomposable self-dual binary codes of length 2n.",
+        "actual_offset": "0,9",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "scope": "Indecomposable self-dual binary linear codes of length2n, usual coordinate-permutation equivalence used by cited enumeration. Offset0 first1 records conventional empty object despite indecomposability; retain it. Bounded classification/mass-formula screen yields no exact index continuation. Next separate decomposable factors in a precisely normalized mass/orbit series; mass weights are not unlabeled counts. Primary equivalence audit and enumeration deferred."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Indecomposable self-dual binary linear codes of length2n, usual coordinate-permutation equivalence used by cited enumeration. Offset0 first1 records conventional empty object despite indecomposability; retain it. Bounded classification/mass-formula screen yields no exact index continuation. Next separate decomposable factors in a precisely normalized mass/orbit series; mass weights are not unlabeled counts. Primary equivalence audit and enumeration deferred.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003178.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Indecomposable self-dual binary linear codes of length2n, usual coordinate-permutation equivalence used by cited enumeration. Offset0 first1 records conventional empty object despite indecomposability; retain it. Bounded classification/mass-formula screen yields no exact index continuation. Next separate decomposable factors in a precisely normalized mass/orbit series; mass weights are not unlabeled counts. Primary equivalence audit and enumeration deferred.",
+        "next_test": "Indecomposable self-dual binary linear codes of length2n, usual coordinate-permutation equivalence used by cited enumeration. Offset0 first1 records conventional empty object despite indecomposability; retain it. Bounded classification/mass-formula screen yields no exact index continuation. Next separate decomposable factors in a precisely normalized mass/orbit series; mass weights are not unlabeled counts. Primary equivalence audit and enumeration deferred.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003178.seq",
+          "sha256": "8e9915b61702842a6f8d0b474bb1b69e3629d4618b8e3ef438d67e19f7634bd0"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003237",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003237",
+        "sequence_identity": "Number of partially achiral planted trees with n nodes.",
+        "mathematical_class": "Number of partially achiral planted trees with n nodes.",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            1,
+            1,
+            2,
+            3,
+            6,
+            10
+          ],
+          "scope": "Exact source GF x*G(x)/(x-G(x)), G(x)=rooted-tree GF at x^2; offset0 actual0. Rejected rational GF explicitly not used. Bounded compositional/rooted-tree kernel screen gives no coefficient-index continuation. Next obtain a canonical convergent coefficient-index transform of this composition with full origin normalization, not merely continue GF argument."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Exact source GF x*G(x)/(x-G(x)), G(x)=rooted-tree GF at x^2; offset0 actual0. Rejected rational GF explicitly not used. Bounded compositional/rooted-tree kernel screen gives no coefficient-index continuation. Next obtain a canonical convergent coefficient-index transform of this composition with full origin normalization, not merely continue GF argument.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003237.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exact source GF x*G(x)/(x-G(x)), G(x)=rooted-tree GF at x^2; offset0 actual0. Rejected rational GF explicitly not used. Bounded compositional/rooted-tree kernel screen gives no coefficient-index continuation. Next obtain a canonical convergent coefficient-index transform of this composition with full origin normalization, not merely continue GF argument.",
+        "next_test": "Exact source GF x*G(x)/(x-G(x)), G(x)=rooted-tree GF at x^2; offset0 actual0. Rejected rational GF explicitly not used. Bounded compositional/rooted-tree kernel screen gives no coefficient-index continuation. Next obtain a canonical convergent coefficient-index transform of this composition with full origin normalization, not merely continue GF argument.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003237.seq",
+          "sha256": "0043ae73f3d09ae40649cd69d50e59f1a24be1ceffc3fb266258c858bb7eec23"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003268",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003268",
+        "sequence_identity": "Central Fibonomial coefficients.",
+        "mathematical_class": "Central Fibonomial coefficients.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            2,
+            6,
+            15,
+            60,
+            260,
+            1820,
+            12376
+          ],
+          "scope": "Source Fibonacci product uses unshifted n but its own Mathematica program starts n=2; product S(2),S(3),S(4)=1,2,6 matches actual a(0),a(1),a(2). Candidate a(n)=S(n+2) requires structural indexing reconciliation. Binet q-product/q-Gamma parity route is feasible; complex branches and all-index identity deferred. No full-index Fi or novelty claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Source Fibonacci product uses unshifted n but its own Mathematica program starts n=2; product S(2),S(3),S(4)=1,2,6 matches actual a(0),a(1),a(2). Candidate a(n)=S(n+2) requires structural indexing reconciliation. Binet q-product/q-Gamma parity route is feasible; complex branches and all-index identity deferred. No full-index Fi or novelty claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003268.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "a(n) = (Product_{k=floor(n/2)+1..n} Fibonacci(k)) / (Product_{k=1..ceiling(n/2)} Fibonacci(k)).\na(n) ~ ((1+sqrt(5))/2)^(n^2/4 + n + 1 - (1-(-1)^n)/8) / A062073, where A062073 = 1.2267420107203532444176302... is the Fibonacci factorial constant. - _Vaclav Kotesovec_, May 01 2015; Source Fibonacci product uses unshifted n but its own Mathematica program starts n=2; product S(2),S(3),S(4)=1,2,6 matches actual a(0),a(1),a(2). Candidate a(n)=S(n+2) requires structural indexing reconciliation. Binet q-product/q-Gamma parity route is feasible; complex branches and all-index identity deferred. No full-index Fi or novelty claim.",
+        "attempted_methods": "Source Fibonacci product uses unshifted n but its own Mathematica program starts n=2; product S(2),S(3),S(4)=1,2,6 matches actual a(0),a(1),a(2). Candidate a(n)=S(n+2) requires structural indexing reconciliation. Binet q-product/q-Gamma parity route is feasible; complex branches and all-index identity deferred. No full-index Fi or novelty claim.",
+        "next_test": "Source Fibonacci product uses unshifted n but its own Mathematica program starts n=2; product S(2),S(3),S(4)=1,2,6 matches actual a(0),a(1),a(2). Candidate a(n)=S(n+2) requires structural indexing reconciliation. Binet q-product/q-Gamma parity route is feasible; complex branches and all-index identity deferred. No full-index Fi or novelty claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003268.seq",
+          "sha256": "20d7aaeafbfee39cf7d7edb6dc335de9c3a9ef15754b3cefa35da2fcfd4ff1cb"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003420",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003420",
+        "sequence_identity": "Values of m in the discriminant D = -4*m leading to a new maximum of the L-function of the Dirichlet series L(1) = Sum_{k=1..oo} Kronecker(D,k)/k.",
+        "mathematical_class": "Values of m in the discriminant D = -4*m leading to a new maximum of the L-function of the Dirichlet series L(1) = Sum_{k=1..oo} Kronecker(D,k)/k.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            5,
+            11,
+            14,
+            26,
+            41,
+            89
+          ],
+          "scope": "Records of Kronecker L(1,chi_{-4m}) maxima as m increases, actual offset1 first1. This is record-position inversion, not continuation in L-function argument. Source notes missing/tentative table terms retained; no record search independently certified. No continuation in bounded Dirichlet/moment/record screen. Next certify consecutive record inequalities and define a canonical inverse mechanism; literature contents deferred."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Records of Kronecker L(1,chi_{-4m}) maxima as m increases, actual offset1 first1. This is record-position inversion, not continuation in L-function argument. Source notes missing/tentative table terms retained; no record search independently certified. No continuation in bounded Dirichlet/moment/record screen. Next certify consecutive record inequalities and define a canonical inverse mechanism; literature contents deferred.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003420.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Records of Kronecker L(1,chi_{-4m}) maxima as m increases, actual offset1 first1. This is record-position inversion, not continuation in L-function argument. Source notes missing/tentative table terms retained; no record search independently certified. No continuation in bounded Dirichlet/moment/record screen. Next certify consecutive record inequalities and define a canonical inverse mechanism; literature contents deferred.",
+        "next_test": "Records of Kronecker L(1,chi_{-4m}) maxima as m increases, actual offset1 first1. This is record-position inversion, not continuation in L-function argument. Source notes missing/tentative table terms retained; no record search independently certified. No continuation in bounded Dirichlet/moment/record screen. Next certify consecutive record inequalities and define a canonical inverse mechanism; literature contents deferred.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003420.seq",
+          "sha256": "761a8237781fc888b245d227a54828af8c62b634fac658a6ce8b1d1d830aecad"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003421",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003421",
+        "sequence_identity": "Nonsquare values of m in the discriminant D = 4*m leading to a new maximum of the L-function of the Dirichlet series L(1) = Sum_{k>0} Kronecker(D,k)/k.",
+        "mathematical_class": "Nonsquare values of m in the discriminant D = 4*m leading to a new maximum of the L-function of the Dirichlet series L(1) = Sum_{k>0} Kronecker(D,k)/k.",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            3,
+            6,
+            7,
+            10,
+            19,
+            31,
+            34
+          ],
+          "scope": "Records of Kronecker L(1,chi_{4m}) maxima over nonsquare m, actual offset1 first2. Nonsquare restriction excludes principal-character divergence. Source states later Shanks table is selective, not complete; retained. No index continuation in bounded Dirichlet/record screen. Next certify all intervening m and an admissible record-index mechanism, not analytically continue L argument."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Records of Kronecker L(1,chi_{4m}) maxima over nonsquare m, actual offset1 first2. Nonsquare restriction excludes principal-character divergence. Source states later Shanks table is selective, not complete; retained. No index continuation in bounded Dirichlet/record screen. Next certify all intervening m and an admissible record-index mechanism, not analytically continue L argument.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003421.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Records of Kronecker L(1,chi_{4m}) maxima over nonsquare m, actual offset1 first2. Nonsquare restriction excludes principal-character divergence. Source states later Shanks table is selective, not complete; retained. No index continuation in bounded Dirichlet/record screen. Next certify all intervening m and an admissible record-index mechanism, not analytically continue L argument.",
+        "next_test": "Records of Kronecker L(1,chi_{4m}) maxima over nonsquare m, actual offset1 first2. Nonsquare restriction excludes principal-character divergence. Source states later Shanks table is selective, not complete; retained. No index continuation in bounded Dirichlet/record screen. Next certify all intervening m and an admissible record-index mechanism, not analytically continue L argument.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003421.seq",
+          "sha256": "05c35b91baf0dce2203c1fc1979aa977c9e67fe940b153f682c56b17a51cc53e"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003442",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003442",
+        "sequence_identity": "Number of nonequivalent dissections of an n-gon into (n-3) polygons by nonintersecting diagonals rooted at a cell up to rotation.",
+        "mathematical_class": "Number of nonequivalent dissections of an n-gon into (n-3) polygons by nonintersecting diagonals rooted at a cell up to rotation.",
+        "actual_offset": "4,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            2,
+            11,
+            48,
+            208,
+            858,
+            3507,
+            14144
+          ],
+          "scope": "Rooted-at-cell n-gon dissections, one quadrilateral plus n-4 triangles, modulo rotations only. Actual offset4 first1 retained. Bounded Burnside/Catalan template search lacks explicit all-index orbit formula. Next derive root-cell orbit contributions and fixed-point counts, then Gamma/residue kernels; no independent enumeration or nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Rooted-at-cell n-gon dissections, one quadrilateral plus n-4 triangles, modulo rotations only. Actual offset4 first1 retained. Bounded Burnside/Catalan template search lacks explicit all-index orbit formula. Next derive root-cell orbit contributions and fixed-point counts, then Gamma/residue kernels; no independent enumeration or nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003442.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Rooted-at-cell n-gon dissections, one quadrilateral plus n-4 triangles, modulo rotations only. Actual offset4 first1 retained. Bounded Burnside/Catalan template search lacks explicit all-index orbit formula. Next derive root-cell orbit contributions and fixed-point counts, then Gamma/residue kernels; no independent enumeration or nonexistence claim.",
+        "next_test": "Rooted-at-cell n-gon dissections, one quadrilateral plus n-4 triangles, modulo rotations only. Actual offset4 first1 retained. Bounded Burnside/Catalan template search lacks explicit all-index orbit formula. Next derive root-cell orbit contributions and fixed-point counts, then Gamma/residue kernels; no independent enumeration or nonexistence claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003442.seq",
+          "sha256": "fa173f066977a439c2f441a2b4fb36f739c0e417b94dac1a632325880ecf147d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003443",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003443",
+        "sequence_identity": "Number of nonequivalent dissections of an n-gon into n-4 polygons by nonintersecting diagonals rooted at a cell up to rotation.",
+        "mathematical_class": "Number of nonequivalent dissections of an n-gon into n-4 polygons by nonintersecting diagonals rooted at a cell up to rotation.",
+        "actual_offset": "5,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 5,
+          "first_terms": [
+            1,
+            3,
+            24,
+            150,
+            825,
+            4205,
+            20384,
+            95472
+          ],
+          "scope": "Rooted-at-cell n-gon dissections modulo rotations, either one pentagon or two quadrilaterals and remaining triangles. Actual offset5 first1 retained. Bounded Burnside/Catalan screen finds no verified index formula. Next derive the two orbit types with root stabilizers and Gamma/residue kernels; no independent enumeration."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Rooted-at-cell n-gon dissections modulo rotations, either one pentagon or two quadrilaterals and remaining triangles. Actual offset5 first1 retained. Bounded Burnside/Catalan screen finds no verified index formula. Next derive the two orbit types with root stabilizers and Gamma/residue kernels; no independent enumeration.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003443.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Rooted-at-cell n-gon dissections modulo rotations, either one pentagon or two quadrilaterals and remaining triangles. Actual offset5 first1 retained. Bounded Burnside/Catalan screen finds no verified index formula. Next derive the two orbit types with root stabilizers and Gamma/residue kernels; no independent enumeration.",
+        "next_test": "Rooted-at-cell n-gon dissections modulo rotations, either one pentagon or two quadrilaterals and remaining triangles. Actual offset5 first1 retained. Bounded Burnside/Catalan screen finds no verified index formula. Next derive the two orbit types with root stabilizers and Gamma/residue kernels; no independent enumeration.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003443.seq",
+          "sha256": "80aa64c32899640613734f16b7cf6a7055501f609af1cd10dea44d3e58a32d0d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003449",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003449",
+        "sequence_identity": "Number of nonequivalent dissections of an n-gon into n-3 polygons by nonintersecting diagonals up to rotation and reflection.",
+        "mathematical_class": "Number of nonequivalent dissections of an n-gon into n-3 polygons by nonintersecting diagonals up to rotation and reflection.",
+        "actual_offset": "4,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            1,
+            3,
+            7,
+            24,
+            74,
+            259,
+            891
+          ],
+          "scope": "Pinned Maple T30 gives parity and mod4 Catalan terms; source warns published theorem has typo. Candidate replace Catalan(m) by Gamma(2m+1)/(Gamma(m+1)Gamma(m+2)) and residue indicators, including offset4 first1. Exact small checks are diagnostics only. Need primary/Burnside proof of corrected T30 and complex inactive-sector pole cancellation/domain containing i; no promotion or Fi."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Pinned Maple T30 gives parity and mod4 Catalan terms; source warns published theorem has typo. Candidate replace Catalan(m) by Gamma(2m+1)/(Gamma(m+1)Gamma(m+2)) and residue indicators, including offset4 first1. Exact small checks are diagnostics only. Need primary/Burnside proof of corrected T30 and complex inactive-sector pole cancellation/domain containing i; no promotion or Fi. Primary Theorem30 p16 was checked: odd coefficient1/4 conflicts with export/program1/2. Correction proof remains deferred.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003449.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": {
+          "reference": "Bowman and Regev, arXiv:1209.6270v1",
+          "url": "https://arxiv.org/pdf/1209.6270",
+          "scope": "Definition1 and Theorem30 p16 only; coefficient-index continuation and novelty not audited.",
+          "finding": "The primary theorem states the almost-triangulation orbit count but its odd-n term has coefficient1/4. Pinned OEIS flags a typo and its Maple code uses1/2. Candidate remains unproved until corrected odd contribution is derived from Burnside or a corrected primary version.",
+          "access": "PDF through web reader succeeded; HTML inaccessible. No full paper copy persisted; exact version/section and official export retained."
+        },
+        "search_scope": "Definition1 and Theorem30 p16 only; coefficient-index continuation and novelty not audited.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "; Pinned Maple T30 gives parity and mod4 Catalan terms; source warns published theorem has typo. Candidate replace Catalan(m) by Gamma(2m+1)/(Gamma(m+1)Gamma(m+2)) and residue indicators, including offset4 first1. Exact small checks are diagnostics only. Need primary/Burnside proof of corrected T30 and complex inactive-sector pole cancellation/domain containing i; no promotion or Fi.",
+        "attempted_methods": "Pinned Maple T30 gives parity and mod4 Catalan terms; source warns published theorem has typo. Candidate replace Catalan(m) by Gamma(2m+1)/(Gamma(m+1)Gamma(m+2)) and residue indicators, including offset4 first1. Exact small checks are diagnostics only. Need primary/Burnside proof of corrected T30 and complex inactive-sector pole cancellation/domain containing i; no promotion or Fi.",
+        "next_test": "Pinned Maple T30 gives parity and mod4 Catalan terms; source warns published theorem has typo. Candidate replace Catalan(m) by Gamma(2m+1)/(Gamma(m+1)Gamma(m+2)) and residue indicators, including offset4 first1. Exact small checks are diagnostics only. Need primary/Burnside proof of corrected T30 and complex inactive-sector pole cancellation/domain containing i; no promotion or Fi.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003449.seq",
+          "sha256": "458f9680d591531dc987cd571981ef9740eaa4aace4acf7a7bb22773975a5beb"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003507",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003507",
+        "sequence_identity": "Number of rigid tournaments with n nodes.",
+        "mathematical_class": "Number of rigid tournaments with n nodes.",
+        "actual_offset": "1,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            0,
+            0,
+            2,
+            13,
+            199,
+            3773
+          ],
+          "scope": "Rigid tournaments interpreted as isomorphism classes with trivial automorphism group, actual offset1 first1 (two-node tournament also rigid). Bounded asymmetry/orbit-count screen finds no exact index continuation. Next extract exact automorphism-free cycle-index sieve and verify normalization from cited primary Table1; no independent tournament enumeration or nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Rigid tournaments interpreted as isomorphism classes with trivial automorphism group, actual offset1 first1 (two-node tournament also rigid). Bounded asymmetry/orbit-count screen finds no exact index continuation. Next extract exact automorphism-free cycle-index sieve and verify normalization from cited primary Table1; no independent tournament enumeration or nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003507.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Rigid tournaments interpreted as isomorphism classes with trivial automorphism group, actual offset1 first1 (two-node tournament also rigid). Bounded asymmetry/orbit-count screen finds no exact index continuation. Next extract exact automorphism-free cycle-index sieve and verify normalization from cited primary Table1; no independent tournament enumeration or nonexistence claim.",
+        "next_test": "Rigid tournaments interpreted as isomorphism classes with trivial automorphism group, actual offset1 first1 (two-node tournament also rigid). Bounded asymmetry/orbit-count screen finds no exact index continuation. Next extract exact automorphism-free cycle-index sieve and verify normalization from cited primary Table1; no independent tournament enumeration or nonexistence claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003507.seq",
+          "sha256": "78d9896a6611862d8df003194ff8a16d1c50838593f5354080f0af250f910eed"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003521",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003521",
+        "sequence_identity": "Values of m in the discriminant D = -4*m leading to a new minimum of the L-function of the Dirichlet series L(1) = Sum_{k>=1} Kronecker(D,k)/k.",
+        "mathematical_class": "Values of m in the discriminant D = -4*m leading to a new minimum of the L-function of the Dirichlet series L(1) = Sum_{k>=1} Kronecker(D,k)/k.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            7,
+            37,
+            58,
+            163,
+            4687,
+            30178,
+            30493
+          ],
+          "scope": "Records of Kronecker L(1,chi_{-4m}) minima, actual offset1 first1. Source omissions/tentative ranges retained, not independently recomputed. No index continuation in bounded Dirichlet/record screen; L argument differs from ordered record index. Next certify consecutive record inequalities and selection law, with full first term."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Records of Kronecker L(1,chi_{-4m}) minima, actual offset1 first1. Source omissions/tentative ranges retained, not independently recomputed. No index continuation in bounded Dirichlet/record screen; L argument differs from ordered record index. Next certify consecutive record inequalities and selection law, with full first term.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003521.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Records of Kronecker L(1,chi_{-4m}) minima, actual offset1 first1. Source omissions/tentative ranges retained, not independently recomputed. No index continuation in bounded Dirichlet/record screen; L argument differs from ordered record index. Next certify consecutive record inequalities and selection law, with full first term.",
+        "next_test": "Records of Kronecker L(1,chi_{-4m}) minima, actual offset1 first1. Source omissions/tentative ranges retained, not independently recomputed. No index continuation in bounded Dirichlet/record screen; L argument differs from ordered record index. Next certify consecutive record inequalities and selection law, with full first term.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003521.seq",
+          "sha256": "39a5fabae302a8755dfb6f4b04bf857ba8494e8320eef8f550d4da902cffc84f"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003692",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003692",
+        "sequence_identity": "Number of trees on n labeled vertices with degree at most 3.",
+        "mathematical_class": "Number of trees on n labeled vertices with degree at most 3.",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            3,
+            16,
+            120,
+            1170,
+            14070,
+            201600
+          ],
+          "scope": "Source title vertex count n and factorial degree-profile formula conflict with actual offset0 data: listed a(0..3)=1,1,3,16 match vertex counts1..4. Candidate use explicit algebraic EGF after identifying this shift, then Gamma/hypergeometric coefficient kernel. Printed 3000-term nonlinear recurrence is empirical and not used as proof. Preserve actual origin1; no index continuation or Fi established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Source title vertex count n and factorial degree-profile formula conflict with actual offset0 data: listed a(0..3)=1,1,3,16 match vertex counts1..4. Candidate use explicit algebraic EGF after identifying this shift, then Gamma/hypergeometric coefficient kernel. Printed 3000-term nonlinear recurrence is empirical and not used as proof. Preserve actual origin1; no index continuation or Fi established.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003692.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "E.g.f.: ((1-x)*(2-x-x^2) - (2-x+x^2)*sqrt(1-2*x-x^2)) / (3*x^3). [edited by _Franklin T. Adams-Watters_, May 24 2010]\nThe number of labeled trees with d[i] vertices of degree i for i=1,2,3 is (n-2)! * n! / (2^d[3] * d[3]! * d[2]! * d[1]!).  Now sum over d[1]+d[2]+d[3]=n, d[1]+2*d[2]+3*d[3] = 2n-2. - _Brendan McKay_, May 24 2010; corrected Sep 17 2012.\nFrom _Georgi Guninski_, May 24 2010: (Start)\nThe following relation seems to hold up to 3000 terms:\na(n+1) = (-a(n-1)*a(n) - (-3*a(n)^2 + (2/3)*a(n-2)*a(n)*n+ (-4/3)*a(n-1) *a(n)*n+ (-4/3)*a(n)^2*n+ (-1/3)*a(n-2)*a(n)*n^2+ (-2/3)*a(n-1)*a(n)* n^2)) / (a(n-1)+ (-1/3)*a(n) -2*a(n-2)*n+ 2*a(n-1)*n+a(n-2)*n^2). (End)\nRecurrence: (n+3)*a(n) = (n+1)*(2*n+1)*a(n-1) + (n-2)*n*(n+1)*a(n-2). - _Vaclav Kotesovec_, Oct 07 2013\na(n) ~ (2-sqrt(2))^(3/2) * (1+sqrt(2))^(n+3) * n^(n-1) / exp(n). - _Vaclav Kotesovec_, Oct 07 2013\na(n) = Sum_{q=0..floor((n-2)/2)} C(n,q)*C(n-q,n-2-2q)*(n-2)!/2^q, a(n) = (n-2)!/2^n * Sum_{q=0..n} C(n,q) C(2q,n-2), a(n) = (n-2)!/2^n [v^{n-2}] (2+2v+v^2)^n. - _Marko Riedel_, Jun 10 2016; Source title vertex count n and factorial degree-profile formula conflict with actual offset0 data: listed a(0..3)=1,1,3,16 match vertex counts1..4. Candidate use explicit algebraic EGF after identifying this shift, then Gamma/hypergeometric coefficient kernel. Printed 3000-term nonlinear recurrence is empirical and not used as proof. Preserve actual origin1; no index continuation or Fi established.",
+        "attempted_methods": "Source title vertex count n and factorial degree-profile formula conflict with actual offset0 data: listed a(0..3)=1,1,3,16 match vertex counts1..4. Candidate use explicit algebraic EGF after identifying this shift, then Gamma/hypergeometric coefficient kernel. Printed 3000-term nonlinear recurrence is empirical and not used as proof. Preserve actual origin1; no index continuation or Fi established.",
+        "next_test": "Source title vertex count n and factorial degree-profile formula conflict with actual offset0 data: listed a(0..3)=1,1,3,16 match vertex counts1..4. Candidate use explicit algebraic EGF after identifying this shift, then Gamma/hypergeometric coefficient kernel. Printed 3000-term nonlinear recurrence is empirical and not used as proof. Preserve actual origin1; no index continuation or Fi established.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003692.seq",
+          "sha256": "a559d10022db78406f204630e866bf53d956b4ac4d277c954490fed1dc04b5df"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003829",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003829",
+        "sequence_identity": "Maximal number of unit circles through n points in plane, each circle containing 3 of the points.",
+        "mathematical_class": "Maximal number of unit circles through n points in plane, each circle containing 3 of the points.",
+        "actual_offset": "3,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            4,
+            4,
+            8,
+            12,
+            16
+          ],
+          "scope": "Maximal number of distinct unit circles each incident with at least3 of n planar points; actual offset3 first1 retained. Bounded geometric-extremum/recurrence screening yields no exact index law. Next derive tight incidence configurations/constraints and a selected kernel; finite extrema or bounds are not a continuation proof. No independent enumeration."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Maximal number of distinct unit circles each incident with at least3 of n planar points; actual offset3 first1 retained. Bounded geometric-extremum/recurrence screening yields no exact index law. Next derive tight incidence configurations/constraints and a selected kernel; finite extrema or bounds are not a continuation proof. No independent enumeration.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003829.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Maximal number of distinct unit circles each incident with at least3 of n planar points; actual offset3 first1 retained. Bounded geometric-extremum/recurrence screening yields no exact index law. Next derive tight incidence configurations/constraints and a selected kernel; finite extrema or bounds are not a continuation proof. No independent enumeration.",
+        "next_test": "Maximal number of distinct unit circles each incident with at least3 of n planar points; actual offset3 first1 retained. Bounded geometric-extremum/recurrence screening yields no exact index law. Next derive tight incidence configurations/constraints and a selected kernel; finite extrema or bounds are not a continuation proof. No independent enumeration.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003829.seq",
+          "sha256": "b27a9b7ec8596d9abf3140f5784a9d236ec79d6e2791a0af28c9e490a653c4f8"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003902",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003902",
+        "sequence_identity": "Degrees of irreducible representations of Suzuki group Suz.",
+        "mathematical_class": "Degrees of irreducible representations of Suzuki group Suz.",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            143,
+            364,
+            780,
+            1001,
+            3432,
+            5005,
+            5005
+          ],
+          "scope": "Finite character-degree inventory of sporadic Suzuki group Suz, including repeated dimensions and actual offset1 first1. No infinite-index law follows from this finite sorted list. Bounded representation-table screen: no non-arbitrary continuation found; next compare exact character table and only pursue an independently specified representation family. Not nonexistence, not arbitrary finite interpolation."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Finite character-degree inventory of sporadic Suzuki group Suz, including repeated dimensions and actual offset1 first1. No infinite-index law follows from this finite sorted list. Bounded representation-table screen: no non-arbitrary continuation found; next compare exact character table and only pursue an independently specified representation family. Not nonexistence, not arbitrary finite interpolation.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A003902.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Finite character-degree inventory of sporadic Suzuki group Suz, including repeated dimensions and actual offset1 first1. No infinite-index law follows from this finite sorted list. Bounded representation-table screen: no non-arbitrary continuation found; next compare exact character table and only pursue an independently specified representation family. Not nonexistence, not arbitrary finite interpolation.",
+        "next_test": "Finite character-degree inventory of sporadic Suzuki group Suz, including repeated dimensions and actual offset1 first1. No infinite-index law follows from this finite sorted list. Bounded representation-table screen: no non-arbitrary continuation found; next compare exact character table and only pursue an independently specified representation family. Not nonexistence, not arbitrary finite interpolation.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003902.seq",
+          "sha256": "132291f7594854a71bda28399ec68510da342ae30ed2e12ab4d442a894781c12"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "pending_source_records": [
+    {
+      "oeis": "A002560",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of polygonal graphs.",
+      "actual_offset": "4,3",
+      "first_terms": [
+        1,
+        1,
+        4,
+        2,
+        7,
+        5,
+        15,
+        6
+      ],
+      "reason": "PENDING: polygonal graph convention absent; Sainte-Lague 1923 p41 linked primary page inaccessible this run. Next obtain the exact definition, rather than infer a graph family from five values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002560.seq",
+        "sha256": "403958f68327b0d0b06a1b0a60f39d47e801a1c72df12e718bd61aa08caa0c64"
+      }
+    },
+    {
+      "oeis": "A002608",
+      "review_status": "PENDING",
+      "sequence_identity": "Glaisher's function T(2n+1).",
+      "actual_offset": "0,1",
+      "first_terms": [
+        33,
+        524,
+        -2322,
+        81912,
+        214181,
+        1182276,
+        3736614,
+        9972264
+      ],
+      "reason": "PENDING: Glaisher T(2n+1) references equation (i), section 38 and A002607; its defining polynomial/normalization has not been recovered. Next inspect that equation and shifted initial terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002608.seq",
+        "sha256": "b7d19a9cb6c952c96c8046134b2adeb2dd0cb4185420a6c3c94b032d1ec35859"
+      }
+    },
+    {
+      "oeis": "A002823",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of period-n solutions to a certain \"universal\" equation related to transformations on the unit interval.",
+      "actual_offset": "3,3",
+      "first_terms": [
+        1,
+        1,
+        3,
+        4,
+        9,
+        14,
+        27,
+        48
+      ],
+      "reason": "PENDING: universal equation and precise period-counting convention are not specified in export. Recover equation/primitive versus all orbit convention before screening.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002823.seq",
+        "sha256": "c6354bf05af400c439d3e974ce06bfed3691d3f6b2f33d74f6b53dddda085d4b"
+      }
+    },
+    {
+      "oeis": "A002833",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of threshold functions of n variables.",
+      "actual_offset": "0,3",
+      "first_terms": [
+        0,
+        1,
+        2,
+        8,
+        44,
+        490,
+        14074,
+        1349228
+      ],
+      "reason": "PENDING: threshold-function equivalence/normalization missing; actual initial counts 0,1,2,8,44 are not automatically the usual labeled threshold-function count. Next resolve group action and constant-function exceptions.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002833.seq",
+        "sha256": "473c87cc541d677b884b77b3d967ec27b45b9aebd6e3b1bbe6de6a48d9c776f1"
+      }
+    },
+    {
+      "oeis": "A002835",
+      "review_status": "PENDING",
+      "sequence_identity": "Solid partitions of n which are restricted to two planes.",
+      "actual_offset": "0,3",
+      "first_terms": [
+        1,
+        1,
+        4,
+        9,
+        22,
+        46,
+        102,
+        206
+      ],
+      "reason": "PENDING: solid-partition plane/row restriction and boundary conventions require primary definition; do not replace by an unrestricted partition family.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002835.seq",
+        "sha256": "0112168a3ef6ce6406bba70dc226297bc9f54ddc2d74351e269790be50a1ce7a"
+      }
+    },
+    {
+      "oeis": "A002842",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of strongly asymmetric sequences of length n.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        4,
+        12,
+        36,
+        96,
+        264,
+        648,
+        1584,
+        3576
+      ],
+      "reason": "PENDING: strongly asymmetric four-element sequence equivalence and allowable symbols/actions not defined sufficiently. Next recover enumerative definition.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002842.seq",
+        "sha256": "a3e4c992096d41648c7568b5508a01eb3b6f9ceab885f866eb3eefd9cb517717"
+      }
+    },
+    {
+      "oeis": "A002876",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of weighted linear spaces of total weight n.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        36,
+        85,
+        239
+      ],
+      "reason": "PENDING: weighted linear-space weight, isomorphism and connectedness conventions missing. Next inspect original weighted enumeration, not extrapolate finite table.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002876.seq",
+        "sha256": "360b85793aa2ff3acc09fe976d7911ee98a340d8fa229cba323ac9bd7cc422d5"
+      }
+    },
+    {
+      "oeis": "A002877",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of connected weighted linear spaces of total weight n.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        2,
+        3,
+        6,
+        13,
+        35,
+        116
+      ],
+      "reason": "PENDING: weighted linear-space weight, isomorphism and connectedness conventions missing. Next inspect original weighted enumeration, not extrapolate finite table.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002877.seq",
+        "sha256": "9f45dd786ca88d9442fccc79241b14e037bd9c1ded57b8fec11e6b50c23831d8"
+      }
+    },
+    {
+      "oeis": "A002883",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of allomorphic polyhedra with n nodes.",
+      "actual_offset": "4,2",
+      "first_terms": [
+        1,
+        2,
+        5,
+        9,
+        18,
+        31,
+        57,
+        92
+      ],
+      "reason": "PENDING: allomorphic-polyhedron equivalence/size convention missing. Next recover primary definition.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002883.seq",
+        "sha256": "0df38b6d665fface31249ee44f6b4790a64614240dd0c44c442e2a4bb9c203f3"
+      }
+    },
+    {
+      "oeis": "A002888",
+      "review_status": "PENDING",
+      "sequence_identity": "a(n) is the cutting number of the tree corresponding to A002887(n).",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        9,
+        20,
+        670
+      ],
+      "reason": "PENDING: cutting number is defined via A002887 but which minimizing tree/center is chosen and whether this statistic is unique are not specified. Next settle tie convention.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002888.seq",
+        "sha256": "33000d8d35fe6200b51bbf4bb3f1111555d6e6f5da309800f36fb547224add01"
+      }
+    },
+    {
+      "oeis": "A002904",
+      "review_status": "PENDING",
+      "sequence_identity": "Delete all letters except c, d, i, l, m, v, x from the US English name of n, then read as Roman numeral if possible, otherwise 0.",
+      "actual_offset": "1,5",
+      "first_terms": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        9,
+        5,
+        1
+      ],
+      "reason": "PENDING: US-English number-name/Roman-substring convention allows several Roman standards; long finite-case formula retained but branch at unrecognized Roman strings is not fixed. Next specify the Roman grammar and spelling convention; finite zero tail alone is not an analytic continuation.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002904.seq",
+        "sha256": "2a513b41ff89b4d1f124c81aa7f9d07bd8653d9bcbd2a68707b4d0cc113ef8fb"
+      }
+    },
+    {
+      "oeis": "A002922",
+      "review_status": "PENDING",
+      "sequence_identity": "Specific heat for diamond.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        0,
+        6,
+        -12,
+        -156,
+        1680,
+        21264,
+        -592032,
+        -5349216
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002922.seq",
+        "sha256": "1540cc4cf7c34271229f48ebe869b43a08bc1b55299a238d627d636654bcfd12"
+      }
+    },
+    {
+      "oeis": "A002923",
+      "review_status": "PENDING",
+      "sequence_identity": "Susceptibility series for diamond.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        4,
+        16,
+        64,
+        736,
+        11584,
+        43072,
+        -607232,
+        50435584
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002923.seq",
+        "sha256": "0779cb77bafd0d6bb0dc8aa857c0dfcb2546ab9cde2b4d8af4cce915c621d7a4"
+      }
+    },
+    {
+      "oeis": "A002936",
+      "review_status": "PENDING",
+      "sequence_identity": "Solid partitions of n, distinct along rows.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        3,
+        7,
+        16,
+        33,
+        71,
+        141,
+        284
+      ],
+      "reason": "PENDING: solid-partition plane/row restriction and boundary conventions require primary definition; do not replace by an unrestricted partition family.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002936.seq",
+        "sha256": "bca4f0eecc28bff7c2a55e9b0b9e8227028aaec3d3bfd417ca8054f48ff3440b"
+      }
+    },
+    {
+      "oeis": "A002963",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of chisel strokes required for Roman numerals for n.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        3,
+        3,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reason": "PENDING: Roman chisel-weight convention is explicit for standard finite Roman numerals, but extension beyond the programmed finite Roman range is unspecified. Next establish the infinite-index Roman grammar before extending a finite inventory.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002963.seq",
+        "sha256": "aad99867ced1425f041dedf6e021e336903f437119c13bf61c658498f8a418b1"
+      }
+    },
+    {
+      "oeis": "A002964",
+      "review_status": "PENDING",
+      "sequence_identity": "Smallest number requiring n chisel strokes for its representation in Roman numerals.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        17,
+        18,
+        27
+      ],
+      "reason": "PENDING: Roman chisel-weight convention is explicit for standard finite Roman numerals, but extension beyond the programmed finite Roman range is unspecified. Next establish the infinite-index Roman grammar before extending a finite inventory.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002964.seq",
+        "sha256": "1ee5a26f08f328feba1fe3373193592a31c1a71182f5716714f512d77dcc420c"
+      }
+    },
+    {
+      "oeis": "A002976",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of certain self-avoiding walks with n steps on square lattice (see reference for precise definition).",
+      "actual_offset": "4,4",
+      "first_terms": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        5,
+        9,
+        21
+      ],
+      "reason": "PENDING: particular self-avoiding-walk restriction is not defined by the export; related accessions also have definition gaps. Recover precise walk family before screening.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002976.seq",
+        "sha256": "516ffdf8b3f5b0e4ca17507000864ab643f4f2d71f80f326dc60d29e9f5a720f"
+      }
+    },
+    {
+      "oeis": "A002987",
+      "review_status": "PENDING",
+      "sequence_identity": "a(1) = 1; a(2) = 2; a(n) == a(k) (mod n-k) for all 1 < k < n.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        1,
+        4,
+        5,
+        46,
+        37,
+        176
+      ],
+      "reason": "PENDING: CRT congruences do not by themselves choose a least/nonnegative representative; displayed k range and program differ. Next settle minimization and initial k=1 convention.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002987.seq",
+        "sha256": "34643bc49c5b486c43fb354e393baf7346f14566604e0012ddc06ff9c7abe4c8"
+      }
+    },
+    {
+      "oeis": "A003078",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of letters in n (in Danish).",
+      "actual_offset": "1,1",
+      "first_terms": [
+        2,
+        2,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "reason": "PENDING: Danish spelling/orthographic counting convention for arbitrarily large integers needs primary specification. Next settle compound names and letter normalization.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003078.seq",
+        "sha256": "5577bbcd7d6e8f81d37d8ba41cea78d7add74a27059a8ee5a21bc7b36c049576"
+      }
+    },
+    {
+      "oeis": "A003097",
+      "review_status": "PENDING",
+      "sequence_identity": "Critical connected topologies with n points.",
+      "actual_offset": "2,2",
+      "first_terms": [
+        1,
+        3,
+        7,
+        20,
+        52,
+        157,
+        458,
+        1436
+      ],
+      "reason": "PENDING: critical connected topology and equivalence convention not defined. Recover criticality criterion before screening.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003097.seq",
+        "sha256": "f83bbb6e6f14f64e0c7c8eca09557a5316cc8235503896295bfc526c5d29f622"
+      }
+    },
+    {
+      "oeis": "A003119",
+      "review_status": "PENDING",
+      "sequence_identity": "High-temperature series for spin-1/2 Ising magnetic susceptibility on diamond structure.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        4,
+        12,
+        36,
+        108,
+        324,
+        948,
+        2772
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003119.seq",
+        "sha256": "dbacf02f0035f0d9d66f1540af2e2ae2e6e600a940bbbd57ffc8cb014fc789f3"
+      }
+    },
+    {
+      "oeis": "A003191",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of symmetric Latin squares of order 2n with constant diagonal.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        6,
+        5972,
+        1225533120
+      ],
+      "reason": "PENDING: symmetric Latin-square constant-diagonal normalization/equivalence missing. Next determine labeled/reduced/isomorphism convention from primary enumeration.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003191.seq",
+        "sha256": "0d5af5362069c43c1e2cab18618c39c0720b9ded311743020a2dc93bce85bd04"
+      }
+    },
+    {
+      "oeis": "A003217",
+      "review_status": "PENDING",
+      "sequence_identity": "Maximum of minimum total weight for threshold functions of n Boolean variables.",
+      "actual_offset": "0,3",
+      "first_terms": [
+        0,
+        1,
+        3,
+        5,
+        9,
+        17,
+        35,
+        79
+      ],
+      "reason": "PENDING: threshold-function weights, allowed integer presentations and minimax/equivalence convention not defined. Conjectural rational source program is not a defining all-index identity.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003217.seq",
+        "sha256": "83d5268462b5a793786776154b3b6285a19b75f3f3aa994e6547a10b9cbf40fc"
+      }
+    },
+    {
+      "oeis": "A003218",
+      "review_status": "PENDING",
+      "sequence_identity": "Weights of threshold functions.",
+      "actual_offset": "2,2",
+      "first_terms": [
+        1,
+        2,
+        3,
+        5,
+        9,
+        18,
+        42
+      ],
+      "reason": "PENDING: threshold-function weights, allowed integer presentations and minimax/equivalence convention not defined. Conjectural rational source program is not a defining all-index identity.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003218.seq",
+        "sha256": "702a95944ca78f78517d14ae1f456e93e6ca4a993967028b1fc3f7d49569c950"
+      }
+    },
+    {
+      "oeis": "A003240",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of partially achiral rooted trees.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        16,
+        31,
+        62
+      ],
+      "reason": "PENDING: partial/achiral tree group action or required auxiliary series remains unspecified; source flags a possible equation error or rejected conjectural GF. Next recover exact action/auxiliary GF and resolve source warning before continuation triage.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003240.seq",
+        "sha256": "81959d22e38f8246347c0e26d32286564ea39250460587d128e80691bedc64d7"
+      }
+    },
+    {
+      "oeis": "A003241",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of achiral rooted trees.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        15,
+        26,
+        45
+      ],
+      "reason": "PENDING: partial/achiral tree group action or required auxiliary series remains unspecified; source flags a possible equation error or rejected conjectural GF. Next recover exact action/auxiliary GF and resolve source warning before continuation triage.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003241.seq",
+        "sha256": "e8d0158ffd0051a981c753e3e506f7c3676aad3cf4aa68a8d5b23691935abe02"
+      }
+    },
+    {
+      "oeis": "A003243",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of partially achiral trees with n nodes.",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        6,
+        9,
+        19
+      ],
+      "reason": "PENDING: partial/achiral tree group action or required auxiliary series remains unspecified; source flags a possible equation error or rejected conjectural GF. Next recover exact action/auxiliary GF and resolve source warning before continuation triage.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003243.seq",
+        "sha256": "aadbe8a5a4b05edfc47f57f027c513f299657212cef59a15d17920614cd1594a"
+      }
+    },
+    {
+      "oeis": "A003244",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of unrooted achiral trees with n nodes.",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        6,
+        9,
+        16
+      ],
+      "reason": "PENDING: partial/achiral tree group action or required auxiliary series remains unspecified; source flags a possible equation error or rejected conjectural GF. Next recover exact action/auxiliary GF and resolve source warning before continuation triage.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003244.seq",
+        "sha256": "270f16df8335483c05232119897e6f28393185fb5485e496b3401941d80b3c8a"
+      }
+    },
+    {
+      "oeis": "A003270",
+      "review_status": "PENDING",
+      "sequence_identity": "A nonrepetitive sequence.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        3,
+        1,
+        3,
+        2,
+        3,
+        1
+      ],
+      "reason": "PENDING: nonrepetitive sequence rule is not specified; possible cross-reference is not a replacement definition. Next recover exact forbidden repetition and greedy convention.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003270.seq",
+        "sha256": "a558eff0bd0784851111d62e6fbefbca7518dbd0ee7db332db87726fa4f6d5e0"
+      }
+    },
+    {
+      "oeis": "A003279",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for spherical model susceptibility on 3-dimensional simple cubic lattice.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        6,
+        30,
+        144,
+        666,
+        3024,
+        13476,
+        59328
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003279.seq",
+        "sha256": "7731e79dc00e09437f1dfa8fe26c1653dba0bfc3c496b404382205b9cd7c1cd1"
+      }
+    },
+    {
+      "oeis": "A003296",
+      "review_status": "PENDING",
+      "sequence_identity": "Coefficients of modular function g_2(tau).",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        5,
+        19,
+        63,
+        185,
+        502,
+        1270,
+        3046
+      ],
+      "reason": "PENDING: modular g2/g3 expansion argument, scaling and coefficient convention absent. Next recover exact normalized modular form; modular-variable continuation would be separate from coefficient index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003296.seq",
+        "sha256": "814a6cdd50a7a2c5f433507530f26f51ee2ba969e743faca9415dbc72082f60b"
+      }
+    },
+    {
+      "oeis": "A003297",
+      "review_status": "PENDING",
+      "sequence_identity": "Coefficients of modular function g_3(tau).",
+      "actual_offset": "2,2",
+      "first_terms": [
+        1,
+        9,
+        49,
+        214,
+        800,
+        2685,
+        8274,
+        23829
+      ],
+      "reason": "PENDING: modular g2/g3 expansion argument, scaling and coefficient convention absent. Next recover exact normalized modular form; modular-variable continuation would be separate from coefficient index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003297.seq",
+        "sha256": "4c73fa0b0549c0a41906b8e1df042b2398fcdb7eec1f78ef73ee9439ca4aa510"
+      }
+    },
+    {
+      "oeis": "A003315",
+      "review_status": "PENDING",
+      "sequence_identity": "Representing n as sum of increasing powers.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reason": "PENDING: increasing powers lacks bases/exponent ordering/range convention. Next recover exact summation rule.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003315.seq",
+        "sha256": "d4f66f51d0ab11847bb7916eec78de68303cdb051f8eba24de9e0dc42a095f45"
+      }
+    },
+    {
+      "oeis": "A003322",
+      "review_status": "PENDING",
+      "sequence_identity": "Necklace permutations.",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        14,
+        57,
+        347
+      ],
+      "reason": "PENDING: bead-replacement history versus resulting necklace count is distinguished, but initial necklace/replacement rule must be fixed. Next recover full rule and action.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003322.seq",
+        "sha256": "9aaca7ffcf4c3753f709be8e1a52ae4076504bf38b4e335e4855b076f9015c22"
+      }
+    },
+    {
+      "oeis": "A003419",
+      "review_status": "PENDING",
+      "sequence_identity": "Values of m in the discriminant D = 4*m leading to a new minimum of the L-function of the Dirichlet series L(1) = Sum_{k>0} Kronecker(D,k)/k.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        17,
+        167,
+        227,
+        362,
+        398,
+        331427
+      ],
+      "reason": "PENDING: first m=1 gives principal Kronecker character D=4 and divergent L(1), so the first listed value is not a finite record under literal title. Next recover sentinel/exclusion convention; do not silently discard this actual first term.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003419.seq",
+        "sha256": "6a8c5056d65e52ac534c753e0985fb43ce7b53e9589d4ae033a5ebedbc2b4fed"
+      }
+    },
+    {
+      "oeis": "A003426",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of stable trees with n nodes.",
+      "actual_offset": "1,5",
+      "first_terms": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        8,
+        17
+      ],
+      "reason": "PENDING: stability index or auxiliary stable-tree series is undefined in available export. Next recover exact statistic and rooted/unrooted convention.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003426.seq",
+        "sha256": "27d002d980544726d07c455c2d53885e87466e08aefca29d6b9a1b6f71922f91"
+      }
+    },
+    {
+      "oeis": "A003427",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of trees by stability index.",
+      "actual_offset": "1,8",
+      "first_terms": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "reason": "PENDING: stability index or auxiliary stable-tree series is undefined in available export. Next recover exact statistic and rooted/unrooted convention.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003427.seq",
+        "sha256": "d9944dbcb55809df686723f1d090a1003aa18c3c0fe23806bc2a8503c2f36878"
+      }
+    },
+    {
+      "oeis": "A003428",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of trees by stability index.",
+      "actual_offset": "1,7",
+      "first_terms": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3
+      ],
+      "reason": "PENDING: stability index or auxiliary stable-tree series is undefined in available export. Next recover exact statistic and rooted/unrooted convention.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003428.seq",
+        "sha256": "6772c13c47aa07f44410e2e73f16b5d4bf78052e5f1cd56bbeb0653b6c527c96"
+      }
+    },
+    {
+      "oeis": "A003429",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of trees with stability index n.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        5,
+        7,
+        15,
+        27,
+        57,
+        114,
+        243,
+        506
+      ],
+      "reason": "PENDING: stability index or auxiliary stable-tree series is undefined in available export. Next recover exact statistic and rooted/unrooted convention.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003429.seq",
+        "sha256": "1e4b2a9c54b8aa7ef60f326ec81cfb6c7692df712126e4a9d38bf80c7c160478"
+      }
+    },
+    {
+      "oeis": "A003431",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of isomorphism classes of connected irreducible posets with n labeled points.",
+      "actual_offset": "0,6",
+      "first_terms": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        12,
+        104,
+        956
+      ],
+      "reason": "PENDING: labeled-point versus isomorphism-class wording and irreducibility convention need reconciliation. Next obtain original poset enumeration.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003431.seq",
+        "sha256": "a95f685d5b2317458dca760e8574e2325458ba5a3346de5f489e9a048eda9b85"
+      }
+    },
+    {
+      "oeis": "A003488",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for spin-1/2 Ising surface susceptibility on planar hexagonal lattice.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        4,
+        36,
+        232,
+        1308,
+        6808,
+        33560,
+        159108
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003488.seq",
+        "sha256": "faceffdc375ee07cc56ae6ea835c52310f9cc394e28867a27103416486941266"
+      }
+    },
+    {
+      "oeis": "A003489",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for spin-1/2 Ising surface susceptibility on square lattice.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        4,
+        20,
+        84,
+        292,
+        980,
+        3052,
+        9316,
+        27396
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003489.seq",
+        "sha256": "dc95d411f1f7bd9adaa123d0f3a7467b980de4d28d6c33385e998abe7df0254a"
+      }
+    },
+    {
+      "oeis": "A003490",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for spin-1/2 Ising surface susceptibility on 3-dimensional simple cubic lattice.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        2,
+        20,
+        142,
+        880,
+        5106,
+        28252,
+        152142,
+        799736
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003490.seq",
+        "sha256": "e58463cea82522d1dd1742991e5170d0fc62d8ef625dc40c7c7eb9805ef0e8a8"
+      }
+    },
+    {
+      "oeis": "A003491",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for spin-1/2 Ising surface susceptibility on f.c.c. lattice.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        8,
+        152,
+        2200,
+        28520,
+        347416,
+        4068024,
+        46360392
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003491.seq",
+        "sha256": "e0ac2474dce25e6672a9b62492c01b3455a6c8e2bbbe6dc91460f5d1b75d864d"
+      }
+    },
+    {
+      "oeis": "A003492",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for spin-1/2 Ising surface susceptibility on b.c.c. lattice.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        8,
+        88,
+        840,
+        6888,
+        54824,
+        412712,
+        3065096,
+        22134152
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003492.seq",
+        "sha256": "eebb4e03d4b7c045b91cd29dfd6c28e744f32cc6a13241f73b64ab7309d93b1f"
+      }
+    },
+    {
+      "oeis": "A003493",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for spin-1/2 Ising surface susceptibility on square lattice.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        2,
+        12,
+        50,
+        180,
+        606,
+        1924,
+        5910,
+        17564
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003493.seq",
+        "sha256": "a96a989d4c69b8f8827d1a117b558f06e65b5f3c4488a67dcf7fc66f21eeb08d"
+      }
+    },
+    {
+      "oeis": "A003494",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for susceptibility for spherical model on b.c.c. lattice.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        8,
+        56,
+        384,
+        2536,
+        16512,
+        105664,
+        669696
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003494.seq",
+        "sha256": "89515d9f9ede1ff08c53a5b162bcd84b7744cd4ecd9f624bef1d0a4b55ce91d1"
+      }
+    },
+    {
+      "oeis": "A003495",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for susceptibility for spherical model on f.c.c. lattice.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        12,
+        132,
+        1392,
+        14292,
+        144000,
+        1430592,
+        14057280
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003495.seq",
+        "sha256": "bb0107d9255f90c7c3f28668028bc2647b27c8810b30ad7788490571883c8073"
+      }
+    },
+    {
+      "oeis": "A003496",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for spherical model internal energy on 3-dimensional simple cubic lattice.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        6,
+        18,
+        132,
+        810,
+        5724,
+        42156,
+        323352
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003496.seq",
+        "sha256": "0a879a244928f8f243b6e4608d156cebd8228cd467ab2e369c6f6893f81a078d"
+      }
+    },
+    {
+      "oeis": "A003497",
+      "review_status": "PENDING",
+      "sequence_identity": "Internal energy series for b.c.c. lattice.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        8,
+        88,
+        1216,
+        19160,
+        327232,
+        5896896,
+        110393856
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003497.seq",
+        "sha256": "41df941cf4dd29dd5018e6b1b4e64a9ee5e095073615bb4f4e14df1d4ee56da7"
+      }
+    },
+    {
+      "oeis": "A003498",
+      "review_status": "PENDING",
+      "sequence_identity": "High temperature series for internal energy for spherical model on f.c.c. lattice.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        12,
+        48,
+        252,
+        1440,
+        8544,
+        52416,
+        330588
+      ],
+      "reason": "PENDING: physical-series lattice/observable/expansion variable and normalization must be recovered from cited tables. A formal series title and coefficients alone do not fix the coefficient sequence. No coefficient-index or GF-variable claim; next compare exact table convention and exceptional terms.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003498.seq",
+        "sha256": "5bc0719812fdd82d41452ca927010025d9222684d65960155815b491c0b3517a"
+      }
+    },
+    {
+      "oeis": "A003505",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of simple tournaments with n nodes.",
+      "actual_offset": "1,5",
+      "first_terms": [
+        1,
+        1,
+        1,
+        0,
+        3,
+        15,
+        203,
+        3785
+      ],
+      "reason": "PENDING: simple-tournament meaning and possible source error versus A280772 remain unresolved. Next compare primary table and exact equivalence convention.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003505.seq",
+        "sha256": "4847e328b6f6f377f21289b295879da31ea4ec4db40f16051475bc6847bcae96"
+      }
+    },
+    {
+      "oeis": "A003610",
+      "review_status": "PENDING",
+      "sequence_identity": "Symmetries in unrooted (1,3) trees on 2n vertices.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        2,
+        6,
+        8,
+        8,
+        56,
+        24,
+        168,
+        240
+      ],
+      "reason": "PENDING: tree symmetry statistic and normalization are not fixed (automorphism sum, orbits or another statistic). Next recover primary formula; tree-count title alone does not determine weighted sequence.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003610.seq",
+        "sha256": "bb815f76bbaf429088c152a2de7b2fae9b3689fb1386d4fbce619c61f28cc236"
+      }
+    },
+    {
+      "oeis": "A003611",
+      "review_status": "PENDING",
+      "sequence_identity": "Symmetries in planted 3-trees on n+1 vertices.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        3,
+        4,
+        9,
+        16,
+        41,
+        78
+      ],
+      "reason": "PENDING: tree symmetry statistic and normalization are not fixed (automorphism sum, orbits or another statistic). Next recover primary formula; tree-count title alone does not determine weighted sequence.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003611.seq",
+        "sha256": "9c4d586d57a6a08f5c4daa301ffb92d3400fd4f6939759e9a8b013ca79297406"
+      }
+    },
+    {
+      "oeis": "A003612",
+      "review_status": "PENDING",
+      "sequence_identity": "Symmetries in unrooted 3-trees on n+1 vertices.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        2,
+        8,
+        4,
+        14,
+        21,
+        35
+      ],
+      "reason": "PENDING: tree symmetry statistic and normalization are not fixed (automorphism sum, orbits or another statistic). Next recover primary formula; tree-count title alone does not determine weighted sequence.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003612.seq",
+        "sha256": "9fb2440d6f98a112ed1b5a93783d57c1b517bb6c4bcada0dbe92f456869e53c1"
+      }
+    },
+    {
+      "oeis": "A003613",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of symmetries in planted (1,4) trees on 3n-1 vertices.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        6,
+        12,
+        96,
+        1560,
+        4848,
+        28848,
+        248352
+      ],
+      "reason": "PENDING: tree symmetry statistic and normalization are not fixed (automorphism sum, orbits or another statistic). Next recover primary formula; tree-count title alone does not determine weighted sequence.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003613.seq",
+        "sha256": "5cec425dbf3c0ab28b74b3ef2dc6ec705665b2b7c8dc2d810a20dcae6191b8b6"
+      }
+    },
+    {
+      "oeis": "A003614",
+      "review_status": "PENDING",
+      "sequence_identity": "Symmetries in unrooted (1,4) trees on 3n-1 vertices.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        2,
+        24,
+        72,
+        144,
+        1584,
+        32544,
+        30528,
+        188928
+      ],
+      "reason": "PENDING: tree symmetry statistic and normalization are not fixed (automorphism sum, orbits or another statistic). Next recover primary formula; tree-count title alone does not determine weighted sequence.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003614.seq",
+        "sha256": "4760aaa79faacab8b6cf3b428a1c19e8aa7db26c6bd1c96e0393725c10de642d"
+      }
+    },
+    {
+      "oeis": "A003615",
+      "review_status": "PENDING",
+      "sequence_identity": "Symmetries in planted 4-trees on n+1 vertices.",
+      "actual_offset": "1,3",
+      "first_terms": [
+        1,
+        1,
+        3,
+        10,
+        17,
+        38,
+        106,
+        253
+      ],
+      "reason": "PENDING: tree symmetry statistic and normalization are not fixed (automorphism sum, orbits or another statistic). Next recover primary formula; tree-count title alone does not determine weighted sequence.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003615.seq",
+        "sha256": "acc11658d032391407c49c5bb0826a9c066f3ccdee5ac431b825fd79414add9b"
+      }
+    },
+    {
+      "oeis": "A003616",
+      "review_status": "PENDING",
+      "sequence_identity": "Symmetries in unrooted 4-trees on n+1 vertices.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        2,
+        8,
+        28,
+        20,
+        43,
+        143
+      ],
+      "reason": "PENDING: tree symmetry statistic and normalization are not fixed (automorphism sum, orbits or another statistic). Next recover primary formula; tree-count title alone does not determine weighted sequence.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003616.seq",
+        "sha256": "1ca0b19ec598a898f8754e55ae5584faf183a4ef3faedc384525b139cf6bb052"
+      }
+    },
+    {
+      "oeis": "A003633",
+      "review_status": "PENDING",
+      "sequence_identity": "The sequence 2^(1-n)*a(n) is fixed (up to signs) by Stirling2 transform.",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        -1,
+        1,
+        4,
+        -38,
+        -78,
+        5246,
+        -11680
+      ],
+      "reason": "PENDING: displayed Stirling fixed-point signs/equation conflict with nonzero first coefficient; A(x)+A(exp(x)-1)=2 forces a constant formal series. Next recover intended signed transform before screening.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003633.seq",
+        "sha256": "ea785b8914ab39e23c0f92b8193f9a55e06b442041ca8fe784cae0f7610903c0"
+      }
+    },
+    {
+      "oeis": "A003636",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of classes per genus in quadratic field with discriminant -n.",
+      "actual_offset": "3,9",
+      "first_terms": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "PENDING: discriminant admissibility/order, primitive/narrow versus ordinary class-number conventions and indexing need exact definition. Next recover the specified quadratic-form family, not treat discriminant as accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003636.seq",
+        "sha256": "cef4203ad5046e9bb62cfd6fc33e603f9ac3566f1e82298a56a6def51df527c6"
+      }
+    },
+    {
+      "oeis": "A003637",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of classes per genus in quadratic field with discriminant -4n+1.",
+      "actual_offset": "1,6",
+      "first_terms": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        1
+      ],
+      "reason": "PENDING: discriminant admissibility/order, primitive/narrow versus ordinary class-number conventions and indexing need exact definition. Next recover the specified quadratic-form family, not treat discriminant as accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003637.seq",
+        "sha256": "a4a65306e49ec9bb047e5b7da804e602dfb3e0738aa306a3e1572cadcff522f0"
+      }
+    },
+    {
+      "oeis": "A003638",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of classes per genus in quadratic field with discriminant -4n, -n == 2,3( mod 4).",
+      "actual_offset": "1,7",
+      "first_terms": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "reason": "PENDING: discriminant admissibility/order, primitive/narrow versus ordinary class-number conventions and indexing need exact definition. Next recover the specified quadratic-form family, not treat discriminant as accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003638.seq",
+        "sha256": "da528e1c1b7722fd5cd0badd7236918718b7f135ed7bfaf5df145c0affa6b2e8"
+      }
+    },
+    {
+      "oeis": "A003647",
+      "review_status": "PENDING",
+      "sequence_identity": "Class number of real quadratic forms with discriminant 4n+1.",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "reason": "PENDING: discriminant admissibility/order, primitive/narrow versus ordinary class-number conventions and indexing need exact definition. Next recover the specified quadratic-form family, not treat discriminant as accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003647.seq",
+        "sha256": "1ba05f2a3b17726645053f3e7c9641ab4fb9d6259e24ea24a0020310e59ffaa0"
+      }
+    },
+    {
+      "oeis": "A003648",
+      "review_status": "PENDING",
+      "sequence_identity": "Class number of quadratic forms with discriminant 4n, n == 2,3^( mod 4).",
+      "actual_offset": "2,2",
+      "first_terms": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "reason": "PENDING: discriminant admissibility/order, primitive/narrow versus ordinary class-number conventions and indexing need exact definition. Next recover the specified quadratic-form family, not treat discriminant as accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003648.seq",
+        "sha256": "f696b1387c23ede13235c681fd5fd02ae97e98ca109e4aced71cffbb29d30fd9"
+      }
+    },
+    {
+      "oeis": "A003650",
+      "review_status": "PENDING",
+      "sequence_identity": "Class number of real quadratic field with discriminant 4n+1.",
+      "actual_offset": "1,12",
+      "first_terms": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reason": "PENDING: discriminant admissibility/order, primitive/narrow versus ordinary class-number conventions and indexing need exact definition. Next recover the specified quadratic-form family, not treat discriminant as accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003650.seq",
+        "sha256": "d9eb41a688d84592a398aa9f8741485c505aae3eb5139367cf0aa447ac3ab026"
+      }
+    },
+    {
+      "oeis": "A003651",
+      "review_status": "PENDING",
+      "sequence_identity": "Class number of real quadratic field with discriminant 4n, n == 2,3 ( mod 4).",
+      "actual_offset": "2,5",
+      "first_terms": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "reason": "PENDING: discriminant admissibility/order, primitive/narrow versus ordinary class-number conventions and indexing need exact definition. Next recover the specified quadratic-form family, not treat discriminant as accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003651.seq",
+        "sha256": "613ecb590187f1e44c0b0174e3e09a983fe88b3befa38b45a7785d94684bdb31"
+      }
+    },
+    {
+      "oeis": "A003660",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of nontrivial disconnected complements of Steinhaus graphs on n nodes.",
+      "actual_offset": "7,2",
+      "first_terms": [
+        1,
+        2,
+        3,
+        5,
+        5,
+        5,
+        7,
+        5
+      ],
+      "reason": "PENDING: nontrivial disconnected Steinhaus-complement convention missing. Next define excluded graphs and size normalization.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003660.seq",
+        "sha256": "91cadab7fd487a4e3b521127d81d71dd7d36afe2f9f0b1364794ecdf05c885a8"
+      }
+    },
+    {
+      "oeis": "A003671",
+      "review_status": "PENDING",
+      "sequence_identity": "Decimal expansion of Bohr radius (meters).",
+      "actual_offset": "0,11",
+      "first_terms": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "PENDING: measured-constant digits are finite precision and epoch dependent; no exact infinite constant/uncertainty convention established. Next identify defining measurement and certified digit scope. This is not a nonexistence claim.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003671.seq",
+        "sha256": "32925c9fa38261fde2d40dae6ab26da394be4cc3f5be446315cb255d959b66ec"
+      }
+    },
+    {
+      "oeis": "A003672",
+      "review_status": "PENDING",
+      "sequence_identity": "Decimal expansion of electron mass (mass units).",
+      "actual_offset": "0,4",
+      "first_terms": [
+        0,
+        0,
+        0,
+        5,
+        4,
+        8,
+        5,
+        7
+      ],
+      "reason": "PENDING: measured-constant digits are finite precision and epoch dependent; no exact infinite constant/uncertainty convention established. Next identify defining measurement and certified digit scope. This is not a nonexistence claim.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003672.seq",
+        "sha256": "06ac40773f0760c53834e794cf4b294b7d5a8f88d192874d1f11c4facc7b6dfa"
+      }
+    },
+    {
+      "oeis": "A003673",
+      "review_status": "PENDING",
+      "sequence_identity": "Decimal expansion of fine-structure constant alpha.",
+      "actual_offset": "0,3",
+      "first_terms": [
+        0,
+        0,
+        7,
+        2,
+        9,
+        7,
+        3,
+        5
+      ],
+      "reason": "PENDING: measured-constant digits are finite precision and epoch dependent; no exact infinite constant/uncertainty convention established. Next identify defining measurement and certified digit scope. This is not a nonexistence claim.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003673.seq",
+        "sha256": "f6edaf2ae606373dd05fa991bb3a89294264dc83bdbccffef744a6fc1b4b5fc8"
+      }
+    },
+    {
+      "oeis": "A003675",
+      "review_status": "PENDING",
+      "sequence_identity": "Decimal expansion of neutron mass (mass units).",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        0,
+        0,
+        8,
+        6,
+        6,
+        4,
+        9
+      ],
+      "reason": "PENDING: measured-constant digits are finite precision and epoch dependent; no exact infinite constant/uncertainty convention established. Next identify defining measurement and certified digit scope. This is not a nonexistence claim.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003675.seq",
+        "sha256": "c728d78c6e16703996e6601e4254cf77be030dfd6dea613fb80f0136800e11a5"
+      }
+    },
+    {
+      "oeis": "A003677",
+      "review_status": "PENDING",
+      "sequence_identity": "Decimal expansion of proton mass (mass units).",
+      "actual_offset": "1,4",
+      "first_terms": [
+        1,
+        0,
+        0,
+        7,
+        2,
+        7,
+        6,
+        4
+      ],
+      "reason": "PENDING: measured-constant digits are finite precision and epoch dependent; no exact infinite constant/uncertainty convention established. Next identify defining measurement and certified digit scope. This is not a nonexistence claim.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003677.seq",
+        "sha256": "5cfc9fbf29809094840ffc5c908277f755cb968508e3788c01329e51b64ea5ee"
+      }
+    },
+    {
+      "oeis": "A004021",
+      "review_status": "PENDING",
+      "sequence_identity": "Theta series of packing P_{10c}.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        372,
+        768,
+        5684,
+        6144,
+        28608,
+        23040,
+        91956
+      ],
+      "reason": "PENDING: theta-series lattice/coset/deep-hole vector and norm scaling absent. Next recover exact lattice and normalization; theta-variable continuation is not coefficient-index continuation.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004021.seq",
+        "sha256": "e3ecb253fc9b60cab5190c32723476c23760d50bc2a50cec5b7311ae0f017a77"
+      }
+    },
+    {
+      "oeis": "A004034",
+      "review_status": "PENDING",
+      "sequence_identity": "Theta series of Leech lattice with respect to deep hole of type A_1.",
+      "actual_offset": "0,1",
+      "first_terms": [
+        48,
+        4096,
+        97152,
+        1130496,
+        8400704,
+        45785088
+      ],
+      "reason": "PENDING: theta-series lattice/coset/deep-hole vector and norm scaling absent. Next recover exact lattice and normalization; theta-variable continuation is not coefficient-index continuation.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004034.seq",
+        "sha256": "07520c70ddf4208c015c23afff2760a565133196f3c730736faef960df31fc72"
+      }
+    },
+    {
+      "oeis": "A004053",
+      "review_status": "PENDING",
+      "sequence_identity": "For m=2,3,..., write m in bases 2,3,..,m.",
+      "actual_offset": "2,1",
+      "first_terms": [
+        10,
+        11,
+        10,
+        100,
+        11,
+        10,
+        101,
+        12
+      ],
+      "reason": "PENDING: flattened base-conversion digit encoding beyond decimal digits is unspecified. Next fix token convention for all bases and row boundaries before accession-index continuation.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004053.seq",
+        "sha256": "ad6ea2bc99de6a48cc98a5c65e658022591f7d88fed675a7c643e0c7f7d64ef3"
+      }
+    },
+    {
+      "oeis": "A004069",
+      "review_status": "PENDING",
+      "sequence_identity": "Numbers of points in nontrivial partial geometries.",
+      "actual_offset": "1,1",
+      "first_terms": [
+        15,
+        27,
+        40,
+        45,
+        64
+      ],
+      "reason": "PENDING: nontrivial partial-geometry existence and parameter conventions missing. Next recover admissible parameters and size ordering.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004069.seq",
+        "sha256": "22800bd09083fd28583fa489f90c53dfe5e1c054052e022b625622cad72d2a5a"
+      }
+    },
+    {
+      "oeis": "A004071",
+      "review_status": "PENDING",
+      "sequence_identity": "Start with a(0)=1; replace each i with 12...i, then add 1 to final digit.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        2,
+        13,
+        1124,
+        11121235,
+        1111211212312346,
+        11111211121121231121231234123457,
+        1111112111121112112123111211212311212312341121231234123451234568
+      ],
+      "reason": "PENDING: digit-recursive string rule for n beyond single decimal digits lacks token/carry convention. Next define infinite rule; word length or row continuation would not be accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004071.seq",
+        "sha256": "f915688db00a52b0dd4c59f049233198224c8f32d6363c73cd9aa7e0b95f3978"
+      }
+    },
+    {
+      "oeis": "A004072",
+      "review_status": "PENDING",
+      "sequence_identity": "Read the terms of A004071 backwards.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        2,
+        31,
+        4211,
+        53212111,
+        6432132121121111,
+        75432143213212113212112111211111,
+        8654321543214321321211432132121132121121113212112111211112111111
+      ],
+      "reason": "PENDING: digit-recursive string rule for n beyond single decimal digits lacks token/carry convention. Next define infinite rule; word length or row continuation would not be accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004072.seq",
+        "sha256": "4ec4b78ee202e51a75dbf9a9029603058b3397687e313a6c841e34d9ac0cfa12"
+      }
+    },
+    {
+      "oeis": "A004073",
+      "review_status": "PENDING",
+      "sequence_identity": "Start with a(1)=1; to get a(n) replace each i in a(n-1) with 12...i, then append n.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        12,
+        1123,
+        11121234,
+        1111211212312345,
+        11111211121121231121231234123456,
+        1111112111121112112123111211212311212312341121231234123451234567
+      ],
+      "reason": "PENDING: digit-recursive string rule for n beyond single decimal digits lacks token/carry convention. Next define infinite rule; word length or row continuation would not be accession index.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004073.seq",
+        "sha256": "7f9c9e8754507476313a9eb8a986909ac62406fe0b4eb1e219902c2cbc0be05e"
+      }
+    },
+    {
+      "oeis": "A004078",
+      "review_status": "PENDING",
+      "sequence_identity": "Number of Tuscan squares of order n.",
+      "actual_offset": "2,5",
+      "first_terms": [
+        1,
+        0,
+        1,
+        0,
+        736,
+        466144
+      ],
+      "reason": "PENDING: Tuscan/Florentine row restrictions or equivalence/maximum convention require primary definition. Next recover exact rectangle/square family.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004078.seq",
+        "sha256": "a6a60d28040c167c931ceb1349e8e8d75c9aff804920cd92178501b79a0f2b04"
+      }
+    },
+    {
+      "oeis": "A004079",
+      "review_status": "PENDING",
+      "sequence_identity": "a(n) = maximal m such that an m X n Florentine rectangle exists.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        2,
+        4,
+        4,
+        6,
+        6,
+        7
+      ],
+      "reason": "PENDING: Tuscan/Florentine row restrictions or equivalence/maximum convention require primary definition. Next recover exact rectangle/square family.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004079.seq",
+        "sha256": "556077e23e10e28c6bf307559a496610b3ee5ce36070c6ac763f80f18cb713cb"
+      }
+    },
+    {
+      "oeis": "A004209",
+      "review_status": "PENDING",
+      "sequence_identity": "For m=2,3,..., write m in bases m,m-1,...,3,2.",
+      "actual_offset": "2,1",
+      "first_terms": [
+        10,
+        10,
+        11,
+        10,
+        11,
+        100,
+        10,
+        11
+      ],
+      "reason": "PENDING: flattened base-conversion digit encoding beyond decimal digits is unspecified. Next fix token convention for all bases and row boundaries before accession-index continuation.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004209.seq",
+        "sha256": "de3a355e7606f69d347e3d482a0da20af3d7f81db44cdbb0b5e0f1bb2662b9b6"
+      }
+    },
+    {
+      "oeis": "A004252",
+      "review_status": "PENDING",
+      "sequence_identity": "Path sums of n-point graphs.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        2,
+        4,
+        9,
+        26,
+        95
+      ],
+      "reason": "PENDING: path-sum graph statistic and allowable graph family not defined. Next recover original definition.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004252.seq",
+        "sha256": "b2f1b938020ee124a94609175c715d08a2990007a666fbae29432bfc3b12e514"
+      }
+    },
+    {
+      "oeis": "A004979",
+      "review_status": "PENDING",
+      "sequence_identity": "a(n)=least number m such that m-a(n-1)<>a(j)-a(k) for all j,k less than m; a(1)=1, a(2)=3.",
+      "actual_offset": "1,2",
+      "first_terms": [
+        1,
+        3,
+        4,
+        8,
+        14,
+        22,
+        31,
+        43
+      ],
+      "reason": "PENDING: greedy exclusion uses a(j)-a(k) with a range involving m rather than current n and may depend on future terms. Next resolve well-founded range before screening.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004979.seq",
+        "sha256": "aab1763e5894c66bde7c8b5435184816c540b29b3162e852ba4f2cb7c6882e8f"
+      }
+    }
+  ],
+  "new_batch_counts": {
+    "first_pass_screens": 21,
+    "found": 0,
+    "rigorous": 0,
+    "candidate_formulas_awaiting_proof": 4,
+    "unresolved_screens": 17,
+    "failed_obsolete_records": 0,
+    "fully_audited_analyses": 0,
+    "distinguished": 0,
+    "pending_source_failures": 85,
+    "unaudited_literature_and_selection": 21,
+    "new_ranked_leads": 0,
+    "new_manuscript_candidates": 0,
+    "exact_diagnostic_checks": 51
+  },
+  "next_untouched_accession": null,
+  "master_cumulative_totals": null,
+  "cohort": "historical-gap backfill, breadth-first-v1; not a repeat of a screened row",
+  "historical_pending_source": "data/sequence-index.csv as freshly read at initial main; lossy historical index, not current master"
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "oeis": "A002887",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Precise cutting-center extremum: deleting vertex v gives component sizes s_j and cutting number sum_{j<k}s_j*s_k; center is the maximizer set. Actual offset1 and first3 retained. Bounded test of polynomial/spectral/moment templates yields no formula. Next derive feasible component-size constraints for a center of prescribed cardinality, then an all-index extremal characterization; no independent extremal enumeration or nonexistence claim."
+  },
+  {
+    "oeis": "A003055",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Unit-length planar connected graphs counted up to topological homeomorphism; edge-size convention inferred explicitly from five-edge example. Subdivision can preserve type, so this is not usual graph isomorphism count. Actual offset1 first1 retained. No index continuation found within bounded graph-count/GF templates. Next recover minimal-unit-edge realization classification and verify edge-size normalization before any theorem; enumeration not independently certified."
+  },
+  {
+    "oeis": "A003093",
+    "status": "candidate_proof_deferred",
+    "next_test": "Source gives explicit P,T composition GF with factorial coefficients. P as printed starts k=1 with negative factorials and needs its exceptional coefficient convention; offset3 first1 retained and source correction at n10 retained. Candidate: expand fixed residue contributions and seek Gamma/hypergeometric kernels after resolving P low indices. GF-variable continuation is separate; coefficient-index all-index proof/branches deferred, no Fi."
+  },
+  {
+    "oeis": "A003125",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Exact two-array recurrence A(m,p), B(m,p)=max(0,A+B(m-1,p)+B(m,p-1)) in pinned A003125 defines diagonal B(n,n+2); offset1 first2 retained. Bounded recurrence/moment screening gives no index formula. Next characterize stopping boundary so the max can be removed or represented by a canonical kernel. No arbitrary interpolation; no nonexistence claim. INDEXING MISMATCH: literal printed B(n,n+2) at actual n=1 gives 9 versus listed 2. Shifted B(n-1,n-1+2) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation."
+  },
+  {
+    "oeis": "A003126",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Same exact urn recurrence as A003125, but diagonal B(n,n+1), actual offset1 first1 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous kernel; probability/diagonal/GF variables must not be confused. INDEXING MISMATCH: literal printed B(n,n+1) at actual n=1 gives 4 versus listed 1. Shifted B(n-1,n-1+1) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation."
+  },
+  {
+    "oeis": "A003127",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Same exact urn recurrence as A003125, diagonal B(n,n), actual offset1 first0 retained. Recurrence evaluated for indexing only. Bounded recurrence/moment screening finds no index continuation. Next characterize optimal stopping boundary and a parameter-continuous diagonal kernel; no general impossibility claim. INDEXING MISMATCH: literal printed B(n,n+0) at actual n=1 gives 1 versus listed 0. Shifted B(n-1,n-1+0) matches eight exported initial values exactly; this is a diagnostic candidate, not an all-index normalization proof or an analytic continuation."
+  },
+  {
+    "oeis": "A003142",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Extremum for real collinearity in {0,1,2}^n, not automatically a cap set in F3^n. Actual offset0 value0 is a convention: literal zero-dimensional singleton maximum would1. Retain this exceptional initial0; known bounds are not an index identity. No continuation found in bounded structural screen. Next seek exact recursion/selection mechanism with this convention; no new extremal theorem or independent enumeration."
+  },
+  {
+    "oeis": "A003155",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Grid-line cuts into identical pieces, modulo rotation/reflection; remove central square for odd n. Actual offset1 first1 retained. Source even-subsequence relation is not a full-index formula. No continuation found in bounded parity/Burnside/GF screen. Next derive separate even/odd orbit kernels with connectivity/boundary conventions and test all initial terms."
+  },
+  {
+    "oeis": "A003178",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Indecomposable self-dual binary linear codes of length2n, usual coordinate-permutation equivalence used by cited enumeration. Offset0 first1 records conventional empty object despite indecomposability; retain it. Bounded classification/mass-formula screen yields no exact index continuation. Next separate decomposable factors in a precisely normalized mass/orbit series; mass weights are not unlabeled counts. Primary equivalence audit and enumeration deferred."
+  },
+  {
+    "oeis": "A003237",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Exact source GF x*G(x)/(x-G(x)), G(x)=rooted-tree GF at x^2; offset0 actual0. Rejected rational GF explicitly not used. Bounded compositional/rooted-tree kernel screen gives no coefficient-index continuation. Next obtain a canonical convergent coefficient-index transform of this composition with full origin normalization, not merely continue GF argument."
+  },
+  {
+    "oeis": "A003268",
+    "status": "candidate_proof_deferred",
+    "next_test": "Source Fibonacci product uses unshifted n but its own Mathematica program starts n=2; product S(2),S(3),S(4)=1,2,6 matches actual a(0),a(1),a(2). Candidate a(n)=S(n+2) requires structural indexing reconciliation. Binet q-product/q-Gamma parity route is feasible; complex branches and all-index identity deferred. No full-index Fi or novelty claim."
+  },
+  {
+    "oeis": "A003420",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Records of Kronecker L(1,chi_{-4m}) maxima as m increases, actual offset1 first1. This is record-position inversion, not continuation in L-function argument. Source notes missing/tentative table terms retained; no record search independently certified. No continuation in bounded Dirichlet/moment/record screen. Next certify consecutive record inequalities and define a canonical inverse mechanism; literature contents deferred."
+  },
+  {
+    "oeis": "A003421",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Records of Kronecker L(1,chi_{4m}) maxima over nonsquare m, actual offset1 first2. Nonsquare restriction excludes principal-character divergence. Source states later Shanks table is selective, not complete; retained. No index continuation in bounded Dirichlet/record screen. Next certify all intervening m and an admissible record-index mechanism, not analytically continue L argument."
+  },
+  {
+    "oeis": "A003442",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Rooted-at-cell n-gon dissections, one quadrilateral plus n-4 triangles, modulo rotations only. Actual offset4 first1 retained. Bounded Burnside/Catalan template search lacks explicit all-index orbit formula. Next derive root-cell orbit contributions and fixed-point counts, then Gamma/residue kernels; no independent enumeration or nonexistence claim."
+  },
+  {
+    "oeis": "A003443",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Rooted-at-cell n-gon dissections modulo rotations, either one pentagon or two quadrilaterals and remaining triangles. Actual offset5 first1 retained. Bounded Burnside/Catalan screen finds no verified index formula. Next derive the two orbit types with root stabilizers and Gamma/residue kernels; no independent enumeration."
+  },
+  {
+    "oeis": "A003449",
+    "status": "candidate_proof_deferred",
+    "next_test": "Pinned Maple T30 gives parity and mod4 Catalan terms; source warns published theorem has typo. Candidate replace Catalan(m) by Gamma(2m+1)/(Gamma(m+1)Gamma(m+2)) and residue indicators, including offset4 first1. Exact small checks are diagnostics only. Need primary/Burnside proof of corrected T30 and complex inactive-sector pole cancellation/domain containing i; no promotion or Fi."
+  },
+  {
+    "oeis": "A003507",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Rigid tournaments interpreted as isomorphism classes with trivial automorphism group, actual offset1 first1 (two-node tournament also rigid). Bounded asymmetry/orbit-count screen finds no exact index continuation. Next extract exact automorphism-free cycle-index sieve and verify normalization from cited primary Table1; no independent tournament enumeration or nonexistence claim."
+  },
+  {
+    "oeis": "A003521",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Records of Kronecker L(1,chi_{-4m}) minima, actual offset1 first1. Source omissions/tentative ranges retained, not independently recomputed. No index continuation in bounded Dirichlet/record screen; L argument differs from ordered record index. Next certify consecutive record inequalities and selection law, with full first term."
+  },
+  {
+    "oeis": "A003692",
+    "status": "candidate_proof_deferred",
+    "next_test": "Source title vertex count n and factorial degree-profile formula conflict with actual offset0 data: listed a(0..3)=1,1,3,16 match vertex counts1..4. Candidate use explicit algebraic EGF after identifying this shift, then Gamma/hypergeometric coefficient kernel. Printed 3000-term nonlinear recurrence is empirical and not used as proof. Preserve actual origin1; no index continuation or Fi established."
+  },
+  {
+    "oeis": "A003829",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Maximal number of distinct unit circles each incident with at least3 of n planar points; actual offset3 first1 retained. Bounded geometric-extremum/recurrence screening yields no exact index law. Next derive tight incidence configurations/constraints and a selected kernel; finite extrema or bounds are not a continuation proof. No independent enumeration."
+  },
+  {
+    "oeis": "A003902",
+    "status": "no_continuation_found_in_bounded_scope",
+    "next_test": "Finite character-degree inventory of sporadic Suzuki group Suz, including repeated dimensions and actual offset1 first1. No infinite-index law follows from this finite sorted list. Bounded representation-table screen: no non-arbitrary continuation found; next compare exact character table and only pursue an independently specified representation family. Not nonexistence, not arbitrary finite interpolation."
+  }
+]
