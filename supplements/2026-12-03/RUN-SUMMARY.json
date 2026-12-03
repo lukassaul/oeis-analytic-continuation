@@ -1,0 +1,141 @@
+{
+  "run_date": "2026-12-03",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "cohort": "Breadth-first first-pass screens; separate from older deep reviews.",
+  "counts_this_run": {
+    "first_pass_screens": 88,
+    "found": 31,
+    "rigorous": 31,
+    "candidate_formulas_awaiting_proof": 29,
+    "unresolved_screens": 28,
+    "failed_obsolete_records": 0,
+    "fully_audited_analyses": 0,
+    "distinguished": 0,
+    "pending_source_failures": 162,
+    "unaudited_literature_and_selection": 88,
+    "new_ranked_leads": 0,
+    "new_manuscript_candidates": 0,
+    "exact_diagnostic_checks": 475
+  },
+  "frame_end_cohort": {
+    "encountered": 144,
+    "screened": 67,
+    "pending_definition_gaps": 77,
+    "range": [
+      "A009857",
+      "A010000"
+    ]
+  },
+  "historical_backfill_cohort": {
+    "historical_pending_rows_read": 106,
+    "actual_new_screens": 21,
+    "remaining_pending": 85,
+    "source": "Freshly read data/sequence-index.csv historical pending rows; not a reconciled current master."
+  },
+  "pending": {
+    "new_supplemental_definition_gaps": 77,
+    "accumulated_supplemental_definition_gaps": 624,
+    "historical_gaps_remaining": 85,
+    "final_retrieval_failures": 0,
+    "qualification": "Legacy pending_source_failures fields count definition gaps, not network failures. These cohorts are separate; current master total pending is unknown."
+  },
+  "ratios": {
+    "found_screened": "31/88",
+    "rigorous_screened": "31/88",
+    "rigorous_found": "31/31",
+    "distinguished_screened": "0/88",
+    "distinguished_found": "0/31",
+    "fully_audited_screened": "0/88"
+  },
+  "coverage": {
+    "untouched_accession_frame_exhausted": true,
+    "next_untouched_cursor": null,
+    "earliest_pending": "A002560",
+    "ten_thousand_screened_milestone": false,
+    "master_cumulative_totals": null
+  },
+  "literature": {
+    "full_coefficient_index_literature_audits_unassessed": 88,
+    "selection_audits_unassessed": 88,
+    "primary_scope": "A003449: Bowman-Regev arXiv:1209.6270v1 Definition1/Theorem30 only. Odd coefficient conflicts with corrected OEIS program; no promotion. All other scope is pinned source references/programs.",
+    "novelty_clearance": false,
+    "new_ranked_leads": 0,
+    "new_manuscript_candidates": 0
+  },
+  "proof_scope": "31 positives have structural all-index proofs, domain, branches and initial-term checks; none is a fully audited literature/selection record. 29 candidates are not continuations found. 28 unresolved results are bounded, not nonexistence.",
+  "indexing": {
+    "exact_small_comparisons_retained": 475,
+    "not_independent_enumeration": true,
+    "not_all_index_proof": true,
+    "urn_mismatches": [
+      "A003125",
+      "A003126",
+      "A003127"
+    ]
+  },
+  "sources": {
+    "full_pinned_exports": 250,
+    "pin": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+    "checksums": "Per-batch source-checksums.json",
+    "shared_Irvine_PDF": "403, precise coordination definitions remain pending",
+    "polygonal_primary": "Sainte-Lague linked EuDML page inaccessible",
+    "accession_retrieval_failures": 0
+  },
+  "timing": {
+    "retrieval_wall_windows": [
+      {
+        "file": "retrieval-times.json",
+        "wall_seconds": 162.6012077331543
+      },
+      {
+        "file": "retrieval-gaps.json",
+        "wall_seconds": 122.71334266662598
+      }
+    ],
+    "shared_pdf_attempt_seconds": 4.1369102001190186,
+    "checkpoint_receipts": [
+      {
+        "commit": "59c5f458ff540859cb172dda21fbb963c544bb23",
+        "changed_blobs": 124,
+        "unrelated_blobs": 7809,
+        "publication_readback_seconds": 26.435,
+        "elapsed_seconds": 321.007
+      },
+      {
+        "commit": "27b8e4c72a0ffc3e55a575fc40e8649adbace409",
+        "changed_blobs": 68,
+        "unrelated_blobs": 7932,
+        "publication_readback_seconds": 26.175,
+        "elapsed_seconds": 370.321
+      },
+      {
+        "commit": "1ec9d2b4817082485a7c0835b477fee9e04aaec5",
+        "changed_blobs": 142,
+        "unrelated_blobs": 7999,
+        "publication_readback_seconds": 24.94,
+        "elapsed_seconds": 999.648
+      }
+    ],
+    "elapsed_through_last_checkpoint_seconds": 999.648,
+    "elapsed_through_summary_preparation_seconds": 1194.8166117668152,
+    "model_reasoning_seconds": null,
+    "primary_web_seconds": null,
+    "scope": "Retrieval overlaps analysis/setup. Publication/readback windows include orchestration. Model reasoning and primary web time were not separately instrumented; no residual time invented.",
+    "screens_per_elapsed_minute_at_summary_preparation": 4.4190882081830845,
+    "old_twenty_entry_baseline": null
+  },
+  "persistence": {
+    "verified_checkpoint_commits": [
+      "59c5f458ff540859cb172dda21fbb963c544bb23",
+      "27b8e4c72a0ffc3e55a575fc40e8649adbace409",
+      "1ec9d2b4817082485a7c0835b477fee9e04aaec5"
+    ],
+    "failure": null
+  },
+  "remaining": "Pending definition recovery/backfill, proof/selection/literature audits, specialist queue and November7/8/9 full-record reconciliation; no current master cumulative count.",
+  "status_correction": "Earlier batch02 STATUS template printed A010001; canonical/local resume and ledger correctly use null/exhausted. This summary explicitly supersedes that prose cursor. No work beyond A010000.",
+  "public_release": false,
+  "schedule_changed": false
+}
