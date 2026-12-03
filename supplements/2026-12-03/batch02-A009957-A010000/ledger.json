@@ -1,0 +1,2915 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-03",
+  "entries": [
+    {
+      "oeis": "A009957",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009957",
+        "sequence_identity": "Coordination sequence for FeS2-Pyrite, Fe position.",
+        "mathematical_class": "Coordination sequence for FeS2-Pyrite, Fe position.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            6,
+            18,
+            44,
+            68,
+            120,
+            152,
+            234
+          ],
+          "scope": "Coordination sequence for FeS2-Pyrite, Fe position. Actual offset0,2, first terms[1, 6, 18, 44, 68, 120]; all printed formulas/reference trails and program conventions inspected. Exact GF division gives polynomial quotient -1; proper-tail coefficients at exceptional initial indices differ by this finite polynomial. Candidate tail only, not full index continuation. Next structural normalization recovering every actual initial term; no arbitrary finite patch or Fi."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Coordination sequence for FeS2-Pyrite, Fe position. Actual offset0,2, first terms[1, 6, 18, 44, 68, 120]; all printed formulas/reference trails and program conventions inspected. Exact GF division gives polynomial quotient -1; proper-tail coefficients at exceptional initial indices differ by this finite polynomial. Candidate tail only, not full index continuation. Next structural normalization recovering every actual initial term; no arbitrary finite patch or Fi.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009957.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "From _Colin Barker_, Sep 09 2014: (Start)\na(n) = (13+3*(-1)^n-2*(1+(-1)^n)*n-2*(-18+(-1)^n)*n^2)/8 for n>0.\na(n) = 3*a(n-2)-3*a(n-4)+a(n-6) for n>6.\nG.f.: -(x^6+6*x^5+17*x^4+26*x^3+15*x^2+6*x+1) / ((x-1)^3*(x+1)^3). (End); Coordination sequence for FeS2-Pyrite, Fe position. Actual offset0,2, first terms[1, 6, 18, 44, 68, 120]; all printed formulas/reference trails and program conventions inspected. Exact GF division gives polynomial quotient -1; proper-tail coefficients at exceptional initial indices differ by this finite polynomial. Candidate tail only, not full index continuation. Next structural normalization recovering every actual initial term; no arbitrary finite patch or Fi.",
+        "attempted_methods": "Coordination sequence for FeS2-Pyrite, Fe position. Actual offset0,2, first terms[1, 6, 18, 44, 68, 120]; all printed formulas/reference trails and program conventions inspected. Exact GF division gives polynomial quotient -1; proper-tail coefficients at exceptional initial indices differ by this finite polynomial. Candidate tail only, not full index continuation. Next structural normalization recovering every actual initial term; no arbitrary finite patch or Fi.",
+        "next_test": "Coordination sequence for FeS2-Pyrite, Fe position. Actual offset0,2, first terms[1, 6, 18, 44, 68, 120]; all printed formulas/reference trails and program conventions inspected. Exact GF division gives polynomial quotient -1; proper-tail coefficients at exceptional initial indices differ by this finite polynomial. Candidate tail only, not full index continuation. Next structural normalization recovering every actual initial term; no arbitrary finite patch or Fi.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009957.seq",
+          "sha256": "236d5894fd954820c9cb08fa777d2a06001e3640612506f34e6dd285f31a990c"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009963",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009963",
+        "sequence_identity": "Triangle of numbers n!(n-1)!...(n-k+1)!/(1!2!...k!).",
+        "mathematical_class": "Triangle of numbers n!(n-1)!...(n-k+1)!/(1!2!...k!).",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            6
+          ],
+          "scope": "Triangle of numbers n!(n-1)!...(n-k+1)!/(1!2!...k!). Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Triangle of numbers n!(n-1)!...(n-k+1)!/(1!2!...k!). Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009963.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Triangle of numbers n!(n-1)!...(n-k+1)!/(1!2!...k!). Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass.",
+        "next_test": "Triangle of numbers n!(n-1)!...(n-k+1)!/(1!2!...k!). Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009963.seq",
+          "sha256": "c6b013570f326ff12794bbe8c340567c8407db734cd0ed24364e5269b3fd90d7"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009964",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(20))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009964",
+        "sequence_identity": "Powers of 20.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            20,
+            400,
+            8000,
+            160000,
+            3200000,
+            64000000,
+            1280000000
+          ],
+          "scope": "Powers of 20. Actual offset0,2, first terms[1, 20, 400, 8000, 160000, 3200000]; all printed formulas/reference trails and program conventions inspected. Definition is 20^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(20))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 20. Actual offset0,2, first terms[1, 20, 400, 8000, 160000, 3200000]; all printed formulas/reference trails and program conventions inspected. Definition is 20^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009964.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(20))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 20. Actual offset0,2, first terms[1, 20, 400, 8000, 160000, 3200000]; all printed formulas/reference trails and program conventions inspected. Definition is 20^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009964.seq",
+          "sha256": "16237731961cbca7b262b0f9594cc31ffabb1788af1f963d819a29897ba79088"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009965",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(21))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009965",
+        "sequence_identity": "Powers of 21.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            21,
+            441,
+            9261,
+            194481,
+            4084101,
+            85766121,
+            1801088541
+          ],
+          "scope": "Powers of 21. Actual offset0,2, first terms[1, 21, 441, 9261, 194481, 4084101]; all printed formulas/reference trails and program conventions inspected. Definition is 21^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(21))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 21. Actual offset0,2, first terms[1, 21, 441, 9261, 194481, 4084101]; all printed formulas/reference trails and program conventions inspected. Definition is 21^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009965.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(21))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 21. Actual offset0,2, first terms[1, 21, 441, 9261, 194481, 4084101]; all printed formulas/reference trails and program conventions inspected. Definition is 21^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009965.seq",
+          "sha256": "b3b77a7dede72dfc3d1b5575daaecef34d731bcc925a888158564743dfe94060"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009966",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(22))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009966",
+        "sequence_identity": "Powers of 22.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            22,
+            484,
+            10648,
+            234256,
+            5153632,
+            113379904,
+            2494357888
+          ],
+          "scope": "Powers of 22. Actual offset0,2, first terms[1, 22, 484, 10648, 234256, 5153632]; all printed formulas/reference trails and program conventions inspected. Definition is 22^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(22))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 22. Actual offset0,2, first terms[1, 22, 484, 10648, 234256, 5153632]; all printed formulas/reference trails and program conventions inspected. Definition is 22^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009966.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(22))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 22. Actual offset0,2, first terms[1, 22, 484, 10648, 234256, 5153632]; all printed formulas/reference trails and program conventions inspected. Definition is 22^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009966.seq",
+          "sha256": "07031aabd1200a07a94a37122cc4faf0e80fc029f88d349b5e44a2fb42b6a4eb"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009967",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(23))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009967",
+        "sequence_identity": "Powers of 23.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            23,
+            529,
+            12167,
+            279841,
+            6436343,
+            148035889,
+            3404825447
+          ],
+          "scope": "Powers of 23. Actual offset0,2, first terms[1, 23, 529, 12167, 279841, 6436343]; all printed formulas/reference trails and program conventions inspected. Definition is 23^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(23))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 23. Actual offset0,2, first terms[1, 23, 529, 12167, 279841, 6436343]; all printed formulas/reference trails and program conventions inspected. Definition is 23^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009967.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(23))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 23. Actual offset0,2, first terms[1, 23, 529, 12167, 279841, 6436343]; all printed formulas/reference trails and program conventions inspected. Definition is 23^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009967.seq",
+          "sha256": "d0fff4013065d04642d4ada6cd481fa1a121aaca33283547a1c470f5fd3bd2ed"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009968",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(24))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009968",
+        "sequence_identity": "Powers of 24: a(n) = 24^n.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            24,
+            576,
+            13824,
+            331776,
+            7962624,
+            191102976,
+            4586471424
+          ],
+          "scope": "Powers of 24: a(n) = 24^n. Actual offset0,2, first terms[1, 24, 576, 13824, 331776, 7962624]; all printed formulas/reference trails and program conventions inspected. Definition is 24^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(24))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 24: a(n) = 24^n. Actual offset0,2, first terms[1, 24, 576, 13824, 331776, 7962624]; all printed formulas/reference trails and program conventions inspected. Definition is 24^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009968.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(24))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 24: a(n) = 24^n. Actual offset0,2, first terms[1, 24, 576, 13824, 331776, 7962624]; all printed formulas/reference trails and program conventions inspected. Definition is 24^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009968.seq",
+          "sha256": "ce8c5e41fa4879be726c0cc0bbe78978188d2644bde0f849560c907e0aa57da2"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009969",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(25))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009969",
+        "sequence_identity": "Powers of 25.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            25,
+            625,
+            15625,
+            390625,
+            9765625,
+            244140625,
+            6103515625
+          ],
+          "scope": "Powers of 25. Actual offset0,2, first terms[1, 25, 625, 15625, 390625, 9765625]; all printed formulas/reference trails and program conventions inspected. Definition is 25^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(25))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 25. Actual offset0,2, first terms[1, 25, 625, 15625, 390625, 9765625]; all printed formulas/reference trails and program conventions inspected. Definition is 25^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009969.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(25))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 25. Actual offset0,2, first terms[1, 25, 625, 15625, 390625, 9765625]; all printed formulas/reference trails and program conventions inspected. Definition is 25^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009969.seq",
+          "sha256": "27aa5ccaa03f8a35013c58b04e85d0a277b961f305eef8aef8e6aaa5b8e7291d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009970",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(26))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009970",
+        "sequence_identity": "Powers of 26.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            26,
+            676,
+            17576,
+            456976,
+            11881376,
+            308915776,
+            8031810176
+          ],
+          "scope": "Powers of 26. Actual offset0,2, first terms[1, 26, 676, 17576, 456976, 11881376]; all printed formulas/reference trails and program conventions inspected. Definition is 26^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(26))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 26. Actual offset0,2, first terms[1, 26, 676, 17576, 456976, 11881376]; all printed formulas/reference trails and program conventions inspected. Definition is 26^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009970.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(26))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 26. Actual offset0,2, first terms[1, 26, 676, 17576, 456976, 11881376]; all printed formulas/reference trails and program conventions inspected. Definition is 26^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009970.seq",
+          "sha256": "406a72d1f4e597490858f7fab8603e1159b085465bbf7449d073691670e0e92f"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009971",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(27))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009971",
+        "sequence_identity": "Powers of 27.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            27,
+            729,
+            19683,
+            531441,
+            14348907,
+            387420489,
+            10460353203
+          ],
+          "scope": "Powers of 27. Actual offset0,2, first terms[1, 27, 729, 19683, 531441, 14348907]; all printed formulas/reference trails and program conventions inspected. Definition is 27^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(27))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 27. Actual offset0,2, first terms[1, 27, 729, 19683, 531441, 14348907]; all printed formulas/reference trails and program conventions inspected. Definition is 27^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009971.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(27))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 27. Actual offset0,2, first terms[1, 27, 729, 19683, 531441, 14348907]; all printed formulas/reference trails and program conventions inspected. Definition is 27^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009971.seq",
+          "sha256": "36b829e23d0306130ac14c1c8f0079e927a4f527bc3328eb67062702253e0fe2"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009972",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(28))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009972",
+        "sequence_identity": "Powers of 28.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            28,
+            784,
+            21952,
+            614656,
+            17210368,
+            481890304,
+            13492928512
+          ],
+          "scope": "Powers of 28. Actual offset0,2, first terms[1, 28, 784, 21952, 614656, 17210368]; all printed formulas/reference trails and program conventions inspected. Definition is 28^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(28))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 28. Actual offset0,2, first terms[1, 28, 784, 21952, 614656, 17210368]; all printed formulas/reference trails and program conventions inspected. Definition is 28^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009972.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(28))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 28. Actual offset0,2, first terms[1, 28, 784, 21952, 614656, 17210368]; all printed formulas/reference trails and program conventions inspected. Definition is 28^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009972.seq",
+          "sha256": "ba7a51e2bd10bc36c5e31e92a7eb7125c3312c9f51c6235e5c97a8c045ceff66"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009973",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(29))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009973",
+        "sequence_identity": "Powers of 29.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            29,
+            841,
+            24389,
+            707281,
+            20511149,
+            594823321,
+            17249876309
+          ],
+          "scope": "Powers of 29. Actual offset0,2, first terms[1, 29, 841, 24389, 707281, 20511149]; all printed formulas/reference trails and program conventions inspected. Definition is 29^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(29))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 29. Actual offset0,2, first terms[1, 29, 841, 24389, 707281, 20511149]; all printed formulas/reference trails and program conventions inspected. Definition is 29^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009973.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(29))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 29. Actual offset0,2, first terms[1, 29, 841, 24389, 707281, 20511149]; all printed formulas/reference trails and program conventions inspected. Definition is 29^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009973.seq",
+          "sha256": "7c2c368a939007f076f8fe8a12b13e9d2fae259390ab2f514590e7fe1790abad"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009974",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(30))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009974",
+        "sequence_identity": "Powers of 30.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            30,
+            900,
+            27000,
+            810000,
+            24300000,
+            729000000,
+            21870000000
+          ],
+          "scope": "Powers of 30. Actual offset0,2, first terms[1, 30, 900, 27000, 810000, 24300000]; all printed formulas/reference trails and program conventions inspected. Definition is 30^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(30))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 30. Actual offset0,2, first terms[1, 30, 900, 27000, 810000, 24300000]; all printed formulas/reference trails and program conventions inspected. Definition is 30^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009974.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(30))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 30. Actual offset0,2, first terms[1, 30, 900, 27000, 810000, 24300000]; all printed formulas/reference trails and program conventions inspected. Definition is 30^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009974.seq",
+          "sha256": "aa7209e593b2205a66799d18f6986ac44d17ae11735a63e969a7f28287d65748"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009975",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(31))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009975",
+        "sequence_identity": "Powers of 31: a(n) = 31^n.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            31,
+            961,
+            29791,
+            923521,
+            28629151,
+            887503681,
+            27512614111
+          ],
+          "scope": "Powers of 31: a(n) = 31^n. Actual offset0,2, first terms[1, 31, 961, 29791, 923521, 28629151]; all printed formulas/reference trails and program conventions inspected. Definition is 31^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(31))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 31: a(n) = 31^n. Actual offset0,2, first terms[1, 31, 961, 29791, 923521, 28629151]; all printed formulas/reference trails and program conventions inspected. Definition is 31^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009975.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(31))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 31: a(n) = 31^n. Actual offset0,2, first terms[1, 31, 961, 29791, 923521, 28629151]; all printed formulas/reference trails and program conventions inspected. Definition is 31^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009975.seq",
+          "sha256": "ed9f4917cb91049c7e6d405fac9081b22fa12d83ea47b07314e755f2bc9380c6"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009976",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(32))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009976",
+        "sequence_identity": "Powers of 32.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            32,
+            1024,
+            32768,
+            1048576,
+            33554432,
+            1073741824,
+            34359738368
+          ],
+          "scope": "Powers of 32. Actual offset0,2, first terms[1, 32, 1024, 32768, 1048576, 33554432]; all printed formulas/reference trails and program conventions inspected. Definition is 32^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(32))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 32. Actual offset0,2, first terms[1, 32, 1024, 32768, 1048576, 33554432]; all printed formulas/reference trails and program conventions inspected. Definition is 32^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009976.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(32))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 32. Actual offset0,2, first terms[1, 32, 1024, 32768, 1048576, 33554432]; all printed formulas/reference trails and program conventions inspected. Definition is 32^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009976.seq",
+          "sha256": "c375046f241d76f09afb1e4574984d68afd07398a63cc2793eae677d83d6c493"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009977",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(33))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009977",
+        "sequence_identity": "Powers of 33.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            33,
+            1089,
+            35937,
+            1185921,
+            39135393,
+            1291467969,
+            42618442977
+          ],
+          "scope": "Powers of 33. Actual offset0,2, first terms[1, 33, 1089, 35937, 1185921, 39135393]; all printed formulas/reference trails and program conventions inspected. Definition is 33^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(33))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 33. Actual offset0,2, first terms[1, 33, 1089, 35937, 1185921, 39135393]; all printed formulas/reference trails and program conventions inspected. Definition is 33^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009977.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(33))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 33. Actual offset0,2, first terms[1, 33, 1089, 35937, 1185921, 39135393]; all printed formulas/reference trails and program conventions inspected. Definition is 33^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009977.seq",
+          "sha256": "2870e3442e1865585b3a27db38f4810e3b475bdbc531ec920b615002e5aa5aae"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009978",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(34))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009978",
+        "sequence_identity": "Powers of 34.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            34,
+            1156,
+            39304,
+            1336336,
+            45435424,
+            1544804416,
+            52523350144
+          ],
+          "scope": "Powers of 34. Actual offset0,2, first terms[1, 34, 1156, 39304, 1336336, 45435424]; all printed formulas/reference trails and program conventions inspected. Definition is 34^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(34))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 34. Actual offset0,2, first terms[1, 34, 1156, 39304, 1336336, 45435424]; all printed formulas/reference trails and program conventions inspected. Definition is 34^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009978.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(34))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 34. Actual offset0,2, first terms[1, 34, 1156, 39304, 1336336, 45435424]; all printed formulas/reference trails and program conventions inspected. Definition is 34^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009978.seq",
+          "sha256": "1e7efc9ed2b4023ed96bc83cc6ea83a15a189b71abb134644a8398e931c59c5a"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009979",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(35))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009979",
+        "sequence_identity": "Powers of 35.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            35,
+            1225,
+            42875,
+            1500625,
+            52521875,
+            1838265625,
+            64339296875
+          ],
+          "scope": "Powers of 35. Actual offset0,2, first terms[1, 35, 1225, 42875, 1500625, 52521875]; all printed formulas/reference trails and program conventions inspected. Definition is 35^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(35))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 35. Actual offset0,2, first terms[1, 35, 1225, 42875, 1500625, 52521875]; all printed formulas/reference trails and program conventions inspected. Definition is 35^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009979.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(35))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 35. Actual offset0,2, first terms[1, 35, 1225, 42875, 1500625, 52521875]; all printed formulas/reference trails and program conventions inspected. Definition is 35^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009979.seq",
+          "sha256": "cd778b0be029cf516117e6fa163317e012e0bca86e60626d1577e480911b2024"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009980",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(36))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009980",
+        "sequence_identity": "Powers of 36.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            36,
+            1296,
+            46656,
+            1679616,
+            60466176,
+            2176782336,
+            78364164096
+          ],
+          "scope": "Powers of 36. Actual offset0,2, first terms[1, 36, 1296, 46656, 1679616, 60466176]; all printed formulas/reference trails and program conventions inspected. Definition is 36^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(36))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 36. Actual offset0,2, first terms[1, 36, 1296, 46656, 1679616, 60466176]; all printed formulas/reference trails and program conventions inspected. Definition is 36^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009980.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(36))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 36. Actual offset0,2, first terms[1, 36, 1296, 46656, 1679616, 60466176]; all printed formulas/reference trails and program conventions inspected. Definition is 36^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009980.seq",
+          "sha256": "c9314ac276acfe72b540126a0c95ceb7557c21420dfba3cc6ed73ea475558f40"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009981",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(37))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009981",
+        "sequence_identity": "Powers of 37.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            37,
+            1369,
+            50653,
+            1874161,
+            69343957,
+            2565726409,
+            94931877133
+          ],
+          "scope": "Powers of 37. Actual offset0,2, first terms[1, 37, 1369, 50653, 1874161, 69343957]; all printed formulas/reference trails and program conventions inspected. Definition is 37^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(37))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 37. Actual offset0,2, first terms[1, 37, 1369, 50653, 1874161, 69343957]; all printed formulas/reference trails and program conventions inspected. Definition is 37^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009981.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(37))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 37. Actual offset0,2, first terms[1, 37, 1369, 50653, 1874161, 69343957]; all printed formulas/reference trails and program conventions inspected. Definition is 37^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009981.seq",
+          "sha256": "39191f92f309930156630a5004111bac11818076e6ffe85a9296d194bbbb4f45"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009982",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(38))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009982",
+        "sequence_identity": "Powers of 38.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            38,
+            1444,
+            54872,
+            2085136,
+            79235168,
+            3010936384,
+            114415582592
+          ],
+          "scope": "Powers of 38. Actual offset0,2, first terms[1, 38, 1444, 54872, 2085136, 79235168]; all printed formulas/reference trails and program conventions inspected. Definition is 38^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(38))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 38. Actual offset0,2, first terms[1, 38, 1444, 54872, 2085136, 79235168]; all printed formulas/reference trails and program conventions inspected. Definition is 38^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009982.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(38))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 38. Actual offset0,2, first terms[1, 38, 1444, 54872, 2085136, 79235168]; all printed formulas/reference trails and program conventions inspected. Definition is 38^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009982.seq",
+          "sha256": "a321aaf6be66305291a92f7d1cd6e8a4fbf3af71aad5561c16099d2a99553f69"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009983",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(39))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009983",
+        "sequence_identity": "Powers of 39.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            39,
+            1521,
+            59319,
+            2313441,
+            90224199,
+            3518743761,
+            137231006679
+          ],
+          "scope": "Powers of 39. Actual offset0,2, first terms[1, 39, 1521, 59319, 2313441, 90224199]; all printed formulas/reference trails and program conventions inspected. Definition is 39^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(39))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 39. Actual offset0,2, first terms[1, 39, 1521, 59319, 2313441, 90224199]; all printed formulas/reference trails and program conventions inspected. Definition is 39^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009983.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(39))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 39. Actual offset0,2, first terms[1, 39, 1521, 59319, 2313441, 90224199]; all printed formulas/reference trails and program conventions inspected. Definition is 39^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009983.seq",
+          "sha256": "a25793991fd7ede98c9b6c0eb877f7bf560b22dc9910ca536397078d6d38aa83"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009984",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(40))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009984",
+        "sequence_identity": "Powers of 40.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            40,
+            1600,
+            64000,
+            2560000,
+            102400000,
+            4096000000,
+            163840000000
+          ],
+          "scope": "Powers of 40. Actual offset0,2, first terms[1, 40, 1600, 64000, 2560000, 102400000]; all printed formulas/reference trails and program conventions inspected. Definition is 40^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(40))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 40. Actual offset0,2, first terms[1, 40, 1600, 64000, 2560000, 102400000]; all printed formulas/reference trails and program conventions inspected. Definition is 40^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009984.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(40))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 40. Actual offset0,2, first terms[1, 40, 1600, 64000, 2560000, 102400000]; all printed formulas/reference trails and program conventions inspected. Definition is 40^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009984.seq",
+          "sha256": "28414928e3dd8ce424692e20ae8361d9c3726aa1ce84e6903a3174b9da7e29fd"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009985",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(41))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009985",
+        "sequence_identity": "Powers of 41.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            41,
+            1681,
+            68921,
+            2825761,
+            115856201,
+            4750104241,
+            194754273881
+          ],
+          "scope": "Powers of 41. Actual offset0,2, first terms[1, 41, 1681, 68921, 2825761, 115856201]; all printed formulas/reference trails and program conventions inspected. Definition is 41^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(41))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 41. Actual offset0,2, first terms[1, 41, 1681, 68921, 2825761, 115856201]; all printed formulas/reference trails and program conventions inspected. Definition is 41^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009985.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(41))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 41. Actual offset0,2, first terms[1, 41, 1681, 68921, 2825761, 115856201]; all printed formulas/reference trails and program conventions inspected. Definition is 41^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009985.seq",
+          "sha256": "4741d16192ea67ec4c69eaefa2b47a7e151fbe3b388ba11d7e2f2e905ff8df94"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009986",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(42))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009986",
+        "sequence_identity": "Powers of 42.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            42,
+            1764,
+            74088,
+            3111696,
+            130691232,
+            5489031744,
+            230539333248
+          ],
+          "scope": "Powers of 42. Actual offset0,2, first terms[1, 42, 1764, 74088, 3111696, 130691232]; all printed formulas/reference trails and program conventions inspected. Definition is 42^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(42))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 42. Actual offset0,2, first terms[1, 42, 1764, 74088, 3111696, 130691232]; all printed formulas/reference trails and program conventions inspected. Definition is 42^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009986.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(42))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 42. Actual offset0,2, first terms[1, 42, 1764, 74088, 3111696, 130691232]; all printed formulas/reference trails and program conventions inspected. Definition is 42^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009986.seq",
+          "sha256": "232fe24b5373e1daa0b587450b3c615a9315eedc28ede4deebc70ac7050bfdb1"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009987",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(43))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009987",
+        "sequence_identity": "Powers of 43.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            43,
+            1849,
+            79507,
+            3418801,
+            147008443,
+            6321363049,
+            271818611107
+          ],
+          "scope": "Powers of 43. Actual offset0,2, first terms[1, 43, 1849, 79507, 3418801, 147008443]; all printed formulas/reference trails and program conventions inspected. Definition is 43^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(43))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 43. Actual offset0,2, first terms[1, 43, 1849, 79507, 3418801, 147008443]; all printed formulas/reference trails and program conventions inspected. Definition is 43^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009987.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(43))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 43. Actual offset0,2, first terms[1, 43, 1849, 79507, 3418801, 147008443]; all printed formulas/reference trails and program conventions inspected. Definition is 43^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009987.seq",
+          "sha256": "c4c26e312376d359ee7d482aa5e05d9c4780c79f3301abcaceccb174e71f51d6"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009988",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(44))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009988",
+        "sequence_identity": "Powers of 44.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            44,
+            1936,
+            85184,
+            3748096,
+            164916224,
+            7256313856,
+            319277809664
+          ],
+          "scope": "Powers of 44. Actual offset0,2, first terms[1, 44, 1936, 85184, 3748096, 164916224]; all printed formulas/reference trails and program conventions inspected. Definition is 44^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(44))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 44. Actual offset0,2, first terms[1, 44, 1936, 85184, 3748096, 164916224]; all printed formulas/reference trails and program conventions inspected. Definition is 44^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009988.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(44))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 44. Actual offset0,2, first terms[1, 44, 1936, 85184, 3748096, 164916224]; all printed formulas/reference trails and program conventions inspected. Definition is 44^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009988.seq",
+          "sha256": "4a8f8efa1051f7353379f292206c89af2720ba668e949cd1fd8798d41c6c510a"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009989",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(45))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009989",
+        "sequence_identity": "Powers of 45.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            45,
+            2025,
+            91125,
+            4100625,
+            184528125,
+            8303765625,
+            373669453125
+          ],
+          "scope": "Powers of 45. Actual offset0,2, first terms[1, 45, 2025, 91125, 4100625, 184528125]; all printed formulas/reference trails and program conventions inspected. Definition is 45^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(45))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 45. Actual offset0,2, first terms[1, 45, 2025, 91125, 4100625, 184528125]; all printed formulas/reference trails and program conventions inspected. Definition is 45^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009989.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(45))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 45. Actual offset0,2, first terms[1, 45, 2025, 91125, 4100625, 184528125]; all printed formulas/reference trails and program conventions inspected. Definition is 45^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009989.seq",
+          "sha256": "a264a34d45e9674410af76937f65e85d44186482f3304feda7590626aa4610ff"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009990",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(46))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009990",
+        "sequence_identity": "Powers of 46.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            46,
+            2116,
+            97336,
+            4477456,
+            205962976,
+            9474296896,
+            435817657216
+          ],
+          "scope": "Powers of 46. Actual offset0,2, first terms[1, 46, 2116, 97336, 4477456, 205962976]; all printed formulas/reference trails and program conventions inspected. Definition is 46^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(46))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 46. Actual offset0,2, first terms[1, 46, 2116, 97336, 4477456, 205962976]; all printed formulas/reference trails and program conventions inspected. Definition is 46^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009990.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(46))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 46. Actual offset0,2, first terms[1, 46, 2116, 97336, 4477456, 205962976]; all printed formulas/reference trails and program conventions inspected. Definition is 46^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009990.seq",
+          "sha256": "d3eaab7ca5a2058b45c7d829c38e55ecdb34983a9a1ad630eee03b8283297fec"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009991",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(47))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009991",
+        "sequence_identity": "Powers of 47.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            47,
+            2209,
+            103823,
+            4879681,
+            229345007,
+            10779215329,
+            506623120463
+          ],
+          "scope": "Powers of 47. Actual offset0,2, first terms[1, 47, 2209, 103823, 4879681, 229345007]; all printed formulas/reference trails and program conventions inspected. Definition is 47^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(47))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 47. Actual offset0,2, first terms[1, 47, 2209, 103823, 4879681, 229345007]; all printed formulas/reference trails and program conventions inspected. Definition is 47^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009991.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(47))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 47. Actual offset0,2, first terms[1, 47, 2209, 103823, 4879681, 229345007]; all printed formulas/reference trails and program conventions inspected. Definition is 47^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009991.seq",
+          "sha256": "6f2780c102ea241f09369d6e6d4d2feed492a0e5cba199a26609ca230dead119"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009992",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": {
+        "exact_expression": "F(i) = exp(i*log(48))",
+        "numerical_evaluation": "deferred"
+      },
+      "research_record": {
+        "oeis_identifier": "A009992",
+        "sequence_identity": "Powers of 48: a(n) = 48^n.",
+        "mathematical_class": "power",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            48,
+            2304,
+            110592,
+            5308416,
+            254803968,
+            12230590464,
+            587068342272
+          ],
+          "scope": "Powers of 48: a(n) = 48^n. Actual offset0,2, first terms[1, 48, 2304, 110592, 5308416, 254803968]; all printed formulas/reference trails and program conventions inspected. Definition is 48^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited."
+        },
+        "explicit_continuation_formula": "exp(z*log(48))",
+        "analytic_domain_and_branches": "Entire; real logarithm of positive base.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Powers of 48: a(n) = 48^n. Actual offset0,2, first terms[1, 48, 2304, 110592, 5308416, 254803968]; all printed formulas/reference trails and program conventions inspected. Definition is 48^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "proof_references": [
+          "shared-proofs.md#power"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009992.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine catalogue construction, not a standalone paper.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "continuation_found",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": {
+          "exact_expression": "F(i) = exp(i*log(48))",
+          "numerical_evaluation": "deferred"
+        },
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Powers of 48: a(n) = 48^n. Actual offset0,2, first terms[1, 48, 2304, 110592, 5308416, 254803968]; all printed formulas/reference trails and program conventions inspected. Definition is 48^n with actuala0=1. Shared power identity gives all-index entire continuation with fixed real log, not sample interpolation. Alternate combinatorial interpretations not independently audited.",
+        "next_test": "Full literature and selection audit; no substantive paper claim.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009992.seq",
+          "sha256": "b60abf13fef47eea8babe33bb2257dbba4a450623b1a25e910d95e563c383eb2"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009993",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009993",
+        "sequence_identity": "Numbers whose decimal digits are in strictly increasing order.",
+        "mathematical_class": "Numbers whose decimal digits are in strictly increasing order.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "scope": "Numbers whose decimal digits are in strictly increasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Finite list (512 increasing-digit terms or1023 decreasing-digit terms); no arbitrary finite entire interpolation admitted. Next investigate a structurally defined extension beyond digit-set boundary before analytic index; no continuation found in bounded scope."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Numbers whose decimal digits are in strictly increasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Finite list (512 increasing-digit terms or1023 decreasing-digit terms); no arbitrary finite entire interpolation admitted. Next investigate a structurally defined extension beyond digit-set boundary before analytic index; no continuation found in bounded scope.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009993.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Numbers whose decimal digits are in strictly increasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Finite list (512 increasing-digit terms or1023 decreasing-digit terms); no arbitrary finite entire interpolation admitted. Next investigate a structurally defined extension beyond digit-set boundary before analytic index; no continuation found in bounded scope.",
+        "next_test": "Numbers whose decimal digits are in strictly increasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Finite list (512 increasing-digit terms or1023 decreasing-digit terms); no arbitrary finite entire interpolation admitted. Next investigate a structurally defined extension beyond digit-set boundary before analytic index; no continuation found in bounded scope.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009993.seq",
+          "sha256": "984b542cf24c62f8f6d9e5126cb03febedcc94f548884fd420419b8d53f05ea0"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009994",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009994",
+        "sequence_identity": "Numbers with digits in nondecreasing order.",
+        "mathematical_class": "Numbers with digits in nondecreasing order.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "scope": "Numbers with digits in nondecreasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Digit-order language gives exact combinatorial ranking by length and multisets. Binomial asymptotic/counting or fixed-length continuation is not ordered list index. Next selected analytic inverse counting prescription with threshold exceptions; bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Numbers with digits in nondecreasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Digit-order language gives exact combinatorial ranking by length and multisets. Binomial asymptotic/counting or fixed-length continuation is not ordered list index. Next selected analytic inverse counting prescription with threshold exceptions; bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009994.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Numbers with digits in nondecreasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Digit-order language gives exact combinatorial ranking by length and multisets. Binomial asymptotic/counting or fixed-length continuation is not ordered list index. Next selected analytic inverse counting prescription with threshold exceptions; bounded unresolved.",
+        "next_test": "Numbers with digits in nondecreasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Digit-order language gives exact combinatorial ranking by length and multisets. Binomial asymptotic/counting or fixed-length continuation is not ordered list index. Next selected analytic inverse counting prescription with threshold exceptions; bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009994.seq",
+          "sha256": "fabfed3d8dbebfecab9c718b5ec084d6f80b1c728b4d70509a5e4a69507b3d0c"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009995",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009995",
+        "sequence_identity": "Numbers with digits in strictly decreasing order. From the Macaulay expansion of n.",
+        "mathematical_class": "Numbers with digits in strictly decreasing order. From the Macaulay expansion of n.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "scope": "Numbers with digits in strictly decreasing order. From the Macaulay expansion of n. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Finite list (512 increasing-digit terms or1023 decreasing-digit terms); no arbitrary finite entire interpolation admitted. Next investigate a structurally defined extension beyond digit-set boundary before analytic index; no continuation found in bounded scope."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Numbers with digits in strictly decreasing order. From the Macaulay expansion of n. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Finite list (512 increasing-digit terms or1023 decreasing-digit terms); no arbitrary finite entire interpolation admitted. Next investigate a structurally defined extension beyond digit-set boundary before analytic index; no continuation found in bounded scope.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009995.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Numbers with digits in strictly decreasing order. From the Macaulay expansion of n. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Finite list (512 increasing-digit terms or1023 decreasing-digit terms); no arbitrary finite entire interpolation admitted. Next investigate a structurally defined extension beyond digit-set boundary before analytic index; no continuation found in bounded scope.",
+        "next_test": "Numbers with digits in strictly decreasing order. From the Macaulay expansion of n. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Finite list (512 increasing-digit terms or1023 decreasing-digit terms); no arbitrary finite entire interpolation admitted. Next investigate a structurally defined extension beyond digit-set boundary before analytic index; no continuation found in bounded scope.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009995.seq",
+          "sha256": "62b8908eb0741a0b4ad7006fa0e8b0f8f4fd525ff87ad4f1bd82485f90af9193"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009996",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009996",
+        "sequence_identity": "Numbers with digits in nonincreasing order.",
+        "mathematical_class": "Numbers with digits in nonincreasing order.",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "scope": "Numbers with digits in nonincreasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Digit-order language gives exact combinatorial ranking by length and multisets. Binomial asymptotic/counting or fixed-length continuation is not ordered list index. Next selected analytic inverse counting prescription with threshold exceptions; bounded unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Numbers with digits in nonincreasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Digit-order language gives exact combinatorial ranking by length and multisets. Binomial asymptotic/counting or fixed-length continuation is not ordered list index. Next selected analytic inverse counting prescription with threshold exceptions; bounded unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009996.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Numbers with digits in nonincreasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Digit-order language gives exact combinatorial ranking by length and multisets. Binomial asymptotic/counting or fixed-length continuation is not ordered list index. Next selected analytic inverse counting prescription with threshold exceptions; bounded unresolved.",
+        "next_test": "Numbers with digits in nonincreasing order. Actual offset1,3, first terms[0, 1, 2, 3, 4, 5]; all printed formulas/reference trails and program conventions inspected. Digit-order language gives exact combinatorial ranking by length and multisets. Binomial asymptotic/counting or fixed-length continuation is not ordered list index. Next selected analytic inverse counting prescription with threshold exceptions; bounded unresolved.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009996.seq",
+          "sha256": "4c8448d6caad6e55220ccd4cdb9201cf576632647835d80934949e3c0c5308d5"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009997",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009997",
+        "sequence_identity": "Number of comparative probability orderings on all subsets of n elements that can arise by assigning a probability distribution to the individual elements.",
+        "mathematical_class": "Number of comparative probability orderings on all subsets of n elements that can arise by assigning a probability distribution to the individual elements.",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            1,
+            2,
+            14,
+            516,
+            124187,
+            214580603
+          ],
+          "scope": "Number of comparative probability orderings on all subsets of n elements that can arise by assigning a probability distribution to the individual elements. Actual offset0,4, first terms[1, 1, 1, 2, 14, 516]; all printed formulas/reference trails and program conventions inspected. Hyperplane regions divided by2^n*n! encode admissible probability orderings, a growing-dimensional arrangement. Next size-independent operator/recurrence with exact all-size count before complexn. No continuation established; source bounds and small equality not proof."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Number of comparative probability orderings on all subsets of n elements that can arise by assigning a probability distribution to the individual elements. Actual offset0,4, first terms[1, 1, 1, 2, 14, 516]; all printed formulas/reference trails and program conventions inspected. Hyperplane regions divided by2^n*n! encode admissible probability orderings, a growing-dimensional arrangement. Next size-independent operator/recurrence with exact all-size count before complexn. No continuation established; source bounds and small equality not proof.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009997.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Number of comparative probability orderings on all subsets of n elements that can arise by assigning a probability distribution to the individual elements. Actual offset0,4, first terms[1, 1, 1, 2, 14, 516]; all printed formulas/reference trails and program conventions inspected. Hyperplane regions divided by2^n*n! encode admissible probability orderings, a growing-dimensional arrangement. Next size-independent operator/recurrence with exact all-size count before complexn. No continuation established; source bounds and small equality not proof.",
+        "next_test": "Number of comparative probability orderings on all subsets of n elements that can arise by assigning a probability distribution to the individual elements. Actual offset0,4, first terms[1, 1, 1, 2, 14, 516]; all printed formulas/reference trails and program conventions inspected. Hyperplane regions divided by2^n*n! encode admissible probability orderings, a growing-dimensional arrangement. Next size-independent operator/recurrence with exact all-size count before complexn. No continuation established; source bounds and small equality not proof.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009997.seq",
+          "sha256": "6e59bf107b7575ea08e754ac743a792034f4b3906e9dfcd9849fe9d1add4ad0b"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009998",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009998",
+        "sequence_identity": "Triangle in which j-th entry in i-th row is (j+1)^(i-j).",
+        "mathematical_class": "Triangle in which j-th entry in i-th row is (j+1)^(i-j).",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            4
+          ],
+          "scope": "Triangle in which j-th entry in i-th row is (j+1)^(i-j). Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Triangle in which j-th entry in i-th row is (j+1)^(i-j). Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009998.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Triangle in which j-th entry in i-th row is (j+1)^(i-j). Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass.",
+        "next_test": "Triangle in which j-th entry in i-th row is (j+1)^(i-j). Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009998.seq",
+          "sha256": "6053a7c8b59bdd5884b3212fc664cf23557effc04a8e9dd901e8283c2e8e8ea1"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009999",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009999",
+        "sequence_identity": "Triangle in which j-th entry in i-th row is (i+1-j)^j, 0<=j<=i.",
+        "mathematical_class": "Triangle in which j-th entry in i-th row is (i+1-j)^j, 0<=j<=i.",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            3
+          ],
+          "scope": "Triangle in which j-th entry in i-th row is (i+1-j)^j, 0<=j<=i. Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Triangle in which j-th entry in i-th row is (i+1-j)^j, 0<=j<=i. Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A009999.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Triangle in which j-th entry in i-th row is (i+1-j)^j, 0<=j<=i. Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass.",
+        "next_test": "Triangle in which j-th entry in i-th row is (i+1-j)^j, 0<=j<=i. Actual offset0,5, first terms[1, 1, 1, 1, 2, 1]; all printed formulas/reference trails and program conventions inspected. Two-parameter factorial/Barnes/power formula continues fixed rows or columns, not flattened triangular index. Next selected analytic decoding preserving all row-boundary jumps; no flattened coefficient-index continuation established in bounded pass.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009999.seq",
+          "sha256": "f1352e34b26a5664210f8ca21320a7503820065494b41592168efa0c1a95734a"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A010000",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A010000",
+        "sequence_identity": "a(0) = 1, a(n) = n^2 + 2 for n > 0.",
+        "mathematical_class": "a(0) = 1, a(n) = n^2 + 2 for n > 0.",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            3,
+            6,
+            11,
+            18,
+            27,
+            38,
+            51
+          ],
+          "scope": "a(0) = 1, a(n) = n^2 + 2 for n > 0. Actual offset0,2, first terms[1, 3, 6, 11, 18, 27]; all printed formulas/reference trails and program conventions inspected. Defining n^2+2 applies onlyn>0, actuala0=1. Polynomial continuation gives2 at0. GF division has constant quotient-1. Candidate polynomial tail missesorigin; no arbitrary delta patch or full Fi. Next structurally selected origin normalization."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "a(0) = 1, a(n) = n^2 + 2 for n > 0. Actual offset0,2, first terms[1, 3, 6, 11, 18, 27]; all printed formulas/reference trails and program conventions inspected. Defining n^2+2 applies onlyn>0, actuala0=1. Polynomial continuation gives2 at0. GF division has constant quotient-1. Candidate polynomial tail missesorigin; no arbitrary delta patch or full Fi. Next structurally selected origin normalization.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "integer_identity_source": "sources/A010000.seq:%N,%F",
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Pinned OEIS definitions, actual offsets, first terms, formulas and reference trails only; primary publication contents and novelty search deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty is separate from interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "a(n) = A000217(n-2) + A000217(n+1) for n > 0. - _Jon Perry_, Jul 23 2003\nEuler transform of length 6 sequence [ 3, 0, 1, 0, 0, -1]. - _Michael Somos_, Aug 11 2009\nFrom _Michael Somos_, Aug 11 2009: (Start)\nG.f.: (1 + x^3) / (1 - x)^3.\na(n) = a(-n) for all n in Z. (End)\nE.g.f.: (x*(x+1) + 2)*e^x - 1. - _Gopinath A. R._, Feb 14 2012\na(n) = (2*n/(n+1)!)*Sum_{j=0..n} (-1)^(n-j)*binomial(n,j)*(j+1/n)^(n+1), n > 0, a(0)=1. - _Vladimir Kruchinin_, Jun 03 2013\nSum_{n>=0} 1/a(n) = 3/4 + (1/4)*sqrt(2)*Pi*coth(Pi*sqrt(2)) = 1.8610281... - _R. J. Mathar_, May 07 2024\nSum_{n>=0} (-1)^n/a(n) = 3/4 + (Pi*sqrt(2)/4)*cosech(Pi*sqrt(2)). - _Amiram Eldar_, Dec 07 2025; a(0) = 1, a(n) = n^2 + 2 for n > 0. Actual offset0,2, first terms[1, 3, 6, 11, 18, 27]; all printed formulas/reference trails and program conventions inspected. Defining n^2+2 applies onlyn>0, actuala0=1. Polynomial continuation gives2 at0. GF division has constant quotient-1. Candidate polynomial tail missesorigin; no arbitrary delta patch or full Fi. Next structurally selected origin normalization.",
+        "attempted_methods": "a(0) = 1, a(n) = n^2 + 2 for n > 0. Actual offset0,2, first terms[1, 3, 6, 11, 18, 27]; all printed formulas/reference trails and program conventions inspected. Defining n^2+2 applies onlyn>0, actuala0=1. Polynomial continuation gives2 at0. GF division has constant quotient-1. Candidate polynomial tail missesorigin; no arbitrary delta patch or full Fi. Next structurally selected origin normalization.",
+        "next_test": "a(0) = 1, a(n) = n^2 + 2 for n > 0. Actual offset0,2, first terms[1, 3, 6, 11, 18, 27]; all printed formulas/reference trails and program conventions inspected. Defining n^2+2 applies onlyn>0, actuala0=1. Polynomial continuation gives2 at0. GF division has constant quotient-1. Candidate polynomial tail missesorigin; no arbitrary delta patch or full Fi. Next structurally selected origin normalization.",
+        "novelty": "PROVISIONAL; none claimed",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Bounded first pass; shared all-index proofs for positives; literature, selection, independent enumeration and high-precision Fi deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A010/A010000.seq",
+          "sha256": "190e335c7a663ee27481af955cce0abe31a86237c1528c506c15d014f43599cb"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "pending_source_records": [
+    {
+      "oeis": "A009958",
+      "review_status": "PENDING",
+      "sequence_identity": "Coordination sequence for sigma-CrFe, Position Xf.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        12,
+        48,
+        106,
+        218,
+        350,
+        504,
+        690
+      ],
+      "reason": "Coordination sequence for sigma-CrFe, Position Xf. Actual offset0,2, first terms[1, 12, 48, 106, 218, 350]; all printed formulas/reference trails and program conventions inspected. Precise site graph/adjacency or exact GF absent. Shared Irvine PDF inaccessible via web and direct403. PENDING definition, not screened/NO. Next obtain pinned graph and site-orbit representative or exact GF; do not infer from finite values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009958.seq",
+        "sha256": "2f4eefef297aadf7560f885cee2e8b0d66def949e017dabf7cee4c8f05618e53"
+      }
+    },
+    {
+      "oeis": "A009959",
+      "review_status": "PENDING",
+      "sequence_identity": "Coordination sequence for sigma-CrFe, Position Xd.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        12,
+        49,
+        111,
+        218,
+        340,
+        504,
+        699
+      ],
+      "reason": "Coordination sequence for sigma-CrFe, Position Xd. Actual offset0,2, first terms[1, 12, 49, 111, 218, 340]; all printed formulas/reference trails and program conventions inspected. Precise site graph/adjacency or exact GF absent. Shared Irvine PDF inaccessible via web and direct403. PENDING definition, not screened/NO. Next obtain pinned graph and site-orbit representative or exact GF; do not infer from finite values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009959.seq",
+        "sha256": "379f9df5c028942024922c634caf714bf81aca9fc9f4cfb46dd6e11ee433df27"
+      }
+    },
+    {
+      "oeis": "A009960",
+      "review_status": "PENDING",
+      "sequence_identity": "Coordination sequence for sigma-CrFe, Position Xb.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        14,
+        50,
+        113,
+        207,
+        345,
+        505,
+        698
+      ],
+      "reason": "Coordination sequence for sigma-CrFe, Position Xb. Actual offset0,2, first terms[1, 14, 50, 113, 207, 345]; all printed formulas/reference trails and program conventions inspected. Precise site graph/adjacency or exact GF absent. Shared Irvine PDF inaccessible via web and direct403. PENDING definition, not screened/NO. Next obtain pinned graph and site-orbit representative or exact GF; do not infer from finite values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009960.seq",
+        "sha256": "54d518edcdef126a41655bb21607b32bc86df531684f4455df9575b2441023cc"
+      }
+    },
+    {
+      "oeis": "A009961",
+      "review_status": "PENDING",
+      "sequence_identity": "Coordination sequence for sigma-CrFe, Position Xc.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        14,
+        51,
+        119,
+        222,
+        353,
+        518,
+        719
+      ],
+      "reason": "Coordination sequence for sigma-CrFe, Position Xc. Actual offset0,2, first terms[1, 14, 51, 119, 222, 353]; all printed formulas/reference trails and program conventions inspected. Precise site graph/adjacency or exact GF absent. Shared Irvine PDF inaccessible via web and direct403. PENDING definition, not screened/NO. Next obtain pinned graph and site-orbit representative or exact GF; do not infer from finite values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009961.seq",
+        "sha256": "8011a29ba6c069c8fb91f0dcfba8da25ed082ba5e9ca5d775b054cb016777083"
+      }
+    },
+    {
+      "oeis": "A009962",
+      "review_status": "PENDING",
+      "sequence_identity": "Coordination sequence for sigma-CrFe, Position Xa.",
+      "actual_offset": "0,2",
+      "first_terms": [
+        1,
+        15,
+        51,
+        125,
+        225,
+        366,
+        535,
+        729
+      ],
+      "reason": "Coordination sequence for sigma-CrFe, Position Xa. Actual offset0,2, first terms[1, 15, 51, 125, 225, 366]; all printed formulas/reference trails and program conventions inspected. Precise site graph/adjacency or exact GF absent. Shared Irvine PDF inaccessible via web and direct403. PENDING definition, not screened/NO. Next obtain pinned graph and site-orbit representative or exact GF; do not infer from finite values.",
+      "investigation_status": "pending",
+      "research_interest_score": null,
+      "retrieval_provenance": {
+        "commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+        "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009962.seq",
+        "sha256": "153ec8c938352ef9d6eaa7904502247879a8f5967dbbaa6e933dd837203bb1ff"
+      }
+    }
+  ],
+  "new_batch_counts": {
+    "first_pass_screens": 39,
+    "found": 29,
+    "rigorous": 29,
+    "candidate_formulas_awaiting_proof": 2,
+    "unresolved_screens": 8,
+    "failed_obsolete_records": 0,
+    "fully_audited_analyses": 0,
+    "distinguished": 0,
+    "pending_source_failures": 5,
+    "unaudited_literature_and_selection": 39,
+    "new_ranked_leads": 0,
+    "new_manuscript_candidates": 0,
+    "exact_diagnostic_checks": 240
+  },
+  "next_untouched_accession": null,
+  "master_cumulative_totals": null
+}
