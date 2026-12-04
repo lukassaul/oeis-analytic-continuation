@@ -1,0 +1,161 @@
+{
+  "run_date": "2026-12-04",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "cohort": "New bounded first-pass screens of previously pending supplemental gaps; separate from earlier deep reviews and from proof/novelty audits.",
+  "counts_this_run": {
+    "first_pass_screens": 167,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 132,
+    "bounded_unresolved": 35,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 1746,
+    "literature_selection_audits_outstanding": 167,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "cohorts": {
+    "general_definition_backfill": {
+      "screened": 42,
+      "candidates": 7,
+      "bounded_unresolved": 35
+    },
+    "coordination_GF_candidates": {
+      "screened": 125,
+      "candidates": 125,
+      "verified_positives": 0,
+      "all_nonzero_polynomial_quotients": true
+    }
+  },
+  "coverage": {
+    "previously_pending_supplemental": 624,
+    "new_actual_screens": 167,
+    "remaining_pending_supplemental": 457,
+    "historical_pending_remaining": 85,
+    "historical_pending_unchanged": true,
+    "current_master_cumulative_totals": null,
+    "untouched_frame_exhausted_through": "A010000",
+    "next_untouched_cursor": null,
+    "next_pending_accession": "A002560",
+    "ten_thousand_screened_milestone": false
+  },
+  "ratios": {
+    "found_screened": "0/167",
+    "rigorous_screened": "0/167",
+    "rigorous_found": "0/0 undefined",
+    "distinguished_screened": "0/167",
+    "distinguished_found": "0/0 undefined",
+    "fully_audited_screened": "0/167",
+    "candidates_screened": "132/167",
+    "bounded_unresolved_screened": "35/167",
+    "backfilled_tracked_pending_cohort": "167/624"
+  },
+  "proof_scope": "No positive was established. Conditional proper-rational tail argument is not a full-sequence continuation; finite polynomial GF quotients remain explicit, no arbitrary finite patch. Every no-found outcome has bounded attempted scope and next test; none is nonexistence.",
+  "literature": {
+    "full_coefficient_index_and_selection_audits_outstanding": 167,
+    "scope": "Pinned official exports/reference trails and selected source programs. Jensen-Guttmann section2/Figure1/TablesIII,VII and Krasko-Omelchenko introduction/Table1 only for definitions and normalization. Not a specialist novelty/publication audit.",
+    "known_integer_implementation": "125 coordination classes plus two helper classes in jOEIS commit99286179ae5dddb69cc2c6418f770e66da092bd3; graph-to-GF all-index proof deferred.",
+    "new_ranked_leads": 0,
+    "new_manuscript_candidates": 0
+  },
+  "evidence": {
+    "official_screened_source_exports": 167,
+    "official_support_exports": 11,
+    "official_source_pin": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+    "unique_java_files": 127,
+    "java_pin": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+    "exact_retained_indexing_comparisons": 1746,
+    "exact_polynomial_division_identities": 125,
+    "qualification": "Diagnostics are not independent graph/partition/extremal enumeration or all-index proofs."
+  },
+  "access": {
+    "final_accession_retrieval_failures": 0,
+    "java_retrieval_failures": 0,
+    "shared_Irvine_PDF": "Web inaccessible and direct403; published pinned implementation fallback succeeded.",
+    "Loeb_Meyerowitz_PDF": "Inaccessible; initial-exception and rounding issues remain candidates.",
+    "walk_network_PDF": "Scanned, no readable text; precise normalization remains pending."
+  },
+  "timing": {
+    "retrieval_wall_windows": [
+      {
+        "source": "first75-java-retrieval.json",
+        "seconds": 75.49570996500006
+      },
+      {
+        "source": "java-retrieval.json",
+        "seconds": 63.07508859599989
+      },
+      {
+        "source": "support-retrieval.json",
+        "seconds": 11.267182429000059
+      },
+      {
+        "source": "cache-validation.json",
+        "seconds": 0.05792856216430664
+      }
+    ],
+    "shared_pdf_direct_attempt_seconds": 4.704660892486572,
+    "checkpoint_publication_readback": [
+      {
+        "commit": "559add14fd9ce9cd34f4f1f82edc3b93a3841827",
+        "changed_blobs": 41,
+        "unrelated_blobs": 8153,
+        "publication_readback_seconds": 27.23,
+        "elapsed_seconds": 473.652
+      },
+      {
+        "commit": "647df2fae0fdaf1f351b032a7e2a6ca794c4034f",
+        "changed_blobs": 102,
+        "unrelated_blobs": 8193,
+        "publication_readback_seconds": 33.134,
+        "elapsed_seconds": 830.437
+      },
+      {
+        "commit": "9776585ad56c8490de7c2e64bcc37ce5f5ac3225",
+        "changed_blobs": 104,
+        "unrelated_blobs": 8294,
+        "publication_readback_seconds": 26.124,
+        "elapsed_seconds": 895.129
+      },
+      {
+        "commit": "535488eb6781adc921cfb74001743f73750a07ad",
+        "changed_blobs": 128,
+        "unrelated_blobs": 8397,
+        "publication_readback_seconds": 33.001,
+        "elapsed_seconds": 1075.883
+      },
+      {
+        "commit": "b73fde835f55e24ceb94f0c7aeafcb8e6bd39efb",
+        "changed_blobs": 56,
+        "unrelated_blobs": 8524,
+        "publication_readback_seconds": 20.706,
+        "elapsed_seconds": 1276.768
+      }
+    ],
+    "elapsed_through_last_checkpoint_verification_seconds": 1276.768,
+    "elapsed_through_summary_preparation_seconds": 1415.8851244449615,
+    "model_reasoning_seconds": null,
+    "primary_web_seconds": null,
+    "automated_analysis_and_verification": "Per-batch timing.json, diagnostics.json, coord-evidence.json and verification.json contain measured local scopes.",
+    "scope": "Retrieval overlaps analysis/setup; publication/readback includes orchestration. Model reasoning and primary web phases were not independently instrumented; no residual attribution invented.",
+    "screened_per_elapsed_minute_at_preparation": 7.0768453082858125,
+    "comparable_old_twenty_entry_baseline": null
+  },
+  "persistence": {
+    "checkpoints": [
+      "559add14fd9ce9cd34f4f1f82edc3b93a3841827",
+      "647df2fae0fdaf1f351b032a7e2a6ca794c4034f",
+      "9776585ad56c8490de7c2e64bcc37ce5f5ac3225",
+      "535488eb6781adc921cfb74001743f73750a07ad",
+      "b73fde835f55e24ceb94f0c7aeafcb8e6bd39efb"
+    ],
+    "failure": null
+  },
+  "remaining": "457 supplemental definition gaps, separately85 historical gaps includingA002560; older audits/specialist priorities and Nov7/8/9 full-record reconciliation. Source failure or terse title alone never becomes a screen. No global master count asserted.",
+  "publication": false,
+  "schedule_changed": false
+}
