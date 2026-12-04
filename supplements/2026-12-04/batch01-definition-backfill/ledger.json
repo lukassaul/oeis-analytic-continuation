@@ -1,0 +1,1633 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-04",
+  "cohort": "New first-pass screens of previously pending supplemental definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A006326",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006326",
+        "sequence_identity": "Number of total preorders on a n-set.",
+        "mathematical_class": "zig-zag Euler / source-title ambiguity",
+        "actual_offset": "3,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            5,
+            24,
+            122,
+            680,
+            4155,
+            27776,
+            202084
+          ],
+          "scope": "Ordinary total preorders on a 3-set number13, whereas actual first a(3)=1. Pinned Maple recurrence instead yields (n-2)*EulerZigzag(n)/2. Candidate from recurrence/Euler comparison, not a proof of the title or intended poset restriction. Actual offset3 retained."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Ordinary total preorders on a 3-set number13, whereas actual first a(3)=1. Pinned Maple recurrence instead yields (n-2)*EulerZigzag(n)/2. Candidate from recurrence/Euler comparison, not a proof of the title or intended poset restriction. Actual offset3 retained.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "(z-2)*E(z)/2, with E a parity Gamma/Dirichlet-beta/zeta Euler-zigzag continuation; domain, branches and all-index normalization deferred.",
+        "attempted_methods": "Ordinary total preorders on a 3-set number13, whereas actual first a(3)=1. Pinned Maple recurrence instead yields (n-2)*EulerZigzag(n)/2. Candidate from recurrence/Euler comparison, not a proof of the title or intended poset restriction. Actual offset3 retained.",
+        "next_test": "Recover Kreweras partial-order restriction and prove source recurrence identification before using parity Gamma/beta/zeta kernels.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006326.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f4a3f65b94b5cb34dc4ed65f470568bddb8b646eef9637823a02a0a90197254a"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "G. Kreweras, <a href=\"http://www.numdam.org/item?id=MSH_1976__53__5_0\">Les préordres totaux compatibles avec un ordre partiel</a>, Math. Sci. Humaines No. 53 (1976), 5-30.",
+          "G. Kreweras, <a href=\"/A019538/a019538.pdf\">Les préordres totaux compatibles avec un ordre partiel</a>, Math. Sci. Humaines No. 53 (1976), 5-30. (Annotated scanned copy)"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006461",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006461",
+        "sequence_identity": "Percolation series for directed square lattice.",
+        "mathematical_class": "directed bond percolation probability coefficients",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            -1,
+            -2,
+            -4,
+            -8,
+            -17,
+            -38
+          ],
+          "scope": "Jensen-Guttmann cond-mat/9509121v1 section2, Figure1 and TableIII identify P(q), q=1-p, as infinite directed-square bond survival probability. Actual offset0 initial1,0,-1,-2 retained and first12 table coefficients checked exactly. Bounded coefficient-kernel/finite-lattice screening finds no complex-index formula. Continuing probability variable q is different."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Jensen-Guttmann cond-mat/9509121v1 section2, Figure1 and TableIII identify P(q), q=1-p, as infinite directed-square bond survival probability. Actual offset0 initial1,0,-1,-2 retained and first12 table coefficients checked exactly. Bounded coefficient-kernel/finite-lattice screening finds no complex-index formula. Continuing probability variable q is different.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Also primary cond-mat/9509121v1 section2, Figure1, TablesIII/VII for definition/normalization only.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Jensen-Guttmann cond-mat/9509121v1 section2, Figure1 and TableIII identify P(q), q=1-p, as infinite directed-square bond survival probability. Actual offset0 initial1,0,-1,-2 retained and first12 table coefficients checked exactly. Bounded coefficient-kernel/finite-lattice screening finds no complex-index formula. Continuing probability variable q is different.",
+        "next_test": "Test a canonical coefficient-index transform from finite-lattice limits with uniform convergence and all initial terms.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Also primary cond-mat/9509121v1 section2, Figure1, TablesIII/VII for definition/normalization only.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006461.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "24dfd9c7ad2a1b916289550a00c13f60ba0978b9e2f5e956499467ac7b78b0cd"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Jensen, <a href=\"/A006461/b006461.txt\">Table of n, a(n) for n = 0..54</a> (from link below)",
+          "R. J. Baxter and A. J. Guttmann, <a href=\"https://doi.org/10.1088/0305-4470/21/15/008\">Series expansion of the percolation probability for the directed square lattice</a>, J. Phys. A 21 (1988), 3193-3204.",
+          "J. Blease, <a href=\"https://doi.org/10.1088/0022-3719/10/7/003\">Series expansions for the directed-bond percolation problem</a>, J. Phys C vol 10 no 7 (1977), 917-924.",
+          "I. G. Enting, A, J. Guttmann and I. Jensen, <a href=\"https://arxiv.org/abs/hep-lat/9410005\">Low-Temperature Series Expansions for the Spin-1 Ising Model</a>, arXiv:hep-lat/9410005, 1994; J. Phys. A. 27 (1994) 6987-7006.",
+          "I. Jensen, <a href=\"https://web.archive.org/web/20070613022856/http://www.ms.unimelb.edu.au/~iwan/dirperc/series/sqbpp.ser\">More terms</a> [Archived website]",
+          "Iwan Jensen, Anthony J. Guttmann, <a href=\"https://arxiv.org/abs/cond-mat/9509121\">Series expansions of the percolation probability for directed square and honeycomb lattices</a>, arXiv:cond-mat/9509121, 1995; J. Phys. A 28 (1995), no. 17, 4813-4833."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006462",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006462",
+        "sequence_identity": "Percolation series for directed square lattice.",
+        "mathematical_class": "composed percolation probability coefficients",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            -1,
+            -2,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "scope": "Pinned source GF P(x-x^3-x^4+x^5) uses A006461, now definition-matched to directed-square bond probability. Small exact composition checks diagnose indexing only. Actual origin1 retained. Composition does not itself continue the coefficient index; no found continuation in bounded GF/kernel screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned source GF P(x-x^3-x^4+x^5) uses A006461, now definition-matched to directed-square bond probability. Small exact composition checks diagnose indexing only. Actual origin1 retained. Composition does not itself continue the coefficient index; no found continuation in bounded GF/kernel screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned source GF P(x-x^3-x^4+x^5) uses A006461, now definition-matched to directed-square bond probability. Small exact composition checks diagnose indexing only. Actual origin1 retained. Composition does not itself continue the coefficient index; no found continuation in bounded GF/kernel screen.",
+        "next_test": "Derive a coefficient-index kernel for the composition after establishing one for P; preserve origin and all coefficient signs.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006462.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "bb7929e84d54f4290181d41a18a7fd4f7f7a692adfe6443104872194f8bc3b1d"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. J. Baxter and A. J. Guttmann, <a href=\"https://doi.org/10.1088/0305-4470/21/15/008\">Series expansion of the percolation probability for the directed square lattice</a>, J. Phys. A 21 (1988), 3193-3204."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006613",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006613",
+        "sequence_identity": "Zarankiewicz's problem.",
+        "mathematical_class": "Zarankiewicz extremal threshold",
+        "actual_offset": "3,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            8,
+            13,
+            17,
+            22,
+            29,
+            34,
+            40,
+            47
+          ],
+          "scope": "Pinned comment fixes n by n+(0) matrices and forbidden all-ones 2 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment fixes n by n+(0) matrices and forbidden all-ones 2 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment fixes n by n+(0) matrices and forbidden all-ones 2 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "next_test": "Seek an exact extremal characterization with parameter-continuous kernel; bounds and finite extremal tables alone are not continuations.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006613.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "99c3b6c550cdfb605ec0f0d1b6a64770f131ab1a204e25d91581eea427cf3e70"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. K. Guy, <a href=\"/A001197/a001197.pdf\">A problem of Zarankiewicz</a>, Research Paper No. 12, Dept. of Math., Univ. Calgary, Jan. 1967. [Annotated and scanned copy, with permission]",
+          "R. K. Guy, <a href=\"https://doi.org/10.1007/BFb0060112\">A many-facetted problem of Zarankiewicz</a>, Lect. Notes Math. 110 (1969), 129-148."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006616",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006616",
+        "sequence_identity": "Zarankiewicz's problem k_4(n).",
+        "mathematical_class": "Zarankiewicz extremal threshold",
+        "actual_offset": "4,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            16,
+            23,
+            32,
+            43,
+            52,
+            62,
+            75,
+            87
+          ],
+          "scope": "Pinned comment fixes n by n+(0) matrices and forbidden all-ones 4 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment fixes n by n+(0) matrices and forbidden all-ones 4 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment fixes n by n+(0) matrices and forbidden all-ones 4 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "next_test": "Seek an exact extremal characterization with parameter-continuous kernel; bounds and finite extremal tables alone are not continuations.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006616.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "bbdccd4db213ae4eab97c6d251aca77dc9f4076ebb6ae69506333e982eb1882a"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. K. Guy, <a href=\"/A001197/a001197.pdf\">A problem of Zarankiewicz</a>, Research Paper No. 12, Dept. of Math., Univ. Calgary, Jan. 1967. [Annotated and scanned copy, with permission]",
+          "R. K. Guy, <a href=\"https://doi.org/10.1007/BFb0060112\">A many-facetted problem of Zarankiewicz</a>, Lect. Notes Math. 110 (1969), 129-148.",
+          "Dmitry I. Ignatov, <a href=\"https://fca4ai.hse.ru/mirror/pubs/share/direct/974862483.pdf#page=27\">When contranominal scales give a solution to the Zarankiewicz problem?</a>, Workshop Notes, 12th Int'l Wksp. Formal Concept Analysis Artif. Intel. (FCA4AI 2024), 27-38. See p. 34."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006617",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006617",
+        "sequence_identity": "Zarankiewicz's problem.",
+        "mathematical_class": "Zarankiewicz extremal threshold",
+        "actual_offset": "2,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            6,
+            10,
+            14,
+            19,
+            25,
+            30,
+            36,
+            43
+          ],
+          "scope": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 2 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 2 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 2 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "next_test": "Seek an exact extremal characterization with parameter-continuous kernel; bounds and finite extremal tables alone are not continuations.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006617.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "1713a6d72574ca605090b5523ff06fa329c9815a5753fde485ad86564d742361"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. K. Guy, <a href=\"/A001197/a001197.pdf\">A problem of Zarankiewicz</a>, Research Paper No. 12, Dept. of Math., Univ. Calgary, Jan. 1967. [Annotated and scanned copy, with permission]",
+          "R. K. Guy, <a href=\"https://doi.org/10.1007/BFb0060112\">A many-facetted problem of Zarankiewicz</a>, Lect. Notes Math. 110 (1969), 129-148."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006618",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006618",
+        "sequence_identity": "Zarankiewicz's problem.",
+        "mathematical_class": "Zarankiewicz extremal threshold",
+        "actual_offset": "3,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            11,
+            17,
+            22,
+            28,
+            36,
+            43,
+            51,
+            61
+          ],
+          "scope": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 2 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 2 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 2 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "next_test": "Seek an exact extremal characterization with parameter-continuous kernel; bounds and finite extremal tables alone are not continuations.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006618.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "df3c624990718e2984fb64ce19ce4d5b52430bcf61684c84245b253cd1a6b90f"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. K. Guy, <a href=\"/A001197/a001197.pdf\">A problem of Zarankiewicz</a>, Research Paper No. 12, Dept. of Math., Univ. Calgary, Jan. 1967. [Annotated and scanned copy, with permission]",
+          "R. K. Guy, <a href=\"https://doi.org/10.1007/BFb0060112\">A many-facetted problem of Zarankiewicz</a>, Lect. Notes Math. 110 (1969), 129-148."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006619",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006619",
+        "sequence_identity": "Zarankiewicz's problem.",
+        "mathematical_class": "Zarankiewicz extremal threshold",
+        "actual_offset": "2,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            8,
+            13,
+            18,
+            24,
+            31,
+            38,
+            46,
+            55
+          ],
+          "scope": "Pinned comment fixes n by n+(2) matrices and forbidden all-ones 2 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment fixes n by n+(2) matrices and forbidden all-ones 2 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment fixes n by n+(2) matrices and forbidden all-ones 2 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "next_test": "Seek an exact extremal characterization with parameter-continuous kernel; bounds and finite extremal tables alone are not continuations.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006619.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "3b5f0bfef15c8ae8df51917036b6c62820239625ca87715f13c598454f56ea64"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. K. Guy, <a href=\"/A001197/a001197.pdf\">A problem of Zarankiewicz</a>, Research Paper No. 12, Dept. of Math., Univ. Calgary, Jan. 1967. [Annotated and scanned copy, with permission]",
+          "R. K. Guy, <a href=\"https://doi.org/10.1007/BFb0060112\">A many-facetted problem of Zarankiewicz</a>, Lect. Notes Math. 110 (1969), 129-148."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006621",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006621",
+        "sequence_identity": "Zarankiewicz's problem k_3(n,n+1).",
+        "mathematical_class": "Zarankiewicz extremal threshold",
+        "actual_offset": "3,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            11,
+            17,
+            23,
+            30,
+            38,
+            46,
+            55,
+            65
+          ],
+          "scope": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 3 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 3 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 3 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "next_test": "Seek an exact extremal characterization with parameter-continuous kernel; bounds and finite extremal tables alone are not continuations.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006621.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "bacb888becbf2a7081d16c4ee73be03dbe06464797a9c6aab449579c0f8ed74e"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. K. Guy, <a href=\"https://doi.org/10.1007/BFb0060112\">A many-facetted problem of Zarankiewicz</a>, Lect. Notes Math. 110 (1969), 129-148."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006623",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006623",
+        "sequence_identity": "Zarankiewicz's problem.",
+        "mathematical_class": "Zarankiewicz extremal threshold",
+        "actual_offset": "4,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            10,
+            15,
+            20,
+            25,
+            32,
+            37,
+            43,
+            51
+          ],
+          "scope": "Pinned comment fixes n by n+(-1) matrices and forbidden all-ones 2 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment fixes n by n+(-1) matrices and forbidden all-ones 2 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment fixes n by n+(-1) matrices and forbidden all-ones 2 by 3 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "next_test": "Seek an exact extremal characterization with parameter-continuous kernel; bounds and finite extremal tables alone are not continuations.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006623.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d9d2920731057005e6045ae511c392aed815f4b0a325b49d0097945c3a806898"
+        },
+        "source_references": [
+          "R. K. Guy, A many-facetted problem of Zarankiewicz, Lect. Notes Math. 110 (1969), 129-148.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006626",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006626",
+        "sequence_identity": "Zarankiewicz's problem k_4(n,n+1).",
+        "mathematical_class": "Zarankiewicz extremal threshold",
+        "actual_offset": "4,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            19,
+            27,
+            37,
+            46,
+            56,
+            68,
+            80,
+            94
+          ],
+          "scope": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 4 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 4 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment fixes n by n+(1) matrices and forbidden all-ones 4 by 4 submatrix. Exact defining identity a(n)=1+max ones among avoiding matrices, equivalently the bipartite extremal edge count plus1; not a formula for complex dimension. Actual offset/first terms retained. Bounded polynomial, spectral and moment-template triage finds no full-index continuation. Source extrema not independently recomputed.",
+        "next_test": "Seek an exact extremal characterization with parameter-continuous kernel; bounds and finite extremal tables alone are not continuations.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006626.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d5e0901766b77d5cb3de908e722837ed72ce79156e4b43a33201a60d8486b6fa"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. K. Guy, <a href=\"https://doi.org/10.1007/BFb0060112\">A many-facetted problem of Zarankiewicz</a>, Lect. Notes Math. 110 (1969), 129-148."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006700",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006700",
+        "sequence_identity": "T(n,3,1), where T(n,k,s) with 0<=s<n is the number of sequences a_1,...,a_(k*n+s) of integers 0,1,...,n such that the 'bumped' sequence b_1,...,b_(k*n+s) has exactly s n's, where b_i=a_i + j (mod n+1) with minimal j>=0 such that b_0,...,b_i contain at most k elements equal to b_i.",
+        "mathematical_class": "capacitated parking / bumped-word recurrence",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            5,
+            393,
+            131473,
+            117316993,
+            219639324573,
+            745567087151089,
+            4160071323762705545
+          ],
+          "scope": "Printed T(n,3,1) definition assumes 1<n but actual offset0 starts1. Displayed auxiliary T[k,m] recurrence gives candidate a(n)=T[3,3*n+1]; indexing checked on eight values, not an all-index theorem. Bumping size and recurrence length must be reconciled."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Printed T(n,3,1) definition assumes 1<n but actual offset0 starts1. Displayed auxiliary T[k,m] recurrence gives candidate a(n)=T[3,3*n+1]; indexing checked on eight values, not an all-index theorem. Bumping size and recurrence length must be reconciled.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "a(n)=T[3,3*n+1] from pinned recurrence; complex-index diagonal mechanism deferred.",
+        "attempted_methods": "Printed T(n,3,1) definition assumes 1<n but actual offset0 starts1. Displayed auxiliary T[k,m] recurrence gives candidate a(n)=T[3,3*n+1]; indexing checked on eight values, not an all-index theorem. Bumping size and recurrence length must be reconciled.",
+        "next_test": "Prove the parking/bumping to recurrence correspondence and exact index shift before a canonical diagonal/hypergeometric kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006700.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "ac8fa442a0e7689a3080c829439fcc95b187e8e0e0c157b246dba58cf5972929"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. A. Blake and A. G. Konheim, <a href=\"https://doi.org/10.1145/322033.322038\">Big buckets are (are not) better!</a>, J. ACM, 24 (1977), 591-606."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006735",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006735",
+        "sequence_identity": "Bond percolation series for hexagonal net.",
+        "mathematical_class": "directed honeycomb bond percolation probability coefficients",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            -1,
+            -4,
+            -12,
+            -45,
+            -188,
+            -835,
+            -3849
+          ],
+          "scope": "Primary section2, Figure1 and TableVII of cond-mat/9509121v1 disambiguate hexagonal net as directed honeycomb (not the six-neighbor triangular lattice). P(q) uses q=1-p and actual origin1. First12 table coefficients matched exactly. No complex-index continuation found in bounded probability/GF-kernel screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary section2, Figure1 and TableVII of cond-mat/9509121v1 disambiguate hexagonal net as directed honeycomb (not the six-neighbor triangular lattice). P(q) uses q=1-p and actual origin1. First12 table coefficients matched exactly. No complex-index continuation found in bounded probability/GF-kernel screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Also primary cond-mat/9509121v1 section2, Figure1, TablesIII/VII for definition/normalization only.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary section2, Figure1 and TableVII of cond-mat/9509121v1 disambiguate hexagonal net as directed honeycomb (not the six-neighbor triangular lattice). P(q) uses q=1-p and actual origin1. First12 table coefficients matched exactly. No complex-index continuation found in bounded probability/GF-kernel screen.",
+        "next_test": "Seek a uniform finite-lattice coefficient kernel, not a critical-exponent asymptotic or continuation in probability q.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Also primary cond-mat/9509121v1 section2, Figure1, TablesIII/VII for definition/normalization only.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006735.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2b73e761e1721417f90fdd94ae21a190a48c627f4726b73f8e34cd83949873a2"
+        },
+        "source_references": [
+          "I. Jensen, <a href=\"/A006735/b006735.txt\">Table of n, a(n) for n = 0..36</a> [from link below]",
+          "I. Jensen, <a href=\"http://www.ms.unimelb.edu.au/~iwan/dirperc/series//hcbond_pp.ser\">More terms</a>",
+          "Iwan Jensen, Anthony J. Guttmann, <a href=\"https://doi.org/10.1088/0305-4470/28/17/015\">Series expansions of the percolation probability for directed square and honeycomb lattices</a>, J. Phys. A 28 (1995), no. 17, 4813-4833."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006750",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006750",
+        "sequence_identity": "Coefficient of P_5(x) in the Legendre expansion of x^n.",
+        "mathematical_class": "Legendre coefficient / numerator normalization ambiguity",
+        "actual_offset": "2,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            8,
+            88,
+            2992,
+            23408,
+            354200,
+            2641320,
+            156641760,
+            1159149024
+          ],
+          "scope": "Literal coefficient of P5 in x^2 is0, but actual offset2 first8. Source programs instead multiply a rational factor by Numerator[binomial(4*n,2*n)/2^(4*n)]. Removing powers of2 introduces binary valuation, so an unnormalized Gamma quotient is not the actual sequence. Eight source-program checks retained."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Literal coefficient of P5 in x^2 is0, but actual offset2 first8. Source programs instead multiply a rational factor by Numerator[binomial(4*n,2*n)/2^(4*n)]. Removing powers of2 introduces binary valuation, so an unnormalized Gamma quotient is not the actual sequence. Eight source-program checks retained.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "22*n*(2*n-2)*(4*n+1)/((2*n+1)*(2*n+3)*(2*n+5)*(2*n+7))*Numerator[binomial(4*n,2*n)/2^(4*n)]; complex-index prescription unproved.",
+        "attempted_methods": "Literal coefficient of P5 in x^2 is0, but actual offset2 first8. Source programs instead multiply a rational factor by Numerator[binomial(4*n,2*n)/2^(4*n)]. Removing powers of2 introduces binary valuation, so an unnormalized Gamma quotient is not the actual sequence. Eight source-program checks retained.",
+        "next_test": "Recover Salzer normalization and prove integer source expression; then examine binary-valuation/residue structure rather than drop numerator reduction.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006750.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "fe96475c778a8f398511f965706e38bb41fafe3a37a4f88f157652c214bbd90a"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Vincenzo Librandi, <a href=\"/A006750/b006750.txt\">Table of n, a(n) for n = 2..200</a>",
+          "H. E. Salzer, <a href=\"https://doi.org/10.1090/S0025-5718-1948-0023123-5\">Coefficients for expressing the first twenty-four powers in terms of the Legendre polynomials</a>, Math. Comp., 3 (1948), 16-18."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006866",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006866",
+        "sequence_identity": "Number of irreducible polyhedral graphs with n nodes.",
+        "mathematical_class": "edge-minimal 3-connected planar graph classes",
+        "actual_offset": "4,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            1,
+            2,
+            3,
+            9,
+            19,
+            71,
+            249
+          ],
+          "scope": "A006867 explicitly defines irreducible as losing 3-connectivity on deleting any edge; use this shared definition for A006866 vertex counts and A006867 face counts. Size here is vertices, not the other parameter. Actual offset4 first1 retained. Bounded graph-decomposition/Burnside/kernel screen finds no full-index formula; counts not independently enumerated."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "A006867 explicitly defines irreducible as losing 3-connectivity on deleting any edge; use this shared definition for A006866 vertex counts and A006867 face counts. Size here is vertices, not the other parameter. Actual offset4 first1 retained. Bounded graph-decomposition/Burnside/kernel screen finds no full-index formula; counts not independently enumerated.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "A006867 explicitly defines irreducible as losing 3-connectivity on deleting any edge; use this shared definition for A006866 vertex counts and A006867 face counts. Size here is vertices, not the other parameter. Actual offset4 first1 retained. Bounded graph-decomposition/Burnside/kernel screen finds no full-index formula; counts not independently enumerated.",
+        "next_test": "Recover a size-refined edge-minimal polyhedral decomposition or exact orbit GF, then test a canonical index kernel. Do not silently dualize edge deletion to contraction.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006866.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "0a4ab4922ae3daeaf8a57ceacd78d34cedd48e31c35e72f2f4d830ab180c36b2"
+        },
+        "source_references": [
+          "M. B. Dillencourt, Polyhedra of small orders and their Hamiltonian properties. Tech. Rep. 92-91, Info. and Comp. Sci. Dept., Univ. Calif. Irvine, 1992.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006867",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006867",
+        "sequence_identity": "Number of irreducible polyhedral graphs with n faces.",
+        "mathematical_class": "edge-minimal 3-connected planar graph classes",
+        "actual_offset": "4,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            2,
+            5,
+            20,
+            107,
+            826,
+            7703,
+            81231
+          ],
+          "scope": "A006867 explicitly defines irreducible as losing 3-connectivity on deleting any edge; use this shared definition for A006866 vertex counts and A006867 face counts. Size here is faces, not the other parameter. Actual offset4 first1 retained. Bounded graph-decomposition/Burnside/kernel screen finds no full-index formula; counts not independently enumerated."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "A006867 explicitly defines irreducible as losing 3-connectivity on deleting any edge; use this shared definition for A006866 vertex counts and A006867 face counts. Size here is faces, not the other parameter. Actual offset4 first1 retained. Bounded graph-decomposition/Burnside/kernel screen finds no full-index formula; counts not independently enumerated.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "A006867 explicitly defines irreducible as losing 3-connectivity on deleting any edge; use this shared definition for A006866 vertex counts and A006867 face counts. Size here is faces, not the other parameter. Actual offset4 first1 retained. Bounded graph-decomposition/Burnside/kernel screen finds no full-index formula; counts not independently enumerated.",
+        "next_test": "Recover a size-refined edge-minimal polyhedral decomposition or exact orbit GF, then test a canonical index kernel. Do not silently dualize edge deletion to contraction.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006867.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "3c8bdc81c23bd56238c9423651653307bf188a2c9544f8d9c415a473ff2c7a24"
+        },
+        "source_references": [
+          "M. B. Dillencourt, personal communication.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "M. B. Dillencourt, <a href=\"https://doi.org/10.1006/jctb.1996.0008\">Polyhedra of small orders and their Hamiltonian properties</a>, J. Comb. Theory, Ser. B, 66 (1996) 87-122."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006936",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006936",
+        "sequence_identity": "Moebius transform of numbers of preferential arrangements.",
+        "mathematical_class": "arithmetic Mobius transform of shifted ordered Bell numbers",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            1,
+            0,
+            2,
+            12,
+            74,
+            538,
+            4682
+          ],
+          "scope": "Pinned program defines a(0)=0 and a(n)=sum_{d|n}mu(n/d)*Fubini(d-1) for n>=1. Thus actual first1 at n1 and zero at n0 are explicit, not an offset error. Divisor indexing varies with n; Bell moments or Lambert/Dirichlet-variable identities alone do not continue this accession index. Bounded transform-kernel screen finds none."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned program defines a(0)=0 and a(n)=sum_{d|n}mu(n/d)*Fubini(d-1) for n>=1. Thus actual first1 at n1 and zero at n0 are explicit, not an offset error. Divisor indexing varies with n; Bell moments or Lambert/Dirichlet-variable identities alone do not continue this accession index. Bounded transform-kernel screen finds none.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned program defines a(0)=0 and a(n)=sum_{d|n}mu(n/d)*Fubini(d-1) for n>=1. Thus actual first1 at n1 and zero at n0 are explicit, not an offset error. Divisor indexing varies with n; Bell moments or Lambert/Dirichlet-variable identities alone do not continue this accession index. Bounded transform-kernel screen finds none.",
+        "next_test": "Seek a justified coefficient-index prescription for the divisor transform with origin0; do not insert complex divisors or arbitrary interpolation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006936.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "40b259e0cbe8f5fbb75a684df7b593696e3e0f806cb41a261562c5b40f3e3a9b"
+        },
+        "source_references": [
+          "G. C. Greubel, <a href=\"/A006936/b006936.txt\">Table of n, a(n) for n = 0..420</a>",
+          "David Feldman, <a href=\"/A002995/a002995_2.pdf\">Counting plane trees</a>, Unpublished manuscript, 1992. (Annotated scanned copy)",
+          "N. J. A. Sloane, <a href=\"/transforms.txt\">Transforms</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006969",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006969",
+        "sequence_identity": "Number of characters in French ordinal numbers.",
+        "mathematical_class": "French ordinal word length",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            7,
+            8,
+            9,
+            9,
+            9,
+            7,
+            8,
+            8
+          ],
+          "scope": "Pinned comments fix counted spaces/hyphens, premier exception and suffix changes -e/-ts/cinq relative to A007005. Actual offset1 first7 retained. Bounded digit/block/finite-state triage does not yield a full-index continuation; spelling hierarchy and length discontinuities remain."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comments fix counted spaces/hyphens, premier exception and suffix changes -e/-ts/cinq relative to A007005. Actual offset1 first7 retained. Bounded digit/block/finite-state triage does not yield a full-index continuation; spelling hierarchy and length discontinuities remain.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comments fix counted spaces/hyphens, premier exception and suffix changes -e/-ts/cinq relative to A007005. Actual offset1 first7 retained. Bounded digit/block/finite-state triage does not yield a full-index continuation; spelling hierarchy and length discontinuities remain.",
+        "next_test": "Write a precise long-scale grammar reproducing the stated spelling (including spaces/hyphens), then test a block functional-equation selection class.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006969.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "63544fb1e3f692362d454a005d67f4c415c4541dc66b2892cbecb15391cb4f86"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "<a href=\"/index/Lc#letters\">Index entries for sequences related to number of letters in n</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006991",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006991",
+        "sequence_identity": "Primitive congruent numbers.",
+        "mathematical_class": "ordered squarefree congruent numbers",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            5,
+            6,
+            7,
+            13,
+            14,
+            15,
+            21,
+            22
+          ],
+          "scope": "Definition is squarefree positive areas of rational-sided right triangles, in increasing order, offset1 first5. Source Tunnell programs assume BSD; that conditional membership algorithm is not a proven all-index continuation. Bounded elliptic/membership/inverse-enumeration screen finds none."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Definition is squarefree positive areas of rational-sided right triangles, in increasing order, offset1 first5. Source Tunnell programs assume BSD; that conditional membership algorithm is not a proven all-index continuation. Bounded elliptic/membership/inverse-enumeration screen finds none.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Definition is squarefree positive areas of rational-sided right triangles, in increasing order, offset1 first5. Source Tunnell programs assume BSD; that conditional membership algorithm is not a proven all-index continuation. Bounded elliptic/membership/inverse-enumeration screen finds none.",
+        "next_test": "Separate unconditional witnesses from conditional membership tests, then investigate a selected counting/inverse kernel; elliptic-curve argument is not ordered accession index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006991.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "97c8282ede5d555acc0f63d51e1cda0ad24052a879eccda3188d44f5f8234dd8"
+        },
+        "source_references": [
+          "Albert H. Beiler, Recreations in the theory of numbers, New York, Dover, (2nd ed.) 1966. See p. 155.",
+          "R. K. Guy, Unsolved Problems in Number Theory, D27.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "T. D. Noe, <a href=\"/A006991/b006991.txt\">Primitive congruent numbers up to 10000; table of n, a(n) for n = 1..3503</a>",
+          "R. Alter and T. B. Curtz, <a href=\"https://www.jstor.org/stable/2005838\">A note on congruent numbers</a>, Math. Comp., 28 (1974), 303-305 and 30 (1976), 198.",
+          "American Institute of Mathematics, <a href=\"http://www.aimath.org/news/congruentnumbers/\">A trillion triangles</a>",
+          "Jose Aranda, <a href=\"/A006991/a006991.cpp.txt\">C++ program</a>",
+          "B. Cipra, <a href=\"http://sciencenow.sciencemag.org/cgi/content/full/2009/923/3?etoc\">Tallying the class of congruent numbers</a>, ScienceNOW, Sep 23 2009.",
+          "Clay Mathematics Institute, <a href=\"http://www.claymath.org/prizeproblems/birchsd.htm\">The Birch and Swinnerton-Dyer Conjecture</a>",
+          "Keith Conrad, <a href=\"http://www.math.uconn.edu/~kconrad/articles/congruentnumber.pdf\">The Congruent Number Problem</a>, The Harvard College Mathematics Review, 2008.",
+          "Department of Pure Maths., Univ. Sheffield, <a href=\"https://web.archive.org/web/20040206183520/http://www.shef.ac.uk/~puremath/theorems/congruent.html\">Pythagorean triples and the congruent number problem</a>",
+          "A. Dujella, A. S. Janfeda, and S. Salami, <a href=\"https://cs.uwaterloo.ca/journals/JIS/VOL12/Janfada/janfada3.html\">A Search for High Rank Congruent Number Elliptic Curves</a>, JIS 12 (2009) 09.5.8.",
+          "Hisanori Mishima, <a href=\"http://www.asahi-net.or.jp/~KC2H-MSM/mathland/math10/matb2000.htm\">361 Congruent Numbers g: 1<=g<=999</a>",
+          "Giovanni Resta, <a href=\"http://www.numbersaplenty.com/set/congruent_number/\">Congruent numbers</a> Primitive congruent numbers up to 10^7.",
+          "Karl Rubin, <a href=\"http://math.Stanford.EDU/~rubin/lectures/sumo/\">Elliptic curves and right triangles</a>",
+          "J. B. Tunnell, <a href=\"https://doi.org/10.1007/BF01389327\">A classical Diophantine problem and modular forms of weight 3/2</a>, Invent. Math., 72 (1983), 323-334.",
+          "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Congruent_number\">Congruent number</a>",
+          "R. G. Wilson v, <a href=\"/A006991/a006991.pdf\">Letter to N. J. A. Sloane, Oct. 1993</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007005",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007005",
+        "sequence_identity": "Number of characters in the French spelling of n, including spaces and hyphens.",
+        "mathematical_class": "French cardinal word length",
+        "actual_offset": "0,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            4,
+            2,
+            4,
+            5,
+            6,
+            4,
+            3,
+            4
+          ],
+          "scope": "Pinned comments choose French-of-France spelling, with spaces and hyphens counted, and examples fixing vingt et un and quatre-vingts; actual a0=4 for zero. Bounded digit/block/finite-state screen finds no analytic index formula. Belgian/Swiss variants not substituted."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comments choose French-of-France spelling, with spaces and hyphens counted, and examples fixing vingt et un and quatre-vingts; actual a0=4 for zero. Bounded digit/block/finite-state screen finds no analytic index formula. Belgian/Swiss variants not substituted.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comments choose French-of-France spelling, with spaces and hyphens counted, and examples fixing vingt et un and quatre-vingts; actual a0=4 for zero. Bounded digit/block/finite-state screen finds no analytic index formula. Belgian/Swiss variants not substituted.",
+        "next_test": "Specify long-scale grammar and transition rules matching examples before a canonical block transform; no arbitrary interpolation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007005.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "06aa63050fb685d40a1e6bf0ef71ece4fd2674eee9eea5be0f86edc83202f9e0"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "M. F. Hasler, <a href=\"/A007005/b007005.txt\">Table of n, a(n) for n = 0..1000</a>",
+          "Wiktionnaire, <a href=\"http://fr.wiktionary.org/wiki/Annexe:Nombres_de_1_%C3%A0_100_en_fran%C3%A7ais\">Annexe:Nombres de 1 à 100 en français</a>. [From _M. F. Hasler_, Nov 18 2009]",
+          "<a href=\"/index/Lc#letters\">Index entries for sequences related to number of letters in n</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007007",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007007",
+        "sequence_identity": "Valence of graph of maximal intersecting families of sets.",
+        "mathematical_class": "binomial Gamma parity tail with initial exception",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            3,
+            4,
+            10,
+            15,
+            35,
+            56
+          ],
+          "scope": "Source theorem-reference gives A037952 for n>1; support export explicitly gives binomial(n,floor((n-1)/2)). Actual a1=0 differs from tail1. Gamma parity continuation of this tail fails the required initial value. No arbitrary sinc/finite patch admitted; primary theorem PDF inaccessible."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Source theorem-reference gives A037952 for n>1; support export explicitly gives binomial(n,floor((n-1)/2)). Actual a1=0 differs from tail1. Gamma parity continuation of this tail fails the required initial value. No arbitrary sinc/finite patch admitted; primary theorem PDF inaccessible.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "For n>1: even binomial(n,n/2-1), odd binomial(n,(n-1)/2); full-index initial normalization deferred.",
+        "attempted_methods": "Source theorem-reference gives A037952 for n>1; support export explicitly gives binomial(n,floor((n-1)/2)). Actual a1=0 differs from tail1. Gamma parity continuation of this tail fails the required initial value. No arbitrary sinc/finite patch admitted; primary theorem PDF inaccessible.",
+        "next_test": "Recover full graph definition and seek a structural normalization incorporating n1, rather than drop the exceptional term.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007007.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "ee0eb5441abd96248ee5df4259fc7ae8bccf1d777210fe42ecf14c431bfce43b"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Jan C. Bioch and Toshihide Ibaraki, <a href=\"https://doi.org/10.1109/71.466629\">Generating and approximating nondominated coteries</a>, IEEE Transactions on parallel and distributed systems 6 (1995), 905-914.",
+          "D. E. Loeb and A. Meyerowitz, <a href=\"/A007007/a007007.pdf\">The maximal intersecting family of sets graph</a>, in H. Barcelo and G. Kalai, editors, Proceedings of the Conference on Jerusalem Combinatorics 1993. AMS series Contemporary Mathematics, 1994.",
+          "A. Meyerowitz, <a href=\"https://doi.org/10.1016/0195-6698(95)90004-7\">Maximal intersecting families</a>, European J. Combin. 16 (1995), no. 5, 491-501."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007008",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007008",
+        "sequence_identity": "Chvatal conjecture for radius of graph of maximal intersecting sets.",
+        "mathematical_class": "rounded central-binomial radius expression",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            1,
+            3,
+            5,
+            11,
+            22,
+            47
+          ],
+          "scope": "Pinned round(2^(n-2)-binomial(n-1,floor((n-1)/2))/2) expression has a half-integer tie already at n2: round-to-even yields0 but listed1. PARI integer quotients agree in small checks; rounding convention and theorem14 proof need reconciliation. Primary PDF inaccessible. No floor-to-Gamma promotion."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Pinned round(2^(n-2)-binomial(n-1,floor((n-1)/2))/2) expression has a half-integer tie already at n2: round-to-even yields0 but listed1. PARI integer quotients agree in small checks; rounding convention and theorem14 proof need reconciliation. Primary PDF inaccessible. No floor-to-Gamma promotion.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "2^n div4 - binomial(n-1,floor((n-1)/2)) div2, integer division as in source; complex extension deferred.",
+        "attempted_methods": "Pinned round(2^(n-2)-binomial(n-1,floor((n-1)/2))/2) expression has a half-integer tie already at n2: round-to-even yields0 but listed1. PARI integer quotients agree in small checks; rounding convention and theorem14 proof need reconciliation. Primary PDF inaccessible. No floor-to-Gamma promotion.",
+        "next_test": "Prove exact residue/binary-valuation correction and all initial values from the graph theorem, then test Gamma/Fourier continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007008.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "e79176623727aa1d76322edbaf0dd2cae4378cfc5944524ef88dac9c510b082f"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Jan C. Bioch and Toshihide Ibaraki, <a href=\"https://doi.org/10.1109/71.466629\">Generating and approximating nondominated coteries</a>, IEEE Transactions on parallel and distributed systems 6 (1995), 905-914.",
+          "D. E. Loeb and A. Meyerowitz, <a href=\"/A007007/a007007.pdf\">The maximal intersecting family of sets graph</a>, in H. Barcelo and G. Kalai, editors, Proceedings of the Conference on Jerusalem Combinatorics 1993. AMS series Contemporary Mathematics, 1994. [broken link]",
+          "A. Meyerowitz, <a href=\"https://doi.org/10.1016/0195-6698(95)90004-7\">Maximal intersecting families</a>, European J. Combin. 16 (1995), no. 5, 491-501."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007061",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007061",
+        "sequence_identity": "The Ehrenfeucht-Mycielski sequence (1,2-version): a maximally unpredictable sequence.",
+        "mathematical_class": "Ehrenfeucht-Mycielski suffix-memory word",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            1,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          "scope": "Pinned longest previously occurring suffix, last occurrence, and complement rule fixes 1/2 version with actual offset1 initial1. Eight sample digits checked by source rule only. Bounded finite-state/spectral/moment triage finds no index continuation: growing suffix memory is not a fixed finite matrix. Source balance conjecture remains conjectural, not a novelty claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned longest previously occurring suffix, last occurrence, and complement rule fixes 1/2 version with actual offset1 initial1. Eight sample digits checked by source rule only. Bounded finite-state/spectral/moment triage finds no index continuation: growing suffix memory is not a fixed finite matrix. Source balance conjecture remains conjectural, not a novelty claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned longest previously occurring suffix, last occurrence, and complement rule fixes 1/2 version with actual offset1 initial1. Eight sample digits checked by source rule only. Bounded finite-state/spectral/moment triage finds no index continuation: growing suffix memory is not a fixed finite matrix. Source balance conjecture remains conjectural, not a novelty claim.",
+        "next_test": "Investigate a selected functional equation on suffix-history states and a convergence/growth class; do not infer finite-state closure from a prefix.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007061.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "b83b327dce7922aac37a052180415a994eab6db728b36b5c7ccab85bb31fb98f"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Joshua Zucker, <a href=\"/A007061/b007061.txt\">Table of n, a(n) for n = 1..1999</a>",
+          "A. Ehrenfeucht and J. Mycielski, <a href=\"https://www.jstor.org/stable/2324917\">A pseudorandom sequence - how random is it?</a>, Amer. Math. Monthly, 99 (1992), 373-375.",
+          "J. C. Kieffer and W. Szpankowski, <a href=\"https://doi.org/10.46298/dmtcs.3542\">On the Ehrenfeucht-Mycielski balance conjecture</a>, Discrete Mathematics and Theoretical Computer Science, Proceedings, 2007 Conference on Analysis of Algorithms, AofA 07, (pp. 19-30).",
+          "Terry McConnell, <a href=\"https://web.archive.org/web/20181011045044/http://barnyard.syr.edu/mseq/mseq.shtml\">The Ehrenfeucht-Mycielski Sequence</a>",
+          "K. Sutner, <a href=\"http://www.cs.cmu.edu/~sutner/papers/em-sequence.ps.gz\">The Ehrenfeucht-Mycielski sequence</a>, 2001",
+          "K. Sutner, <a href=\"/A007061/a007061_2.pdf\">The Ehrenfeucht-Mycielski sequence</a>, 2001 [Cached copy]",
+          "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Ehrenfeucht%E2%80%93Mycielski_sequence\">Ehrenfeucht-Mycielski sequence</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 23,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 5,
+    "bounded_unresolved": 18,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 88,
+    "literature_selection_audits_outstanding": 23,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}

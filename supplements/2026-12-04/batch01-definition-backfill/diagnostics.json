@@ -1,0 +1,370 @@
+{
+  "tests": [
+    {
+      "oeis": "A006326",
+      "indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "actual": [
+        "1",
+        "5",
+        "24",
+        "122",
+        "680",
+        "4155",
+        "27776",
+        "202084"
+      ],
+      "expected": [
+        1,
+        5,
+        24,
+        122,
+        680,
+        4155,
+        27776,
+        202084
+      ],
+      "match": true,
+      "scope": "Pinned recurrence; not proof of total-preorder interpretation"
+    },
+    {
+      "oeis": "A006700",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "actual": [
+        "1",
+        "5",
+        "393",
+        "131473",
+        "117316993",
+        "219639324573",
+        "745567087151089",
+        "4160071323762705545"
+      ],
+      "expected": [
+        1,
+        5,
+        393,
+        131473,
+        117316993,
+        219639324573,
+        745567087151089,
+        4160071323762705545
+      ],
+      "match": true,
+      "scope": "Candidate shifted auxiliary recurrence"
+    },
+    {
+      "oeis": "A006750",
+      "indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "actual": [
+        "8",
+        "88",
+        "2992",
+        "23408",
+        "354200",
+        "2641320",
+        "156641760",
+        "1159149024"
+      ],
+      "expected": [
+        8,
+        88,
+        2992,
+        23408,
+        354200,
+        2641320,
+        156641760,
+        1159149024
+      ],
+      "match": true,
+      "scope": "Pinned numerator-reduction formula"
+    },
+    {
+      "oeis": "A006462",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "actual": [
+        "1",
+        "0",
+        "-1",
+        "-2",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "3",
+        "0",
+        "-1",
+        "6"
+      ],
+      "expected": [
+        1,
+        0,
+        -1,
+        -2,
+        -2,
+        0,
+        2,
+        4,
+        3,
+        0,
+        -1,
+        6
+      ],
+      "match": true,
+      "scope": "GF composition indexing"
+    },
+    {
+      "oeis": "A006461",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "actual": [
+        "1",
+        "0",
+        "-1",
+        "-2",
+        "-4",
+        "-8",
+        "-17",
+        "-38",
+        "-88",
+        "-210",
+        "-511",
+        "-1264"
+      ],
+      "expected": [
+        1,
+        0,
+        -1,
+        -2,
+        -4,
+        -8,
+        -17,
+        -38,
+        -88,
+        -210,
+        -511,
+        -1264
+      ],
+      "match": true,
+      "scope": "Jensen-Guttmann primary Tables III/VII, not independent enumeration"
+    },
+    {
+      "oeis": "A006735",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "actual": [
+        "1",
+        "-1",
+        "-4",
+        "-12",
+        "-45",
+        "-188",
+        "-835",
+        "-3849",
+        "-18242",
+        "-88265",
+        "-434295",
+        "-2165198"
+      ],
+      "expected": [
+        1,
+        -1,
+        -4,
+        -12,
+        -45,
+        -188,
+        -835,
+        -3849,
+        -18242,
+        -88265,
+        -434295,
+        -2165198
+      ],
+      "match": true,
+      "scope": "Jensen-Guttmann primary Tables III/VII, not independent enumeration"
+    },
+    {
+      "oeis": "A007007",
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "actual": [
+        "1",
+        "1",
+        "3",
+        "4",
+        "10",
+        "15",
+        "35",
+        "56"
+      ],
+      "expected": [
+        0,
+        1,
+        3,
+        4,
+        10,
+        15,
+        35,
+        56
+      ],
+      "match": false,
+      "scope": "Source binomial tail misses first term"
+    },
+    {
+      "oeis": "A007008",
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "actual": [
+        "0",
+        "1",
+        "1",
+        "3",
+        "5",
+        "11",
+        "22",
+        "47"
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        3,
+        5,
+        11,
+        22,
+        47
+      ],
+      "match": true,
+      "scope": "Pinned PARI integer-quotient formula"
+    },
+    {
+      "oeis": "A007061",
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actual": [
+        "1",
+        "2",
+        "1",
+        "1",
+        "2",
+        "2",
+        "1",
+        "2",
+        "1",
+        "2",
+        "2",
+        "2"
+      ],
+      "expected": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "match": true,
+      "scope": "Source E-M rule, not a finite-memory proof"
+    }
+  ],
+  "exact_comparisons": 88,
+  "seconds": 0.16645915899999864,
+  "scope": "Small exact indexing/normalization diagnostics, not all-index analytic proofs or independent enumeration."
+}
