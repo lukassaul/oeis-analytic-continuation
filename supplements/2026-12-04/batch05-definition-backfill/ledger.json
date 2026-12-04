@@ -1,0 +1,1351 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-04",
+  "cohort": "New first-pass screens of previously pending supplemental definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A007119",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007119",
+        "sequence_identity": "Expansion of (1-x)^sin(x).",
+        "mathematical_class": "factorially scaled analytic composition coefficients",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            -2,
+            -3,
+            8,
+            40,
+            -20,
+            -651
+          ],
+          "scope": "Literal ordinary expansion of (1-x)^sin(x) would have a2=-1; actual a2=-2. Eight derivative coefficients n!*[x^n]exp(sin(x)*log(1-x)) match listed terms including origin1. Thus EGF rather than OGF normalization is a candidate, not established from the terse title. GF continuation is not coefficient-index continuation."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Literal ordinary expansion of (1-x)^sin(x) would have a2=-1; actual a2=-2. Eight derivative coefficients n!*[x^n]exp(sin(x)*log(1-x)) match listed terms including origin1. Thus EGF rather than OGF normalization is a candidate, not established from the terse title. GF continuation is not coefficient-index continuation.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "Gamma(z+1) times a cut-density coefficient-index kernel for exp(sin(x)Log(1-x)); density, domain and all-index proof deferred.",
+        "attempted_methods": "Literal ordinary expansion of (1-x)^sin(x) would have a2=-1; actual a2=-2. Eight derivative coefficients n!*[x^n]exp(sin(x)*log(1-x)) match listed terms including origin1. Thus EGF rather than OGF normalization is a candidate, not established from the terse title. GF continuation is not coefficient-index continuation.",
+        "next_test": "Prove intended factorial normalization and test a canonical cut-density Mellin representation, including convergence at i and all initial terms.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007119.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f4777d169bebf4173118b3fd2aa9d266161b04b7e19da6f2077e3792bd0661b9"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007180",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007180",
+        "sequence_identity": "Expansion of critical exponent for walks on tetrahedral lattice.",
+        "mathematical_class": "half-space tetrahedral self-avoiding walks",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            3,
+            7,
+            19,
+            53,
+            147,
+            401,
+            1123,
+            3137
+          ],
+          "scope": "Pinned comment replaces misleading critical-exponent title with exact walk count: vertices in Z4 with coordinate sum0 or1, nearest neighbors change one coordinate by1, origin fixed, all vertices satisfy t<=z. Actual offset1 and first term retained; length, not critical-exponent expansion index. Bounded transfer/kernel/moment screen finds no complex-length continuation. Self-avoidance carries full visited-set memory, not a fixed finite transfer matrix."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment replaces misleading critical-exponent title with exact walk count: vertices in Z4 with coordinate sum0 or1, nearest neighbors change one coordinate by1, origin fixed, all vertices satisfy t<=z. Actual offset1 and first term retained; length, not critical-exponent expansion index. Bounded transfer/kernel/moment screen finds no complex-length continuation. Self-avoidance carries full visited-set memory, not a fixed finite transfer matrix.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment replaces misleading critical-exponent title with exact walk count: vertices in Z4 with coordinate sum0 or1, nearest neighbors change one coordinate by1, origin fixed, all vertices satisfy t<=z. Actual offset1 and first term retained; length, not critical-exponent expansion index. Bounded transfer/kernel/moment screen finds no complex-length continuation. Self-avoidance carries full visited-set memory, not a fixed finite transfer matrix.",
+        "next_test": "Seek a selected operator/renewal kernel respecting self-avoidance and boundary condition; finite prefix or growth bounds are not an all-index identity.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007180.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "eeaf4729e9e9988dd680c27276b0e1f3bb304a3b28dc593d5a0bafc0f3844635"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "T. Ishinabe and S. G. Whittington, <a href=\"https://doi.org/10.1088/0305-4470/14/2/019\">Surface critical exponents for self-avoiding walks on the tetrahedral lattice</a>, J. Phys. A 14 (1981), 439-446."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007181",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007181",
+        "sequence_identity": "Expansion of critical exponent for walks on tetrahedral lattice.",
+        "mathematical_class": "half-space tetrahedral self-avoiding walks",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            2,
+            4,
+            12,
+            30,
+            60,
+            154,
+            404
+          ],
+          "scope": "Pinned comment replaces misleading critical-exponent title with exact walk count: vertices in Z4 with coordinate sum0 or1, nearest neighbors change one coordinate by1, origin fixed, all vertices satisfy t<=z and final t=z. Actual offset1 and first term retained; length, not critical-exponent expansion index. Bounded transfer/kernel/moment screen finds no complex-length continuation. Self-avoidance carries full visited-set memory, not a fixed finite transfer matrix."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment replaces misleading critical-exponent title with exact walk count: vertices in Z4 with coordinate sum0 or1, nearest neighbors change one coordinate by1, origin fixed, all vertices satisfy t<=z and final t=z. Actual offset1 and first term retained; length, not critical-exponent expansion index. Bounded transfer/kernel/moment screen finds no complex-length continuation. Self-avoidance carries full visited-set memory, not a fixed finite transfer matrix.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment replaces misleading critical-exponent title with exact walk count: vertices in Z4 with coordinate sum0 or1, nearest neighbors change one coordinate by1, origin fixed, all vertices satisfy t<=z and final t=z. Actual offset1 and first term retained; length, not critical-exponent expansion index. Bounded transfer/kernel/moment screen finds no complex-length continuation. Self-avoidance carries full visited-set memory, not a fixed finite transfer matrix.",
+        "next_test": "Seek a selected operator/renewal kernel respecting self-avoidance and boundary condition; finite prefix or growth bounds are not an all-index identity.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007181.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2f6466fcea9eaeccd2e9a54d8e9cb9f7b9980be6e23059c6a1674a2b733af789"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "T. Ishinabe and S. G. Whittington, <a href=\"https://doi.org/10.1088/0305-4470/14/2/019\">Surface critical exponents for self-avoiding walks on the tetrahedral lattice</a>, J. Phys. A 14 (1981), 439-446."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007187",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007187",
+        "sequence_identity": "Leech's tree-labeling problem for n nodes.",
+        "mathematical_class": "extremal tree path-sum labeling",
+        "actual_offset": "2,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            1,
+            3,
+            6,
+            9,
+            15,
+            20,
+            26,
+            34
+          ],
+          "scope": "Exact definition maximizes k for an n-vertex tree with integer edge labels whose pairwise path sums cover1..k. Actual offset2 first1 retained; source lower bounds for n11/12 are not exact terms or continuations. Bounded extremal/functional-equation screen gives no formula."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Exact definition maximizes k for an n-vertex tree with integer edge labels whose pairwise path sums cover1..k. Actual offset2 first1 retained; source lower bounds for n11/12 are not exact terms or continuations. Bounded extremal/functional-equation screen gives no formula.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exact definition maximizes k for an n-vertex tree with integer edge labels whose pairwise path sums cover1..k. Actual offset2 first1 retained; source lower bounds for n11/12 are not exact terms or continuations. Bounded extremal/functional-equation screen gives no formula.",
+        "next_test": "Seek an exact structural extremizer characterization before any parameter-continuous kernel; no new independent extremal search.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007187.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "b90c5cb9350b1e06932e5ebf821c76bfa84a1e67fa6c110af73b6db37e0fbd66"
+        },
+        "source_references": [
+          "R. K. Guy, Unsolved Problems in Number Theory, Sect. C10.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. K. Guy, <a href=\"https://www.jstor.org/stable/2324219\">A quarter century of \"Monthly\" unsolved problems</a>, 1969-1993, Amer Math. Monthly, 100 (1993), 945-949.",
+          "J. Leech, <a href=\"https://doi.org/10.1112/jlms/s1-31.2.160\">On the representation of 1, 2, ..., n by differences</a>, J. Lond. Math. Soc. 31 (1956), 160-169.",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007326",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007326",
+        "sequence_identity": "Difference between A000294 and the number of solid partitions of n (A000293).",
+        "mathematical_class": "higher-dimensional partition discrepancy",
+        "actual_offset": "0,8",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3
+          ],
+          "scope": "Pinned support A000294 defines the MacMahon-type Euler product for dimension3; A000293 counts actual 3-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned support A000294 defines the MacMahon-type Euler product for dimension3; A000293 counts actual 3-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned support A000294 defines the MacMahon-type Euler product for dimension3; A000293 counts actual 3-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "next_test": "Seek a canonical coefficient-index kernel for the exact partition correction with all initial zeros; no general exact partition GF or new theorem established.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007326.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "5f1370046dead64372200e51e35e7a37026f3f792cd04c8ee9cf3ad043904036"
+        },
+        "source_references": [
+          "G. E. Andrews, The Theory of Partitions, Addison-Wesley, 1976, p. 190.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Vaclav Kotesovec, <a href=\"/A007326/b007326.txt\">Table of n, a(n) for n = 0..72</a>",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"https://doi.org/10.1017/S0305004100042171\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100.",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"/A000219/a000219.pdf\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100. [Annotated scanned copy]"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007327",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007327",
+        "sequence_identity": "Difference between two partition g.f.s.",
+        "mathematical_class": "higher-dimensional partition discrepancy",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            20,
+            69
+          ],
+          "scope": "Pinned support A000335 defines the MacMahon-type Euler product for dimension4; A000334 counts actual 4-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned support A000335 defines the MacMahon-type Euler product for dimension4; A000334 counts actual 4-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned support A000335 defines the MacMahon-type Euler product for dimension4; A000334 counts actual 4-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "next_test": "Seek a canonical coefficient-index kernel for the exact partition correction with all initial zeros; no general exact partition GF or new theorem established.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007327.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "91c4871bf526bbac0cd899448966e664d47815e0bdb35c71dff1629f0e732c50"
+        },
+        "source_references": [
+          "George E. Andrews, The Theory of Partitions, Addison-Wesley, 1976, p. 190.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"https://doi.org/10.1017/S0305004100042171\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100; <a href=\"http://boltzmann.wdfiles.com/local--files/refined-counting/ABMM.pdf\">alternative link</a>.",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"/A000219/a000219.pdf\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100. [Annotated scanned copy]"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007328",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007328",
+        "sequence_identity": "Difference between the number of 5-dimensional partitions of n and an approximation derived from binomial(n,4).",
+        "mathematical_class": "higher-dimensional partition discrepancy",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            15,
+            75,
+            310
+          ],
+          "scope": "Pinned support A000391 defines the MacMahon-type Euler product for dimension5; A000390 counts actual 5-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned support A000391 defines the MacMahon-type Euler product for dimension5; A000390 counts actual 5-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned support A000391 defines the MacMahon-type Euler product for dimension5; A000390 counts actual 5-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "next_test": "Seek a canonical coefficient-index kernel for the exact partition correction with all initial zeros; no general exact partition GF or new theorem established.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007328.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "3ce24bc468bd5861e0e8e2b54a0ef6f1793c317d197e19940e0a9aee322fe4ab"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"https://doi.org/10.1017/S0305004100042171\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100; <a href=\"http://boltzmann.wdfiles.com/local--files/refined-counting/ABMM.pdf\">alternative link</a>.",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"/A000219/a000219.pdf\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100. [Annotated scanned copy]"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007329",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007329",
+        "sequence_identity": "Unexplained difference between two partition generating functions.",
+        "mathematical_class": "higher-dimensional partition discrepancy",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            35,
+            210,
+            1001
+          ],
+          "scope": "Pinned support A000417 defines the MacMahon-type Euler product for dimension6; A000416 counts actual 6-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned support A000417 defines the MacMahon-type Euler product for dimension6; A000416 counts actual 6-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned support A000417 defines the MacMahon-type Euler product for dimension6; A000416 counts actual 6-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "next_test": "Seek a canonical coefficient-index kernel for the exact partition correction with all initial zeros; no general exact partition GF or new theorem established.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007329.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "112850e6547d61e9962c8c8b284c984fcce173e8f9be03f3d183869d504bcd13"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"http://boltzmann.wdfiles.com/local--files/refined-counting/ABMM.pdf\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100.",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"/A000219/a000219.pdf\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100. [Annotated scanned copy]"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007330",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007330",
+        "sequence_identity": "Difference between the number of 7-dimensional partitions of n and an approximation derived from binomial(n,6).",
+        "mathematical_class": "higher-dimensional partition discrepancy",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            70,
+            490,
+            2632
+          ],
+          "scope": "Pinned support A000428 defines the MacMahon-type Euler product for dimension7; A000427 counts actual 7-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned support A000428 defines the MacMahon-type Euler product for dimension7; A000427 counts actual 7-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned support A000428 defines the MacMahon-type Euler product for dimension7; A000427 counts actual 7-dimensional partitions. Difference orientation is approximation minus actual as in source %F/%Y. Actual offset and exceptional zero prefix retained; source coefficient differences checked exactly at eight actual indices. Bounded Euler-product/Barnes/contour screen finds no index continuation for this difference. Continuing product variable is separate, asymptotics are not exact identities.",
+        "next_test": "Seek a canonical coefficient-index kernel for the exact partition correction with all initial zeros; no general exact partition GF or new theorem established.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007330.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "8c94aafb09cdc427dee74b85928453df920f4d35706c465751e3c18d6c0df84c"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"https://doi.org/10.1017/S0305004100042171\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100; <a href=\"http://boltzmann.wdfiles.com/local--files/refined-counting/ABMM.pdf\">alternative link</a>.",
+          "A. O. L. Atkin, P. Bratley, I. G. McDonald and J. K. S. McKay, <a href=\"/A000219/a000219.pdf\">Some computations for m-dimensional partitions</a>, Proc. Camb. Phil. Soc., 63 (1967), 1097-1100. [Annotated scanned copy]"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007474",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007474",
+        "sequence_identity": "Number of circular chord diagrams with n chords, up to rotational symmetry.",
+        "mathematical_class": "loopless chord diagrams modulo rotations",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            1,
+            2,
+            7,
+            36,
+            300,
+            3218
+          ],
+          "scope": "Primary Krasko-Omelchenko arXiv1601.05073v1 introduction and Table1 disambiguate the title: loopless diagrams, rotations only, not all chord diagrams or simple diagrams without parallel pairs. Actual a0=1 empty object and a1=0 retained. Eight table values matched. Bounded Burnside/divisor-sum/Gamma screen yields no full-index continuation; integer divisor sums in source recurrence are not complex divisors."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Krasko-Omelchenko arXiv1601.05073v1 introduction and Table1 disambiguate the title: loopless diagrams, rotations only, not all chord diagrams or simple diagrams without parallel pairs. Actual a0=1 empty object and a1=0 retained. Eight table values matched. Bounded Burnside/divisor-sum/Gamma screen yields no full-index continuation; integer divisor sums in source recurrence are not complex divisors.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Krasko-Omelchenko arXiv1601.05073v1 introduction and Table1 disambiguate the title: loopless diagrams, rotations only, not all chord diagrams or simple diagrams without parallel pairs. Actual a0=1 empty object and a1=0 retained. Eight table values matched. Bounded Burnside/divisor-sum/Gamma screen yields no full-index continuation; integer divisor sums in source recurrence are not complex divisors.",
+        "next_test": "Use the loopless fixed-rotation recurrences to seek a selected coefficient-index kernel; do not substitute double factorial count for unrestricted labeled diagrams.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007474.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "877c78128ec82a39e03eda19c867da74c084cecddb8e629bdb5539daa6cf7bb4"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Gheorghe Coserea, <a href=\"/A007474/b007474.txt\">Table of n, a(n) for n = 0..300</a>",
+          "Dror Bar-Natan, <a href=\"https://www.math.toronto.edu/drorbn/papers/OnVassiliev/\">On the Vassiliev Knot Invariants</a>, Topology 34 (1995) 423-472.",
+          "D. Bar-Natan, <a href=\"http://www.pdmi.ras.ru/~duzhin/VasBib/\">Bibliography of Vassiliev Invariants</a>",
+          "E. Krasko and A. Omelchenko, <a href=\"https://arxiv.org/abs/1601.05073\">Enumeration of Chord Diagrams without Loops and Parallel Chords</a>, arXiv preprint arXiv:1601.05073 [math.CO], 2016.",
+          "E. Krasko and A. Omelchenko, <a href=\"https://doi.org/10.37236/6037\">Enumeration of Chord Diagrams without Loops and Parallel Chords</a>, The Electronic Journal of Combinatorics, 24(3) (2017), #P3.43."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007498",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007498",
+        "sequence_identity": "Unique period lengths of primes mentioned in A007615.",
+        "mathematical_class": "ordered prime-power Zsigmondy periods",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            12,
+            14
+          ],
+          "scope": "Pinned comment defines ascending m for which largest divisor of10^m-1 coprime to all previous10^r-1 is a prime power. Actual offset1 starts1 (Zs1=9). Source programs test prime rather than prime power for m>1 under an explicit additional assumption; do not silently certify completeness from those programs. Bounded arithmetic/inverse-counting screen finds no index continuation."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment defines ascending m for which largest divisor of10^m-1 coprime to all previous10^r-1 is a prime power. Actual offset1 starts1 (Zs1=9). Source programs test prime rather than prime power for m>1 under an explicit additional assumption; do not silently certify completeness from those programs. Bounded arithmetic/inverse-counting screen finds no index continuation.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment defines ascending m for which largest divisor of10^m-1 coprime to all previous10^r-1 is a prime power. Actual offset1 starts1 (Zs1=9). Source programs test prime rather than prime power for m>1 under an explicit additional assumption; do not silently certify completeness from those programs. Bounded arithmetic/inverse-counting screen finds no index continuation.",
+        "next_test": "Separate exact prime-power predicate from conjectural simplification; test a canonical counting/inverse mechanism, not cyclotomic argument as accession index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007498.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "e99b6dbee0ec7d53e3a803b6b80124cc262b747f7b6b23679693d4f17a593389"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Samuel Yates, Period Lengths of Exactly One or Two Prime Numbers, J. Rec. Math., 18 (1985), 22-24.",
+          "Ray Chandler, <a href=\"/A007498/b007498.txt\">Table of n, a(n) for n = 1..106</a>",
+          "Chris K. Caldwell, <a href=\"http://docplayer.net/43219082-Unique-period-primes-and-the-factorization-of-cyclotomic-polynomials-minus-one.html\">Unique (period) primes and the factorization of cyclotomic polynomials minus one</a>, Mathematica Japonica, 26 (1997), 189-195.",
+          "Chris K. Caldwell & H. Dubner, <a href=\"https://citeseerx.ist.psu.edu/pdf/b19adc95cabdacbf4bf5b92583fe07eecbd4ea75\">Unique-Period Primes</a>, Table 2 in Journal of Recreational Mathematics 29(1) 46 1998.",
+          "Robert G. Wilson v, <a href=\"/A007498/a007498.pdf\">Notes, n.d.</a>",
+          "<a href=\"/index/1#1overn\">Index entries for sequences related to decimal expansion of 1/n</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007546",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007546",
+        "sequence_identity": "Number of steps to compute n-th prime in PRIMEGAME (fast version).",
+        "mathematical_class": "FRACTRAN prime-output stopping times",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            19,
+            69,
+            280,
+            707,
+            2363,
+            3876,
+            8068,
+            11319
+          ],
+          "scope": "Exact fast FRACTRAN fraction list is retained from source, distinct from A007547. Source arithmetic formula accumulates floor/divisor increments up to nth prime; first eight values checked. Actual offset1 first19 retained. Bounded divisor/prime-counting/functional-equation screen finds no analytic continuation of stopping-time index; no general termination result inferred from samples."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Exact fast FRACTRAN fraction list is retained from source, distinct from A007547. Source arithmetic formula accumulates floor/divisor increments up to nth prime; first eight values checked. Actual offset1 first19 retained. Bounded divisor/prime-counting/functional-equation screen finds no analytic continuation of stopping-time index; no general termination result inferred from samples.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Exact fast FRACTRAN fraction list is retained from source, distinct from A007547. Source arithmetic formula accumulates floor/divisor increments up to nth prime; first eight values checked. Actual offset1 first19 retained. Bounded divisor/prime-counting/functional-equation screen finds no analytic continuation of stopping-time index; no general termination result inferred from samples.",
+        "next_test": "Prove the source arithmetic time formula from the specified machine and investigate selected arithmetic counting/inverse kernels; prime-output or machine time is not the same variable.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007546.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "db652e8b94a52e11b97efbe282bf5e82882584ea44bffb558332a76aff0884a4"
+        },
+        "source_references": [
+          "D. Olivastro, Ancient Puzzles. Bantam Books, NY, 1993, p. 21.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Alois P. Heinz, <a href=\"/A007546/b007546.txt\">Table of n, a(n) for n = 1..5000</a>",
+          "J. H. Conway, <a href=\"https://doi.org/10.1007/978-1-4612-4808-8_2\">FRACTRAN: a simple universal programming language for arithmetic</a>, in T. M. Cover and Gopinath, eds., Open Problems in Communication and Computation, Springer, NY 1987, pp. 4-26.",
+          "R. K. Guy, <a href=\"https://www.jstor.org/stable/2690263\">Conway's prime producing machine</a>, Math. Mag. 56 (1983), no. 1, 26-33.",
+          "OEIS Wiki, <a href=\"https://oeis.org/wiki/Conway%27s_PRIMEGAME\">Conway's PRIMEGAME</a>.",
+          "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/FRACTRAN\">FRACTRAN</a>."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007651",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007651",
+        "sequence_identity": "Describe the previous term! (method B - initial term is 1).",
+        "mathematical_class": "digit-before-frequency look-and-say iteration",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            11,
+            12,
+            1121,
+            122111,
+            112213,
+            12221131,
+            1123123111
+          ],
+          "scope": "Pinned example and Python rule specify run order and decimal concatenation:1121 maps122111; actual offset1 starts1. Twelve terms checked by run rule. Bounded substitution/block/spectral screen finds no complex iteration-index formula for the entire decimal integer. Word length growth or Conway eigenvalues alone are not the term itself."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned example and Python rule specify run order and decimal concatenation:1121 maps122111; actual offset1 starts1. Twelve terms checked by run rule. Bounded substitution/block/spectral screen finds no complex iteration-index formula for the entire decimal integer. Word length growth or Conway eigenvalues alone are not the term itself.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned example and Python rule specify run order and decimal concatenation:1121 maps122111; actual offset1 starts1. Twelve terms checked by run rule. Bounded substitution/block/spectral screen finds no complex iteration-index formula for the entire decimal integer. Word length growth or Conway eigenvalues alone are not the term itself.",
+        "next_test": "Separate finite-state run-type evolution from positional decimal evaluation, then test a canonical operator kernel and growth class.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007651.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "032cdc1bba1333cb90d68c7e13c57b5934a1c7ab5dfefac8f8d4a9028105a96b"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Reinhard Zumkeller, <a href=\"/A007651/b007651.txt\">Table of n, a(n) for n = 1..25</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007673",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007673",
+        "sequence_identity": "Number of coins needed for ApSimon's mints problem.",
+        "mathematical_class": "two-weighing mint-identification extremum",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            4,
+            8,
+            15,
+            28,
+            51,
+            90
+          ],
+          "scope": "Pinned example defines two coin vectors with distinct nonempty subset-sum ratios; total coins count is sum of coordinatewise maxima, allowing coins reused across weighings. Actual offset1 first1 retained; source optimum claims not independently enumerated. Bounded subset-sum/optimization/kernel screen gives no complex-index formula."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned example defines two coin vectors with distinct nonempty subset-sum ratios; total coins count is sum of coordinatewise maxima, allowing coins reused across weighings. Actual offset1 first1 retained; source optimum claims not independently enumerated. Bounded subset-sum/optimization/kernel screen gives no complex-index formula.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned example defines two coin vectors with distinct nonempty subset-sum ratios; total coins count is sum of coordinatewise maxima, allowing coins reused across weighings. Actual offset1 first1 retained; source optimum claims not independently enumerated. Bounded subset-sum/optimization/kernel screen gives no complex-index formula.",
+        "next_test": "Seek exact optimal-vector structure and a selected parameter family; feasible solutions and bounds do not prove all-index optimality.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007673.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "8a398b1332b97efef97b6fea3df4ac5f5fea5bccd964ff2f1baa3f7bdd5de3b3"
+        },
+        "source_references": [
+          "Hugh ApSimon, Mathematical Byways in Ayling, Beeling and Ceiling, Oxford University Press (1991).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. K. Guy and R. Nowakowski, <a href=\"https://doi.org/10.2307/2975631\">ApSimon's mints problem</a>, Amer. Math. Monthly, 101 (1994), 358-359.",
+          "Tanya Khovanova, <a href=\"https://arxiv.org/abs/1406.3012\">Attacking ApSimon's Mints</a>, arXiv:1406.3012 [math.HO], 2014.",
+          "Tanya Khovanova, <a href=\"http://blog.tanyakhovanova.com/2014/06/apsimons-mints/\">ApSimon’s Mints</a>, Math Blog, June 2014.",
+          "Tanya Khovanova, <a href=\"http://blog.tanyakhovanova.com/2014/12/apsimons-mints-investigation/\">ApSimon’s Mints Investigation</a>, Math Blog, December 2014.",
+          "Xue-Wu Li, <a href=\"http://www.airiti.com/ceps/ec_en/ecjnlarticleView.aspx?jnlcattype=1&amp;jnlptype=4&amp;jnltype=41&amp;jnliid=1222&amp;issueiid=35549&amp;atliid=1752612\">A new algorithm for ApSimon's Mints Problem</a>, J. Tianjin Normal University 23 (2) (2003) 39-42.",
+          "R. J. Mathar, <a href=\"https://arxiv.org/abs/1407.3613\">ApSimon's mint problem with three or more weighings</a>, arXiv:1407.3613 [math.CO], 2014."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007756",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007756",
+        "sequence_identity": "Number of irreducible indecomposable spherical curves with n crossings (only ordinary double points), the circle is oriented, the sphere is not oriented (OU case).",
+        "mathematical_class": "prime oriented spherical-curve orbit count",
+        "actual_offset": "1,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            1,
+            1,
+            2,
+            3,
+            11,
+            38
+          ],
+          "scope": "Pinned definition fixes ordinary double points, oriented circle and unoriented sphere (OU); irreducible excludes nugatory cut vertices, indecomposable excludes two-line separating cuts. Actual offset1 first two zeros retained. Bounded map/immersion/permutation-kernel screen yields no full-index continuation; orientation variants and arbitrary chord diagrams not substituted."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned definition fixes ordinary double points, oriented circle and unoriented sphere (OU); irreducible excludes nugatory cut vertices, indecomposable excludes two-line separating cuts. Actual offset1 first two zeros retained. Bounded map/immersion/permutation-kernel screen yields no full-index continuation; orientation variants and arbitrary chord diagrams not substituted.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned definition fixes ordinary double points, oriented circle and unoriented sphere (OU); irreducible excludes nugatory cut vertices, indecomposable excludes two-line separating cuts. Actual offset1 first two zeros retained. Bounded map/immersion/permutation-kernel screen yields no full-index continuation; orientation variants and arbitrary chord diagrams not substituted.",
+        "next_test": "Recover a size-refined orbit/decomposition GF with these two exclusions before a coefficient-index kernel; primary theorem/novelty audit deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007756.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a1ed2a106015f805f6c5c54c6687c899e7205da4c2b12968160af87dc05844ad"
+        },
+        "source_references": [
+          "J. Betrema, <a href=\"https://github.com/j2b2/TaitCurves\">Tait Curves</a>",
+          "R. Coquereaux and J.-B. Zuber, <a href=\"https://arxiv.org/abs/1507.03163\">Maps, immersions and permutations</a>, arXiv preprint arXiv:1507.03163 [math.CO], 2015-2016. Also J. Knot Theory Ramifications 25, 1650047 (2016), DOI: <a href=\"https://doi.org/10.1142/S0218216516500474\">10.1142/S0218216516500474</a>",
+          "C. Ernst, C. Hart, T. Menezes and D. Price, <a href=\"https://doi.org/10.1142/S0218216521500632\">A complete list of minimal diagrams of an oriented alternating knot</a>, J. Knot Theory Ramifications 30, 2150063 (2021). See section 3.1."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007757",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007757",
+        "sequence_identity": "Dwork-Kontsevich sequence evaluated at 2*n.",
+        "mathematical_class": "mirror-map integral-root divisibility extremum",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            36,
+            144,
+            1440,
+            17280,
+            241920,
+            29030400
+          ],
+          "scope": "Pinned formal A_n,B_n and maximal integer b(n) specify the sequence b(2n), actual offset1 first1. Source formula is conditional on a conjecture and its two-coefficient gcd program is not an unconditional integrality proof at all orders. Bounded Gamma/p-adic-valuation/mirror-map screen yields no index continuation; mirror-map variable z differs from parameter n."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned formal A_n,B_n and maximal integer b(n) specify the sequence b(2n), actual offset1 first1. Source formula is conditional on a conjecture and its two-coefficient gcd program is not an unconditional integrality proof at all orders. Bounded Gamma/p-adic-valuation/mirror-map screen yields no index continuation; mirror-map variable z differs from parameter n.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned formal A_n,B_n and maximal integer b(n) specify the sequence b(2n), actual offset1 first1. Source formula is conditional on a conjecture and its two-coefficient gcd program is not an unconditional integrality proof at all orders. Bounded Gamma/p-adic-valuation/mirror-map screen yields no index continuation; mirror-map variable z differs from parameter n.",
+        "next_test": "Compare exact conjecture hypotheses with prime valuations at n replaced by2n, then seek a justified parameter prescription; do not promote conditional formula or finite gcd checks.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007757.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "cc1d6b0fbb7e6b173773a2b6576ca22722b48ee169cf243526a9244bf3d77009"
+        },
+        "source_references": [
+          "Christian Krattenthaler and Tanguy Rivoal, <a href=\"https://arxiv.org/abs/0709.1432\">On the integrality of the Taylor coefficients of mirror maps</a>, arXiv:0709.1432 [math.NT], 2007-2009.",
+          "Christian Krattenthaler and Tanguy Rivoal, <a href=\"https://dx.doi.org/10.4310/CNTP.2009.v3.n3.a5\">On the integrality of the Taylor coefficients of mirror maps, II</a>, Communications in Number Theory and Physics, 3(3) (2009), 555-591. [Part II appeared before Part I.]",
+          "Christian Krattenthaler and Tanguy Rivoal, <a href=\"https://projecteuclid.org/euclid.dmj/1263478510\">On the integrality of the Taylor coefficients of mirror maps</a>, Duke Math. J. 151(2) (2010), 175-218."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007859",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007859",
+        "sequence_identity": "Number of matchings in rooted plane trees on n nodes.",
+        "mathematical_class": "nonempty matching counts in rooted plane trees",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            4,
+            18,
+            84,
+            405,
+            2002,
+            10101
+          ],
+          "scope": "Literal all matchings would count empty matching at n1, but actual a1=0. A root-unmatched/matched decomposition gives candidate M=x/(1-M)+x^2/(1-M)^3 for all matching-decorated rooted plane trees; subtract rooted-tree C=(1-sqrt(1-4x))/2 to remove empty matchings. First eight coefficients of M-C checked; source intended exclusion and all-index link need proof."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Literal all matchings would count empty matching at n1, but actual a1=0. A root-unmatched/matched decomposition gives candidate M=x/(1-M)+x^2/(1-M)^3 for all matching-decorated rooted plane trees; subtract rooted-tree C=(1-sqrt(1-4x))/2 to remove empty matchings. First eight coefficients of M-C checked; source intended exclusion and all-index link need proof.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "Coefficient-index cut/Mellin kernel for M(x)-(1-sqrt(1-4x))/2, M=x/(1-M)+x^2/(1-M)^3; domain/branch/proof deferred.",
+        "attempted_methods": "Literal all matchings would count empty matching at n1, but actual a1=0. A root-unmatched/matched decomposition gives candidate M=x/(1-M)+x^2/(1-M)^3 for all matching-decorated rooted plane trees; subtract rooted-tree C=(1-sqrt(1-4x))/2 to remove empty matchings. First eight coefficients of M-C checked; source intended exclusion and all-index link need proof.",
+        "next_test": "Recover Klazar counting convention and test a canonical algebraic-cut coefficient kernel of M-C with actual offset1 first0; no arbitrary finite patch.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007859.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "1bd74478694f955c7c5f45a3c50a03a477c87af9ac47e68890636394169fd1d2"
+        },
+        "source_references": [
+          "M. Klazar, <a href=\"https://doi.org/10.1006/eujc.1995.0095\">Twelve countings with rooted plane trees</a>, European Journal of Combinatorics 18 (1997), 195-210; Addendum, 18 (1997), 739-740.",
+          "<a href=\"/index/Ro#rooted\">Index entries for sequences related to rooted trees</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007885",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007885",
+        "sequence_identity": "Numbers n such that balanced sequences exist with n distinct elements.",
+        "mathematical_class": "ordered balanced-sequence existence parameters",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            11,
+            13
+          ],
+          "scope": "Pinned comment gives ascending1,2,4 and primes p with group generated by-1 and2; actual prefix includes3 via prime criterion. Balanced distinct-element definition and median absolute-deviation statistic retained. Bounded group-order/prime-counting/inverse screen gives no complex accession-index formula."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment gives ascending1,2,4 and primes p with group generated by-1 and2; actual prefix includes3 via prime criterion. Balanced distinct-element definition and median absolute-deviation statistic retained. Bounded group-order/prime-counting/inverse screen gives no complex accession-index formula.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment gives ascending1,2,4 and primes p with group generated by-1 and2; actual prefix includes3 via prime criterion. Balanced distinct-element definition and median absolute-deviation statistic retained. Bounded group-order/prime-counting/inverse screen gives no complex accession-index formula.",
+        "next_test": "Seek a selected counting/inverse kernel for admissible primes, keeping exceptional1,2,4; primitive-root argument is not ordered index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007885.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2035301946453474c2bec519faa90e77f07c70609bc3f4ed435126f4f9555112"
+        },
+        "source_references": [
+          "Fred Galvin, <a href=\"https://www.jstor.org/stable/2974863\">Problem 10430</a>, Amer. Math. Monthly, 102 (1995), 71.",
+          "Fred Galvin, John Isbell and Robin J. Chapman, <a href=\"https://www.jstor.org/stable/2975067\">Problem 10430 solution</a>, Amer. Math. Monthly, 104 (1997), 671-672."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007903",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007903",
+        "sequence_identity": "The number of distinct principal ideals in the semigroup of binary relations on an n-set.",
+        "mathematical_class": "Green J-class count in Boolean relation semigroups",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            4,
+            11,
+            60,
+            877,
+            42944,
+            7339704
+          ],
+          "scope": "Pinned comment identifies principal two-sided ideals / Green J-classes of all binary relations on labeled n-set under relational composition. Actual offset1 first2 retained, not merely number of unlabeled graphs. Bounded orbit/semigroup/Burnside screen finds no index continuation. Asymptotic2^(n*n)/(n!)^2 is not an exact formula."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned comment identifies principal two-sided ideals / Green J-classes of all binary relations on labeled n-set under relational composition. Actual offset1 first2 retained, not merely number of unlabeled graphs. Bounded orbit/semigroup/Burnside screen finds no index continuation. Asymptotic2^(n*n)/(n!)^2 is not an exact formula.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned comment identifies principal two-sided ideals / Green J-classes of all binary relations on labeled n-set under relational composition. Actual offset1 first2 retained, not merely number of unlabeled graphs. Bounded orbit/semigroup/Burnside screen finds no index continuation. Asymptotic2^(n*n)/(n!)^2 is not an exact formula.",
+        "next_test": "Seek exact class/decomposition generating data then a coefficient-index kernel; no independent semigroup enumeration or novelty claim.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007903.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "02df3153399661b8a3d679845a325b02b7b78e42712277af715bbd23edeed0fe"
+        },
+        "source_references": [
+          "K. H. Kim, Boolean Matrix Theory and Applications, Marcel Decker Inc., 1982.",
+          "George Markowsky, 1991; Markowsky and Breen, 1993; Breen, 1995.",
+          "Jin Bai Kim, <a href=\"http://www.koreascience.or.kr/article/JAKO198311919478487.page\">Tables of D-classes in the semigroup Bn of the binary relations on a set X with n-elements</a>, Bull. Korean Math. Soc., Volume 20, Issue 1, 1983, pp. 9-13.",
+          "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Green%27s_relations\">Green's relations</a>",
+          "<a href=\"/index/Se#semigroups\">Index entries for sequences related to semigroups</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 19,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 2,
+    "bounded_unresolved": 17,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 84,
+    "literature_selection_audits_outstanding": 19,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
