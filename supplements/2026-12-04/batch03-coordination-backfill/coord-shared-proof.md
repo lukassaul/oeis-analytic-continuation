@@ -1,0 +1,9 @@
+# Conditional rational-tail handler
+
+The pinned jOEIS CoordinationSequence constructor defines Q(x)=product over the supplied PL entries of (1-x^PL[j]), and N(x) from the full supplied integer IT array. GeneratingFunctionSequence extracts ordinary coefficients; these arrays are numerator coefficients, NOT the sequence prefix. Each accession's structure code, crystallographic site, actual offset and first terms were checked against its official export. The code is a reproducible proposed GF source; graph-to-GF equality for every radius has not been audited here.
+
+Exact polynomial division N=qQ+r preserves q in full. All selected GFs have a nonzero polynomial quotient. A coefficient of q at index n changes that required value; it is not a polynomial in the index n. Do not add q(z) or discard this finite correction.
+
+For the proper rational part r/Q, write the exact partial-fraction identity sum c(lambda,j)/(1-lambda*x)^j, including repeated poles. Define R(z)=sum c(lambda,j)*product_{h=1}^{j-1}(z+h)/(j-1)!*exp(z Log(lambda)), with fixed principal logarithms, using the upper value i*pi for negative real lambda. This finite expression is entire and agrees with the proper-part coefficients for all nonnegative integers by the binomial-series identity. It is a conditional tail construction, not a verified full-accession continuation. All integer indices affected by q remain explicit in coord-evidence.json; no arbitrary finite interpolation is admitted. Even if a proper GF were encountered, the graph-to-GF proof gate would still need attention.
+
+Next: independently verify the periodic graph/site-to-GF identity, then seek a structural normalization accommodating q. This run does not prove an obstruction or uniqueness theorem, search for novelty, or independently enumerate crystallographic graph shells. F(i) for the full accession remains null.
