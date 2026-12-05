@@ -1,0 +1,50 @@
+{
+  "2842": {
+    "mathematical_class": "four-letter abelian-square-free words",
+    "note": "Pinned program resolves strongly asymmetric: words over {0,1,2,3} contain no adjacent equal-length blocks with the same letter multiplicities (abelian square). It fixes the last letter0 and multiplies by4 by alphabet symmetry, prepending letters and checking only newly introduced squares. Actual offset1, a1=4,a2=12; no empty term required. Constraint ranges over every block length, so fixed bounded-memory matrix spectra do not follow from the program. No full-index continuation found in bounded transform/recurrence triage.",
+    "next_test": "Extract multiscale return/word generating equations; test whether any convergent moment kernel can recover all word lengths. Check Fiala definition contents before a specialist claim.",
+    "candidate": null
+  },
+  "2608": {
+    "mathematical_class": "Gaussian harmonic theta coefficient / recursive Glaisher function",
+    "note": "Program resolves chi8(m)=1/4 sum_(j\u00b2+k\u00b2=m)(j+i*k)^8, chi8(0)=0. For output a(s), let n=2s+1: first sum over even k>=0 with k\u00b2<=4n+1 of (-1)^(k/2)*chi8(4n+1-k\u00b2)*(1 if k=0 else 2); add recursively -32*3*a(floor((n-2)/2)), +32*5*a(floor((n-6)/2)), -32*7*a(floor((n-12)/2)), ... whenever argument>=0; divide total by-32. Triangular j sequence2,6,12,... and alternating signs are preserved in code. Actual offset0, a0=33; eight representations of5 give chi8(5)=-1054 and first total-1056. Harmonic theta/GF-variable modularity is not coefficient-index continuation. No index kernel established in this bounded screen.",
+    "next_test": "Read Glaisher1907 section38(i) with harmonic-theta normalization, then test a Mellin/Dirichlet route while keeping coefficient index distinct from modular variable.",
+    "candidate": null
+  },
+  "6270": {
+    "mathematical_class": "cubic cotangent orbit differences with exceptional origin",
+    "note": "Pinned parent u0=1,u_(n+1)=u_n\u00b3+3u_n; output starts u0=1 then u_n-u_(n-1), n>=1. Actual offset0 first1,3,72. The conjugacy u(w)=2sinh(3^w*asinh(1/2)) solves the recurrence but its difference tail at0 is1-u(-1), not1; u(-1)>0. No arbitrary finite patch permitted. Primary continued-cotangent identification not audited.",
+    "next_test": "Check Shallit continued-cotangent normalization and derive a structural correction or admissible kernel that retains the exceptional n0.",
+    "candidate": "Entire tail u(z)-u(z-1), u(w)=2sinh(exp(w*log3)*asinh(1/2)); full-origin correction unresolved, no Fi."
+  },
+  "6272": {
+    "mathematical_class": "cubic cotangent orbit differences",
+    "note": "Pinned parent u0=2,u_(n+1)=u_n\u00b3+3u_n; subclass consumes u0 before first output, so a(n)=u_(n+1)-u_n at actual offset0. First12,2772 match. Triple-angle sinh gives u(w)=2sinh(3^w*asinh1), an entire conditional continuation. Identification of this orbit difference with the specified continued-cotangent denominator sequence still requires primary all-index proof, so no promotion based on code alone.",
+    "next_test": "Read Shallit1976 to establish denominator recurrence and actual offset, then apply triple-angle conjugacy with all initial terms.",
+    "candidate": "2sinh(exp((z+1)*log3)*asinh1)-2sinh(exp(z*log3)*asinh1), entire with real logs; conditional on denominator identity."
+  },
+  "6502": {
+    "mathematical_class": "Fibonacci-Eulerian triangle diagonal / conjectural rational GF",
+    "note": "Parent implementation supplies T(n,k)=0 for negative arguments,T(0,0)=1, otherwise (n-k+1)T(n-1,k-1)+kT(n-1,k)+T(n-2,k)-2T(n-2,k-1)+T(n-2,k-2). Subclass gives a(n)=T(n+2,n) at actual offset0, first1. Proposed rational GF in official export remains explicitly conjectural. Exact recurrence-prefix diagnostics do not prove that GF or the original polynomial identity.",
+    "next_test": "Derive a bivariate generating PDE from the displayed triangular recurrence and extract defect2 to prove or refute the proposed GF; retain offset0.",
+    "candidate": "Repeated-pole continuation of source conjectured rational GF, with denominator (x\u00b2+3x-1)(x\u00b2+2x-1)\u00b2(x\u00b2+x-1)\u00b3 and exact numerator retained in official source; all-index derivation deferred."
+  },
+  "6537": {
+    "mathematical_class": "Euclidean-expansion worst-case extremum",
+    "note": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006537 takes the numerator of this retained pair for length n+0. Actual offset1; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved.",
+    "next_test": "Verify extremal/tie convention against Erdos-Shallit/Keselj, derive structural record-length bounds or generating recurrence, then test an analytic index mechanism without replacing integer minima by ad hoc interpolation.",
+    "candidate": null
+  },
+  "6539": {
+    "mathematical_class": "Euclidean-expansion worst-case extremum",
+    "note": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006539 takes the numerator of this retained pair for length n+1. Actual offset0; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved.",
+    "next_test": "Verify extremal/tie convention against Erdos-Shallit/Keselj, derive structural record-length bounds or generating recurrence, then test an analytic index mechanism without replacing integer minima by ad hoc interpolation.",
+    "candidate": null
+  },
+  "6540": {
+    "mathematical_class": "Euclidean-expansion worst-case extremum",
+    "note": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006540 takes the denominator of this retained pair for length n+1. Actual offset0; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved.",
+    "next_test": "Verify extremal/tie convention against Erdos-Shallit/Keselj, derive structural record-length bounds or generating recurrence, then test an analytic index mechanism without replacing integer minima by ad hoc interpolation.",
+    "candidate": null
+  }
+}

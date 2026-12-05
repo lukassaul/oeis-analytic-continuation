@@ -1,0 +1,694 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-05",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A002608",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002608",
+        "sequence_identity": "Glaisher's function T(2n+1).",
+        "mathematical_class": "Gaussian harmonic theta coefficient / recursive Glaisher function",
+        "actual_offset": "0,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            33,
+            524,
+            -2322,
+            81912,
+            214181,
+            1182276,
+            3736614,
+            9972264
+          ],
+          "scope": "Program resolves chi8(m)=1/4 sum_(j\u00b2+k\u00b2=m)(j+i*k)^8, chi8(0)=0. For output a(s), let n=2s+1: first sum over even k>=0 with k\u00b2<=4n+1 of (-1)^(k/2)*chi8(4n+1-k\u00b2)*(1 if k=0 else 2); add recursively -32*3*a(floor((n-2)/2)), +32*5*a(floor((n-6)/2)), -32*7*a(floor((n-12)/2)), ... whenever argument>=0; divide total by-32. Triangular j sequence2,6,12,... and alternating signs are preserved in code. Actual offset0, a0=33; eight representations of5 give chi8(5)=-1054 and first total-1056. Harmonic theta/GF-variable modularity is not coefficient-index continuation. No index kernel established in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Program resolves chi8(m)=1/4 sum_(j\u00b2+k\u00b2=m)(j+i*k)^8, chi8(0)=0. For output a(s), let n=2s+1: first sum over even k>=0 with k\u00b2<=4n+1 of (-1)^(k/2)*chi8(4n+1-k\u00b2)*(1 if k=0 else 2); add recursively -32*3*a(floor((n-2)/2)), +32*5*a(floor((n-6)/2)), -32*7*a(floor((n-12)/2)), ... whenever argument>=0; divide total by-32. Triangular j sequence2,6,12,... and alternating signs are preserved in code. Actual offset0, a0=33; eight representations of5 give chi8(5)=-1054 and first total-1056. Harmonic theta/GF-variable modularity is not coefficient-index continuation. No index kernel established in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 6,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Program resolves chi8(m)=1/4 sum_(j\u00b2+k\u00b2=m)(j+i*k)^8, chi8(0)=0. For output a(s), let n=2s+1: first sum over even k>=0 with k\u00b2<=4n+1 of (-1)^(k/2)*chi8(4n+1-k\u00b2)*(1 if k=0 else 2); add recursively -32*3*a(floor((n-2)/2)), +32*5*a(floor((n-6)/2)), -32*7*a(floor((n-12)/2)), ... whenever argument>=0; divide total by-32. Triangular j sequence2,6,12,... and alternating signs are preserved in code. Actual offset0, a0=33; eight representations of5 give chi8(5)=-1054 and first total-1056. Harmonic theta/GF-variable modularity is not coefficient-index continuation. No index kernel established in this bounded screen.",
+        "next_test": "Read Glaisher1907 section38(i) with harmonic-theta normalization, then test a Mellin/Dirichlet route while keeping coefficient index distinct from modular variable.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002608.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "b7d19a9cb6c952c96c8046134b2adeb2dd0cb4185420a6c3c94b032d1ec35859"
+        },
+        "source_references": [
+          "J. W. L. Glaisher, On the representation of a number as sum of 18 squares, Quart. J. Math. 38 (1907), 289-351 (see p. 305). [The whole 1907 volume of The Quarterly Journal of Pure and Applied Mathematics, volume 38, is freely available from Google Books]",
+          "N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "<a href=\"/index/Ge#Glaisher\">Index entries for sequences mentioned by Glaisher</a>"
+        ],
+        "implementation_provenance": {
+          "name": "A002608",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a002/A002608.java",
+          "status": "retrieved",
+          "sha256": "b243cedf0222b9f291fc25ea9409739c072c74dfb4dbe20b6537338f8ee9ef77",
+          "seconds": 4.389119670000127
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+        "supporting_java_sources": [
+          "A006266",
+          "A006267",
+          "A259708",
+          "A006538",
+          "A002607"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A002842",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002842",
+        "sequence_identity": "Number of strongly asymmetric sequences of length n.",
+        "mathematical_class": "four-letter abelian-square-free words",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            4,
+            12,
+            36,
+            96,
+            264,
+            648,
+            1584,
+            3576
+          ],
+          "scope": "Pinned program resolves strongly asymmetric: words over {0,1,2,3} contain no adjacent equal-length blocks with the same letter multiplicities (abelian square). It fixes the last letter0 and multiplies by4 by alphabet symmetry, prepending letters and checking only newly introduced squares. Actual offset1, a1=4,a2=12; no empty term required. Constraint ranges over every block length, so fixed bounded-memory matrix spectra do not follow from the program. No full-index continuation found in bounded transform/recurrence triage."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned program resolves strongly asymmetric: words over {0,1,2,3} contain no adjacent equal-length blocks with the same letter multiplicities (abelian square). It fixes the last letter0 and multiplies by4 by alphabet symmetry, prepending letters and checking only newly introduced squares. Actual offset1, a1=4,a2=12; no empty term required. Constraint ranges over every block length, so fixed bounded-memory matrix spectra do not follow from the program. No full-index continuation found in bounded transform/recurrence triage.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 2,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned program resolves strongly asymmetric: words over {0,1,2,3} contain no adjacent equal-length blocks with the same letter multiplicities (abelian square). It fixes the last letter0 and multiplies by4 by alphabet symmetry, prepending letters and checking only newly introduced squares. Actual offset1, a1=4,a2=12; no empty term required. Constraint ranges over every block length, so fixed bounded-memory matrix spectra do not follow from the program. No full-index continuation found in bounded transform/recurrence triage.",
+        "next_test": "Extract multiscale return/word generating equations; test whether any convergent moment kernel can recover all word lengths. Check Fiala definition contents before a specialist claim.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002842.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a3e4c992096d41648c7568b5508a01eb3b6f9ceab885f866eb3eefd9cb517717"
+        },
+        "source_references": [
+          "N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Bert Dobbelaere, <a href=\"/A002842/b002842.txt\">Table of n, a(n) for n = 1..60</a> (terms 1..35 from Sean A. Irvine).",
+          "F. Fiala, <a href=\"https://doi.org/10.1090/S0025-5718-1971-0291113-6\">Strongly asymmetric sequences generated by four elements</a>, Math. Comp., 25 (1971), 155-162."
+        ],
+        "implementation_provenance": {
+          "name": "A002842",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a002/A002842.java",
+          "status": "retrieved",
+          "sha256": "808abc23e43d6a58b5b1a214197a0057a9beb4758b0ff414ddb2caca5bb52ef1",
+          "seconds": 3.262530556999991
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+        "supporting_java_sources": [
+          "A006266",
+          "A006267",
+          "A259708",
+          "A006538",
+          "A002607"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006270",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006270",
+        "sequence_identity": "Denominators of a continued fraction for (1 + sqrt(5))/2.",
+        "mathematical_class": "cubic cotangent orbit differences with exceptional origin",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            3,
+            72,
+            439128,
+            84722519069640072,
+            608130213374088941214747405817720857404971722895128
+          ],
+          "scope": "Pinned parent u0=1,u_(n+1)=u_n\u00b3+3u_n; output starts u0=1 then u_n-u_(n-1), n>=1. Actual offset0 first1,3,72. The conjugacy u(w)=2sinh(3^w*asinh(1/2)) solves the recurrence but its difference tail at0 is1-u(-1), not1; u(-1)>0. No arbitrary finite patch permitted. Primary continued-cotangent identification not audited."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Pinned parent u0=1,u_(n+1)=u_n\u00b3+3u_n; output starts u0=1 then u_n-u_(n-1), n>=1. Actual offset0 first1,3,72. The conjugacy u(w)=2sinh(3^w*asinh(1/2)) solves the recurrence but its difference tail at0 is1-u(-1), not1; u(-1)>0. No arbitrary finite patch permitted. Primary continued-cotangent identification not audited.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 4,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "Entire tail u(z)-u(z-1), u(w)=2sinh(exp(w*log3)*asinh(1/2)); full-origin correction unresolved, no Fi.",
+        "attempted_methods": "Pinned parent u0=1,u_(n+1)=u_n\u00b3+3u_n; output starts u0=1 then u_n-u_(n-1), n>=1. Actual offset0 first1,3,72. The conjugacy u(w)=2sinh(3^w*asinh(1/2)) solves the recurrence but its difference tail at0 is1-u(-1), not1; u(-1)>0. No arbitrary finite patch permitted. Primary continued-cotangent identification not audited.",
+        "next_test": "Check Shallit continued-cotangent normalization and derive a structural correction or admissible kernel that retains the exceptional n0.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006270.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "1428044dd5be14fe98e3653f4aaa1889a5d992c2e6df9ffbb7b65f1c80a0b8a2"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Jeffrey Shallit, <a href=\"http://archive.org/details/jresv80Bn2p285\">Predictable regular continued cotangent expansions</a>, J. Res. Nat. Bur. Standards Sect. B 80B (1976), no. 2, 285-290."
+        ],
+        "implementation_provenance": {
+          "name": "A006270",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006270.java",
+          "status": "retrieved",
+          "sha256": "0f66e351f8e18f4edbaae37e04e79aa9ae36729ef058cbd2b16582b70c8fe4ab",
+          "seconds": 2.7633786540000074
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+        "supporting_java_sources": [
+          "A006266",
+          "A006267",
+          "A259708",
+          "A006538",
+          "A002607"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006272",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006272",
+        "sequence_identity": "Denominators of a continued fraction for 1 + sqrt(2).",
+        "mathematical_class": "cubic cotangent orbit differences",
+        "actual_offset": "0,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            12,
+            2772,
+            21624369228,
+            10111847525912679844170507482772
+          ],
+          "scope": "Pinned parent u0=2,u_(n+1)=u_n\u00b3+3u_n; subclass consumes u0 before first output, so a(n)=u_(n+1)-u_n at actual offset0. First12,2772 match. Triple-angle sinh gives u(w)=2sinh(3^w*asinh1), an entire conditional continuation. Identification of this orbit difference with the specified continued-cotangent denominator sequence still requires primary all-index proof, so no promotion based on code alone."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Pinned parent u0=2,u_(n+1)=u_n\u00b3+3u_n; subclass consumes u0 before first output, so a(n)=u_(n+1)-u_n at actual offset0. First12,2772 match. Triple-angle sinh gives u(w)=2sinh(3^w*asinh1), an entire conditional continuation. Identification of this orbit difference with the specified continued-cotangent denominator sequence still requires primary all-index proof, so no promotion based on code alone.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 4,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "2sinh(exp((z+1)*log3)*asinh1)-2sinh(exp(z*log3)*asinh1), entire with real logs; conditional on denominator identity.",
+        "attempted_methods": "Pinned parent u0=2,u_(n+1)=u_n\u00b3+3u_n; subclass consumes u0 before first output, so a(n)=u_(n+1)-u_n at actual offset0. First12,2772 match. Triple-angle sinh gives u(w)=2sinh(3^w*asinh1), an entire conditional continuation. Identification of this orbit difference with the specified continued-cotangent denominator sequence still requires primary all-index proof, so no promotion based on code alone.",
+        "next_test": "Read Shallit1976 to establish denominator recurrence and actual offset, then apply triple-angle conjugacy with all initial terms.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006272.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "1c367039eeb76f3facb779b36184bb939c621b8bdd6f041c88da0396f954f982"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Jeffrey Shallit, <a href=\"http://archive.org/details/jresv80Bn2p285\">Predictable regular continued cotangent expansions</a>, J. Res. Nat. Bur. Standards Sect. B 80B (1976), no. 2, 285-290."
+        ],
+        "implementation_provenance": {
+          "name": "A006272",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006272.java",
+          "status": "retrieved",
+          "sha256": "d85d259cf745e0f872c01ad943a2aed1e0ba2df8b09092430c6ea865fa2b1d02",
+          "seconds": 2.7678636939999706
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+        "supporting_java_sources": [
+          "A006266",
+          "A006267",
+          "A259708",
+          "A006538",
+          "A002607"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006502",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006502",
+        "sequence_identity": "Related to Fibonacci numbers.",
+        "mathematical_class": "Fibonacci-Eulerian triangle diagonal / conjectural rational GF",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            3,
+            14,
+            60,
+            279,
+            1251,
+            5329,
+            21532
+          ],
+          "scope": "Parent implementation supplies T(n,k)=0 for negative arguments,T(0,0)=1, otherwise (n-k+1)T(n-1,k-1)+kT(n-1,k)+T(n-2,k)-2T(n-2,k-1)+T(n-2,k-2). Subclass gives a(n)=T(n+2,n) at actual offset0, first1. Proposed rational GF in official export remains explicitly conjectural. Exact recurrence-prefix diagnostics do not prove that GF or the original polynomial identity."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Parent implementation supplies T(n,k)=0 for negative arguments,T(0,0)=1, otherwise (n-k+1)T(n-1,k-1)+kT(n-1,k)+T(n-2,k)-2T(n-2,k-1)+T(n-2,k-2). Subclass gives a(n)=T(n+2,n) at actual offset0, first1. Proposed rational GF in official export remains explicitly conjectural. Exact recurrence-prefix diagnostics do not prove that GF or the original polynomial identity.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "Repeated-pole continuation of source conjectured rational GF, with denominator (x\u00b2+3x-1)(x\u00b2+2x-1)\u00b2(x\u00b2+x-1)\u00b3 and exact numerator retained in official source; all-index derivation deferred.",
+        "attempted_methods": "Parent implementation supplies T(n,k)=0 for negative arguments,T(0,0)=1, otherwise (n-k+1)T(n-1,k-1)+kT(n-1,k)+T(n-2,k)-2T(n-2,k-1)+T(n-2,k-2). Subclass gives a(n)=T(n+2,n) at actual offset0, first1. Proposed rational GF in official export remains explicitly conjectural. Exact recurrence-prefix diagnostics do not prove that GF or the original polynomial identity.",
+        "next_test": "Derive a bivariate generating PDE from the displayed triangular recurrence and extract defect2 to prove or refute the proposed GF; retain offset0.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006502.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a570255a2e2d73511ceea9f67bc08c6679938bb27417487178079fdb90ec46ca"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "L. Carlitz, <a href=\"/A006502/a006502.pdf\">Some polynomials related to Fibonacci and Eulerian numbers</a>, Fib. Quart., 16 (1978), 217. (Annotated scanned copy)",
+          "L. Carlitz, <a href=\"https://www.fq.math.ca/Scanned/16-3/carlitz1.pdf\">Some polynomials related to Fibonacci and Eulerian numbers</a>, Fib. Quart., 16 (1978), 216-226."
+        ],
+        "implementation_provenance": {
+          "name": "A006502",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006502.java",
+          "status": "retrieved",
+          "sha256": "40ce7ca86b769ff674cb717ac9f1a81b32a129eafb7a7cd73488e2a5d5de46d4",
+          "seconds": 2.785128474999965
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+        "supporting_java_sources": [
+          "A006266",
+          "A006267",
+          "A259708",
+          "A006538",
+          "A002607"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006537",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006537",
+        "sequence_identity": "Worst cases for Pierce expansions (numerators).",
+        "mathematical_class": "Euclidean-expansion worst-case extremum",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            12,
+            22,
+            30
+          ],
+          "scope": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006537 takes the numerator of this retained pair for length n+0. Actual offset1; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006537 takes the numerator of this retained pair for length n+0. Actual offset1; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006537 takes the numerator of this retained pair for length n+0. Actual offset1; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved.",
+        "next_test": "Verify extremal/tie convention against Erdos-Shallit/Keselj, derive structural record-length bounds or generating recurrence, then test an analytic index mechanism without replacing integer minima by ad hoc interpolation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006537.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "e5ab7c0cebdb7ed0276b28faafb594e2f5b04c6bec58e73abccf2e7fed8c19e7"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Hiroaki Yamanouchi, <a href=\"/A006537/b006537.txt\">Table of n, a(n) for n = 1..57</a>",
+          "P. Erd\u0151s and Jeffrey Shallit, <a href=\"http://archive.numdam.org/ARCHIVE/JTNB/JTNB_1991__3_1/JTNB_1991__3_1_43_0/JTNB_1991__3_1_43_0.pdf\">New bounds on the length of finite Pierce and Engel series</a>, Sem. Theor. Nombres Bordeaux (2) 3 (1991), no. 1, 43-53.",
+          "Vlado Keselj, <a href=\"http://www.cs.uwaterloo.ca/research/tr/1996/21/cs-96-21.pdf\">Length of finite Pierce series: theoretical analysis and numerical computations</a>, Dept. Computer Science, U Waterloo, CS-96-21, Sep 10 1996.",
+          "M. E. Mays, <a href=\"https://www.fq.math.ca/Scanned/25-3/mays.pdf\">Iterating the division algorithm</a>, Fib. Quart., 25 (1987), 204-213.",
+          "<a href=\"/index/El#Engel\">Index entries for sequences related to Engel expansions</a>"
+        ],
+        "implementation_provenance": {
+          "name": "A006537",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006537.java",
+          "status": "retrieved",
+          "sha256": "653620869f6748e74207bbc33ad8dba0eeaa804054e1e35a0688a94b936b8f3e",
+          "seconds": 2.7434035599999333
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+        "supporting_java_sources": [
+          "A006266",
+          "A006267",
+          "A259708",
+          "A006538",
+          "A002607"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006539",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006539",
+        "sequence_identity": "Numerators of worst case for Engel expansion.",
+        "mathematical_class": "Euclidean-expansion worst-case extremum",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            12,
+            18,
+            20
+          ],
+          "scope": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006539 takes the numerator of this retained pair for length n+1. Actual offset0; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006539 takes the numerator of this retained pair for length n+1. Actual offset0; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006539 takes the numerator of this retained pair for length n+1. Actual offset0; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved.",
+        "next_test": "Verify extremal/tie convention against Erdos-Shallit/Keselj, derive structural record-length bounds or generating recurrence, then test an analytic index mechanism without replacing integer minima by ad hoc interpolation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006539.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "367441299a52e53f72365848b99d31b49257310fde5901188f8b3fe89a800ed5"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "P. Erd\u0151s and Jeffrey Shallit, <a href=\"http://www.numdam.org/item?id=JTNB_1991__3_1_43_0\">New bounds on the length of finite Pierce and Engel series</a>, Sem. Theor. Nombres Bordeaux (2) 3 (1991), no. 1, 43-53.",
+          "<a href=\"/index/El#Engel\">Index entries for sequences related to Engel expansions</a>"
+        ],
+        "implementation_provenance": {
+          "name": "A006539",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006539.java",
+          "status": "retrieved",
+          "sha256": "5af72f6a27ece25a1d69f1521839eb3021c346368e311b98ceb0272f503fad52",
+          "seconds": 3.607066743000132
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+        "supporting_java_sources": [
+          "A006266",
+          "A006267",
+          "A259708",
+          "A006538",
+          "A002607"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006540",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006540",
+        "sequence_identity": "Denominators of worst case for Engel expansion.",
+        "mathematical_class": "Euclidean-expansion worst-case extremum",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            3,
+            5,
+            7,
+            7,
+            13,
+            19,
+            23
+          ],
+          "scope": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006540 takes the denominator of this retained pair for length n+1. Actual offset0; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006540 takes the denominator of this retained pair for length n+1. Actual offset0; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation resolves the extremum by ascending denominator a>=1 and k=1..a. For each fixed a, initialize P(0)=0 and sequentially set P(k)=1+P(v(a,k)), v=a mod k for Pierce, v=(-a) mod k for Engel. Track running record length L and its first-achieving k; for each L retain the first denominator a and the first k that reached L. A006540 takes the denominator of this retained pair for length n+1. Actual offset0; first1. These are length-indexed minimizers, not continuation of a fixed rational fraction. Mod/remainders and variable minima obstruct direct Gamma/Binet handlers; no index kernel found in bounded screen. Termination/existence for every length and equivalence to literature convention not newly proved.",
+        "next_test": "Verify extremal/tie convention against Erdos-Shallit/Keselj, derive structural record-length bounds or generating recurrence, then test an analytic index mechanism without replacing integer minima by ad hoc interpolation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006540.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "1e33064724be853180399dc25f1dcfd1ddb095c384c8e3119d60200df0ac0d41"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "P. Erd\u0151s and Jeffrey Shallit, <a href=\"http://www.numdam.org/item?id=JTNB_1991__3_1_43_0\">New bounds on the length of finite Pierce and Engel series</a>, Sem. Theor. Nombres Bordeaux (2) 3 (1991), no. 1, 43-53.",
+          "<a href=\"/index/El#Engel\">Index entries for sequences related to Engel expansions</a>"
+        ],
+        "implementation_provenance": {
+          "name": "A006540",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006540.java",
+          "status": "retrieved",
+          "sha256": "3e76884406ded2eeb343ac63a0625109c1119432a85a0ea307ad09ae270a9db8",
+          "seconds": 3.595194809999839
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+        "supporting_java_sources": [
+          "A006266",
+          "A006267",
+          "A259708",
+          "A006538",
+          "A002607"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 8,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 3,
+    "bounded_unresolved": 5,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 28,
+    "literature_selection_audits_outstanding": 8,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
