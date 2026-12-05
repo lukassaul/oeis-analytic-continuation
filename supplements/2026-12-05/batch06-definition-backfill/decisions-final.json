@@ -1,0 +1,8 @@
+{
+  "6628": {
+    "mathematical_class": "greedy additive partition / extremal subset-sum length",
+    "candidate": null,
+    "note": "Pinned implementation resolves the self-reference by increasing positive m. Let c(m)=max(1, maximum cardinality of a subset of distinct smaller positive integers, all having the same already-assigned c value, whose sum is m). Put m in S_(c(m)) and a(n)=min S_n. Actual offset1, first1,3,7; m1,2 get label1, m3=1+2 gets2, m4 gets1, m5=1+4 and m6=2+4 get2, m7=1+2+4 gets3. The label of the summands need not equal the resulting cardinality: retaining that distinction avoids a literal circular reading of the source sentence. Code uses only prior assignments. No fixed rational recurrence or natural index moment kernel found in bounded triage. Existence of every minimum and equality with the primary definition are not newly proved.",
+    "next_test": "Check Shapiro primary definition against this greedy maximum-cardinality rule; derive block endpoints or subset-sum generating relations that can support an analytic length-index kernel including actual n1."
+  }
+}

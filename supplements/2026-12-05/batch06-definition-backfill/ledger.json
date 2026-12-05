@@ -1,0 +1,101 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-05",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A006628",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006628",
+        "sequence_identity": "From a partition of the integers.",
+        "mathematical_class": "greedy additive partition / extremal subset-sum length",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            3,
+            7,
+            17,
+            31,
+            42,
+            54,
+            122
+          ],
+          "scope": "Pinned implementation resolves the self-reference by increasing positive m. Let c(m)=max(1, maximum cardinality of a subset of distinct smaller positive integers, all having the same already-assigned c value, whose sum is m). Put m in S_(c(m)) and a(n)=min S_n. Actual offset1, first1,3,7; m1,2 get label1, m3=1+2 gets2, m4 gets1, m5=1+4 and m6=2+4 get2, m7=1+2+4 gets3. The label of the summands need not equal the resulting cardinality: retaining that distinction avoids a literal circular reading of the source sentence. Code uses only prior assignments. No fixed rational recurrence or natural index moment kernel found in bounded triage. Existence of every minimum and equality with the primary definition are not newly proved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation resolves the self-reference by increasing positive m. Let c(m)=max(1, maximum cardinality of a subset of distinct smaller positive integers, all having the same already-assigned c value, whose sum is m). Put m in S_(c(m)) and a(n)=min S_n. Actual offset1, first1,3,7; m1,2 get label1, m3=1+2 gets2, m4 gets1, m5=1+4 and m6=2+4 get2, m7=1+2+4 gets3. The label of the summands need not equal the resulting cardinality: retaining that distinction avoids a literal circular reading of the source sentence. Code uses only prior assignments. No fixed rational recurrence or natural index moment kernel found in bounded triage. Existence of every minimum and equality with the primary definition are not newly proved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 3,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation resolves the self-reference by increasing positive m. Let c(m)=max(1, maximum cardinality of a subset of distinct smaller positive integers, all having the same already-assigned c value, whose sum is m). Put m in S_(c(m)) and a(n)=min S_n. Actual offset1, first1,3,7; m1,2 get label1, m3=1+2 gets2, m4 gets1, m5=1+4 and m6=2+4 get2, m7=1+2+4 gets3. The label of the summands need not equal the resulting cardinality: retaining that distinction avoids a literal circular reading of the source sentence. Code uses only prior assignments. No fixed rational recurrence or natural index moment kernel found in bounded triage. Existence of every minimum and equality with the primary definition are not newly proved.",
+        "next_test": "Check Shapiro primary definition against this greedy maximum-cardinality rule; derive block endpoints or subset-sum generating relations that can support an analytic length-index kernel including actual n1.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006628.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "289632fbf947e35147a3abd281cffd155a86a50b37ab41b595f654ec3a105249"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "H. N. Shapiro, <a href=\"https://doi.org/10.1007/BFb0062714\">A combinatorial problem in additive number theory</a>, pp. 265-282 of Number Theory Carbondale 1979, Lect. Notes Math. 751 (1982)."
+        ],
+        "implementation_provenance": {
+          "name": "A006628",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006628.java",
+          "status": "retrieved",
+          "sha256": "51985d9211a6726a8fe44da08380763dc9bdc31f266a463ec56ac74a36ecb1dc",
+          "seconds": 3.3197981839998647
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 1,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 1,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 3,
+    "literature_selection_audits_outstanding": 1,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}

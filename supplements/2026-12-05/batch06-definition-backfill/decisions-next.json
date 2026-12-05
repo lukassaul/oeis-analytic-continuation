@@ -1,0 +1,68 @@
+{
+  "8524": {
+    "mathematical_class": "periodic-lattice shortest-distance shells / lonsdaleite",
+    "note": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 4; actual offset0; a0=1 and a1=5, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.",
+    "next_test": "Derive an exact lattice-distance ball description or semilinear/Ehrhart shell GF including all required initials; then audit graph-model correspondence and analytic index kernel.",
+    "candidate": null
+  },
+  "8525": {
+    "mathematical_class": "periodic-lattice shortest-distance shells / lonsdaleite",
+    "note": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 5; actual offset0; a0=1 and a1=6, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.",
+    "next_test": "Derive an exact lattice-distance ball description or semilinear/Ehrhart shell GF including all required initials; then audit graph-model correspondence and analytic index kernel.",
+    "candidate": null
+  },
+  "8526": {
+    "mathematical_class": "periodic-lattice shortest-distance shells / lonsdaleite",
+    "note": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 6; actual offset0; a0=1 and a1=7, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.",
+    "next_test": "Derive an exact lattice-distance ball description or semilinear/Ehrhart shell GF including all required initials; then audit graph-model correspondence and analytic index kernel.",
+    "candidate": null
+  },
+  "6219": {
+    "mathematical_class": "permutation longest-decreasing-subsequence start statistic",
+    "note": "For a permutation pi of 1..n, let L be the greatest length of a strictly decreasing subsequence, and m the least first value of any length-L decreasing subsequence. Pinned implementation counts f(n,m), scanning left-to-right records as possible starts (a nonrecord could be extended left and cannot begin a longest subsequence). a(n)=f(n,3), actual offset3 and first3; first-index example matches the three permutations132,312,321. No fixed spectral or moment kernel supplied. Polynomial in a fixed permutation size is not continuation in n.",
+    "next_test": "Extract a bivariate insertion/RSK identity for f(n,m), distinguish least-start tie rule, and seek a convergent index kernel covering n>=3.",
+    "candidate": null
+  },
+  "6220": {
+    "mathematical_class": "permutation longest-decreasing-subsequence start statistic",
+    "note": "For a permutation pi of 1..n, let L be the greatest length of a strictly decreasing subsequence, and m the least first value of any length-L decreasing subsequence. Pinned implementation counts f(n,m), scanning left-to-right records as possible starts (a nonrecord could be extended left and cannot begin a longest subsequence). a(n)=f(n,n), actual offset1, first1. Variable-m diagonal differs from fixed column A006219. No complex-size formula established.",
+    "next_test": "Derive a recurrence or generating kernel for f(n,n) with initial condition f(1,1)=1; integer enumeration alone does not continue n.",
+    "candidate": null
+  },
+  "6258": {
+    "mathematical_class": "slow continued-fraction / Stern-Brocot approximation orbit",
+    "note": "Start alpha=e, matrixA=I and output (A10+A11)/(A00+A01)=1. At each subsequent step, if alpha<1 replace alpha by alpha/(1-alpha), A01+=A00,A11+=A10; otherwise alpha-=1,A00+=A01,A10+=A11. Output the reduced ratio (A10+A11)/(A00+A01). Exact branch-prefix diagnostics use rational lower/upper bounds for e, not floating floor tests. This resolves the choice among approximation algorithms; index counts every slow subtractive step, not ordinary continued-fraction convergents.  Take numerator; actual offset1 and first1. No Binet or fixed rational-GF all-index argument; nonlinear branch switches remain.",
+    "next_test": "Express block endpoints from the known continued-fraction pattern of e, then test a block-index Laplace/Perron kernel with all step-index initials; block-index continuation alone is insufficient.",
+    "candidate": null
+  },
+  "6259": {
+    "mathematical_class": "slow continued-fraction / Stern-Brocot approximation orbit",
+    "note": "Start alpha=e, matrixA=I and output (A10+A11)/(A00+A01)=1. At each subsequent step, if alpha<1 replace alpha by alpha/(1-alpha), A01+=A00,A11+=A10; otherwise alpha-=1,A00+=A01,A10+=A11. Output the reduced ratio (A10+A11)/(A00+A01). Exact branch-prefix diagnostics use rational lower/upper bounds for e, not floating floor tests. This resolves the choice among approximation algorithms; index counts every slow subtractive step, not ordinary continued-fraction convergents.  Take denominator; actual offset1 and first1. No Binet or fixed rational-GF all-index argument; nonlinear branch switches remain.",
+    "next_test": "Express block endpoints from the known continued-fraction pattern of e, then test a block-index Laplace/Perron kernel with all step-index initials; block-index continuation alone is insufficient.",
+    "candidate": null
+  },
+  "6479": {
+    "mathematical_class": "conjectural polynomial-weighted Fibonacci spectrum",
+    "note": "Actual offset0, first0. Implementation gives [F_(n+2)*(5n^2-23n+47)-F_(n+1)*(11n-28)-75]/25 with n starting0. This agrees with source conjectural rational GF and its prefix; source explicitly labels the GF conjectured, so neither program agreement nor Binet replacement proves the variance statistic.",
+    "next_test": "Prove the variance-statistic recurrence from the search decision tree, then apply fixed-log Binet including actual n0.",
+    "candidate": "Replace F_t by (phi^t-exp(i*pi*t)*phi^(-t))/sqrt(5) in the displayed implementation formula, phi=(1+sqrt5)/2. Entire candidate conditional on statistical identity."
+  },
+  "6481": {
+    "mathematical_class": "conjectural residue-Gamma binomial / polytope Euler characteristic",
+    "note": "Actual offset1. Source program uses internal t=n-1: a(n)=binomial(t,2floor(t/4)+1)+1, giving1,2,3,4,5. Definition-to-formula theorem not checked; source says numbers suggest. A residue-wise Gamma extension is possible but initial reciprocal-Gamma zeros and all-index geometric identity require audit.",
+    "next_test": "Check Hadwiger-Mani p346 with its dimension convention; prove formula for the defined polytope extremum before continuing residue sectors.",
+    "candidate": "For t=z-1 and r=0,1,2,3, K_r=(t-r)/2+1; combine Gamma(t+1)/(Gamma(K_r+1)Gamma(t-K_r+1))+1 with period4 Fourier selectors. Domain/initial regularity audit deferred."
+  },
+  "6482": {
+    "mathematical_class": "conjectural residue-Gamma binomial with exceptional initial terms",
+    "note": "Actual offset1, program internal t=n-1; required prefix1,1,0,2 is separately coded for t0..3. For t>=4 use binomial(t,t/2) -1 when t mod4 in{0,1} (floor t/2), otherwise binomial(t,floor(t/2)-1)-1. Source displayed unshifted formula and program use different nominal index; literal source formula is not promoted. Finite prefix cannot be patched arbitrarily.",
+    "next_test": "Resolve polytope dimension/index convention in primary theorem; compare every exceptional t0..3 with residue-Gamma limits and select a structural full-index normalization.",
+    "candidate": "Residue-Gamma continuation of the internal-t binomial tail only; exceptional t0..3 and actual n=t+1 shift unresolved."
+  },
+  "6493": {
+    "mathematical_class": "conjectural rational GF / generalized Lucas statistic",
+    "note": "Actual offset3, first1,0,6,7. Pinned GF (1-x)^3*(1-2x+2x^2)/(1-x-x^2)^5 is proper and has coefficient origin1; natural candidate requires coefficient index n-3, not n. Source Maple GF explicitly conjectured; jOEIS constant recurrence is implementation evidence, not a proof of generalized-Lucas combinatorial identity.",
+    "next_test": "Read Carlitz-Scoville definition and derive this denominator/numerator with shift n-3, then use repeated-pole Binet powers with fixed branches.",
+    "candidate": "Repeated-pole coefficient continuation R(z-3) of the displayed proper rational GF, conditional on all-index identity; no full Fi before proof."
+  }
+}
