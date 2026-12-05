@@ -1,0 +1,867 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-05",
+  "cohort": "New first-pass screens of previously pending supplemental definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A006219",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006219",
+        "sequence_identity": "From descending subsequences of permutations.",
+        "mathematical_class": "permutation longest-decreasing-subsequence start statistic",
+        "actual_offset": "3,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            3,
+            8,
+            25,
+            89,
+            357,
+            1602,
+            7959,
+            43127
+          ],
+          "scope": "For a permutation pi of 1..n, let L be the greatest length of a strictly decreasing subsequence, and m the least first value of any length-L decreasing subsequence. Pinned implementation counts f(n,m), scanning left-to-right records as possible starts (a nonrecord could be extended left and cannot begin a longest subsequence). a(n)=f(n,3), actual offset3 and first3; first-index example matches the three permutations132,312,321. No fixed spectral or moment kernel supplied. Polynomial in a fixed permutation size is not continuation in n."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "For a permutation pi of 1..n, let L be the greatest length of a strictly decreasing subsequence, and m the least first value of any length-L decreasing subsequence. Pinned implementation counts f(n,m), scanning left-to-right records as possible starts (a nonrecord could be extended left and cannot begin a longest subsequence). a(n)=f(n,3), actual offset3 and first3; first-index example matches the three permutations132,312,321. No fixed spectral or moment kernel supplied. Polynomial in a fixed permutation size is not continuation in n.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "For a permutation pi of 1..n, let L be the greatest length of a strictly decreasing subsequence, and m the least first value of any length-L decreasing subsequence. Pinned implementation counts f(n,m), scanning left-to-right records as possible starts (a nonrecord could be extended left and cannot begin a longest subsequence). a(n)=f(n,3), actual offset3 and first3; first-index example matches the three permutations132,312,321. No fixed spectral or moment kernel supplied. Polynomial in a fixed permutation size is not continuation in n.",
+        "next_test": "Extract a bivariate insertion/RSK identity for f(n,m), distinguish least-start tie rule, and seek a convergent index kernel covering n>=3.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006219.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "c0eb0bfd68f08deb89ed66c54fa293eb8f334627ba2515ab3f322f905264e8aa"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "S. Pilpel, <a href=\"https://doi.org/10.1016/0097-3165(90)90022-O\">Descending subsequences of random permutations</a>, J. Combin. Theory, A 53 (1990), 96-116."
+        ],
+        "implementation_provenance": {
+          "name": "A006219",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006219.java",
+          "status": "retrieved",
+          "sha256": "4624af3de4c5dfc0e75158149b0706aaa0df74cdd9cf4ccb3e6cb24d62da90bd",
+          "seconds": 3.0015092189998995
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006220",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006220",
+        "sequence_identity": "From descending subsequences of permutations.",
+        "mathematical_class": "permutation longest-decreasing-subsequence start statistic",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            3,
+            10,
+            45,
+            251,
+            1638,
+            12300
+          ],
+          "scope": "For a permutation pi of 1..n, let L be the greatest length of a strictly decreasing subsequence, and m the least first value of any length-L decreasing subsequence. Pinned implementation counts f(n,m), scanning left-to-right records as possible starts (a nonrecord could be extended left and cannot begin a longest subsequence). a(n)=f(n,n), actual offset1, first1. Variable-m diagonal differs from fixed column A006219. No complex-size formula established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "For a permutation pi of 1..n, let L be the greatest length of a strictly decreasing subsequence, and m the least first value of any length-L decreasing subsequence. Pinned implementation counts f(n,m), scanning left-to-right records as possible starts (a nonrecord could be extended left and cannot begin a longest subsequence). a(n)=f(n,n), actual offset1, first1. Variable-m diagonal differs from fixed column A006219. No complex-size formula established.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "For a permutation pi of 1..n, let L be the greatest length of a strictly decreasing subsequence, and m the least first value of any length-L decreasing subsequence. Pinned implementation counts f(n,m), scanning left-to-right records as possible starts (a nonrecord could be extended left and cannot begin a longest subsequence). a(n)=f(n,n), actual offset1, first1. Variable-m diagonal differs from fixed column A006219. No complex-size formula established.",
+        "next_test": "Derive a recurrence or generating kernel for f(n,n) with initial condition f(1,1)=1; integer enumeration alone does not continue n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006220.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "644c653eaff27750970808d20fc2850d16d6f332daffa9c3da859be4cb4fbfb0"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "S. Pilpel, <a href=\"https://doi.org/10.1016/0097-3165(90)90022-O\">Descending subsequences of random permutations</a>, J. Combin. Theory, A 53 (1990), 96-116."
+        ],
+        "implementation_provenance": {
+          "name": "A006220",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006220.java",
+          "status": "retrieved",
+          "sha256": "e2305c478a151a74e34274fa9c2c05bad67a29176dba676cc2c9a1d4c0ebe46f",
+          "seconds": 2.996806400999958
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006258",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006258",
+        "sequence_identity": "Numerators of approximations to e.",
+        "mathematical_class": "slow continued-fraction / Stern-Brocot approximation orbit",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            5,
+            8,
+            11,
+            19,
+            30
+          ],
+          "scope": "Start alpha=e, matrixA=I and output (A10+A11)/(A00+A01)=1. At each subsequent step, if alpha<1 replace alpha by alpha/(1-alpha), A01+=A00,A11+=A10; otherwise alpha-=1,A00+=A01,A10+=A11. Output the reduced ratio (A10+A11)/(A00+A01). Exact branch-prefix diagnostics use rational lower/upper bounds for e, not floating floor tests. This resolves the choice among approximation algorithms; index counts every slow subtractive step, not ordinary continued-fraction convergents.  Take numerator; actual offset1 and first1. No Binet or fixed rational-GF all-index argument; nonlinear branch switches remain."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Start alpha=e, matrixA=I and output (A10+A11)/(A00+A01)=1. At each subsequent step, if alpha<1 replace alpha by alpha/(1-alpha), A01+=A00,A11+=A10; otherwise alpha-=1,A00+=A01,A10+=A11. Output the reduced ratio (A10+A11)/(A00+A01). Exact branch-prefix diagnostics use rational lower/upper bounds for e, not floating floor tests. This resolves the choice among approximation algorithms; index counts every slow subtractive step, not ordinary continued-fraction convergents.  Take numerator; actual offset1 and first1. No Binet or fixed rational-GF all-index argument; nonlinear branch switches remain.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Start alpha=e, matrixA=I and output (A10+A11)/(A00+A01)=1. At each subsequent step, if alpha<1 replace alpha by alpha/(1-alpha), A01+=A00,A11+=A10; otherwise alpha-=1,A00+=A01,A10+=A11. Output the reduced ratio (A10+A11)/(A00+A01). Exact branch-prefix diagnostics use rational lower/upper bounds for e, not floating floor tests. This resolves the choice among approximation algorithms; index counts every slow subtractive step, not ordinary continued-fraction convergents.  Take numerator; actual offset1 and first1. No Binet or fixed rational-GF all-index argument; nonlinear branch switches remain.",
+        "next_test": "Express block endpoints from the known continued-fraction pattern of e, then test a block-index Laplace/Perron kernel with all step-index initials; block-index continuation alone is insufficient.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006258.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "b6818bb9f676df504ad13b6d749749322b86a9a5b838eaa428a348bb05ca488b"
+        },
+        "source_references": [
+          "R. L. Graham, D. E. Knuth and O. Patashnik, Concrete Mathematics. Addison-Wesley, Reading, MA, 1990, p. 122.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "name": "A006258",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006258.java",
+          "status": "retrieved",
+          "sha256": "4cfa02b243c7af0433c1ef9102992867fbd48bf9f9f71d9fb2045a606803dd53",
+          "seconds": 3.0014772399999856
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006259",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006259",
+        "sequence_identity": "Denominators of approximations to e.",
+        "mathematical_class": "slow continued-fraction / Stern-Brocot approximation orbit",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            2,
+            3,
+            4,
+            7,
+            11
+          ],
+          "scope": "Start alpha=e, matrixA=I and output (A10+A11)/(A00+A01)=1. At each subsequent step, if alpha<1 replace alpha by alpha/(1-alpha), A01+=A00,A11+=A10; otherwise alpha-=1,A00+=A01,A10+=A11. Output the reduced ratio (A10+A11)/(A00+A01). Exact branch-prefix diagnostics use rational lower/upper bounds for e, not floating floor tests. This resolves the choice among approximation algorithms; index counts every slow subtractive step, not ordinary continued-fraction convergents.  Take denominator; actual offset1 and first1. No Binet or fixed rational-GF all-index argument; nonlinear branch switches remain."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Start alpha=e, matrixA=I and output (A10+A11)/(A00+A01)=1. At each subsequent step, if alpha<1 replace alpha by alpha/(1-alpha), A01+=A00,A11+=A10; otherwise alpha-=1,A00+=A01,A10+=A11. Output the reduced ratio (A10+A11)/(A00+A01). Exact branch-prefix diagnostics use rational lower/upper bounds for e, not floating floor tests. This resolves the choice among approximation algorithms; index counts every slow subtractive step, not ordinary continued-fraction convergents.  Take denominator; actual offset1 and first1. No Binet or fixed rational-GF all-index argument; nonlinear branch switches remain.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Start alpha=e, matrixA=I and output (A10+A11)/(A00+A01)=1. At each subsequent step, if alpha<1 replace alpha by alpha/(1-alpha), A01+=A00,A11+=A10; otherwise alpha-=1,A00+=A01,A10+=A11. Output the reduced ratio (A10+A11)/(A00+A01). Exact branch-prefix diagnostics use rational lower/upper bounds for e, not floating floor tests. This resolves the choice among approximation algorithms; index counts every slow subtractive step, not ordinary continued-fraction convergents.  Take denominator; actual offset1 and first1. No Binet or fixed rational-GF all-index argument; nonlinear branch switches remain.",
+        "next_test": "Express block endpoints from the known continued-fraction pattern of e, then test a block-index Laplace/Perron kernel with all step-index initials; block-index continuation alone is insufficient.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006259.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "94f55cb4393380694a3da89430a666aff68d7e3a0ee887b6082defd0083ca7c4"
+        },
+        "source_references": [
+          "R. L. Graham, D. E. Knuth and O. Patashnik, Concrete Mathematics. Addison-Wesley, Reading, MA, 1990, p. 122.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "name": "A006259",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006259.java",
+          "status": "retrieved",
+          "sha256": "399ec61ea1c92dc082af12c04b922f515e9f79761d1da8230b3885b342f568dd",
+          "seconds": 2.7947575749999487
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006479",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006479",
+        "sequence_identity": "From variance of Fibonacci search.",
+        "mathematical_class": "conjectural polynomial-weighted Fibonacci spectrum",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            0,
+            1,
+            5,
+            18,
+            52,
+            134
+          ],
+          "scope": "Actual offset0, first0. Implementation gives [F_(n+2)*(5n^2-23n+47)-F_(n+1)*(11n-28)-75]/25 with n starting0. This agrees with source conjectural rational GF and its prefix; source explicitly labels the GF conjectured, so neither program agreement nor Binet replacement proves the variance statistic."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Actual offset0, first0. Implementation gives [F_(n+2)*(5n^2-23n+47)-F_(n+1)*(11n-28)-75]/25 with n starting0. This agrees with source conjectural rational GF and its prefix; source explicitly labels the GF conjectured, so neither program agreement nor Binet replacement proves the variance statistic.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "Replace F_t by (phi^t-exp(i*pi*t)*phi^(-t))/sqrt(5) in the displayed implementation formula, phi=(1+sqrt5)/2. Entire candidate conditional on statistical identity.",
+        "attempted_methods": "Actual offset0, first0. Implementation gives [F_(n+2)*(5n^2-23n+47)-F_(n+1)*(11n-28)-75]/25 with n starting0. This agrees with source conjectural rational GF and its prefix; source explicitly labels the GF conjectured, so neither program agreement nor Binet replacement proves the variance statistic.",
+        "next_test": "Prove the variance-statistic recurrence from the search decision tree, then apply fixed-log Binet including actual n0.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006479.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "ea380f911e736dc77b232c6cfeb892954dd0dc247dfc09b65dc5125fb82182bc"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "K. J. Overholt, <a href=\"https://doi.org/10.1007/BF01933527\">Efficiency of the Fibonacci search method</a>, Nordisk Tidskr. Informationsbehandling (BIT) 13 (1973), 92-96.",
+          "Simon Plouffe, <a href=\"https://arxiv.org/abs/0911.4975\">Approximations de s\u00e9ries g\u00e9n\u00e9ratrices et quelques conjectures</a>, Dissertation, Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al, 1992; arXiv:0911.4975 [math.NT], 2009.",
+          "Simon Plouffe, <a href=\"/A000051/a000051_2.pdf\">1031 Generating Functions</a>, Appendix to Thesis, Montreal, 1992",
+          "<a href=\"/index/Rec#order_07\">Index entries for linear recurrences with constant coefficients</a>, signature (4,-3,-5,5,3,-2,-1)."
+        ],
+        "implementation_provenance": {
+          "name": "A006479",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006479.java",
+          "status": "retrieved",
+          "sha256": "6fa4f9b3b7526f103a45181ee6734d3631ef34224b29b2d664d451ee708a36d3",
+          "seconds": 2.8863895099998444
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006481",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006481",
+        "sequence_identity": "Euler characteristics of polytopes.",
+        "mathematical_class": "conjectural residue-Gamma binomial / polytope Euler characteristic",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            11,
+            21,
+            36
+          ],
+          "scope": "Actual offset1. Source program uses internal t=n-1: a(n)=binomial(t,2floor(t/4)+1)+1, giving1,2,3,4,5. Definition-to-formula theorem not checked; source says numbers suggest. A residue-wise Gamma extension is possible but initial reciprocal-Gamma zeros and all-index geometric identity require audit."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Actual offset1. Source program uses internal t=n-1: a(n)=binomial(t,2floor(t/4)+1)+1, giving1,2,3,4,5. Definition-to-formula theorem not checked; source says numbers suggest. A residue-wise Gamma extension is possible but initial reciprocal-Gamma zeros and all-index geometric identity require audit.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "For t=z-1 and r=0,1,2,3, K_r=(t-r)/2+1; combine Gamma(t+1)/(Gamma(K_r+1)Gamma(t-K_r+1))+1 with period4 Fourier selectors. Domain/initial regularity audit deferred.",
+        "attempted_methods": "Actual offset1. Source program uses internal t=n-1: a(n)=binomial(t,2floor(t/4)+1)+1, giving1,2,3,4,5. Definition-to-formula theorem not checked; source says numbers suggest. A residue-wise Gamma extension is possible but initial reciprocal-Gamma zeros and all-index geometric identity require audit.",
+        "next_test": "Check Hadwiger-Mani p346 with its dimension convention; prove formula for the defined polytope extremum before continuing residue sectors.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006481.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "1fab318e5590fc59194ad3fdb1b53f67f24317d7ae9ab0817aca7bf6f7dd50bf"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Vincenzo Librandi, <a href=\"/A006481/b006481.txt\">Table of n, a(n) for n = 1..1000</a>",
+          "H. Hadwiger and P. Mani, <a href=\"https://doi.org/10.1016/0097-3165(74)90099-5\">On polyhedra with extremal Euler characteristic</a>, J. Combin. Theory, A 17 (1974), 345-349. See p. 346."
+        ],
+        "implementation_provenance": {
+          "name": "A006481",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006481.java",
+          "status": "retrieved",
+          "sha256": "757241770a93ae45efc4eec419b628151ae4b96c2677e4ae5a85434c753f06a0",
+          "seconds": 2.8540908269999363
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006482",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006482",
+        "sequence_identity": "Euler characteristics of polytopes.",
+        "mathematical_class": "conjectural residue-Gamma binomial with exceptional initial terms",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            0,
+            2,
+            5,
+            9,
+            14,
+            20
+          ],
+          "scope": "Actual offset1, program internal t=n-1; required prefix1,1,0,2 is separately coded for t0..3. For t>=4 use binomial(t,t/2) -1 when t mod4 in{0,1} (floor t/2), otherwise binomial(t,floor(t/2)-1)-1. Source displayed unshifted formula and program use different nominal index; literal source formula is not promoted. Finite prefix cannot be patched arbitrarily."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Actual offset1, program internal t=n-1; required prefix1,1,0,2 is separately coded for t0..3. For t>=4 use binomial(t,t/2) -1 when t mod4 in{0,1} (floor t/2), otherwise binomial(t,floor(t/2)-1)-1. Source displayed unshifted formula and program use different nominal index; literal source formula is not promoted. Finite prefix cannot be patched arbitrarily.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "Residue-Gamma continuation of the internal-t binomial tail only; exceptional t0..3 and actual n=t+1 shift unresolved.",
+        "attempted_methods": "Actual offset1, program internal t=n-1; required prefix1,1,0,2 is separately coded for t0..3. For t>=4 use binomial(t,t/2) -1 when t mod4 in{0,1} (floor t/2), otherwise binomial(t,floor(t/2)-1)-1. Source displayed unshifted formula and program use different nominal index; literal source formula is not promoted. Finite prefix cannot be patched arbitrarily.",
+        "next_test": "Resolve polytope dimension/index convention in primary theorem; compare every exceptional t0..3 with residue-Gamma limits and select a structural full-index normalization.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006482.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "8c5095de2ba029732fde3e1a1ccf397c8dce865b9fca2d6b8777ea66eaef3dc4"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "H. Hadwiger and P. Mani, <a href=\"https://doi.org/10.1016/0097-3165(74)90099-5\">On polyhedra with extremal Euler characteristic</a>, J. Combin. Theory, A 17 (1974), 345-349."
+        ],
+        "implementation_provenance": {
+          "name": "A006482",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006482.java",
+          "status": "retrieved",
+          "sha256": "e1243e6a44dda9d4eca82086fa999aa6db054487bc919066d9422ed2ec9a1004",
+          "seconds": 2.836901616999967
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006493",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006493",
+        "sequence_identity": "Generalized Lucas numbers.",
+        "mathematical_class": "conjectural rational GF / generalized Lucas statistic",
+        "actual_offset": "3,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            0,
+            6,
+            7,
+            28,
+            54,
+            135,
+            286
+          ],
+          "scope": "Actual offset3, first1,0,6,7. Pinned GF (1-x)^3*(1-2x+2x^2)/(1-x-x^2)^5 is proper and has coefficient origin1; natural candidate requires coefficient index n-3, not n. Source Maple GF explicitly conjectured; jOEIS constant recurrence is implementation evidence, not a proof of generalized-Lucas combinatorial identity."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "Actual offset3, first1,0,6,7. Pinned GF (1-x)^3*(1-2x+2x^2)/(1-x-x^2)^5 is proper and has coefficient origin1; natural candidate requires coefficient index n-3, not n. Source Maple GF explicitly conjectured; jOEIS constant recurrence is implementation evidence, not a proof of generalized-Lucas combinatorial identity.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "Repeated-pole coefficient continuation R(z-3) of the displayed proper rational GF, conditional on all-index identity; no full Fi before proof.",
+        "attempted_methods": "Actual offset3, first1,0,6,7. Pinned GF (1-x)^3*(1-2x+2x^2)/(1-x-x^2)^5 is proper and has coefficient origin1; natural candidate requires coefficient index n-3, not n. Source Maple GF explicitly conjectured; jOEIS constant recurrence is implementation evidence, not a proof of generalized-Lucas combinatorial identity.",
+        "next_test": "Read Carlitz-Scoville definition and derive this denominator/numerator with shift n-3, then use repeated-pole Binet powers with fixed branches.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006493.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "46ca01d0b67618bb5f3f8288031f1b419a73dbd788609fdca3b0ec0117933199"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "L. Carlitz and R. Scoville, <a href=\"https://www.fq.math.ca/Scanned/15-3/carlitz1.pdf\">Zero-one sequences and Fibonacci numbers</a>, Fibonacci Quarterly, 15 (1977), 246-254.",
+          "Simon Plouffe, <a href=\"https://arxiv.org/abs/0911.4975\">Approximations de s\u00e9ries g\u00e9n\u00e9ratrices et quelques conjectures</a>, Dissertation, Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al, 1992; arXiv:0911.4975 [math.NT], 2009.",
+          "Simon Plouffe, <a href=\"/A000051/a000051_2.pdf\">1031 Generating Functions</a>, Appendix to Thesis, Montreal, 1992"
+        ],
+        "implementation_provenance": {
+          "name": "A006493",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006493.java",
+          "status": "retrieved",
+          "sha256": "2fc82f74e6a95a0ef64f247c36d18d72ba36abff3bfff2e54a6a51e76ea32d3c",
+          "seconds": 2.8271262690000185
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008524",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008524",
+        "sequence_identity": "Coordination sequence for 4-dimensional lonsdaleite (or wurtzite).",
+        "mathematical_class": "periodic-lattice shortest-distance shells / lonsdaleite",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            5,
+            20,
+            53,
+            116,
+            213,
+            360,
+            561
+          ],
+          "scope": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 4; actual offset0; a0=1 and a1=5, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 4; actual offset0; a0=1 and a1=5, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 2,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 4; actual offset0; a0=1 and a1=5, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.",
+        "next_test": "Derive an exact lattice-distance ball description or semilinear/Ehrhart shell GF including all required initials; then audit graph-model correspondence and analytic index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008524.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d4a6d002126d269b7e76acf42e7703e438659d7cf5f256119f9760459f62069b"
+        },
+        "source_references": [
+          "M. O'Keeffe, N-dimensional diamond, sodalite and rare sphere packings, Acta Cryst., A 47 (1991), 749-753.",
+          "M. O'Keeffe, <a href=\"https://doi.org/10.1107/S0108767391006633\">N-dimensional diamond, sodalite and rare sphere packings</a>, Acta Cryst., A 47 (1991), 749-753."
+        ],
+        "implementation_provenance": {
+          "name": "A008524",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a008/A008524.java",
+          "status": "retrieved",
+          "sha256": "18a2ed6e92570776edfa916e1f2d46a9c74674cc8f52bee099448098b027dccb",
+          "seconds": 3.3824678980000726
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008525",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008525",
+        "sequence_identity": "Coordination sequence for 5-dimensional lonsdaleite.",
+        "mathematical_class": "periodic-lattice shortest-distance shells / lonsdaleite",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            6,
+            30,
+            96,
+            252,
+            546,
+            1070,
+            1901
+          ],
+          "scope": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 5; actual offset0; a0=1 and a1=6, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 5; actual offset0; a0=1 and a1=6, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 2,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 5; actual offset0; a0=1 and a1=6, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.",
+        "next_test": "Derive an exact lattice-distance ball description or semilinear/Ehrhart shell GF including all required initials; then audit graph-model correspondence and analytic index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008525.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d317703ed1fec90173fc50081dd1dd57fa8bcaac79b85dbdf966a7c9a7df8b56"
+        },
+        "source_references": [
+          "M. O'Keeffe, N-dimensional diamond, sodalite and rare sphere packings, Acta Cryst., A 47 (1991), 749-753.",
+          "M. O'Keeffe, <a href=\"https://doi.org/10.1107/S0108767391006633\">N-dimensional diamond, sodalite and rare sphere packings</a>, Acta Cryst., A 47 (1991), 749-753."
+        ],
+        "implementation_provenance": {
+          "name": "A008525",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a008/A008525.java",
+          "status": "retrieved",
+          "sha256": "1dbe31f40851d77ad896270fe982727c2762fc61c57e2fba0d6a4d0fb1bea3c8",
+          "seconds": 3.379013666999981
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008526",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008526",
+        "sequence_identity": "Coordination sequence for 6-dimensional lonsdaleite.",
+        "mathematical_class": "periodic-lattice shortest-distance shells / lonsdaleite",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            7,
+            42,
+            157,
+            482,
+            1207,
+            2702,
+            5417
+          ],
+          "scope": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 6; actual offset0; a0=1 and a1=7, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 6; actual offset0; a0=1 and a1=7, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 2,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited. Dimension 6; actual offset0; a0=1 and a1=7, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.",
+        "next_test": "Derive an exact lattice-distance ball description or semilinear/Ehrhart shell GF including all required initials; then audit graph-model correspondence and analytic index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008526.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d496556e0647f955ee07928f8f3bf7cef98e56e8f67f69e5a9da75c873781541"
+        },
+        "source_references": [
+          "M. O'Keeffe, N-dimensional diamond, sodalite and rare sphere packings, Acta Cryst., A 47 (1991), 749-753.",
+          "M. O'Keeffe, <a href=\"https://doi.org/10.1107/S0108767391006633\">N-dimensional diamond, sodalite and rare sphere packings</a>, Acta Cryst., A 47 (1991), 749-753."
+        ],
+        "implementation_provenance": {
+          "name": "A008526",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a008/A008526.java",
+          "status": "retrieved",
+          "sha256": "0524ba18b95b8bfef47b7ac9f860561452526b96db52e238b6642fe7fbaef9fb",
+          "seconds": 3.3854062919999706
+        },
+        "implementation_commit": "99286179ae5dddb69cc2c6418f770e66da092bd3"
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 11,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 4,
+    "bounded_unresolved": 7,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 66,
+    "literature_selection_audits_outstanding": 11,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}

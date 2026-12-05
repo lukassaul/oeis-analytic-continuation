@@ -1,0 +1,51 @@
+from pathlib import Path
+import json,hashlib,shutil,subprocess,math
+from fractions import Fraction as Q
+R=Path(__file__).parent
+inp=json.load(open(R/'inputs.json'));inp['pointer']=json.load(open(R/'batch03-coordination-backfill/resume.json'));(R/'inputs.json').write_text(json.dumps(inp,indent=2)+'\n')
+dec={}
+def add(n,cls,note,test,cand=None):dec[str(n)]=dict(mathematical_class=cls,note=note,next_test=test,candidate=cand)
+rule='Vertices (c,b) in Z^d times {0,1,2,3}, start (0,0); write u=sum(e_j,j=0..d-2), v=e_(d-1). Basis0 has neighbor (c,2), and (c+u-e_j,1) for j<d-1 plus (c+u,1); basis1 has (c,3), (c-u+e_j,0), (c-u,0). Basis2 has (c,0), (c+u+v-e_j,3), (c+u+v,3); basis3 has (c,1), (c-u-v+e_j,2), (c-u-v,2). Shells count new distinct vertices at shortest distance, not walks. This is the precise pinned implementation; its equivalence to the crystallographic construction is not independently audited.'
+for n,d in [(8524,4),(8525,5),(8526,6)]:add(n,'periodic-lattice shortest-distance shells / lonsdaleite',rule+f' Dimension {d}; actual offset0; a0=1 and a1={d+1}, missing first-neighbor term restored in source2020. Distinct immediate neighbors verify a1; no BFS enumeration. Finite-matrix powers count walks and do not yield shell continuation. No closed index kernel found in this bounded structural screen.','Derive an exact lattice-distance ball description or semilinear/Ehrhart shell GF including all required initials; then audit graph-model correspondence and analytic index kernel.')
+stat='For a permutation pi of 1..n, let L be the greatest length of a strictly decreasing subsequence, and m the least first value of any length-L decreasing subsequence. Pinned implementation counts f(n,m), scanning left-to-right records as possible starts (a nonrecord could be extended left and cannot begin a longest subsequence). '
+add(6219,'permutation longest-decreasing-subsequence start statistic',stat+'a(n)=f(n,3), actual offset3 and first3; first-index example matches the three permutations132,312,321. No fixed spectral or moment kernel supplied. Polynomial in a fixed permutation size is not continuation in n.','Extract a bivariate insertion/RSK identity for f(n,m), distinguish least-start tie rule, and seek a convergent index kernel covering n>=3.')
+add(6220,'permutation longest-decreasing-subsequence start statistic',stat+'a(n)=f(n,n), actual offset1, first1. Variable-m diagonal differs from fixed column A006219. No complex-size formula established.','Derive a recurrence or generating kernel for f(n,n) with initial condition f(1,1)=1; integer enumeration alone does not continue n.')
+ealg='Start alpha=e, matrixA=I and output (A10+A11)/(A00+A01)=1. At each subsequent step, if alpha<1 replace alpha by alpha/(1-alpha), A01+=A00,A11+=A10; otherwise alpha-=1,A00+=A01,A10+=A11. Output the reduced ratio (A10+A11)/(A00+A01). Exact branch-prefix diagnostics use rational lower/upper bounds for e, not floating floor tests. This resolves the choice among approximation algorithms; index counts every slow subtractive step, not ordinary continued-fraction convergents. '
+for n,part in [(6258,'numerator'),(6259,'denominator')]:add(n,'slow continued-fraction / Stern-Brocot approximation orbit',ealg+f' Take {part}; actual offset1 and first1. No Binet or fixed rational-GF all-index argument; nonlinear branch switches remain.','Express block endpoints from the known continued-fraction pattern of e, then test a block-index Laplace/Perron kernel with all step-index initials; block-index continuation alone is insufficient.')
+add(6479,'conjectural polynomial-weighted Fibonacci spectrum','Actual offset0, first0. Implementation gives [F_(n+2)*(5n^2-23n+47)-F_(n+1)*(11n-28)-75]/25 with n starting0. This agrees with source conjectural rational GF and its prefix; source explicitly labels the GF conjectured, so neither program agreement nor Binet replacement proves the variance statistic.','Prove the variance-statistic recurrence from the search decision tree, then apply fixed-log Binet including actual n0.', 'Replace F_t by (phi^t-exp(i*pi*t)*phi^(-t))/sqrt(5) in the displayed implementation formula, phi=(1+sqrt5)/2. Entire candidate conditional on statistical identity.')
+add(6481,'conjectural residue-Gamma binomial / polytope Euler characteristic','Actual offset1. Source program uses internal t=n-1: a(n)=binomial(t,2floor(t/4)+1)+1, giving1,2,3,4,5. Definition-to-formula theorem not checked; source says numbers suggest. A residue-wise Gamma extension is possible but initial reciprocal-Gamma zeros and all-index geometric identity require audit.','Check Hadwiger-Mani p346 with its dimension convention; prove formula for the defined polytope extremum before continuing residue sectors.', 'For t=z-1 and r=0,1,2,3, K_r=(t-r)/2+1; combine Gamma(t+1)/(Gamma(K_r+1)Gamma(t-K_r+1))+1 with period4 Fourier selectors. Domain/initial regularity audit deferred.')
+add(6482,'conjectural residue-Gamma binomial with exceptional initial terms','Actual offset1, program internal t=n-1; required prefix1,1,0,2 is separately coded for t0..3. For t>=4 use binomial(t,t/2) -1 when t mod4 in{0,1} (floor t/2), otherwise binomial(t,floor(t/2)-1)-1. Source displayed unshifted formula and program use different nominal index; literal source formula is not promoted. Finite prefix cannot be patched arbitrarily.','Resolve polytope dimension/index convention in primary theorem; compare every exceptional t0..3 with residue-Gamma limits and select a structural full-index normalization.', 'Residue-Gamma continuation of the internal-t binomial tail only; exceptional t0..3 and actual n=t+1 shift unresolved.')
+add(6493,'conjectural rational GF / generalized Lucas statistic','Actual offset3, first1,0,6,7. Pinned GF (1-x)^3*(1-2x+2x^2)/(1-x-x^2)^5 is proper and has coefficient origin1; natural candidate requires coefficient index n-3, not n. Source Maple GF explicitly conjectured; jOEIS constant recurrence is implementation evidence, not a proof of generalized-Lucas combinatorial identity.','Read Carlitz-Scoville definition and derive this denominator/numerator with shift n-3, then use repeated-pole Binet powers with fixed branches.', 'Repeated-pole coefficient continuation R(z-3) of the displayed proper rational GF, conditional on all-index identity; no full Fi before proof.')
+(R/'decisions-next.json').write_text(json.dumps(dec,indent=2)+'\n')
+diag=json.load(open(R/'diagnostics.json'))
+def test(n,indices,actual,expect,scope):
+ assert actual==expect,(n,actual,expect)
+ diag['tests'].append(dict(oeis=f'A{n:06}',indices=indices,actual=list(map(str,actual)),expected=expect,match=True,scope=scope))
+def terms(n):
+ raw=(R/'sources'/f'A{n:06}.seq').read_text();return [int(x) for l in raw.splitlines() if l[:2] in ['%S','%T','%U'] for x in l[11:].split(',') if x.strip()]
+for n,d in [(8524,4),(8525,5),(8526,6)]:test(n,[0,1],[1,d+1],terms(n)[:2],'Immediate distinct-neighbor diagnostic, no higher BFS enumeration')
+# Certified rational enclosure of e and monotone fractional-linear branches.
+lo=sum((Q(1,math.factorial(k)) for k in range(25)),Q(0));hi=lo+Q(1,24*math.factorial(24));A=[1,0,0,1];nums=[];dens=[]
+for i in range(12):
+ if i:
+  if hi<1:lo,hi=lo/(1-lo),hi/(1-hi);A[1]+=A[0];A[3]+=A[2]
+  else:assert lo>1;lo-=1;hi-=1;A[0]+=A[1];A[2]+=A[3]
+ f=Q(A[2]+A[3],A[0]+A[1]);nums.append(f.numerator);dens.append(f.denominator)
+for n,vals in [(6258,nums),(6259,dens)]:test(n,list(range(1,13)),vals,terms(n)[:12],'Exact rational enclosure certifies each e-orbit branch; finite diagnostics not continuation proof')
+fib=[0,1]
+for i in range(31):fib.append(sum(fib[-2:]))
+vals=[(fib[n+2]*(5*n*n-23*n+47)-fib[n+1]*(11*n-28)-75)//25 for n in range(12)];test(6479,list(range(12)),vals,terms(6479)[:12],'Conjectural program formula indexing only, not variance enumeration')
+vals=[(math.comb(t,2*(t//4)+1) if 2*(t//4)+1<=t else 0)+1 for t in range(12)];test(6481,list(range(1,13)),vals,terms(6481)[:12],'Source program shift n-1 diagnostic; not geometric theorem')
+vals=[1,1,0,2]+[math.comb(t,t//2 if t%4<=1 else t//2-1)-1 for t in range(4,12)];test(6482,list(range(1,13)),vals,terms(6482)[:12],'Source program exceptions/shift diagnostic, not geometric theorem')
+(R/'diagnostics.json').write_text(json.dumps(diag,indent=2)+'\n')
+(R/'lonsdaleite-definition.md').write_text('# Periodic lonsdaleite graph supplied by pinned implementation\n\n'+rule+'\n\nDimensions4,5,6 correspond to A008524,A008525,A008526. Actual origin and inserted first-neighbor terms checked. Published graph correspondence and all-index shell/continuation theorem remain deferred. A finite basis does not turn shortest-distance shells into adjacency-power counts.\n')
+subprocess.run(['python',str(R/'build.py'),'decisions-next.json','batch04-definition-backfill'],check=True)
+D=R/'batch04-definition-backfill';(D/'java').mkdir(exist_ok=True)
+for n in dec:shutil.copyfile(R/'java'/f'A{int(n):06}.java',D/'java'/f'A{int(n):06}.java')
+for f in ['prepare-next.py','lonsdaleite-definition.md','java-other-retrieval.json']:shutil.copyfile(R/f,D/f)
+lookup={x['name']:x for f in ['java-retrieval.json','java-other-retrieval.json'] for x in json.load(open(R/f))['files']};led=json.load(open(D/'ledger.json'))
+for e in led['entries']:e['research_record']['implementation_provenance']=lookup[e['oeis']];e['research_record']['implementation_commit']='99286179ae5dddb69cc2c6418f770e66da092bd3'
+(D/'ledger.json').write_text(json.dumps(led,indent=2)+'\n');p=json.load(open(D/'resume.json'));p['ledger_sha256']=hashlib.sha256((D/'ledger.json').read_bytes()).hexdigest();(D/'resume.json').write_text(json.dumps(p,indent=2)+'\n');(D/'java-checksums.json').write_text(json.dumps({f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in (D/'java').glob('*')},indent=2)+'\n')
+elems=[dict(path='supplements/2026-12-05/'+D.name+'/'+str(f.relative_to(D)),mode='100644',type='blob',content=f.read_text()) for f in D.rglob('*') if f.is_file()];elems.append(dict(path='supplements/resume.json',mode='100644',type='blob',content=(D/'resume.json').read_text()))
+def blob(s):b=s.encode();return hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+(R/'bundle.json').write_text(json.dumps(dict(tree_elements=elems,expected_blobs={e['path']:blob(e['content']) for e in elems})))
