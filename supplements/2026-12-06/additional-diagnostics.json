@@ -1,0 +1,250 @@
+{
+  "tests": [
+    {
+      "oeis": "A003633",
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actual": [
+        "1",
+        "-1",
+        "1",
+        "4",
+        "-38",
+        "-78",
+        "5246",
+        "-11680",
+        "-2066056",
+        "22308440",
+        "1898577048",
+        "-48769559680"
+      ],
+      "expected": [
+        1,
+        -1,
+        1,
+        4,
+        -38,
+        -78,
+        5246,
+        -11680,
+        -2066056,
+        22308440,
+        1898577048,
+        -48769559680
+      ],
+      "match": true,
+      "scope": "Exact signed Stirling recurrence confirms scaling; printed EGF constant2 still conflicts with linear2x"
+    },
+    {
+      "oeis": "A008993",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "actual": [
+        "1",
+        "-1",
+        "-1",
+        "-53",
+        "-191",
+        "-20353",
+        "-16080599",
+        "-2454263",
+        "-1929502811"
+      ],
+      "expected": [
+        1,
+        -1,
+        -1,
+        -53,
+        -191,
+        -20353,
+        -16080599,
+        -2454263,
+        -1929502811
+      ],
+      "match": true,
+      "scope": "Exact rational normalized-sinc coefficient numerator/denominator diagnostic, not complex-index proof"
+    },
+    {
+      "oeis": "A008994",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "actual": [
+        "1",
+        "18",
+        "3240",
+        "1224720",
+        "62985600",
+        "87298041600",
+        "857965152844800",
+        "1575854362368000",
+        "14540529421135872000"
+      ],
+      "expected": [
+        1,
+        18,
+        3240,
+        1224720,
+        62985600,
+        87298041600,
+        857965152844800,
+        1575854362368000,
+        14540529421135872000
+      ],
+      "match": true,
+      "scope": "Exact rational normalized-sinc coefficient numerator/denominator diagnostic, not complex-index proof"
+    },
+    {
+      "oeis": "A008961",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "actual": [
+        "1",
+        "-1",
+        "-23",
+        "-947",
+        "-1733",
+        "-21781",
+        "-43311113",
+        "-2723179"
+      ],
+      "expected": [
+        1,
+        -1,
+        -23,
+        -947,
+        -1733,
+        -21781,
+        -43311113,
+        -2723179
+      ],
+      "match": true,
+      "scope": "Exact source program x-prefactor numerator diagnostic; no all-index equivalence to2x claimed"
+    },
+    {
+      "oeis": "A008308",
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "actual": [
+        "1",
+        "1",
+        "2",
+        "1",
+        "8",
+        "1",
+        "16",
+        "20",
+        "1",
+        "136",
+        "40",
+        "1",
+        "272",
+        "616",
+        "70",
+        "1"
+      ],
+      "expected": [
+        1,
+        1,
+        2,
+        1,
+        8,
+        1,
+        16,
+        20,
+        1,
+        136,
+        40,
+        1,
+        272,
+        616,
+        70,
+        1
+      ],
+      "match": true,
+      "scope": "Exact parent tangent recurrence and zero-suppression indexing"
+    },
+    {
+      "oeis": "A006900",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "actual": [
+        "1",
+        "0",
+        "1",
+        "-1",
+        "3"
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        -1,
+        3
+      ],
+      "match": true,
+      "scope": "EGF-log normalization/one-step shift diagnostic, not an all-index combinatorial theorem"
+    }
+  ],
+  "exact_small_comparisons": 59,
+  "mismatches": [],
+  "scope": "Finite exact source-indexing diagnostics only; no independent enumeration, new screens or proof audits."
+}

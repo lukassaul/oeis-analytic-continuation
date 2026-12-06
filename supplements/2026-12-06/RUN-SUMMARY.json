@@ -1,0 +1,195 @@
+{
+  "run_date": "2026-12-06",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "cohort": "New first-pass screens of previously pending definitions; not older deep reviews",
+  "counts": {
+    "first_pass_screens": 96,
+    "verified_positives": 1,
+    "rigorous": 1,
+    "candidates": 4,
+    "bounded_unresolved": 91,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 62,
+    "literature_selection_audits_outstanding": 96,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "additional_exact_small_diagnostics": 59,
+  "total_exact_small_indexing_comparisons": 121,
+  "verified_positive_ids": [
+    "A008552"
+  ],
+  "verified_positive_proof": "Fixed7x7 margin count is Ehrhart polynomial degree36. Finite Newton coefficient-extraction formula is entire, all-index proof and actualn0=1,n1=5040 verified. Expanded coefficients/Fi numerical evaluation deferred.",
+  "new_ranked_or_manuscript_leads": 0,
+  "fully_audited": 0,
+  "distinguished": 0,
+  "literature_selection_audits_outstanding": 96,
+  "literature_scope": "Pinned OEIS full entries/reference trails and implementation. Primary Beck-Robins section6.2/Theorem6.2 read only for routine A008552 proof; Conway1998 short definition read for happy factors (paper asserts unique factorization without proof). No specialist novelty/selection audit or broad exact complex-index publication search.",
+  "proportions": {
+    "found_screened": "1/96",
+    "rigorous_screened": "1/96",
+    "rigorous_found": "1/1",
+    "fully_audited_screened": "0/96",
+    "distinguished_screened": "0/96",
+    "distinguished_found": "0/1"
+  },
+  "remaining": {
+    "supplemental_definition_gaps": 204,
+    "historical_definition_gaps_separate": 71,
+    "earliest_pending": "A002560",
+    "untouched_cursor": null,
+    "untouched_frame_exhausted": true,
+    "frame_end": "A010000",
+    "screened_10000_milestone": false,
+    "master_aggregate_counts": null,
+    "old_specialist_audits_Nov7_8_9_reconciliation": "remain"
+  },
+  "checkpoints": [
+    {
+      "path": "supplements/2026-12-06/batch01-definition-backfill",
+      "commit": "a5f87dfddfdf1f4d2cc8ec9dc612285607d078ef",
+      "changed_blobs": 62,
+      "unrelated_blobs": 9117,
+      "publication_readback_seconds": 20.859,
+      "elapsed_seconds": 247.082
+    },
+    {
+      "path": "supplements/2026-12-06/batch02-definition-backfill",
+      "commit": "0b6453b739bb2eab6abbce5400a1a3745f32f7fc",
+      "changed_blobs": 56,
+      "unrelated_blobs": 9178,
+      "publication_readback_seconds": 19.578,
+      "elapsed_seconds": 388.625
+    },
+    {
+      "path": "supplements/2026-12-06/batch03-definition-backfill",
+      "commit": "ecc8232199b2d41e4cb662f5ba8b9e071786004b",
+      "changed_blobs": 54,
+      "unrelated_blobs": 9233,
+      "publication_readback_seconds": 21.542,
+      "elapsed_seconds": 534.948
+    },
+    {
+      "path": "supplements/2026-12-06/batch04-definition-backfill",
+      "commit": "96369fa912382ef7828e5d46ea08c592d9407537",
+      "changed_blobs": 66,
+      "unrelated_blobs": 9286,
+      "publication_readback_seconds": 20.608,
+      "elapsed_seconds": 801.4
+    },
+    {
+      "path": "supplements/2026-12-06/batch05-definition-backfill",
+      "commit": "4715a06e7de56ffadb849c6e616a7eecc97d6685",
+      "changed_blobs": 40,
+      "unrelated_blobs": 9351,
+      "publication_readback_seconds": 24.021,
+      "elapsed_seconds": 929.604
+    },
+    {
+      "path": "supplements/2026-12-06/batch06-definition-backfill",
+      "commit": "7bcbebaaeac7bd3743fe267e5bf925dee8b2eb83",
+      "changed_blobs": 35,
+      "unrelated_blobs": 9390,
+      "publication_readback_seconds": 25.757,
+      "elapsed_seconds": 1033.928
+    }
+  ],
+  "timing": {
+    "cache_materialization": {
+      "files": 371,
+      "wall_seconds": 0.35301464399999816,
+      "scope": "Every reused source matched freshly fetched committed blob hash."
+    },
+    "retrieval_windows": [
+      {
+        "path": "java-retrieval.json",
+        "wall_seconds": 265.36466057999996,
+        "retrieved": 161,
+        "failures": 147
+      },
+      {
+        "path": "deps-retrieval.json",
+        "wall_seconds": 8.209486530999982,
+        "retrieved": 7,
+        "failures": 0
+      },
+      {
+        "path": "deps2-retrieval.json",
+        "wall_seconds": 12.809580843999925,
+        "retrieved": 9,
+        "failures": 0
+      },
+      {
+        "path": "deps3-retrieval.json",
+        "wall_seconds": 4.015024581000034,
+        "retrieved": 3,
+        "failures": 0
+      },
+      {
+        "path": "deps4-retrieval.json",
+        "wall_seconds": 10.871789476999993,
+        "retrieved": 11,
+        "failures": 0
+      }
+    ],
+    "batch_local_timings": [
+      {
+        "build_consistency_seconds": 0.011570661000007476,
+        "elapsed_since_run_start_seconds": 128.69072484970093,
+        "model_reasoning_seconds": null,
+        "scope": "Cache materialization checked against fresh committed Git blobs; primary web timing uninstrumented. Persistence measured separately."
+      },
+      {
+        "build_consistency_seconds": 0.011081012999966333,
+        "elapsed_since_run_start_seconds": 271.74396538734436,
+        "model_reasoning_seconds": null,
+        "scope": "Cache materialization checked against fresh committed Git blobs; primary web timing uninstrumented. Persistence measured separately."
+      },
+      {
+        "build_consistency_seconds": 0.009099113999923247,
+        "elapsed_since_run_start_seconds": 416.3508369922638,
+        "model_reasoning_seconds": null,
+        "scope": "Cache materialization checked against fresh committed Git blobs; primary web timing uninstrumented. Persistence measured separately."
+      },
+      {
+        "build_consistency_seconds": 0.012298351000026742,
+        "elapsed_since_run_start_seconds": 640.2540740966797,
+        "model_reasoning_seconds": null,
+        "scope": "Cache materialization checked against fresh committed Git blobs; primary web timing uninstrumented. Persistence measured separately."
+      },
+      {
+        "build_consistency_seconds": 0.006602764000035677,
+        "elapsed_since_run_start_seconds": 808.9700767993927,
+        "model_reasoning_seconds": null,
+        "scope": "Cache materialization checked against fresh committed Git blobs; primary web timing uninstrumented. Persistence measured separately."
+      },
+      {
+        "build_consistency_seconds": 0.006308189000037601,
+        "elapsed_since_run_start_seconds": 911.7242610454559,
+        "model_reasoning_seconds": null,
+        "scope": "Cache materialization checked against fresh committed Git blobs; primary web timing uninstrumented. Persistence measured separately."
+      }
+    ],
+    "through_last_checkpoint_verification_seconds": 1033.928,
+    "through_last_checkpoint_screens_per_minute": 5.57098753491539,
+    "local_verification_seconds": 0.04837364900004104,
+    "active_model_reasoning_seconds": null,
+    "primary_web_seconds": null,
+    "retrieval_overlaps_analysis_and_publication": true,
+    "scope": "Observed wall windows, not additive pure reasoning/service attribution; no invented residual or comparable old20-entry timing baseline/population-yield claim.",
+    "field_scope_correction": "Historical batch timing field elapsed_since_run_start_seconds was measured from inputs timestamp created after setup; interpret it as elapsed_since_inputs_timestamp_seconds. Checkpoint elapsed_seconds alone is measured from actual turn start."
+  },
+  "material_limitations": [
+    "147 missing pinned classes remain pending; official exports all available.",
+    "No full master aggregate totals asserted; original Library identities unchanged because approved live read/version guards unavailable.",
+    "Candidates remain unproved: A007175 residue/Gamma pole checks; A007236 algebraic period kernel; A007780 conjectured rational tail and initial sporadics; A007880 clock-word identification.",
+    "A006815 source documents n9 mismatch27507 versus27511, retained.",
+    "A003633 printed EGF RHS2 conflicts with recurrence-derived2x, preserved; no forced replacement of historical source.",
+    "No public release, manuscript submission, messages, fitting edits or schedule changes."
+  ],
+  "local_materialization_correction": "Extra trailing newline in local initial-ledger copy detected by SHA256, re-fetched committed bytes matched expected hash exactly; no record or progress change, no GitHub persistence failure."
+}
