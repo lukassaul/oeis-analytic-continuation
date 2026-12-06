@@ -1,0 +1,1609 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-06",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A003315",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003315",
+        "sequence_identity": "Representing n as sum of increasing powers.",
+        "mathematical_class": "minimum number of consecutive increasing-power summands",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "scope": "For n>=1 minimize k>=1 with n=x2\u00b2+x3\u00b3+...+x_(k+1)^(k+1), positive integer bases, not required distinct; offset1 first1,2,3,1. Recursive program descends increasing exponent and tests perfect powers. BIG1000 is implementation bound, not a new uniform theorem. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "For n>=1 minimize k>=1 with n=x2\u00b2+x3\u00b3+...+x_(k+1)^(k+1), positive integer bases, not required distinct; offset1 first1,2,3,1. Recursive program descends increasing exponent and tests perfect powers. BIG1000 is implementation bound, not a new uniform theorem. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "For n>=1 minimize k>=1 with n=x2\u00b2+x3\u00b3+...+x_(k+1)^(k+1), positive integer bases, not required distinct; offset1 first1,2,3,1. Recursive program descends increasing exponent and tests perfect powers. BIG1000 is implementation bound, not a new uniform theorem. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive structural constraints on minimal k and a selected index transform; no all-index continuation follows from integer root recursion.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003315.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d4f66f51d0ab11847bb7916eec78de68303cdb051f8eba24de9e0dc42a095f45"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "T. Kl\u00f8ve, <a href=\"https://doi.org/10.1007/BF01931681\">Representations of integers as sums of powers with increasing exponents</a>, Nordisk Tidskr. Informationsbehandling (BIT) 12 (1972), 342-346."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003315.java",
+          "sha256": "3fc086e55905b8c9efc2084fd77a783d4b7e9661bc4b8d177a4a0b2019ee20e6"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003611",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003611",
+        "sequence_identity": "Symmetries in planted 3-trees on n+1 vertices.",
+        "mathematical_class": "bivariate planted-tree symmetry weight coefficients",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            3,
+            4,
+            9,
+            16,
+            41,
+            78
+          ],
+          "scope": "Pinned class gives T(x,y)=x[1+T+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2)], germ T0=0; a(n)=[x^n]T(x,2), actual offset1 first1,1,3. Source notes McKeon formula error: weights2^k, not another interpretation of symmetry average. y->y\u00b2 forces infinite parameter tower, so setting y=2 does not close a scalar quadratic. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned class gives T(x,y)=x[1+T+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2)], germ T0=0; a(n)=[x^n]T(x,2), actual offset1 first1,1,3. Source notes McKeon formula error: weights2^k, not another interpretation of symmetry average. y->y\u00b2 forces infinite parameter tower, so setting y=2 does not close a scalar quadratic. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned class gives T(x,y)=x[1+T+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2)], germ T0=0; a(n)=[x^n]T(x,2), actual offset1 first1,1,3. Source notes McKeon formula error: weights2^k, not another interpretation of symmetry average. y->y\u00b2 forces infinite parameter tower, so setting y=2 does not close a scalar quadratic. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Read corrected symmetry-weight identity and derive convergent multiscale operator/kernel in coefficient index; continuing weight y alone is not size continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003611.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "9c4d586d57a6a08f5c4daa301ffb92d3400fd4f6939759e9a8b013ca79297406"
+        },
+        "source_references": [
+          "Kathleen A. McKeon, The expected number of symmetries in locally-restricted trees I, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609.pdf\">Letter to N. J. A. Sloane, July 25 1991</a>",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609_1.pdf\">The expected number of symmetries in locally-restricted trees I</a>, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991. [Annotated scanned copy]",
+          "<a href=\"/index/Ro#rooted\">Index entries for sequences related to rooted trees</a>",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003611.java",
+          "sha256": "ba10608a70fda2df69dd8d26ffd54828eec2c94ff9b79ed710872322d6ff8578"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003633",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003633",
+        "sequence_identity": "The sequence 2^(1-n)*a(n) is fixed (up to signs) by Stirling2 transform.",
+        "mathematical_class": "signed Stirling2 eigen-transform with scaling",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            -1,
+            1,
+            4,
+            -38,
+            -78,
+            5246,
+            -11680
+          ],
+          "scope": "Set b1=1,b_n=-(1/2)sum_(k=1..n-1)S(n,k)b_k for n>=2; actual a(n)=2^(n-1)b_n, offset1. The printed EGF equation B(x)+B(exp(x)-1)=2 has wrong linear coefficient: LHS starts2x, not constant2. Recurrence implies corrected formal equation2x when B0=0. Formal compositional-variable equation is not coefficient-index continuation. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Set b1=1,b_n=-(1/2)sum_(k=1..n-1)S(n,k)b_k for n>=2; actual a(n)=2^(n-1)b_n, offset1. The printed EGF equation B(x)+B(exp(x)-1)=2 has wrong linear coefficient: LHS starts2x, not constant2. Recurrence implies corrected formal equation2x when B0=0. Formal compositional-variable equation is not coefficient-index continuation. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Set b1=1,b_n=-(1/2)sum_(k=1..n-1)S(n,k)b_k for n>=2; actual a(n)=2^(n-1)b_n, offset1. The printed EGF equation B(x)+B(exp(x)-1)=2 has wrong linear coefficient: LHS starts2x, not constant2. Recurrence implies corrected formal equation2x when B0=0. Formal compositional-variable equation is not coefficient-index continuation. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Check original Bernstein-Sloane sign/EGF convention; determine convergence or summation before any complex-index prescription.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003633.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "ea785b8914ab39e23c0f92b8193f9a55e06b442041ca8fe784cae0f7610903c0"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "M. Bernstein and N. J. A. Sloane, <a href=\"http://arXiv.org/abs/math.CO/0205301\">Some canonical sequences of integers</a>, Linear Alg. Applications, 226-228 (1995), 57-72; erratum 320 (2000), 210. [Link to arXiv version]",
+          "M. Bernstein and N. J. A. Sloane, <a href=\"/A003633/a003633_1.pdf\">Some canonical sequences of integers</a>, Linear Alg. Applications, 226-228 (1995), 57-72; erratum 320 (2000), 210. [Link to Lin. Alg. Applic. version together with omitted figures]",
+          "N. J. A. Sloane, <a href=\"/transforms.txt\">Transforms</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003633.java",
+          "sha256": "38e395a5a9c33e350746c78329936d30b364415de8a34fd34bbae132f34623f8"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003636",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003636",
+        "sequence_identity": "Number of classes per genus in quadratic field with discriminant -n.",
+        "mathematical_class": "quadratic-field discriminant-filtered ordinal arithmetic",
+        "actual_offset": "3,9",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "scope": "Pinned implementation filters all negative fundamental discriminants D in increasing |D|, starting-3. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs h(D)/2^(omega(|D|)-1). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation filters all negative fundamental discriminants D in increasing |D|, starting-3. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs h(D)/2^(omega(|D|)-1). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation filters all negative fundamental discriminants D in increasing |D|, starting-3. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs h(D)/2^(omega(|D|)-1). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Confirm filtered ordering/genus convention in Buell and derive an exact output-rank function; then seek a structural discriminant-index kernel with every initial field.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003636.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "cef4203ad5046e9bb62cfd6fc33e603f9ac3566f1e82298a56a6def51df527c6"
+        },
+        "source_references": [
+          "D. A. Buell, Binary Quadratic Forms. Springer-Verlag, NY, 1989, pp. 224-241.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Rick L. Shepherd, <a href=\"https://www.digitalgreensboro.org/record/14435\">Binary quadratic forms and genus theory</a>, Master of Arts Thesis, University of North Carolina at Greensboro, 2013."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003636.java",
+          "sha256": "af9b2166ebd5635219cde901d1372a35a235bf2dfcbde54fb2f14c77d803f013"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003637",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003637",
+        "sequence_identity": "Number of classes per genus in quadratic field with discriminant -4n+1.",
+        "mathematical_class": "quadratic-field discriminant-filtered ordinal arithmetic",
+        "actual_offset": "1,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1
+          ],
+          "scope": "Pinned implementation filters negative fundamental discriminants D=1 mod4, ordered by |D|, starting-3. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs h(D)/2^(omega(|D|)-1). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation filters negative fundamental discriminants D=1 mod4, ordered by |D|, starting-3. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs h(D)/2^(omega(|D|)-1). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation filters negative fundamental discriminants D=1 mod4, ordered by |D|, starting-3. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs h(D)/2^(omega(|D|)-1). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Confirm filtered ordering/genus convention in Buell and derive an exact output-rank function; then seek a structural discriminant-index kernel with every initial field.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003637.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a4a65306e49ec9bb047e5b7da804e602dfb3e0738aa306a3e1572cadcff522f0"
+        },
+        "source_references": [
+          "D. A. Buell, Binary Quadratic Forms. Springer-Verlag, NY, 1989, pp. 224-241.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003637.java",
+          "sha256": "79e264f8c1bade88f63a81a203c3124752afe10fb76d7dcfced8da2960990bf2"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003638",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003638",
+        "sequence_identity": "Number of classes per genus in quadratic field with discriminant -4n, -n == 2,3( mod 4).",
+        "mathematical_class": "quadratic-field discriminant-filtered ordinal arithmetic",
+        "actual_offset": "1,7",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "scope": "Pinned implementation filters negative fundamental discriminants D=0 mod4 with -D/4=2 or3 mod4, ordered by |D|, starting-8. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs h(D)/2^(omega(|D|)-1). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation filters negative fundamental discriminants D=0 mod4 with -D/4=2 or3 mod4, ordered by |D|, starting-8. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs h(D)/2^(omega(|D|)-1). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation filters negative fundamental discriminants D=0 mod4 with -D/4=2 or3 mod4, ordered by |D|, starting-8. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs h(D)/2^(omega(|D|)-1). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Confirm filtered ordering/genus convention in Buell and derive an exact output-rank function; then seek a structural discriminant-index kernel with every initial field.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003638.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "da528e1c1b7722fd5cd0badd7236918718b7f135ed7bfaf5df145c0affa6b2e8"
+        },
+        "source_references": [
+          "D. A. Buell, Binary Quadratic Forms. Springer-Verlag, NY, 1989, pp. 224-241.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003638.java",
+          "sha256": "6b3848a115a3c3a9caa2d43b4693c7fa95cf171f4ae1098eae07af4b046c9741"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006642",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006642",
+        "sequence_identity": "Class number of quadratic field with discriminant -4n+1.",
+        "mathematical_class": "quadratic-field discriminant-filtered ordinal arithmetic",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            2
+          ],
+          "scope": "Pinned implementation filters negative fundamental discriminants D=1 mod4 ordered by |D|, starting-3. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs class number h(D). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation filters negative fundamental discriminants D=1 mod4 ordered by |D|, starting-3. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs class number h(D). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation filters negative fundamental discriminants D=1 mod4 ordered by |D|, starting-3. It generates reduced positive definite forms, keeps D only if every reduced form is primitive, then outputs class number h(D). Accession integer index is output ordinal plus actual offset, not every literal D=-n or1-4n in title. This recovers filter missing from sparse title; field/genus theorem comparison remains deferred. No continuation of L(s,chi_D) variable s counts as continuation in this ordinal. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Confirm filtered ordering/genus convention in Buell and derive an exact output-rank function; then seek a structural discriminant-index kernel with every initial field.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006642.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "bb6cdeee42afc4d413d16b5d8b4bcc2290503e3ae98f660ad059aff7e57bedd8"
+        },
+        "source_references": [
+          "D. A. Buell, Binary Quadratic Forms. Springer-Verlag, NY, 1989, pp. 224-241.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006642.java",
+          "sha256": "d86b3fdc94922acbab362f6340c2d1ae04a08e16fed7bcdd41a8b20da6043923"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008552",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "sum_(j=0..36)d_j*prod_(h=0..j-1)(i-h)/j!; constants C(k),d_j as in formula; expanded coefficients/numerical evaluation deferred",
+      "research_record": {
+        "oeis_identifier": "A008552",
+        "sequence_identity": "Number of 7 X 7 stochastic matrices of integers.",
+        "mathematical_class": "Ehrhart polynomial of integral Birkhoff polytope",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            5040,
+            9135630,
+            4662857360,
+            936670590450,
+            94161778046406,
+            5562418293759978,
+            215717608046511873
+          ],
+          "scope": "A257493 fixes count of labeled7x7 NONNEGATIVE integer matrices whose every row and column sums to n. Actual offset0 a0=1,a1=5040. This resolves stochastic-title ambiguity. Beck-Robins Theorem6.2 establishes polynomial degree36 in line sum; finite Newton coefficients below are fixed coefficient extractions, not arbitrary interpolation. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": "C(k)=[prod X_r^k Y_r^k]prod_(r,s=1..7)(1-X_r Y_s)^(-1); d_j=sum_(k=0..j)(-1)^(j-k)binomial(j,k)C(k); F(z)=sum_(j=0..36)d_j*prod_(h=0..j-1)(z-h)/j!.",
+        "analytic_domain_and_branches": "Entire on C; polynomial, no branches",
+        "derivation_proof_status": "verified_structural_all_index",
+        "derivation": "ehrhart-proof.md: matrix coefficient identity; integral Birkhoff polytope dimension36; Ehrhart theorem; finite Newton identity for every n>=0 including0.",
+        "proof_references": [
+          "ehrhart-proof.md",
+          "Beck-Robins author draft2020 section6.2 Theorem6.2, pp116-117; https://matthbeck.github.io/papers/ccd.pdf"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 2,
+          "scope": "a0=1 unique zero matrix,a1=7!=5040 permutation matrices",
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "Unique in polynomials degree<=36; unrestricted/intrinsic selection audit deferred",
+        "admissible_function_class": "polynomials degree<=36",
+        "literature_status": "known construction class; exact complex-index publication unassessed",
+        "exact_publication_evidence": "Beck-Robins Theorem6.2 establishes semimagic Ehrhart polynomiality; no exact accession/Newton formula publication claimed",
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine integral-polytope polynomial continuation; not standalone substantive theorem",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_routine_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "sum_(j=0..36)d_j*prod_(h=0..j-1)(i-h)/j!; constants C(k),d_j as in formula; expanded coefficients/numerical evaluation deferred",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "A257493 fixes count of labeled7x7 NONNEGATIVE integer matrices whose every row and column sums to n. Actual offset0 a0=1,a1=5040. This resolves stochastic-title ambiguity. Beck-Robins Theorem6.2 establishes polynomial degree36 in line sum; finite Newton coefficients below are fixed coefficient extractions, not arbitrary interpolation. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Routine expanded-polynomial coefficients and numerical Fi evaluation deferred; full exact-publication/selection audit remains queued.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Also primary Beck-Robins section6.2/Theorem6.2 read for routine all-index proof only; no specialist novelty/selection audit.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008552.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2f825f2539cf4b8a6ec716d8281f5df69e1ad3ac7fc2cbdb10f488710aed4f24"
+        },
+        "source_references": [
+          "Alois P. Heinz, <a href=\"/A008552/b008552.txt\">Table of n, a(n) for n = 0..1000</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a008/A008552.java",
+          "sha256": "907171a4582754e503e3c7cc53182ce2d56182a870b110c976945dbaa8160513"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008929",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008929",
+        "sequence_identity": "Number of increasing sequences of Goldbach type with maximal element n.",
+        "mathematical_class": "addition-chain subsets with Goldbach coverage",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            2,
+            3,
+            6,
+            10,
+            20
+          ],
+          "scope": "Parent starts chain(1), extends by distinct increasing values expressible as sum of two earlier chain values (repetition allowed). Filter: for every integer v between preceding maximum+1 and new maximum, require v is sum of two chain values strictly smaller than new maximum, repetition allowed. Count by final maximum, offset1 first1. Source claims equivalence to numerical-set sequences except origin/offset, not used as proof of continuation. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Parent starts chain(1), extends by distinct increasing values expressible as sum of two earlier chain values (repetition allowed). Filter: for every integer v between preceding maximum+1 and new maximum, require v is sum of two chain values strictly smaller than new maximum, repetition allowed. Count by final maximum, offset1 first1. Source claims equivalence to numerical-set sequences except origin/offset, not used as proof of continuation. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Parent starts chain(1), extends by distinct increasing values expressible as sum of two earlier chain values (repetition allowed). Filter: for every integer v between preceding maximum+1 and new maximum, require v is sum of two chain values strictly smaller than new maximum, repetition allowed. Count by final maximum, offset1 first1. Source claims equivalence to numerical-set sequences except origin/offset, not used as proof of continuation. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Read Marzuola-Miller normalization and obtain a numerical-semigroup/finite-state decomposition including initial1 before any index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008929.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a18cab48f0e796391329e4cd02f0926d5ce485b3f4f29be227a655e35c37c1bd"
+        },
+        "source_references": [
+          "M. Torelli, Increasing integer sequences and Goldbach's conjecture, preprint, 1996.",
+          "Martin Fuller, <a href=\"/A008929/b008929.txt\">Table of n, a(n) for n = 1..67</a>",
+          "S. R. Finch, <a href=\"http://www.people.fas.harvard.edu/~sfinch/\">Monoids of natural numbers</a>",
+          "S. R. Finch, <a href=\"/A066062/a066062.pdf\">Monoids of natural numbers</a>, March 17, 2009. [Cached copy, with permission of the author]",
+          "J. Marzuola and A. Miller, <a href=\"https://doi.org/10.1016/j.jcta.2010.03.002\">Counting numerical sets with no small atoms</a>, Journal of Combinatorial Theory A, Vol. 117, Issue 6 (2010), 650-667.",
+          "Mauro Torelli, <a href=\"https://doi.org/10.1051/ita:2006017\">Increasing integer sequences and Goldbach's conjecture</a>, RAIRO Theoret. Informatics 40 (2) (2006) 107-121.",
+          "<a href=\"/index/Go#Goldbach\">Index entries for sequences related to Goldbach conjecture</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a008/A008929.java",
+          "sha256": "8f17545ce593420d8fe6d4123f104aa5ab8813c21aa83edbc97abe4c2e2f693e"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009303",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009303",
+        "sequence_identity": "If a, b in sequence, so is ab+4.",
+        "mathematical_class": "increasing multiplicative-additive closure enumeration",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            8,
+            20,
+            44,
+            68,
+            92,
+            140,
+            164
+          ],
+          "scope": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+4, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+4, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+4, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive the closure counting/rank function and test a selected analytic rank inversion; do not continue only x*y+c while ignoring enumeration order.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009303.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "b857eb4979a73e0de71b340f276ae64c23bc05fdb201de29325a416c685ea39b"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009303.java",
+          "sha256": "43fb455243842669d2ef09fb8001012a5168c4ad6823c075c53b696d8e767792"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009304",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009304",
+        "sequence_identity": "If a, b in sequence, so is ab+5.",
+        "mathematical_class": "increasing multiplicative-additive closure enumeration",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            9,
+            23,
+            51,
+            86,
+            107,
+            177,
+            212
+          ],
+          "scope": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+5, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+5, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+5, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive the closure counting/rank function and test a selected analytic rank inversion; do not continue only x*y+c while ignoring enumeration order.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009304.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2b7da5696a7d603bfb51a027f9db2f7c58085399a1495b326e6273911d520846"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009304.java",
+          "sha256": "7087c27e1999105d9aec2d28233a907b9ae081f75a46a3cad886a8f693575846"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009312",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009312",
+        "sequence_identity": "If a, b in sequence, so is ab+7.",
+        "mathematical_class": "increasing multiplicative-additive closure enumeration",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            11,
+            29,
+            65,
+            128,
+            137,
+            263,
+            281
+          ],
+          "scope": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+7, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+7, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+7, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive the closure counting/rank function and test a selected analytic rank inversion; do not continue only x*y+c while ignoring enumeration order.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009312.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2b5c9e8ade5ed9ef057f03d39c6f0cbb76b7e256fe2766428a28613009ba7aae"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009312.java",
+          "sha256": "60277ee8db3f49d31f8bb815d4a9c5c1a094747c0435b3910878f80f59930351"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009331",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009331",
+        "sequence_identity": "If a, b in sequence, so is ab+8.",
+        "mathematical_class": "increasing multiplicative-additive closure enumeration",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            12,
+            32,
+            72,
+            152,
+            312,
+            392,
+            632
+          ],
+          "scope": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+8, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+8, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+8, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive the closure counting/rank function and test a selected analytic rank inversion; do not continue only x*y+c while ignoring enumeration order.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009331.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "cfc802756e8f64754972fff159f0c884b9a533612663fc1525160b11fc3dfdf7"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009331.java",
+          "sha256": "5f0493e0a9dc7f5828f0ab488d2547192e1e169c6f7a351db57b79dbc2e6d40c"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009350",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009350",
+        "sequence_identity": "If x and y are terms, so is x*y + 9.",
+        "mathematical_class": "increasing multiplicative-additive closure enumeration",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            13,
+            35,
+            79,
+            167,
+            178,
+            343,
+            365
+          ],
+          "scope": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+9, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+9, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+9, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive the closure counting/rank function and test a selected analytic rank inversion; do not continue only x*y+c while ignoring enumeration order.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009350.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f49d2c5976286c5031ee488b450b5944f7df9b223299f77761b1495d2a1f34f2"
+        },
+        "source_references": [
+          "A. M. Ca\u00f1adas, J. G. Rodr\u00edguez-Nieto, O. P. Salazar-D\u00edaz, R. Vel\u00e1squez, and H. Giraldo, <a href=\"https://doi.org/10.3390/math13071127\">Brauer Analysis of Thompson\u2019s Group F and Its Application to the Solutions of Some Yang-Baxter Equations</a>, Mathematics 2025, 13, 1127. See p. 20."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009350.java",
+          "sha256": "67d4fc4108318bb31c96fbb1da39d0049487baf96631cd9146f1a31d1382dfcf"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009368",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009368",
+        "sequence_identity": "If a, b in sequence, so is ab+10.",
+        "mathematical_class": "increasing multiplicative-additive closure enumeration",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            14,
+            38,
+            86,
+            182,
+            206,
+            374,
+            422
+          ],
+          "scope": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+10, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+10, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parent supplies missing seed: smallest subset of positive integers containing2 and closed under (a,b)->a*b+10, including a=b; output distinct elements increasingly. Offset1 first2. Closure identity is on values, not an analytic functional equation for output rank. Priority queue records products with every prior element and square; no finite-spectrum proof follows. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive the closure counting/rank function and test a selected analytic rank inversion; do not continue only x*y+c while ignoring enumeration order.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009368.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f3a8f86c722901bc72bbfbf01207d3f08d8994cd64abf2b1c2b339a27cad2232"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009368.java",
+          "sha256": "788896e55c4ee8cebb7740f908e720fc3ef5a6c3e9b1270e9258556edaf57c73"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009404",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009404",
+        "sequence_identity": "Squares formed by concatenating other squares, not ending in 0.",
+        "mathematical_class": "increasing square values with decimal square concatenation",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            49,
+            144,
+            169,
+            361,
+            441,
+            1225,
+            1369,
+            1444
+          ],
+          "scope": "Enumerate root m>=7 increasingly; output m\u00b2 iff not ending0 and decimal word splits into at least2 nonempty blocks each numerically a square. Pinned code allows zero/leading-zero blocks because it parses substrings as integers; this convention retained, not silently replaced. Offset1 first49=4|9. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Enumerate root m>=7 increasingly; output m\u00b2 iff not ending0 and decimal word splits into at least2 nonempty blocks each numerically a square. Pinned code allows zero/leading-zero blocks because it parses substrings as integers; this convention retained, not silently replaced. Offset1 first49=4|9. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Enumerate root m>=7 increasingly; output m\u00b2 iff not ending0 and decimal word splits into at least2 nonempty blocks each numerically a square. Pinned code allows zero/leading-zero blocks because it parses substrings as integers; this convention retained, not silently replaced. Offset1 first49=4|9. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Check leading-zero block convention against original definition and derive an automaton/arithmetic counting relation before ordinal continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009404.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "ab2a5f4992724b3e9a09dc7625f2efa13545c8937b1f459486e6059889b20610"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009404.java",
+          "sha256": "5d5dfa9283da58dbdebdc221a6fd7809b0f7ca5f480b53d26ff028bdaa8ae995"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009475",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009475",
+        "sequence_identity": "\"Pascal sweep\" for k=6: draw a horizontal line through the 1 at C(k,0) in Pascal's triangle; rotate this line and record the sum of the numbers on it (excluding the initial 1).",
+        "mathematical_class": "rational-slope Pascal sweep ordinal",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            7,
+            21,
+            36,
+            8,
+            64,
+            9,
+            57
+          ],
+          "scope": "Pivot row k=6; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pivot row k=6; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pivot row k=6; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive an exact Farey/order-statistic rank map for this bounded numerator-denominator difference family; retain finite ray endpoint and all initial slopes.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009475.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "0f089e91937981cef8c97077ed2ec6e6b6a1de63054d0243382e27f6468e264b"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009475.java",
+          "sha256": "2adedafa1aa6ceab78efbced9631013ded7919691f960f65cb1371825ac8256f"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009504",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009504",
+        "sequence_identity": "\"Pascal sweep\" for k=7: draw a horizontal line through the 1 at C(k,0) in Pascal's triangle; rotate this line and record the sum of the numbers on it (excluding the initial 1).",
+        "mathematical_class": "rational-slope Pascal sweep ordinal",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            8,
+            28,
+            56,
+            1,
+            79,
+            36,
+            1
+          ],
+          "scope": "Pivot row k=7; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pivot row k=7; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pivot row k=7; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive an exact Farey/order-statistic rank map for this bounded numerator-denominator difference family; retain finite ray endpoint and all initial slopes.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009504.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "fc91e73b9dc92bb7e3c6e2bb7740fb410db60a3a3eef1df9be23336e05f1a838"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009504.java",
+          "sha256": "87b542772c66784248ba2aed53078cb08362b989373a3065812982c37b1b4d90"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009522",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009522",
+        "sequence_identity": "\"Pascal sweep\" for k=8: draw a horizontal line through the 1 at C(k,0) in Pascal's triangle; rotate this line and record the sum of the numbers on it (excluding the initial 1).",
+        "mathematical_class": "rational-slope Pascal sweep ordinal",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            9,
+            36,
+            84,
+            127,
+            10,
+            171,
+            1
+          ],
+          "scope": "Pivot row k=8; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pivot row k=8; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pivot row k=8; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive an exact Farey/order-statistic rank map for this bounded numerator-denominator difference family; retain finite ray endpoint and all initial slopes.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009522.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a3ad8e3224f3d00343fdf14f989e4b0bf6226a8e6efdf1d1e012e6aecebc22ae"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009522.java",
+          "sha256": "c78359c33e52de955a6de11467f652a30238b518607bf28fe13462c4b5337cd4"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009540",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009540",
+        "sequence_identity": "\"Pascal sweep\" for k=9: draw a horizontal line through the 1 at C(k,0) in Pascal's triangle; rotate this line and record the sum of the numbers on it (excluding the initial 1).",
+        "mathematical_class": "rational-slope Pascal sweep ordinal",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            10,
+            45,
+            120,
+            210,
+            1,
+            263,
+            55
+          ],
+          "scope": "Pivot row k=9; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pivot row k=9; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pivot row k=9; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive an exact Farey/order-statistic rank map for this bounded numerator-denominator difference family; retain finite ray endpoint and all initial slopes.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009540.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "045fe1970a9c08b70cd4d32ca4d32c633d053297b32e79900dea7a7a04605445"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009540.java",
+          "sha256": "86a927b6ead3f475b3fc41d8f2bbc4cfd8b731d4aba6dbdd661a5b8375bf44fc"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009550",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009550",
+        "sequence_identity": "\"Pascal sweep\" for k=10: draw a horizontal line through the 1 at C(k,0) in Pascal's triangle; rotate this line and record the sum of the numbers on it (excluding the initial 1).",
+        "mathematical_class": "rational-slope Pascal sweep ordinal",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            11,
+            55,
+            165,
+            330,
+            463,
+            12,
+            528
+          ],
+          "scope": "Pivot row k=10; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pivot row k=10; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pivot row k=10; enumerate reduced positive slopes x/y>1 with 1<=x-y<=k, in decreasing rational order, no repeats. At each slope output sum_(j=1..floor(k/(x-y))) binomial(k+j*y,j*x), excluding pivot1. Parent maintains finite frontier and replenishes denominators, actual offset1 first1. Gamma can continue fixed slope parameters, not automatically ordered-slope accession rank. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive an exact Farey/order-statistic rank map for this bounded numerator-denominator difference family; retain finite ray endpoint and all initial slopes.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009550.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a05d787762bef9b694337b2b7a5a031b46b369901e2901350e1aa809fd5335de"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009550.java",
+          "sha256": "26390793334f4943acc9d3250f5e75e19d433b67ff75db53a0d090de9c2066cf"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A009561",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A009561",
+        "sequence_identity": "Index of central binomial coefficient C(2n,n) within A006987.",
+        "mathematical_class": "rank of central binomial coefficient in deduplicated binomial values",
+        "actual_offset": "2,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            1,
+            4,
+            13,
+            28,
+            61,
+            119,
+            226,
+            423
+          ],
+          "scope": "Parent enumerates increasing DISTINCT binomial(n,k),2<=k<=n-2. a(m) is1-based rank of C(2m,m) in that value list, actual offset2. Equal binomial values are deduplicated; no continuation inferred from Gamma extension of central binomial alone. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Parent enumerates increasing DISTINCT binomial(n,k),2<=k<=n-2. a(m) is1-based rank of C(2m,m) in that value list, actual offset2. Equal binomial values are deduplicated; no continuation inferred from Gamma extension of central binomial alone. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Parent enumerates increasing DISTINCT binomial(n,k),2<=k<=n-2. a(m) is1-based rank of C(2m,m) in that value list, actual offset2. Equal binomial values are deduplicated; no continuation inferred from Gamma extension of central binomial alone. Routine bounded index-continuation triage only; exact primary coefficient-index publication and novelty unresolved.",
+        "next_test": "Derive exact count of distinct binomial values below threshold and address collisions before analytic rank continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A009/A009561.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "aca1ec34a1370f1c9f41ea46e88de1a3089753183551d65d614e32dc4f9f66f1"
+        },
+        "source_references": [],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a009/A009561.java",
+          "sha256": "e83e9638bc60a27697b782e375661de3633f97f1a28d76d41439d436d3c64ba9"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 22,
+    "verified_positives": 1,
+    "rigorous": 1,
+    "candidates": 0,
+    "bounded_unresolved": 21,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 2,
+    "literature_selection_audits_outstanding": 22,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
