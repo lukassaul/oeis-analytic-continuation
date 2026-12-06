@@ -1,0 +1,104 @@
+{
+  "7687": {
+    "mathematical_class": "additively nonhomomorphic cyclic-group colorings",
+    "note": "Count maps f:Z/nZ->Z/4Z satisfying f(i)+f(j)!=f(i+j) mod4 for EVERY ordered pair i,j. Colors labeled, no quotient by rotations or color permutations. Offset1 first3. This resolves ordinary-coloring ambiguity. Constraint couples arbitrary separated indices, so finite-memory transfer matrix not established. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Use character/inclusion-exclusion or structural classification of nonequality maps; prove dependence on cyclic order before any exponential spectrum.",
+    "candidate": null
+  },
+  "7688": {
+    "mathematical_class": "additively nonhomomorphic cyclic-group colorings",
+    "note": "Count maps f:Z/nZ->Z/5Z satisfying f(i)+f(j)!=f(i+j) mod5 for EVERY ordered pair i,j. Colors labeled, no quotient by rotations or color permutations. Offset1 first4. This resolves ordinary-coloring ambiguity. Constraint couples arbitrary separated indices, so finite-memory transfer matrix not established. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Use character/inclusion-exclusion or structural classification of nonequality maps; prove dependence on cyclic order before any exponential spectrum.",
+    "candidate": null
+  },
+  "7695": {
+    "mathematical_class": "simplicial-complex f-vector count",
+    "note": "Source explicitly identifies number of f-vectors on at most n vertices, not total number of antichains/Dedekind number. Offset0 first2. Pinned E(p,n,k) recurrence and source binomial-shadow recurrence inspected; rank cardinality data rather than labeled complexes. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Derive a rank-parameter kernel from Macaulay/shadow inequalities; avoid extending just binomial coefficients while integer admissibility changes.",
+    "candidate": null
+  },
+  "7709": {
+    "mathematical_class": "Mousetrap permutation queue dynamics",
+    "note": "Mousetrap on a queue containing a permutation of1..n: call1,2,...; if top card matches call discard it and reset call to1, else move card to bottom and advance call. Lose on advancing beyond n without another discard; win if all discarded. Count winning decks. Offset1; game history and remaining deck depend on n, not a fixed finite-state spectrum. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Derive a depletion/order-statistic generating recurrence with exact queue rule; Gamma(n+1) alone only continues the total number of decks.",
+    "candidate": null
+  },
+  "7710": {
+    "mathematical_class": "Mousetrap permutation queue dynamics",
+    "note": "Mousetrap on a queue containing a permutation of1..n: call1,2,...; if top card matches call discard it and reset call to1, else move card to bottom and advance call. Lose on advancing beyond n without another discard; win if all discarded. Count decks discarding exactly one card (at termination); n1 is the winning deck. Offset1; game history and remaining deck depend on n, not a fixed finite-state spectrum. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Derive a depletion/order-statistic generating recurrence with exact queue rule; Gamma(n+1) alone only continues the total number of decks.",
+    "candidate": null
+  },
+  "7711": {
+    "mathematical_class": "Mousetrap permutation queue dynamics",
+    "note": "Mousetrap on a queue containing a permutation of1..n: call1,2,...; if top card matches call discard it and reset call to1, else move card to bottom and advance call. Lose on advancing beyond n without another discard; win if all discarded. Count losses, n! minus winning count; corrected a1=0 retained. Offset1; game history and remaining deck depend on n, not a fixed finite-state spectrum. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Derive a depletion/order-statistic generating recurrence with exact queue rule; Gamma(n+1) alone only continues the total number of decks.",
+    "candidate": null
+  },
+  "7763": {
+    "mathematical_class": "double-ended priority queue permutation pairs",
+    "note": "Count ordered (input sigma,output tau) permutations of1..n attainable by inserts in input order and extraction only of current min or max. Pinned greedy test inserts until next requested output is present, then tests whether it is min/max. Offset1 first1,4,32,392. No labeling quotient. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Obtain exact recurrence/decomposition of attainable permutation pairs; test a selected index kernel rather than fitted growth.",
+    "candidate": null
+  },
+  "7780": {
+    "mathematical_class": "losing symmetric two-hole Tchuka Ruma seed enumeration",
+    "note": "Start holes (n,n) and empty ruma. Sow all stones from a non-ruma hole cyclically over the3places; last in ruma allows a new hole choice, last alone outside loses, otherwise continue from that hole. Winning means both holes empty. Enumerate losing n increasingly, actual offset1 first1,2,3,6. Rational GF/every-other-term recurrence explicitly conjectured; finite sporadic prefix persists. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Prove no additional sporadic losing seeds or derive full seed predicate; then normalize the conjectured rational tail including all actual initial entries.",
+    "candidate": "Conjectured rational GF in pinned source; repeated-pole exponential tail only, proof and full-prefix normalization deferred."
+  },
+  "7874": {
+    "mathematical_class": "distinct regular-polygon Hamiltonian-tour lengths",
+    "note": "Take n equally spaced points, tour all points once and close (crossings allowed); count distinct real perimeter lengths, not tours or chord-multiplicity vectors. For n<=3 conventional count1, n4 lengths4 and2+2sqrt2 when adjacent chord1. Code groups lengths numerically by truncated50digits, not exact equality; no exact recomputation claimed. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Classify exact cyclotomic linear relations among chord lengths and realizable multiplicity vectors before any analytic size kernel.",
+    "candidate": null
+  },
+  "7880": {
+    "mathematical_class": "period48 clock-word Fourier candidate",
+    "note": "Pinned source program and class explicitly repeat c=(1,2,3,5,1,2,3,6,...,1,2,3,16), length48, actual offset0 first1. For the specified periodic word the Fourier formula is an all-index identity, entire and includes origin. Physical Westminster encoding convention is not independently justified here, so no promotion of code identification based only on finite terms. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Check the defining chime encoding and12-hour periodicity; then apply finite-DFT orthogonality and all required index conventions.",
+    "candidate": "F(z)=sum_(k=0..47)[(1/48)sum_(r=0..47)c_r exp(-2pi*i*k*r/48)]exp(2pi*i*k*z/48); entire conditional on accession being exactly this infinite periodic word; Fi deferred."
+  },
+  "7902": {
+    "mathematical_class": "reachable chessboard-pebbling configuration recurrence",
+    "note": "Heinz recurrence G(k,m) in source/program: G=0 for k<1; G(k,0)=2G(k-1,0)+G(k,1)+[k=2]; G(k,1)=G(k-3,0)+2G(k-2,1)+G(k-1,2)+G(k-4,1); otherwise G(k,m)=G(k-m-2,m-1)+2G(k-m-1,m)+G(k-m,m+1). a1=1 then a(n)=G(n,0), actual offset1. Asymptotic d^n is not exact continuation. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Derive an analytic infinite-state resolvent and prove coefficient-index recovery incl special a1; confirm reachable rather than arbitrary configurations.",
+    "candidate": null
+  },
+  "8350": {
+    "mathematical_class": "Weyl-chamber restricted E8 quadratic-form shells",
+    "note": "Elkies source supplies one representative of each Weyl orbit as v>=0 in dual simple-root coordinates. Count v in Z_>=0^8 with v^T M^-1 v=2n, M diag2 and -1 edges(1,2)..(6,7),(3,8). Offset0 a0=1. Epstein-zeta continuation in an exponent sums across norms and does not continue this shell index. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Use chamber-restricted theta modular/period relations to derive an index kernel; preserve all chamber-boundary representatives and origin.",
+    "candidate": null
+  },
+  "8923": {
+    "mathematical_class": "filtered two-parameter Euler quartic family in triangular order",
+    "note": "Full degree7 x,y,z,w polynomials retained in pinned export. Program enumerates a=1,2,... and b=1..a; retain x>0,y>0,x!=w,y!=w; output x^4+y^4, no deduplication or sorting by value. Offset1 first90239171293339457. Polynomial continuation in (a,b) alone is not flattened accepted-output ordinal. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Check enumeration/filter convention and derive a rank map on accepted parameter pairs; do not substitute a single z into a two-parameter identity.",
+    "candidate": null
+  },
+  "8961": {
+    "mathematical_class": "reduced numerators of Laurent-trigonometric coefficients",
+    "note": "Raw1/(sin x+tan x) has a pole at0. Program takes even coefficients of x/(sin x+tan x), so a(n)=numerator([x^(2n)]x/(sin x+tan x)); offset0 a0=1 despite rational coefficient1/2. Source Mathematica instead multiplies2x; numerators can coincide under cancellation, but equivalence for every index not proved. Numerator extraction is arithmetic and cannot be replaced by the meromorphic coefficient itself. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Resolve 1 versus2 prefactor at reduced-numerator level and derive denominator/valuation formula before any index continuation.",
+    "candidate": null
+  },
+  "8969": {
+    "mathematical_class": "row-flattened alternating reciprocal-power difference triangle",
+    "note": "Zero-based row r,k0..r program T(r,k)=((r-k+2)!)^k sum_(j=1..r-k+2)(-1)^(j+1)C(r-k+2,j)/j^k. Flatten rows, actual offset1 first1; source Maple uses one-based labels with shifted exponents while Mathematica agrees with code. A fixed column continuation is not flattened-index continuation; triangular inversion changes integer rows. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Reconcile one-based row formula and derive structural rank-unflattening prescription if seeking a single-index kernel.",
+    "candidate": null
+  },
+  "8993": {
+    "mathematical_class": "reduced rational part of normalized sinc cube-root coefficients",
+    "note": "a(n) is reduced numerator of [x^(2n)](sin(x)/x)^(1/3), choose germ with value1 at0. Actual offset0 first1. This is the normalized analytic germ, not unnormalized sin(x)^(1/3) with fractional exponent; coefficient continuation does not continue its reduced numerator/denominator automatically. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Seek exact denominator valuations and an all-index arithmetic factorization; keep rational coefficient-index kernel separate from numerator or denominator sequence.",
+    "candidate": null
+  },
+  "8994": {
+    "mathematical_class": "reduced rational part of normalized sinc cube-root coefficients",
+    "note": "a(n) is reduced denominator of [x^(2n)](sin(x)/x)^(1/3), choose germ with value1 at0. Actual offset0 first1. This is the normalized analytic germ, not unnormalized sin(x)^(1/3) with fractional exponent; coefficient continuation does not continue its reduced numerator/denominator automatically. Bounded full-export/program screening only; primary theorem/selection/novelty audit deferred. No nonexistence claim.",
+    "next_test": "Seek exact denominator valuations and an all-index arithmetic factorization; keep rational coefficient-index kernel separate from numerator or denominator sequence.",
+    "candidate": null
+  }
+}
