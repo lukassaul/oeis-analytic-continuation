@@ -1,0 +1,50 @@
+{
+  "6685": {
+    "mathematical_class": "scaled reduced denominators of inverse-arcsine coefficient germ",
+    "note": "Pinned A002197 defines q0=1/6 and q_n=abs([t^(n+1)]sqrt(t)/asin(sqrt(t))) for n>=1. A002198 outputs den(q_n)*2^(2n+2); A006685 divides by2n+1. Thus a0=6*4=24, actual offset0. This is an arithmetic denominator extraction with scaling, not raw analytic coefficient. Exact formula/germ removes the vague numerical-integration title; no coefficient kernel can simply commute through reduced-denominator extraction. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+    "next_test": "Audit Salzer scaling and derive valuations/denominator formula for q_n before any index continuation of these integer denominators.",
+    "candidate": null
+  },
+  "6845": {
+    "mathematical_class": "variable-dimension cover-array staircase traversal",
+    "note": "Parent T(m,l) is labeled covers of size l of an unlabeled m-set, T(m,1)=1; T(m,l)=sum_(i=0..l-1)(-1)^i C(l,i)C(2^(l-i)+m-2,m)-sum_(i=1..l-1)S(l,i)T(m,i). Accession begins exceptional0 at actual index1; then l=1,2,..., choose smallest m with l<2^m and output T(m,l). Code does not reset l when m increases. Fixed-row exponential/binomial continuation would miss staircase dimension changes. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+    "next_test": "Check cover/state-assignment interpretation and derive a rank-compatible kernel across m=ceil(log2(l+1)), retaining exceptional initial0.",
+    "candidate": null
+  },
+  "7625": {
+    "mathematical_class": "fixed-six-variable M-sequence count with negative initial index",
+    "note": "M-sequences from degree-count vectors of multicomplexes on at most6variables. Parent L(p,n,k)=1 if n=k or k=-1,0 if p=0 otherwise; remaining recurrence sum_(i=k..n)L(p-1,n,i)L(p,i-1,k-1). Output sum_(k=-1..n)L(6,n,k), n begins-1, actual offset-1. No monomial-enumeration run. Negative first index is a prescribed base case, not to be dropped by a continuation of positive degrees. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+    "next_test": "Use Macaulay inequalities to derive a generating kernel for fixed variables and unbounded degree, preserving n=-1 and zero-degree conventions.",
+    "candidate": null
+  },
+  "8308": {
+    "mathematical_class": "zero-suppressed tangent-number triangle flattened by rows",
+    "note": "Parent T(n,k)=n!*[x^n](tan x)^k/k!, n>=1,1<=k<=n; recurrence T(n,k)=T(n-1,k-1)+k(k+1)T(n-1,k+1), diagonal1. Accession suppresses zero entries then flattens rows, actual offset1 first1. Parity zeros removed: retain n-k even. Continuing a fixed tangent coefficient column or derivative order is not the zero-suppressed row ordinal. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+    "next_test": "Derive exact row-length/rank inversion and a parameter-family kernel compatible with flattening and all parity boundaries.",
+    "candidate": null
+  },
+  "8664": {
+    "mathematical_class": "compressed half-exponent convolution of bcc/fcc theta series",
+    "note": "Pinned parents define B_j=A004013(j), F_j=A004015(j) with full phi/psi coefficient recipes in retained Java. Direct-sum program uses B_j at q^(j/2) and F_j at q^(2j), hence a(n)=sum_(j=0..floor(n/4))B_(n-4j)*F_j, actual offset0 a0=1. Exact compression avoids conflating physical theta exponents with the accession integer index. Theta variable modular continuation is separate. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+    "next_test": "Resolve the lattice norm/scale convention and construct a coefficient-index kernel for this compressed convolution, including zero shell.",
+    "candidate": null
+  },
+  "3650": {
+    "mathematical_class": "real-quadratic fundamental-discriminant class-number ordinal",
+    "note": "Parent A003658 enumerates1 plus positive fundamental discriminants D: squarefree D=1 mod4, or D=4d with squarefree d=2 or3 mod4. Subclass selects D=1 mod4 and gives real quadratic field class number h(D); A003650 skipsD1. Actual offset1. Thus index is filtered field ordinal, not every literal D=4n+1/4n from title. No complex-index continuation follows from the analytic L-variable of a fixed field. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+    "next_test": "Confirm ordinary versus narrow class-number convention in QuadraticFieldUtils/Buell, derive field-ordinal rank map, then test a selected discriminant-index mechanism.",
+    "candidate": null
+  },
+  "3651": {
+    "mathematical_class": "real-quadratic fundamental-discriminant class-number ordinal",
+    "note": "Parent A003658 enumerates1 plus positive fundamental discriminants D: squarefree D=1 mod4, or D=4d with squarefree d=2 or3 mod4. Subclass selects D=0 mod4 and gives real quadratic field class number h(D); A003650 skipsD1. Actual offset2. Thus index is filtered field ordinal, not every literal D=4n+1/4n from title. No complex-index continuation follows from the analytic L-variable of a fixed field. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+    "next_test": "Confirm ordinary versus narrow class-number convention in QuadraticFieldUtils/Buell, derive field-ordinal rank map, then test a selected discriminant-index mechanism.",
+    "candidate": null
+  },
+  "6900": {
+    "mathematical_class": "shifted logarithm of rooted-tree exponential generating series",
+    "note": "Let t_m=A000081(m) for m>=1 and R(x)=1+sum_(m>=1)t_m*x^m/m!. Pinned PolynomialFieldSequence explicitly uses EGF and skips constant term, so a(n)=(n+1)!*[x^(n+1)]log R(x), actual offset0 first1,0,1,-1. This is not the unshifted OGF logarithm despite terse title. EGF analytic argument x differs from coefficient index n. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+    "next_test": "Verify the EGF shift against helper semantics with exact low coefficients, then seek an index kernel controlling logarithmic convolution and all initial terms.",
+    "candidate": null
+  }
+}

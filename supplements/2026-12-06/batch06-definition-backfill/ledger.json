@@ -1,0 +1,605 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-06",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A003650",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003650",
+        "sequence_identity": "Class number of real quadratic field with discriminant 4n+1.",
+        "mathematical_class": "real-quadratic fundamental-discriminant class-number ordinal",
+        "actual_offset": "1,12",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "scope": "Parent A003658 enumerates1 plus positive fundamental discriminants D: squarefree D=1 mod4, or D=4d with squarefree d=2 or3 mod4. Subclass selects D=1 mod4 and gives real quadratic field class number h(D); A003650 skipsD1. Actual offset1. Thus index is filtered field ordinal, not every literal D=4n+1/4n from title. No complex-index continuation follows from the analytic L-variable of a fixed field. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Parent A003658 enumerates1 plus positive fundamental discriminants D: squarefree D=1 mod4, or D=4d with squarefree d=2 or3 mod4. Subclass selects D=1 mod4 and gives real quadratic field class number h(D); A003650 skipsD1. Actual offset1. Thus index is filtered field ordinal, not every literal D=4n+1/4n from title. No complex-index continuation follows from the analytic L-variable of a fixed field. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Parent A003658 enumerates1 plus positive fundamental discriminants D: squarefree D=1 mod4, or D=4d with squarefree d=2 or3 mod4. Subclass selects D=1 mod4 and gives real quadratic field class number h(D); A003650 skipsD1. Actual offset1. Thus index is filtered field ordinal, not every literal D=4n+1/4n from title. No complex-index continuation follows from the analytic L-variable of a fixed field. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "next_test": "Confirm ordinary versus narrow class-number convention in QuadraticFieldUtils/Buell, derive field-ordinal rank map, then test a selected discriminant-index mechanism.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003650.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d9eb41a688d84592a398aa9f8741485c505aae3eb5139367cf0aa447ac3ab026"
+        },
+        "source_references": [
+          "D. A. Buell, Binary Quadratic Forms. Springer-Verlag, NY, 1989, pp. 224-241.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003650.java",
+          "sha256": "b3b8fbaa041784e17949eb62b0777132fafe9884bf08f21aae07915182b5cea3"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003651",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003651",
+        "sequence_identity": "Class number of real quadratic field with discriminant 4n, n == 2,3 ( mod 4).",
+        "mathematical_class": "real-quadratic fundamental-discriminant class-number ordinal",
+        "actual_offset": "2,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2
+          ],
+          "scope": "Parent A003658 enumerates1 plus positive fundamental discriminants D: squarefree D=1 mod4, or D=4d with squarefree d=2 or3 mod4. Subclass selects D=0 mod4 and gives real quadratic field class number h(D); A003650 skipsD1. Actual offset2. Thus index is filtered field ordinal, not every literal D=4n+1/4n from title. No complex-index continuation follows from the analytic L-variable of a fixed field. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Parent A003658 enumerates1 plus positive fundamental discriminants D: squarefree D=1 mod4, or D=4d with squarefree d=2 or3 mod4. Subclass selects D=0 mod4 and gives real quadratic field class number h(D); A003650 skipsD1. Actual offset2. Thus index is filtered field ordinal, not every literal D=4n+1/4n from title. No complex-index continuation follows from the analytic L-variable of a fixed field. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Parent A003658 enumerates1 plus positive fundamental discriminants D: squarefree D=1 mod4, or D=4d with squarefree d=2 or3 mod4. Subclass selects D=0 mod4 and gives real quadratic field class number h(D); A003650 skipsD1. Actual offset2. Thus index is filtered field ordinal, not every literal D=4n+1/4n from title. No complex-index continuation follows from the analytic L-variable of a fixed field. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "next_test": "Confirm ordinary versus narrow class-number convention in QuadraticFieldUtils/Buell, derive field-ordinal rank map, then test a selected discriminant-index mechanism.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003651.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "613ecb590187f1e44c0b0174e3e09a983fe88b3befa38b45a7785d94684bdb31"
+        },
+        "source_references": [
+          "D. A. Buell, Binary Quadratic Forms. Springer-Verlag, NY, 1989, pp. 224-241.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003651.java",
+          "sha256": "d025c49c17916111f863254159ace6524cf2d0893a44a7ecb24123cbbc4f2bbf"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006685",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006685",
+        "sequence_identity": "Coefficients for numerical integration.",
+        "mathematical_class": "scaled reduced denominators of inverse-arcsine coefficient germ",
+        "actual_offset": "0,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            24,
+            1920,
+            193536,
+            66355200,
+            13624934400,
+            243465191424000,
+            4944216195072000,
+            9990141980442624000
+          ],
+          "scope": "Pinned A002197 defines q0=1/6 and q_n=abs([t^(n+1)]sqrt(t)/asin(sqrt(t))) for n>=1. A002198 outputs den(q_n)*2^(2n+2); A006685 divides by2n+1. Thus a0=6*4=24, actual offset0. This is an arithmetic denominator extraction with scaling, not raw analytic coefficient. Exact formula/germ removes the vague numerical-integration title; no coefficient kernel can simply commute through reduced-denominator extraction. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned A002197 defines q0=1/6 and q_n=abs([t^(n+1)]sqrt(t)/asin(sqrt(t))) for n>=1. A002198 outputs den(q_n)*2^(2n+2); A006685 divides by2n+1. Thus a0=6*4=24, actual offset0. This is an arithmetic denominator extraction with scaling, not raw analytic coefficient. Exact formula/germ removes the vague numerical-integration title; no coefficient kernel can simply commute through reduced-denominator extraction. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned A002197 defines q0=1/6 and q_n=abs([t^(n+1)]sqrt(t)/asin(sqrt(t))) for n>=1. A002198 outputs den(q_n)*2^(2n+2); A006685 divides by2n+1. Thus a0=6*4=24, actual offset0. This is an arithmetic denominator extraction with scaling, not raw analytic coefficient. Exact formula/germ removes the vague numerical-integration title; no coefficient kernel can simply commute through reduced-denominator extraction. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "next_test": "Audit Salzer scaling and derive valuations/denominator formula for q_n before any index continuation of these integer denominators.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006685.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f2bfbacc85e7a75c898cfe5dde3f4db47abe4b38c88fd49eac2702599b6860c4"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "H. E. Salzer, <a href=\"https://doi.org/10.1080/14786444508521494\">Coefficients for mid-interval numerical integration with central differences</a>, Phil. Mag., 36 (1945), 216-218.",
+          "T. R. Van Oppolzer, <a href=\"http://www.archive.org/stream/lehrbuchzurbahnb02oppo#page/545/mode/1up\">Lehrbuch zur Bahnbestimmung der Kometen und Planeten</a>, Vol. 2, Engelmann, Leipzig, 1880, p. 545 (see denominators of numbers named P(2,2k))."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006845",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006845",
+        "sequence_identity": "State assignments for n-state machine.",
+        "mathematical_class": "variable-dimension cover-array staircase traversal",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            3,
+            3,
+            140,
+            420,
+            840,
+            840
+          ],
+          "scope": "Parent T(m,l) is labeled covers of size l of an unlabeled m-set, T(m,1)=1; T(m,l)=sum_(i=0..l-1)(-1)^i C(l,i)C(2^(l-i)+m-2,m)-sum_(i=1..l-1)S(l,i)T(m,i). Accession begins exceptional0 at actual index1; then l=1,2,..., choose smallest m with l<2^m and output T(m,l). Code does not reset l when m increases. Fixed-row exponential/binomial continuation would miss staircase dimension changes. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Parent T(m,l) is labeled covers of size l of an unlabeled m-set, T(m,1)=1; T(m,l)=sum_(i=0..l-1)(-1)^i C(l,i)C(2^(l-i)+m-2,m)-sum_(i=1..l-1)S(l,i)T(m,i). Accession begins exceptional0 at actual index1; then l=1,2,..., choose smallest m with l<2^m and output T(m,l). Code does not reset l when m increases. Fixed-row exponential/binomial continuation would miss staircase dimension changes. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Parent T(m,l) is labeled covers of size l of an unlabeled m-set, T(m,1)=1; T(m,l)=sum_(i=0..l-1)(-1)^i C(l,i)C(2^(l-i)+m-2,m)-sum_(i=1..l-1)S(l,i)T(m,i). Accession begins exceptional0 at actual index1; then l=1,2,..., choose smallest m with l<2^m and output T(m,l). Code does not reset l when m increases. Fixed-row exponential/binomial continuation would miss staircase dimension changes. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "next_test": "Check cover/state-assignment interpretation and derive a rank-compatible kernel across m=ceil(log2(l+1)), retaining exceptional initial0.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006845.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "8614ce4fc982f743ff8981bf6363897140a92442a40e37688443f522b286f252"
+        },
+        "source_references": [
+          "F. J. Hill and G. R. Peterson, Introduction to Switching Theory and Logical Design. Wiley, NY, 3rd ed., 1981, p. 308.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. Fielder, <a href=\"/A006845/a006845.pdf\">Letters to N. J. A. Sloane (with attachment), 1991</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006845.java",
+          "sha256": "47350252550eea054c90d8ac2d9f5f51aadd93d5d10dd0fd7eec48eef22519a2"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006900",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006900",
+        "sequence_identity": "Log of g.f. for rooted trees.",
+        "mathematical_class": "shifted logarithm of rooted-tree exponential generating series",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            1,
+            -1,
+            3,
+            -14,
+            47,
+            -227
+          ],
+          "scope": "Let t_m=A000081(m) for m>=1 and R(x)=1+sum_(m>=1)t_m*x^m/m!. Pinned PolynomialFieldSequence explicitly uses EGF and skips constant term, so a(n)=(n+1)!*[x^(n+1)]log R(x), actual offset0 first1,0,1,-1. This is not the unshifted OGF logarithm despite terse title. EGF analytic argument x differs from coefficient index n. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Let t_m=A000081(m) for m>=1 and R(x)=1+sum_(m>=1)t_m*x^m/m!. Pinned PolynomialFieldSequence explicitly uses EGF and skips constant term, so a(n)=(n+1)!*[x^(n+1)]log R(x), actual offset0 first1,0,1,-1. This is not the unshifted OGF logarithm despite terse title. EGF analytic argument x differs from coefficient index n. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Let t_m=A000081(m) for m>=1 and R(x)=1+sum_(m>=1)t_m*x^m/m!. Pinned PolynomialFieldSequence explicitly uses EGF and skips constant term, so a(n)=(n+1)!*[x^(n+1)]log R(x), actual offset0 first1,0,1,-1. This is not the unshifted OGF logarithm despite terse title. EGF analytic argument x differs from coefficient index n. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "next_test": "Verify the EGF shift against helper semantics with exact low coefficients, then seek an index kernel controlling logarithmic convolution and all initial terms.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006900.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "8fee86af91d167037d48b70076156d7909151c2f4e1e319f972886238f5d67f1"
+        },
+        "source_references": [
+          "<a href=\"/index/Ro#rooted\">Index entries for sequences related to rooted trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006900.java",
+          "sha256": "3d67c93da749093e8de526d4c807402a7e1b52e059483ed2be51c422d0f462b0"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007625",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007625",
+        "sequence_identity": "Number of M-sequences from multicomplexes on at most 6 variables with no monomial of degree more than n-1.",
+        "mathematical_class": "fixed-six-variable M-sequence count with negative initial index",
+        "actual_offset": "-1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": -1,
+          "first_terms": [
+            1,
+            2,
+            8,
+            64,
+            904,
+            20926,
+            753994,
+            40412530
+          ],
+          "scope": "M-sequences from degree-count vectors of multicomplexes on at most6variables. Parent L(p,n,k)=1 if n=k or k=-1,0 if p=0 otherwise; remaining recurrence sum_(i=k..n)L(p-1,n,i)L(p,i-1,k-1). Output sum_(k=-1..n)L(6,n,k), n begins-1, actual offset-1. No monomial-enumeration run. Negative first index is a prescribed base case, not to be dropped by a continuation of positive degrees. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "M-sequences from degree-count vectors of multicomplexes on at most6variables. Parent L(p,n,k)=1 if n=k or k=-1,0 if p=0 otherwise; remaining recurrence sum_(i=k..n)L(p-1,n,i)L(p,i-1,k-1). Output sum_(k=-1..n)L(6,n,k), n begins-1, actual offset-1. No monomial-enumeration run. Negative first index is a prescribed base case, not to be dropped by a continuation of positive degrees. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "M-sequences from degree-count vectors of multicomplexes on at most6variables. Parent L(p,n,k)=1 if n=k or k=-1,0 if p=0 otherwise; remaining recurrence sum_(i=k..n)L(p-1,n,i)L(p,i-1,k-1). Output sum_(k=-1..n)L(6,n,k), n begins-1, actual offset-1. No monomial-enumeration run. Negative first index is a prescribed base case, not to be dropped by a continuation of positive degrees. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "next_test": "Use Macaulay inequalities to derive a generating kernel for fixed variables and unbounded degree, preserving n=-1 and zero-degree conventions.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007625.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "511a6a75e566e3320e1282aa97a6857e4b02fffa225c2ca32ec52a953f9fe594"
+        },
+        "source_references": [
+          "S. Linusson, The number of M-sequences and f-vectors, Combinatorica, 19 (1999), 255-266.",
+          "Svante Linusson, <a href=\"https://doi.org/10.1007/s004930050055\">The number of M-sequences and f-vectors</a>, Combinatorica, vol 19 no 2 (1999) 255-266."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007625.java",
+          "sha256": "2794831c6961b461c078b7fa309582f09844ffc692eda26f0f68b1b4d7b560f6"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008308",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008308",
+        "sequence_identity": "Triangle of tangent numbers.",
+        "mathematical_class": "zero-suppressed tangent-number triangle flattened by rows",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            1,
+            8,
+            1,
+            16,
+            20
+          ],
+          "scope": "Parent T(n,k)=n!*[x^n](tan x)^k/k!, n>=1,1<=k<=n; recurrence T(n,k)=T(n-1,k-1)+k(k+1)T(n-1,k+1), diagonal1. Accession suppresses zero entries then flattens rows, actual offset1 first1. Parity zeros removed: retain n-k even. Continuing a fixed tangent coefficient column or derivative order is not the zero-suppressed row ordinal. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Parent T(n,k)=n!*[x^n](tan x)^k/k!, n>=1,1<=k<=n; recurrence T(n,k)=T(n-1,k-1)+k(k+1)T(n-1,k+1), diagonal1. Accession suppresses zero entries then flattens rows, actual offset1 first1. Parity zeros removed: retain n-k even. Continuing a fixed tangent coefficient column or derivative order is not the zero-suppressed row ordinal. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Parent T(n,k)=n!*[x^n](tan x)^k/k!, n>=1,1<=k<=n; recurrence T(n,k)=T(n-1,k-1)+k(k+1)T(n-1,k+1), diagonal1. Accession suppresses zero entries then flattens rows, actual offset1 first1. Parity zeros removed: retain n-k even. Continuing a fixed tangent coefficient column or derivative order is not the zero-suppressed row ordinal. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "next_test": "Derive exact row-length/rank inversion and a parameter-family kernel compatible with flattening and all parity boundaries.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008308.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "81f96f9dcccb41b06b25dbc20372c38e85204240f2bd21c639ac75ad72435044"
+        },
+        "source_references": [
+          "L. Comtet, Advanced Combinatorics, Reidel, 1974, p. 259."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a008/A008308.java",
+          "sha256": "751352424c14ceb362d16ae423a702f6aafeb0fbcdc620ebb6e9b4cf00b531df"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008664",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008664",
+        "sequence_identity": "Theta series of direct sum of f.c.c. and b.c.c. lattices.",
+        "mathematical_class": "compressed half-exponent convolution of bcc/fcc theta series",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            0,
+            8,
+            18,
+            0,
+            0,
+            96
+          ],
+          "scope": "Pinned parents define B_j=A004013(j), F_j=A004015(j) with full phi/psi coefficient recipes in retained Java. Direct-sum program uses B_j at q^(j/2) and F_j at q^(2j), hence a(n)=sum_(j=0..floor(n/4))B_(n-4j)*F_j, actual offset0 a0=1. Exact compression avoids conflating physical theta exponents with the accession integer index. Theta variable modular continuation is separate. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parents define B_j=A004013(j), F_j=A004015(j) with full phi/psi coefficient recipes in retained Java. Direct-sum program uses B_j at q^(j/2) and F_j at q^(2j), hence a(n)=sum_(j=0..floor(n/4))B_(n-4j)*F_j, actual offset0 a0=1. Exact compression avoids conflating physical theta exponents with the accession integer index. Theta variable modular continuation is separate. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parents define B_j=A004013(j), F_j=A004015(j) with full phi/psi coefficient recipes in retained Java. Direct-sum program uses B_j at q^(j/2) and F_j at q^(2j), hence a(n)=sum_(j=0..floor(n/4))B_(n-4j)*F_j, actual offset0 a0=1. Exact compression avoids conflating physical theta exponents with the accession integer index. Theta variable modular continuation is separate. Bounded routine structural screen only; primary equivalence/publication/selection audit deferred, no nonexistence claim.",
+        "next_test": "Resolve the lattice norm/scale convention and construct a coefficient-index kernel for this compressed convolution, including zero shell.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008664.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "7e5e060dfc6cbc3aef6b405c9c0b673f430ccf6369934dd9deffac8b49afaa8b"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, \"Sphere Packings, Lattices and Groups\", Springer-Verlag, p. 113, 116.",
+          "<a href=\"/index/Ba#bcc\">Index entries for sequences related to b.c.c. lattice</a>",
+          "<a href=\"/index/Fa#fcc\">Index entries for sequences related to f.c.c. lattice</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a008/A008664.java",
+          "sha256": "913fb03cbeade61a01e25efc768bbfde6ef186dd1c57967a2521fb71b1ae014f"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 8,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 8,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 0,
+    "literature_selection_audits_outstanding": 8,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
