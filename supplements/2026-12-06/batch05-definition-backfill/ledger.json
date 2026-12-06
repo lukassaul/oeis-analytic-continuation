@@ -1,0 +1,774 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-06",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A003610",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003610",
+        "sequence_identity": "Symmetries in unrooted (1,3) trees on 2n vertices.",
+        "mathematical_class": "unrooted full-binary tree symmetry-weight generating function",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            6,
+            8,
+            8,
+            56,
+            24,
+            168,
+            240
+          ],
+          "scope": "Parent T=x+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2), germ0. Pinned output equals [x^(n+1)](T\u00b2/2-T\u00b3/3+(3/2)T(x\u00b2,y\u00b2)+(13/3)T(x\u00b3,y\u00b3)) at y=2, because subclass skips parent first term; actual offset1 first2. Parameter-doubling y^2,y^3 prevents a closed algebraic scalar at y2. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Parent T=x+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2), germ0. Pinned output equals [x^(n+1)](T\u00b2/2-T\u00b3/3+(3/2)T(x\u00b2,y\u00b2)+(13/3)T(x\u00b3,y\u00b3)) at y=2, because subclass skips parent first term; actual offset1 first2. Parameter-doubling y^2,y^3 prevents a closed algebraic scalar at y2. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Parent T=x+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2), germ0. Pinned output equals [x^(n+1)](T\u00b2/2-T\u00b3/3+(3/2)T(x\u00b2,y\u00b2)+(13/3)T(x\u00b3,y\u00b3)) at y=2, because subclass skips parent first term; actual offset1 first2. Parameter-doubling y^2,y^3 prevents a closed algebraic scalar at y2. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Verify the symmetry statistic and n+1 coefficient shift against McKeon, then test a convergent multiscale coefficient kernel rather than extending the marking variable.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003610.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "bb815f76bbaf429088c152a2de7b2fae9b3689fb1386d4fbce619c61f28cc236"
+        },
+        "source_references": [
+          "Kathleen A. McKeon, The expected number of symmetries in locally-restricted trees I, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609.pdf\">Letter to N. J. A. Sloane, July 25 1991</a>",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609_1.pdf\">The expected number of symmetries in locally-restricted trees I</a>, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991. [Annotated scanned copy]",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003610.java",
+          "sha256": "fa40a0a8d72b8d47401c03f3c8d90c14f8f00c514bfce11ad8d374fa329635eb"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003612",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003612",
+        "sequence_identity": "Symmetries in unrooted 3-trees on n+1 vertices.",
+        "mathematical_class": "unrooted degree-at-most3 tree symmetry weights",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            2,
+            8,
+            4,
+            14,
+            21,
+            35
+          ],
+          "scope": "Use planted parent T=x[1+T+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2)]. Output [x^n] at y2 of T+x*T\u00b3/6+(3x/2)*T(x\u00b2,y\u00b2)*T+(3/2)*T(x\u00b2,y\u00b2)+(13x/3)*T(x\u00b3,y\u00b3)-T\u00b2/2. Actual offset1 first1; exact unrooting expression retained, not replaced by planted count. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Use planted parent T=x[1+T+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2)]. Output [x^n] at y2 of T+x*T\u00b3/6+(3x/2)*T(x\u00b2,y\u00b2)*T+(3/2)*T(x\u00b2,y\u00b2)+(13x/3)*T(x\u00b3,y\u00b3)-T\u00b2/2. Actual offset1 first1; exact unrooting expression retained, not replaced by planted count. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Use planted parent T=x[1+T+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2)]. Output [x^n] at y2 of T+x*T\u00b3/6+(3x/2)*T(x\u00b2,y\u00b2)*T+(3/2)*T(x\u00b2,y\u00b2)+(13x/3)*T(x\u00b3,y\u00b3)-T\u00b2/2. Actual offset1 first1; exact unrooting expression retained, not replaced by planted count. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Audit McKeon Eq1.2.15 and symmetry weighting, derive a convergent operator system supporting an index kernel incl n1.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003612.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "9fb2440d6f98a112ed1b5a93783d57c1b517bb6c4bcada0dbe92f456869e53c1"
+        },
+        "source_references": [
+          "Kathleen A. McKeon, The expected number of symmetries in locally-restricted trees I, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609.pdf\">Letter to N. J. A. Sloane, July 25 1991</a>",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609_1.pdf\">The expected number of symmetries in locally-restricted trees I</a>, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991. [Annotated scanned copy]",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003612.java",
+          "sha256": "b5937aece4ac8fec052617a6683b8e664102f46cb685919ea3f2d2c90d61fbf5"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003613",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003613",
+        "sequence_identity": "Number of symmetries in planted (1,4) trees on 3n-1 vertices.",
+        "mathematical_class": "planted tree symmetry weights with irrational marking exponent",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            6,
+            12,
+            96,
+            1560,
+            4848,
+            28848,
+            248352
+          ],
+          "scope": "T=x+T\u00b3/(6x)+(y-1/2)*T(x\u00b2,y\u00b2)*T/x+(y^L-y+1/3)*T(x\u00b3,y\u00b3)/x, L=log2(6), formal germ T=x+...; a(n)=[x^n]T(x,2), actual offset1 first1. Exponent y^L in marking variable evaluates at y2 as6, but code tracks exponents symbolically under substitutions. This is not a fractional exponent in coefficient index n; analytic dependence on y does not continue size. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "T=x+T\u00b3/(6x)+(y-1/2)*T(x\u00b2,y\u00b2)*T/x+(y^L-y+1/3)*T(x\u00b3,y\u00b3)/x, L=log2(6), formal germ T=x+...; a(n)=[x^n]T(x,2), actual offset1 first1. Exponent y^L in marking variable evaluates at y2 as6, but code tracks exponents symbolically under substitutions. This is not a fractional exponent in coefficient index n; analytic dependence on y does not continue size. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "T=x+T\u00b3/(6x)+(y-1/2)*T(x\u00b2,y\u00b2)*T/x+(y^L-y+1/3)*T(x\u00b3,y\u00b3)/x, L=log2(6), formal germ T=x+...; a(n)=[x^n]T(x,2), actual offset1 first1. Exponent y^L in marking variable evaluates at y2 as6, but code tracks exponents symbolically under substitutions. This is not a fractional exponent in coefficient index n; analytic dependence on y does not continue size. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Audit the tree symmetry-weight identity and size convention, then seek convergence and a selected coefficient-index kernel for its substitution tower.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003613.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "5cec425dbf3c0ab28b74b3ef2dc6ec705665b2b7c8dc2d810a20dcae6191b8b6"
+        },
+        "source_references": [
+          "Kathleen A. McKeon, The expected number of symmetries in locally-restricted trees I, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609.pdf\">Letter to N. J. A. Sloane, July 25 1991</a>",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609_1.pdf\">The expected number of symmetries in locally-restricted trees I</a>, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991. [Annotated scanned copy]",
+          "<a href=\"/index/Ro#rooted\">Index entries for sequences related to rooted trees</a>",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003613.java",
+          "sha256": "c419fed32f58eab049d011c96a4f7601509a35e0a44007e4d639f69645466698"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003615",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003615",
+        "sequence_identity": "Symmetries in planted 4-trees on n+1 vertices.",
+        "mathematical_class": "planted tree symmetry weights with irrational marking exponent",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            3,
+            10,
+            17,
+            38,
+            106,
+            253
+          ],
+          "scope": "T=x+x*T\u00b3/6+x*T\u00b2/2+x*(y-1/2)*T(x\u00b2,y\u00b2)+x*(1+(y-1/2)*T(x\u00b2,y\u00b2))*T+x*(y^L-y+1/3)*T(x\u00b3,y\u00b3), L=log2(6), formal germ T=x+...; a(n)=[x^n]T(x,2), actual offset1 first1. Exponent y^L in marking variable evaluates at y2 as6, but code tracks exponents symbolically under substitutions. This is not a fractional exponent in coefficient index n; analytic dependence on y does not continue size. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "T=x+x*T\u00b3/6+x*T\u00b2/2+x*(y-1/2)*T(x\u00b2,y\u00b2)+x*(1+(y-1/2)*T(x\u00b2,y\u00b2))*T+x*(y^L-y+1/3)*T(x\u00b3,y\u00b3), L=log2(6), formal germ T=x+...; a(n)=[x^n]T(x,2), actual offset1 first1. Exponent y^L in marking variable evaluates at y2 as6, but code tracks exponents symbolically under substitutions. This is not a fractional exponent in coefficient index n; analytic dependence on y does not continue size. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "T=x+x*T\u00b3/6+x*T\u00b2/2+x*(y-1/2)*T(x\u00b2,y\u00b2)+x*(1+(y-1/2)*T(x\u00b2,y\u00b2))*T+x*(y^L-y+1/3)*T(x\u00b3,y\u00b3), L=log2(6), formal germ T=x+...; a(n)=[x^n]T(x,2), actual offset1 first1. Exponent y^L in marking variable evaluates at y2 as6, but code tracks exponents symbolically under substitutions. This is not a fractional exponent in coefficient index n; analytic dependence on y does not continue size. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Audit the tree symmetry-weight identity and size convention, then seek convergence and a selected coefficient-index kernel for its substitution tower.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003615.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "acc11658d032391407c49c5bb0826a9c066f3ccdee5ac431b825fd79414add9b"
+        },
+        "source_references": [
+          "Kathleen A. McKeon, The expected number of symmetries in locally-restricted trees I, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609.pdf\">Letter to N. J. A. Sloane, July 25 1991</a>",
+          "Kathleen A. McKeon, <a href=\"/A003609/a003609_1.pdf\">The expected number of symmetries in locally-restricted trees I</a>, pp. 849-860 of Y. Alavi et al., eds., Graph Theory, Combinatorics and Applications. Wiley, NY, 2 vols., 1991. [Annotated scanned copy]",
+          "<a href=\"/index/Ro#rooted\">Index entries for sequences related to rooted trees</a>",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003615.java",
+          "sha256": "814a8ffb081b87aab86cf5f67e5a46bf0947b352fd36a8a556359334fd5bb8b3"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007268",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007268",
+        "sequence_identity": "Number of partition graphs on n vertices.",
+        "mathematical_class": "connected partition-graph clique-cover characterization",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            0,
+            1,
+            2,
+            5,
+            14,
+            47,
+            186
+          ],
+          "scope": "Pinned implementation simplifies by recursively identifying vertices with identical open neighborhoods (except order2). On simplified graph require every edge outside every maximal independent set has a common neighbor in that independent set, and some clique cover meets every maximal independent set in each cover clique. A007268 additionally requires no vertex removed by simplification and simplified order!=2. Count connected unlabeled graphs, actual offset1 first1. Full equivalence of implementation predicate to DeTemple partition model not audited; no graph generation run. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation simplifies by recursively identifying vertices with identical open neighborhoods (except order2). On simplified graph require every edge outside every maximal independent set has a common neighbor in that independent set, and some clique cover meets every maximal independent set in each cover clique. A007268 additionally requires no vertex removed by simplification and simplified order!=2. Count connected unlabeled graphs, actual offset1 first1. Full equivalence of implementation predicate to DeTemple partition model not audited; no graph generation run. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation simplifies by recursively identifying vertices with identical open neighborhoods (except order2). On simplified graph require every edge outside every maximal independent set has a common neighbor in that independent set, and some clique cover meets every maximal independent set in each cover clique. A007268 additionally requires no vertex removed by simplification and simplified order!=2. Count connected unlabeled graphs, actual offset1 first1. Full equivalence of implementation predicate to DeTemple partition model not audited; no graph generation run. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Verify clique-cover/triangle characterization and connectedness convention against primary source before deriving a counting decomposition/index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007268.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "07655e9878a792baf3034579a4f04021381deac16d729fd13b3a78de188f2475"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. W. DeTemple et al., <a href=\"https://doi.org/10.1016/0012-365X(93)90520-4\">Recent examples in the theory of partition graphs</a>, Discrete Math., 113 (1993), 255-258."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007268.java",
+          "sha256": "b18e516ac8e9fe1dfdec51f562418bc670bc804a227418585ed14a0af77531af"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007269",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007269",
+        "sequence_identity": "Number of general partition graphs on n vertices.",
+        "mathematical_class": "connected partition-graph clique-cover characterization",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            5,
+            13,
+            41,
+            145,
+            604
+          ],
+          "scope": "Pinned implementation simplifies by recursively identifying vertices with identical open neighborhoods (except order2). On simplified graph require every edge outside every maximal independent set has a common neighbor in that independent set, and some clique cover meets every maximal independent set in each cover clique. A007269 permits simplification without that extra condition. Count connected unlabeled graphs, actual offset1 first1. Full equivalence of implementation predicate to DeTemple partition model not audited; no graph generation run. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned implementation simplifies by recursively identifying vertices with identical open neighborhoods (except order2). On simplified graph require every edge outside every maximal independent set has a common neighbor in that independent set, and some clique cover meets every maximal independent set in each cover clique. A007269 permits simplification without that extra condition. Count connected unlabeled graphs, actual offset1 first1. Full equivalence of implementation predicate to DeTemple partition model not audited; no graph generation run. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned implementation simplifies by recursively identifying vertices with identical open neighborhoods (except order2). On simplified graph require every edge outside every maximal independent set has a common neighbor in that independent set, and some clique cover meets every maximal independent set in each cover clique. A007269 permits simplification without that extra condition. Count connected unlabeled graphs, actual offset1 first1. Full equivalence of implementation predicate to DeTemple partition model not audited; no graph generation run. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Verify clique-cover/triangle characterization and connectedness convention against primary source before deriving a counting decomposition/index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007269.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "5bf56124cb7127215874ea43573acfa9229b68fb975f0d0f955812baa036142e"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. W. DeTemple et al., <a href=\"https://doi.org/10.1016/0012-365X(93)90520-4\">Recent examples in the theory of partition graphs</a>, Discrete Math., 113 (1993), 255-258."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007269.java",
+          "sha256": "e84e73b3785cfef96592558d93d2645431a3580bb3ab532709eaa583f1ec9bc7"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007499",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007499",
+        "sequence_identity": "Number of cases considered in a particular algorithm for enumerating hexaflexagrams.",
+        "mathematical_class": "hexaflexagram augmentation algorithm operation count",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            3,
+            4,
+            12,
+            20,
+            55,
+            127,
+            371
+          ],
+          "scope": "Start set H={(2,2,2)}. For each dihedral-canonical list h, take the rightmost entry2 before its last entry; if position k, try every insertion position j=k..len(h)-1. Insert2 at j and increment its neighboring entries (as literal augment function); canonicalize dihedrally and deduplicate next H. Output number of attempted augmentations BEFORE deduplication, not number of resulting lists. Actual offset1 first2. Algorithmic case count differs from object enumeration. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Start set H={(2,2,2)}. For each dihedral-canonical list h, take the rightmost entry2 before its last entry; if position k, try every insertion position j=k..len(h)-1. Insert2 at j and increment its neighboring entries (as literal augment function); canonicalize dihedrally and deduplicate next H. Output number of attempted augmentations BEFORE deduplication, not number of resulting lists. Actual offset1 first2. Algorithmic case count differs from object enumeration. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Start set H={(2,2,2)}. For each dihedral-canonical list h, take the rightmost entry2 before its last entry; if position k, try every insertion position j=k..len(h)-1. Insert2 at j and increment its neighboring entries (as literal augment function); canonicalize dihedrally and deduplicate next H. Output number of attempted augmentations BEFORE deduplication, not number of resulting lists. Actual offset1 first2. Algorithmic case count differs from object enumeration. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Check OReilly augmentation/canonicalization and derive a grammar with operation multiplicities; do not use Catalan object counts for attempted cases.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007499.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "9cf42dbb99628168cc106eed8e4bf907b2c4f299785d8c558a882a2e5aec9054"
+        },
+        "source_references": [
+          "Thomas J. O'Reilly, Classifying and Counting Hexaflexagrams, J. Rec. Math., 8 (1976), 182-187.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Sean A. Irvine, <a href=\"https://github.com/archmageirvine/joeis/blob/master/src/irvine/oeis/a007/A007499.java\">Java program</a> (github)",
+          "Thomas J. O'Reilly, <a href=\"/A007499/a007499.pdf\">Classifying and Counting Hexaflexagrams</a>, J. Rec. Math., 8 (1976), 182-187. [Annotated scanned copy]"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007499.java",
+          "sha256": "e96db85c2f7cd66dddd9434f9378e106769f920c253720b3aba09c637d282c0f"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007966",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007966",
+        "sequence_identity": "First factor in happy factorization of n.",
+        "mathematical_class": "happy-factorization Pell-type arithmetic",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            7
+          ],
+          "scope": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes first ordered factor; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes first ordered factor; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes first ordered factor; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Compare parity and ordered-factor selection exactly against primary definition, then test an arithmetic/Dirichlet mechanism while distinguishing summation exponent from integer input n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007966.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "35d075503e7f4e7b04578ed19783455d27ac8e97eba5d17968acba26a016bbb5"
+        },
+        "source_references": [
+          "Reinhard Zumkeller, <a href=\"/A007966/b007966.txt\">Table of n, a(n) for n = 0..300</a>",
+          "J. H. Conway, <a href=\"http://www.cs.uwaterloo.ca/journals/JIS/happy.html\">On Happy Factorizations</a>, J. Integer Sequences, Vol. 1, 1998, #1.",
+          "<a href=\"/A007968/a007968.txt\">Initial Happy Factorization Data</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007966.java",
+          "sha256": "c7a859de90222118ca9b71950819456c2dcce49dcf7d2f435415a46abb1054c7"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007967",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007967",
+        "sequence_identity": "Second factor in happy factorization of n.",
+        "mathematical_class": "happy-factorization Pell-type arithmetic",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            5,
+            3,
+            1
+          ],
+          "scope": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes second ordered factor; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes second ordered factor; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes second ordered factor; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Compare parity and ordered-factor selection exactly against primary definition, then test an arithmetic/Dirichlet mechanism while distinguishing summation exponent from integer input n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007967.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "3e9da2800fd27c95b3802729730222ca7ccc02a4377abb91e3068f15df73710a"
+        },
+        "source_references": [
+          "Reinhard Zumkeller, <a href=\"/A007967/b007967.txt\">Table of n, a(n) for n = 0..300</a>",
+          "J. H. Conway, <a href=\"http://www.cs.uwaterloo.ca/journals/JIS/happy.html\">On Happy Factorizations</a>, J. Integer Sequences, Vol. 1, 1998, #1.",
+          "<a href=\"/A007968/a007968.txt\">Initial Happy Factorization Data</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007967.java",
+          "sha256": "8fcca4e6b43cffbc49aef059741a6c34be74dd01392a7e9f75e849d47225a993"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007968",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007968",
+        "sequence_identity": "Type of happy factorization of n.",
+        "mathematical_class": "happy-factorization Pell-type arithmetic",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            1,
+            1,
+            2
+          ],
+          "scope": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes type d=0,1,2; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes type d=0,1,2; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes type d=0,1,2; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+        "next_test": "Compare parity and ordered-factor selection exactly against primary definition, then test an arithmetic/Dirichlet mechanism while distinguishing summation exponent from integer input n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007968.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "96630920f74c751f11e1cbc16df3f831271700b0bc1bfab654e04c2f677e5388"
+        },
+        "source_references": [
+          "Reinhard Zumkeller, <a href=\"/A007968/b007968.txt\">Table of n, a(n) for n = 0..300</a>",
+          "J. H. Conway, <a href=\"http://www.cs.uwaterloo.ca/journals/JIS/happy.html\">On Happy Factorizations</a>, J. Integer Sequences, Vol. 1, 1998, #1.",
+          "Reinhard Zumkeller, <a href=\"/A007968/a007968.txt\">Initial Happy Factorization Data for n <= 250</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007968.java",
+          "sha256": "74234fb4d150dc0c6aca218bf1a93de42e6ff0e99d968c20c3181b1d7a7d6e51"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 10,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 10,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 0,
+    "literature_selection_audits_outstanding": 10,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}

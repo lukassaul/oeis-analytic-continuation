@@ -1,0 +1,62 @@
+{
+  "7966": {
+    "mathematical_class": "happy-factorization Pell-type arithmetic",
+    "note": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes first ordered factor; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Compare parity and ordered-factor selection exactly against primary definition, then test an arithmetic/Dirichlet mechanism while distinguishing summation exponent from integer input n.",
+    "candidate": null
+  },
+  "7967": {
+    "mathematical_class": "happy-factorization Pell-type arithmetic",
+    "note": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes second ordered factor; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Compare parity and ordered-factor selection exactly against primary definition, then test an arithmetic/Dirichlet mechanism while distinguishing summation exponent from integer input n.",
+    "candidate": null
+  },
+  "7968": {
+    "mathematical_class": "happy-factorization Pell-type arithmetic",
+    "note": "Conway1998 primary definition read: 0-happy=(A,A);1-happy=(B,C), C>1, with B*R\u00b2+1=C*S\u00b2;2-happy=(D,E) with D*T\u00b2+2=E*U\u00b2 and T,U ODD. Accession takes type d=0,1,2; actual offset0, n0 is separately0. Paper asserts uniqueness/existence without proof, not newly certified here. Java searches r increasing and does not visibly enforce oddness in its2-case; Haskell does. Do not declare those algorithms equivalent or drop parity. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Compare parity and ordered-factor selection exactly against primary definition, then test an arithmetic/Dirichlet mechanism while distinguishing summation exponent from integer input n.",
+    "candidate": null
+  },
+  "7268": {
+    "mathematical_class": "connected partition-graph clique-cover characterization",
+    "note": "Pinned implementation simplifies by recursively identifying vertices with identical open neighborhoods (except order2). On simplified graph require every edge outside every maximal independent set has a common neighbor in that independent set, and some clique cover meets every maximal independent set in each cover clique. A007268 additionally requires no vertex removed by simplification and simplified order!=2. Count connected unlabeled graphs, actual offset1 first1. Full equivalence of implementation predicate to DeTemple partition model not audited; no graph generation run. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Verify clique-cover/triangle characterization and connectedness convention against primary source before deriving a counting decomposition/index kernel.",
+    "candidate": null
+  },
+  "7269": {
+    "mathematical_class": "connected partition-graph clique-cover characterization",
+    "note": "Pinned implementation simplifies by recursively identifying vertices with identical open neighborhoods (except order2). On simplified graph require every edge outside every maximal independent set has a common neighbor in that independent set, and some clique cover meets every maximal independent set in each cover clique. A007269 permits simplification without that extra condition. Count connected unlabeled graphs, actual offset1 first1. Full equivalence of implementation predicate to DeTemple partition model not audited; no graph generation run. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Verify clique-cover/triangle characterization and connectedness convention against primary source before deriving a counting decomposition/index kernel.",
+    "candidate": null
+  },
+  "7499": {
+    "mathematical_class": "hexaflexagram augmentation algorithm operation count",
+    "note": "Start set H={(2,2,2)}. For each dihedral-canonical list h, take the rightmost entry2 before its last entry; if position k, try every insertion position j=k..len(h)-1. Insert2 at j and increment its neighboring entries (as literal augment function); canonicalize dihedrally and deduplicate next H. Output number of attempted augmentations BEFORE deduplication, not number of resulting lists. Actual offset1 first2. Algorithmic case count differs from object enumeration. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Check OReilly augmentation/canonicalization and derive a grammar with operation multiplicities; do not use Catalan object counts for attempted cases.",
+    "candidate": null
+  },
+  "3610": {
+    "mathematical_class": "unrooted full-binary tree symmetry-weight generating function",
+    "note": "Parent T=x+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2), germ0. Pinned output equals [x^(n+1)](T\u00b2/2-T\u00b3/3+(3/2)T(x\u00b2,y\u00b2)+(13/3)T(x\u00b3,y\u00b3)) at y=2, because subclass skips parent first term; actual offset1 first2. Parameter-doubling y^2,y^3 prevents a closed algebraic scalar at y2. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Verify the symmetry statistic and n+1 coefficient shift against McKeon, then test a convergent multiscale coefficient kernel rather than extending the marking variable.",
+    "candidate": null
+  },
+  "3612": {
+    "mathematical_class": "unrooted degree-at-most3 tree symmetry weights",
+    "note": "Use planted parent T=x[1+T+T\u00b2/2+(y-1/2)T(x\u00b2,y\u00b2)]. Output [x^n] at y2 of T+x*T\u00b3/6+(3x/2)*T(x\u00b2,y\u00b2)*T+(3/2)*T(x\u00b2,y\u00b2)+(13x/3)*T(x\u00b3,y\u00b3)-T\u00b2/2. Actual offset1 first1; exact unrooting expression retained, not replaced by planted count. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Audit McKeon Eq1.2.15 and symmetry weighting, derive a convergent operator system supporting an index kernel incl n1.",
+    "candidate": null
+  },
+  "3613": {
+    "mathematical_class": "planted tree symmetry weights with irrational marking exponent",
+    "note": "T=x+T\u00b3/(6x)+(y-1/2)*T(x\u00b2,y\u00b2)*T/x+(y^L-y+1/3)*T(x\u00b3,y\u00b3)/x, L=log2(6), formal germ T=x+...; a(n)=[x^n]T(x,2), actual offset1 first1. Exponent y^L in marking variable evaluates at y2 as6, but code tracks exponents symbolically under substitutions. This is not a fractional exponent in coefficient index n; analytic dependence on y does not continue size. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Audit the tree symmetry-weight identity and size convention, then seek convergence and a selected coefficient-index kernel for its substitution tower.",
+    "candidate": null
+  },
+  "3615": {
+    "mathematical_class": "planted tree symmetry weights with irrational marking exponent",
+    "note": "T=x+x*T\u00b3/6+x*T\u00b2/2+x*(y-1/2)*T(x\u00b2,y\u00b2)+x*(1+(y-1/2)*T(x\u00b2,y\u00b2))*T+x*(y^L-y+1/3)*T(x\u00b3,y\u00b3), L=log2(6), formal germ T=x+...; a(n)=[x^n]T(x,2), actual offset1 first1. Exponent y^L in marking variable evaluates at y2 as6, but code tracks exponents symbolically under substitutions. This is not a fractional exponent in coefficient index n; analytic dependence on y does not continue size. No coefficient-index continuation found in bounded rational/Gamma/spectral/moment triage; this does not prove nonexistence.",
+    "next_test": "Audit the tree symmetry-weight identity and size convention, then seek convergence and a selected coefficient-index kernel for its substitution tower.",
+    "candidate": null
+  }
+}
