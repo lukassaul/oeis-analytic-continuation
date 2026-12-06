@@ -1,0 +1,1595 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-06",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A006772",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006772",
+        "sequence_identity": "Sum of spans of 2n-step polygons on square lattice.",
+        "mathematical_class": "translation-normalized square-lattice polygon span moment",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            3,
+            14,
+            70,
+            370,
+            2028,
+            11452
+          ],
+          "scope": "For length2n self-avoiding lattice polygons up to translation, retain rotations/reflections as distinct when geometrically distinct. Sum horizontal widths max(x)-min(x) to power1. Actual offset1; n1 zero by no2-step polygon convention, n2 square gives1; n3 rotated domino widths2,1 give3. Complete pinned export examples and program postFilter inspected. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "For length2n self-avoiding lattice polygons up to translation, retain rotations/reflections as distinct when geometrically distinct. Sum horizontal widths max(x)-min(x) to power1. Actual offset1; n1 zero by no2-step polygon convention, n2 square gives1; n3 rotated domino widths2,1 give3. Complete pinned export examples and program postFilter inspected. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "For length2n self-avoiding lattice polygons up to translation, retain rotations/reflections as distinct when geometrically distinct. Sum horizontal widths max(x)-min(x) to power1. Actual offset1; n1 zero by no2-step polygon convention, n2 square gives1; n3 rotated domino widths2,1 give3. Complete pinned export examples and program postFilter inspected. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Derive a bivariate perimeter-width GF or transfer operator with a justified infinite-width limit; coefficient-index continuation is separate from width fugacity.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006772.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "00855814a9ef27ccd95a1b1f6969d22ffa43a4a6306ca8a038b3dd8101791f14"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. J. Guttmann and I. G. Enting, <a href=\"https://doi.org/10.1088/0305-4470/21/3/009\">The size and number of rings on the square lattice</a>, J. Phys. A 21 (1988), L165-L172."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006772.java",
+          "sha256": "c25774b71354c622d1c12ab7975189cda1eb6c54c8fc59a7d868e7490fb5bee0"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006773",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006773",
+        "sequence_identity": "Sum of squared spans of 2n-step polygons on square lattice.",
+        "mathematical_class": "translation-normalized square-lattice polygon span moment",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            5,
+            30,
+            186,
+            1164,
+            7344,
+            46732
+          ],
+          "scope": "For length2n self-avoiding lattice polygons up to translation, retain rotations/reflections as distinct when geometrically distinct. Sum horizontal widths max(x)-min(x) to power2. Actual offset1; n1 zero by no2-step polygon convention, n2 square gives1; n3 rotated domino widths2,1 give5. Complete pinned export examples and program postFilter inspected. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "For length2n self-avoiding lattice polygons up to translation, retain rotations/reflections as distinct when geometrically distinct. Sum horizontal widths max(x)-min(x) to power2. Actual offset1; n1 zero by no2-step polygon convention, n2 square gives1; n3 rotated domino widths2,1 give5. Complete pinned export examples and program postFilter inspected. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "For length2n self-avoiding lattice polygons up to translation, retain rotations/reflections as distinct when geometrically distinct. Sum horizontal widths max(x)-min(x) to power2. Actual offset1; n1 zero by no2-step polygon convention, n2 square gives1; n3 rotated domino widths2,1 give5. Complete pinned export examples and program postFilter inspected. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Derive a bivariate perimeter-width GF or transfer operator with a justified infinite-width limit; coefficient-index continuation is separate from width fugacity.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006773.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "b1573ed7052c0eec81ec42ab30eb7600bbcf1c4c13e3ee18eb6b41296308d4a4"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. J. Guttmann and I. G. Enting, <a href=\"https://doi.org/10.1088/0305-4470/21/3/009\">The size and number of rings on the square lattice</a>, J. Phys. A 21 (1988), L165-L172."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006773.java",
+          "sha256": "053ae2f6e97eaef6311a26367c38ade1a7c12415c3ca660d64fcf6f05846de85"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006776",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006776",
+        "sequence_identity": "Number of n-step spirals on hexagonal lattice.",
+        "mathematical_class": "triangular-lattice self-avoiding spiral walks",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            3,
+            8,
+            20,
+            47,
+            106,
+            230,
+            479
+          ],
+          "scope": "Directions in cyclic order (2,0),(1,1),(-1,1),(-2,0),(-1,-1),(1,-1). Fix first edge direction0; after direction t choose t,t+1,t+2 modulo6, rejecting every previously visited vertex. Actual offset1 first1,3,8. Integer coordinate packing is only an implementation limit, mathematical lattice is unbounded. Finite direction states alone do not encode visited sites. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Directions in cyclic order (2,0),(1,1),(-1,1),(-2,0),(-1,-1),(1,-1). Fix first edge direction0; after direction t choose t,t+1,t+2 modulo6, rejecting every previously visited vertex. Actual offset1 first1,3,8. Integer coordinate packing is only an implementation limit, mathematical lattice is unbounded. Finite direction states alone do not encode visited sites. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Directions in cyclic order (2,0),(1,1),(-1,1),(-2,0),(-1,-1),(1,-1). Fix first edge direction0; after direction t choose t,t+1,t+2 modulo6, rejecting every previously visited vertex. Actual offset1 first1,3,8. Integer coordinate packing is only an implementation limit, mathematical lattice is unbounded. Finite direction states alone do not encode visited sites. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Construct a renewal decomposition by turns and excluded-site geometry before attempting a convergent kernel; finite direction adjacency counts non-self-avoiding walks.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006776.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "138d6ec305d809caabecb30ffaa3b9323a9fd6e2086988c606483bb316898d35"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Sean A. Irvine, <a href=\"/A006776/b006776.txt\">Table of n, a(n) for n = 1..44</a>",
+          "Sean A. Irvine, <a href=\"https://github.com/archmageirvine/joeis/blob/master/src/irvine/oeis/a006/A006776.java\">Java program</a> (github)",
+          "G. Nebe and N. J. A. Sloane, <a href=\"http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/A2.html\">Home page for hexagonal (or triangular) lattice A2</a>",
+          "G. Szekeres and A. J. Guttmann, <a href=\"https://doi.org/10.1088/0305-4470/20/2/033\">Spiral self-avoiding walks on the triangular lattice</a>, J. Phys. A 20 (1987), 481-493."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006776.java",
+          "sha256": "f3bf1d82e9afad5da28e3b2bf26629a9986d7681fa1f300d640652cc1578cc28"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006779",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006779",
+        "sequence_identity": "Number of n-step spirals on cubic lattice.",
+        "mathematical_class": "cubic-lattice cyclic-direction self-avoiding spirals",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            6,
+            18,
+            54,
+            150,
+            426,
+            1158,
+            3204
+          ],
+          "scope": "Directions ordered +z,+x,+y,-z,-x,-y. After t allow t,t+1,t+2 modulo6; reject all previously visited sites. Fix first+z, multiply6 by cyclic symmetry. Actual offset0 a0=1,a1=6,a2=18. Packing limits are implementation-only, not a finite graph model. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Directions ordered +z,+x,+y,-z,-x,-y. After t allow t,t+1,t+2 modulo6; reject all previously visited sites. Fix first+z, multiply6 by cyclic symmetry. Actual offset0 a0=1,a1=6,a2=18. Packing limits are implementation-only, not a finite graph model. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Directions ordered +z,+x,+y,-z,-x,-y. After t allow t,t+1,t+2 modulo6; reject all previously visited sites. Fix first+z, multiply6 by cyclic symmetry. Actual offset0 a0=1,a1=6,a2=18. Packing limits are implementation-only, not a finite graph model. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Derive a turn/renewal or transfer representation controlling self-avoidance; prove any infinite-state limit before continuing length.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006779.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "47f457132e42f72ff380a3fc2acaef5fa9f1984e11afd307aa38c0f26363dd44"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. J. Guttmann and K. J. Wallace, <a href=\"https://doi.org/10.1088/0305-4470/18/16/010\">On three-dimensional spiral anisotropic self-avoiding walks</a>, J. Phys. A 18 (1985), L1049-L1054.",
+          "Sean A. Irvine, <a href=\"https://github.com/archmageirvine/joeis/blob/master/src/irvine/oeis/a006/A006779.java\">Java program</a> (github)",
+          "G. Szekeres and A. J. Guttmann, <a href=\"https://doi.org/10.1088/0305-4470/20/2/033\">Spiral self-avoiding walks on the triangular lattice</a>, J. Phys. A 20 (1987), 481-493."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006779.java",
+          "sha256": "18a5052b20ac428c65e549695ec36e8b2cb21716ff4cec2298df1779bdc6d798"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006780",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006780",
+        "sequence_identity": "Number of n-step anisotropic spirals on cubic lattice.",
+        "mathematical_class": "anisotropic cubic-lattice self-avoiding spirals",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            6,
+            24,
+            90,
+            324,
+            1166,
+            4138,
+            14730
+          ],
+          "scope": "Directions +z,+x,+y,-z,-x,-y. Allowed next sets by state: {0,1},{0,1,2,3,5},{0,1,2,3,4},{3,4},{0,2,3,4,5},{0,1,3,4,5}. Sum walks from first directions0,1,2 and multiply2 for opposite symmetry. Reject every earlier vertex. Actual a0=1,a1=6,a2=24, offset0. Model A reference trail retained, primary text unassessed. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Directions +z,+x,+y,-z,-x,-y. Allowed next sets by state: {0,1},{0,1,2,3,5},{0,1,2,3,4},{3,4},{0,2,3,4,5},{0,1,3,4,5}. Sum walks from first directions0,1,2 and multiply2 for opposite symmetry. Reject every earlier vertex. Actual a0=1,a1=6,a2=24, offset0. Model A reference trail retained, primary text unassessed. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Directions +z,+x,+y,-z,-x,-y. Allowed next sets by state: {0,1},{0,1,2,3,5},{0,1,2,3,4},{3,4},{0,2,3,4,5},{0,1,3,4,5}. Sum walks from first directions0,1,2 and multiply2 for opposite symmetry. Reject every earlier vertex. Actual a0=1,a1=6,a2=24, offset0. Model A reference trail retained, primary text unassessed. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Test geometric renewal equations respecting anisotropic transition sets; a six-state spectrum alone ignores visited sites.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006780.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "97062b01406ce628c108755630a36ff9c06d6200bf6a05419cd4d743b636eac1"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "G. Szekeres and A. J. Guttmann, Spiral self-avoiding walks on the triangular lattice, J. Phys. A 20 (1987), 481-493.",
+          "Miles Conway, <a href=\"/A006780/a006780.py.txt\">Python3 program</a>",
+          "A. J. Guttmann and K. J. Wallace, <a href=\"https://doi.org/10.1088/0305-4470/18/16/010\">On three-dimensional spiral anisotropic self-avoiding walks</a>, J. Phys. A 18 (1985), L1049-L1054, table I model A.",
+          "Sean A. Irvine, <a href=\"https://github.com/archmageirvine/joeis/blob/master/src/irvine/oeis/a006/A006780.java\">Java program</a> (github)"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006780.java",
+          "sha256": "a9707b4f83e0769112a27488c42b942030e711e7055aaa3253ac4985b42553c5"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006814",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006814",
+        "sequence_identity": "Related to self-avoiding walks on square lattice.",
+        "mathematical_class": "self-avoiding walk induced-contact-network statistic",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            6,
+            21,
+            76,
+            249,
+            814,
+            2521,
+            7824
+          ],
+          "scope": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the number of source-to-terminal bridges (links carrying full current) in the nearest-neighbor graph induced by visited sites. Actual offset1 a1=1; this is not count over all four initial orientations. Pinned source notes a14 correction in2026; code is only structural evidence, no new enumeration.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the number of source-to-terminal bridges (links carrying full current) in the nearest-neighbor graph induced by visited sites. Actual offset1 a1=1; this is not count over all four initial orientations. Pinned source notes a14 correction in2026; code is only structural evidence, no new enumeration.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the number of source-to-terminal bridges (links carrying full current) in the nearest-neighbor graph induced by visited sites. Actual offset1 a1=1; this is not count over all four initial orientations. Pinned source notes a14 correction in2026; code is only structural evidence, no new enumeration.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Recover a bivariate network-statistic transfer description; reconcile exact normalization and any documented mismatch before a full-index analytic prescription.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006814.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d2ac162021e6755c485a4e57a0d36d26554fea50c79e7da2b7d7cd56e7f612dd"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. J. Guttmann and J. Wang, <a href=\"/A006814/a006814.pdf\">The extension of self-avoiding random walk series in 2 dimensions</a>, Preprint. (Annotated scanned copy)",
+          "S. S. Manna, A. J. Guttmann and A. K. Roy, <a href=\"https://doi.org/10.1088/0305-4470/22/17/026\">Diffusion on self-avoiding walk networks</a>, J. Phys. A 22 (1989), 3621-3627."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006814.java",
+          "sha256": "02d7e82fed2a41c53d227025d6daf75edda4425ff10ecc245acb53bdbad9d44d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006815",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006815",
+        "sequence_identity": "Related to self-avoiding walks on square lattice.",
+        "mathematical_class": "self-avoiding walk induced-contact-network statistic",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            6,
+            23,
+            84,
+            283,
+            930,
+            2921,
+            9096
+          ],
+          "scope": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the shortest source-to-terminal graph distance after adding every nearest-neighbor contact edge. Actual offset1 a1=1; this is not count over all four initial orientations. Source and Java explicitly disagree at n9: listed27507 versus implementation27511; no choice silently substituted.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the shortest source-to-terminal graph distance after adding every nearest-neighbor contact edge. Actual offset1 a1=1; this is not count over all four initial orientations. Source and Java explicitly disagree at n9: listed27507 versus implementation27511; no choice silently substituted.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the shortest source-to-terminal graph distance after adding every nearest-neighbor contact edge. Actual offset1 a1=1; this is not count over all four initial orientations. Source and Java explicitly disagree at n9: listed27507 versus implementation27511; no choice silently substituted.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Recover a bivariate network-statistic transfer description; reconcile exact normalization and any documented mismatch before a full-index analytic prescription.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006815.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6ce5a9fefaa19bdc22a2f9ca8d3896901bacd5dab015cc0e6c1c2b516f064025"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "S. S. Manna, A. J. Guttmann and A. K. Roy, <a href=\"https://doi.org/10.1088/0305-4470/22/17/026\">Diffusion on self-avoiding walk networks</a>, J. Phys. A 22 (1989), 3621-3627."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006815.java",
+          "sha256": "c5f92fcc432880438c50755465f00100c7287589bbafec68f981857d758d48f3"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006816",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006816",
+        "sequence_identity": "Related to self-avoiding walks on square lattice.",
+        "mathematical_class": "self-avoiding walk induced-contact-network statistic",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            6,
+            29,
+            108,
+            393,
+            1298,
+            4271,
+            13312
+          ],
+          "scope": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the total induced nearest-neighbor edge count, each undirected edge counted once. Actual offset1 a1=1; this is not count over all four initial orientations.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the total induced nearest-neighbor edge count, each undirected edge counted once. Actual offset1 a1=1; this is not count over all four initial orientations.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the total induced nearest-neighbor edge count, each undirected edge counted once. Actual offset1 a1=1; this is not count over all four initial orientations.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Recover a bivariate network-statistic transfer description; reconcile exact normalization and any documented mismatch before a full-index analytic prescription.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006816.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "61a573961e54556481e587ea8a3b394925498dfa6f3527d95b9c91a44343b833"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. J. Guttmann and J. Wang, <a href=\"/A006814/a006814.pdf\">The extension of self-avoiding random walk series in 2 dimensions</a>, Preprint. (Annotated scanned copy)",
+          "B. D. Hughes, Random Walks and Random Environments, vol. 1, Oxford 1995, <a href=\"/A001334/a001334.pdf\">Tables and references for self-avoiding walks counts</a> [Annotated scanned copy of several pages of a preprint or a draft of chapter 7 \"The self-avoiding walk\"]",
+          "S. S. Manna, A. J. Guttmann and A. K. Roy, <a href=\"https://doi.org/10.1088/0305-4470/22/17/026\">Diffusion on self-avoiding walk networks</a>, J. Phys. A 22 (1989), 3621-3627."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006816.java",
+          "sha256": "71d1cafc08643d428539270c5dd538c36eb7baa2f3254839a4efc75da03d3cbd"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006852",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006852",
+        "sequence_identity": "Step at which n is expelled in Kimberling's puzzle (A035486).",
+        "mathematical_class": "Kimberling expulsion stopping time",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            25,
+            2,
+            4,
+            3,
+            22,
+            6,
+            8
+          ],
+          "scope": "For n>=1 initialize i=floor((n+4)/3), j=floor((2n+1)/3). While i!=j replace j by max(2i-2j,2j-2i-1), then i by i+1. Return i. Actual offset1 first1,2,2. Exact program supplies the stopping statistic but no analytic length variable; termination/array equivalence theorem not audited. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "For n>=1 initialize i=floor((n+4)/3), j=floor((2n+1)/3). While i!=j replace j by max(2i-2j,2j-2i-1), then i by i+1. Return i. Actual offset1 first1,2,2. Exact program supplies the stopping statistic but no analytic length variable; termination/array equivalence theorem not audited. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "For n>=1 initialize i=floor((n+4)/3), j=floor((2n+1)/3). While i!=j replace j by max(2i-2j,2j-2i-1), then i by i+1. Return i. Actual offset1 first1,2,2. Exact program supplies the stopping statistic but no analytic length variable; termination/array equivalence theorem not audited. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Recover the expulsion-array conjugacy; characterize stopping blocks and test a radius-independent transform rather than complexifying floor/max.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006852.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "756cc0f4b7af0bce569922d77c7526c392999b1c2e1cff6e86e53516c44fe14c"
+        },
+        "source_references": [
+          "R. K. Guy, Unsolved Problems Number Theory, Sect E35.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Goudout \u00c9lie, <a href=\"/A006852/b006852.txt\">Table of n, a(n) for n = 1..20000</a> (terms 1..11000 from Enrique P\u00e9rez Herrero)",
+          "D. Gale, <a href=\"https://doi.org/10.1007/978-1-4612-2192-0\">Tracking the Automatic Ant: And Other Mathematical Explorations</a>, ch. 5, p. 27. Springer, 1998. [From _Enrique P\u00e9rez Herrero_, Mar 28 2010]",
+          "C. Kimberling, <a href=\"https://cms.math.ca/crux/backfile/Crux_v17n02_Feb.pdf\">Problem 1615</a>, Crux Mathematicorum, Vol. 17 (2) 44 1991."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006852.java",
+          "sha256": "c305a7285a59fd5a861513e30c2f4c6bf95ec8bb9f36af9e7ad70278ef5fcd8d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007021",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007021",
+        "sequence_identity": "Number of 4-connected simplicial polyhedra with n nodes.",
+        "mathematical_class": "unlabeled planar graph count with explicit small-size conventions",
+        "actual_offset": "3,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            10
+          ],
+          "scope": "Pinned Plantri call/filter and entire export inspected. Index is vertices; triangulations for n>=6, with required conventional a3=a4=a5=1. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned Plantri call/filter and entire export inspected. Index is vertices; triangulations for n>=6, with required conventional a3=a4=a5=1. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned Plantri call/filter and entire export inspected. Index is vertices; triangulations for n>=6, with required conventional a3=a4=a5=1. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Check primary Dillencourt conventions and derive structural counting GF with every small exception; do not continue an eventual graph family while dropping required prefix.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007021.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "afeae7ce6e90b19647cad66bf0907042bda53a3a416179339cb9703c63c538c8"
+        },
+        "source_references": [
+          "M. B. Dillencourt, Polyhedra of small orders and their Hamiltonian properties. Tech. Rep. 92-91, Info. and Comp. Sci. Dept., Univ. Calif. Irvine, 1992.",
+          "H. Heesch, Ein zum Vierfarbensatz aquivalenter Satz der Panisochromie [ A theorem of panisochromaticity equivalent to the four color theorem ], pp. 229-253 of Graph Theory in Memory of G. A. Dirac (Sandbjerg, 1985). Edited by L. D. Andersen et al., Annals of Discrete Mathematics, 41. North-Holland Publishing Co., Amsterdam-New York, 1989.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Gunnar Brinkmann and Brendan McKay, <a href=\"http://users.cecs.anu.edu.au/~bdm/plantri/plantri-guide.txt\">Guide to using plantri</a>",
+          "Gunnar Brinkmann and Brendan McKay, <a href=\"/A007021/a007021.txt\">Guide to using plantri</a> [Cached copy, with permission]",
+          "Benjamin A. Burton, Basudeb Datta, and Jonathan Spreer, <a href=\"https://doi.org/10.37236/10292\">Flip Graphs of Stacked and Flag Triangulations of the 2-Sphere</a>, Electronic Journal of Combinatorics, 29(2)(2022), #P2.6.",
+          "S. Butler et al., <a href=\"https://doi.org/10.1007/s00454-009-9216-9\">Irreducible Apollonian configurations and packings</a>, Discrete and Computational Geometry, 44 (2010), 487-507.",
+          "CombOS - Combinatorial Object Server, <a href=\"http://combos.org/plantri\">generate planar graphs</a>",
+          "Paul Jungeblut, <a href=\"https://i11www.iti.kit.edu/_media/teaching/theses/ma-jungeblut-19.pdf\">Edge Guarding Plane Graphs</a>, Master Thesis, Karlsruhe Institute of Technology (Germany, 2019).",
+          "Irene Pivotto and Gordon Royle, <a href=\"https://arxiv.org/abs/1901.10683\">Highly-connected planar cubic graphs with few or many Hamilton cycles</a>, arXiv:1901.10683 [math.CO], 2019.",
+          "Manfred Scheucher, Hendrik Schrezenmaier, and Raphael Steiner, <a href=\"https://arxiv.org/abs/1811.06482\">A Note On Universal Point Sets for Planar Graphs</a>, arXiv:1811.06482 [math.CO], 2018."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007021.java",
+          "sha256": "11886ba704a5871875df5f3831e1839c76bdc86af7d5e240fb756050d97cec1f"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007026",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007026",
+        "sequence_identity": "Number of 4-connected polyhedral graphs with n faces.",
+        "mathematical_class": "unlabeled planar graph count with explicit small-size conventions",
+        "actual_offset": "4,7",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "scope": "Pinned Plantri call/filter and entire export inspected. Index is faces; ordinary4-connected polyhedra from faces>=8, with exceptional a4=1,a5=a6=a7=0. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned Plantri call/filter and entire export inspected. Index is faces; ordinary4-connected polyhedra from faces>=8, with exceptional a4=1,a5=a6=a7=0. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned Plantri call/filter and entire export inspected. Index is faces; ordinary4-connected polyhedra from faces>=8, with exceptional a4=1,a5=a6=a7=0. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Check primary Dillencourt conventions and derive structural counting GF with every small exception; do not continue an eventual graph family while dropping required prefix.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007026.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "783ef3903bba2869daf3bdbd25c942d65e7892a405889fa3126506711039cd01"
+        },
+        "source_references": [
+          "M. B. Dillencourt, Polyhedra of small orders and their Hamiltonian properties. Tech. Rep. 92-91, Info. and Comp. Sci. Dept., Univ. Calif. Irvine, 1992.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "M. B. Dillencourt, <a href=\"https://doi.org/10.1006/jctb.1996.0008\">Polyhedra of small orders and their Hamiltonian properties</a>, Journal of Combinatorial Theory, Series B, Volume 66, Issue 1, January 1996, Pages 87-122."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007026.java",
+          "sha256": "f586aaf2a58b896764face446c3f2aec79874e4d0aa7c59cff9987ed37fa1401"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007027",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007027",
+        "sequence_identity": "Number of 4-connected polyhedral graphs with n nodes.",
+        "mathematical_class": "unlabeled planar graph count with explicit small-size conventions",
+        "actual_offset": "4,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            0,
+            1,
+            1,
+            4,
+            10,
+            53,
+            292
+          ],
+          "scope": "Pinned Plantri call/filter and entire export inspected. Index is vertices; ordinary4-connected polyhedra for n>=6, with exceptional a4=1,a5=0. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned Plantri call/filter and entire export inspected. Index is vertices; ordinary4-connected polyhedra for n>=6, with exceptional a4=1,a5=0. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned Plantri call/filter and entire export inspected. Index is vertices; ordinary4-connected polyhedra for n>=6, with exceptional a4=1,a5=0. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Check primary Dillencourt conventions and derive structural counting GF with every small exception; do not continue an eventual graph family while dropping required prefix.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007027.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "7d2a2ddda75a1af692be299343822896ef4fb7baf9b98e29d854a9b41efd3d9f"
+        },
+        "source_references": [
+          "M. B. Dillencourt, Polyhedra of small orders and their Hamiltonian properties. Tech. Rep. 92-91, Info. and Comp. Sci. Dept., Univ. Calif. Irvine, 1992.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Jan Goedgebeur, Kenta Noguchi, Jarne Renders, and Carol T. Zamfirescu, <a href=\"https://arxiv.org/abs/2401.04554\">HIST-Critical Graphs and Malkevitch's Conjecture</a>, arXiv:2401.04554 [math.CO], 2024. See p. 9 and table 4."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007027.java",
+          "sha256": "5e25765ac950858d1c39a544696958a9e8beba8d11cdc483fc3390788b9095a6"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007035",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007035",
+        "sequence_identity": "Number of non-1-Hamiltonian simplicial polyhedra with n nodes.",
+        "mathematical_class": "planar triangulations with Hamiltonian deletion property",
+        "actual_offset": "1,10",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "scope": "Count simplicial polyhedra failing1-Hamiltonicity (some one-vertex deletion lacks a Hamiltonian cycle). Actual offset1 has seven initial zeros then a8=1; program begins ordinary enumeration at8 after prefix zeros. Predicate is structural only; no enumeration run. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Count simplicial polyhedra failing1-Hamiltonicity (some one-vertex deletion lacks a Hamiltonian cycle). Actual offset1 has seven initial zeros then a8=1; program begins ordinary enumeration at8 after prefix zeros. Predicate is structural only; no enumeration run. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Count simplicial polyhedra failing1-Hamiltonicity (some one-vertex deletion lacks a Hamiltonian cycle). Actual offset1 has seven initial zeros then a8=1; program begins ordinary enumeration at8 after prefix zeros. Predicate is structural only; no enumeration run. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Derive a decomposition for the deletion-Hamiltonicity predicate and verify source convention before any transfer/index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007035.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6484effda9367a4132e707308afcc239f7cefa023b050f7d3815f2bf52d1111b"
+        },
+        "source_references": [
+          "M. B. Dillencourt, Polyhedra of small orders and their Hamiltonian properties. Tech. Rep. 92-91, Info. and Comp. Sci. Dept., Univ. Calif. Irvine, 1992.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "M. B. Dillencourt, <a href=\"https://doi.org/10.1006/jctb.1996.0008\">Polyhedra of small orders and their Hamiltonian properties</a>, Journal of Combinatorial Theory, Series B, Volume 66, Issue 1, January 1996, Pages 87-122."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007035.java",
+          "sha256": "5507841681377cb16ef05beb92f0f2da4b0a95dee645e1ac9b0f4a11cbf59d22"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007036",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007036",
+        "sequence_identity": "Number of 1-supertough but non-1-Hamiltonian simplicial polyhedra with n nodes.",
+        "mathematical_class": "planar triangulations with toughness and Hamiltonian constraints",
+        "actual_offset": "1,11",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scope": "Simplicial polyhedra that fail1-Hamiltonicity but every one-vertex deletion is1-tough: every vertex cut S creates at most |S| components. Actual offset1 nine initial zeros then a10=1. Source and pinned filter inspected; no exhaustive graph generation performed. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Simplicial polyhedra that fail1-Hamiltonicity but every one-vertex deletion is1-tough: every vertex cut S creates at most |S| components. Actual offset1 nine initial zeros then a10=1. Source and pinned filter inspected; no exhaustive graph generation performed. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Simplicial polyhedra that fail1-Hamiltonicity but every one-vertex deletion is1-tough: every vertex cut S creates at most |S| components. Actual offset1 nine initial zeros then a10=1. Source and pinned filter inspected; no exhaustive graph generation performed. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Check primary1-supertough convention and seek a structural counting recurrence including required zeros, rather than a fitted spectrum.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007036.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "dc85cfa47081c8116d5d4baa98d43702ca70bcfeb16c26984e7ae905c09ad09c"
+        },
+        "source_references": [
+          "M. B. Dillencourt, Polyhedra of small orders and their Hamiltonian properties. Tech. Rep. 92-91, Info. and Comp. Sci. Dept., Univ. Calif. Irvine, 1992.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007036.java",
+          "sha256": "906c695c5b99ce18184e28622ca5c9111ce9950d8e0c07b875e8ebf09358e6e6"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007044",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007044",
+        "sequence_identity": "Left diagonal of partition triangle A047812.",
+        "mathematical_class": "moving coefficient of Gaussian binomial partition polynomial",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            1,
+            7,
+            20,
+            48,
+            100,
+            194
+          ],
+          "scope": "Let G_n(q)=product_(j=0..n-1)(1-q^(2n-j))/(1-q^(j+1)), Gaussian binomial [2n choose n]_q. a(n)=[q^(2n+2)]G_n, n>=1, initial0,0,1. Rectangle-partition recurrence in source independently fixes coefficient normalization. Variable exponent and product length both depend on index; q-variable continuation is not a(n). No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Let G_n(q)=product_(j=0..n-1)(1-q^(2n-j))/(1-q^(j+1)), Gaussian binomial [2n choose n]_q. a(n)=[q^(2n+2)]G_n, n>=1, initial0,0,1. Rectangle-partition recurrence in source independently fixes coefficient normalization. Variable exponent and product length both depend on index; q-variable continuation is not a(n). No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Let G_n(q)=product_(j=0..n-1)(1-q^(2n-j))/(1-q^(j+1)), Gaussian binomial [2n choose n]_q. a(n)=[q^(2n+2)]G_n, n>=1, initial0,0,1. Rectangle-partition recurrence in source independently fixes coefficient normalization. Variable exponent and product length both depend on index; q-variable continuation is not a(n). No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Seek a contour/constant-term kernel with parameter-dependent product limits and moving exponent; prove radius independence and all-index recovery before claiming continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007044.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f9cdf209b099e25a544ad8b290aa4e5dc6bd27f47f8a3bc4bf7075ac1fbe0465"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Alois P. Heinz, <a href=\"/A007044/b007044.txt\">Table of n, a(n) for n = 1..500</a>",
+          "R. K. Guy, <a href=\"/A007042/a007042.pdf\">Letter to N. J. A. Sloane, Aug. 1992</a>",
+          "R. K. Guy, <a href=\"/A007042/a007042_1.pdf\">Parker's permutation problem involves the Catalan numbers</a>, Preprint, 1992. (Annotated scanned copy)",
+          "R. K. Guy, <a href=\"https://www.jstor.org/stable/2324467\">Parker's permutation problem involves the Catalan numbers</a>, Amer. Math. Monthly 100 (1993), 287-289."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007044.java",
+          "sha256": "09101665c1b971b2f97bafa244d4485252cc2bb8911a6dae161140b8d1780e31"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007045",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007045",
+        "sequence_identity": "Second (lower) diagonal of partition triangle A047812.",
+        "mathematical_class": "moving coefficient of Gaussian binomial partition polynomial",
+        "actual_offset": "2,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            0,
+            1,
+            5,
+            20,
+            51,
+            112,
+            221,
+            411
+          ],
+          "scope": "Let G_n(q)=product_(j=0..n-1)(1-q^(2n-j))/(1-q^(j+1)), Gaussian binomial [2n choose n]_q. a(n)=[q^((n-3)(n+1))]G_n, n>=3, with required exceptional a2=0 (negative exponent convention). Initial0,1,5. Rectangle-partition recurrence in source independently fixes coefficient normalization. Variable exponent and product length both depend on index; q-variable continuation is not a(n). No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Let G_n(q)=product_(j=0..n-1)(1-q^(2n-j))/(1-q^(j+1)), Gaussian binomial [2n choose n]_q. a(n)=[q^((n-3)(n+1))]G_n, n>=3, with required exceptional a2=0 (negative exponent convention). Initial0,1,5. Rectangle-partition recurrence in source independently fixes coefficient normalization. Variable exponent and product length both depend on index; q-variable continuation is not a(n). No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Let G_n(q)=product_(j=0..n-1)(1-q^(2n-j))/(1-q^(j+1)), Gaussian binomial [2n choose n]_q. a(n)=[q^((n-3)(n+1))]G_n, n>=3, with required exceptional a2=0 (negative exponent convention). Initial0,1,5. Rectangle-partition recurrence in source independently fixes coefficient normalization. Variable exponent and product length both depend on index; q-variable continuation is not a(n). No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Seek a contour/constant-term kernel with parameter-dependent product limits and moving exponent; prove radius independence and all-index recovery before claiming continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007045.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "e87b4f54b31245fef8324ffdec0f37e3463a932d7029ca135fa19de882797b77"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Alois P. Heinz, <a href=\"/A007045/b007045.txt\">Table of n, a(n) for n = 2..500</a> (terms n=2..53 from Vincenzo Librandi, n=54..103 from Bruno Berselli)",
+          "R. K. Guy, <a href=\"/A007042/a007042.pdf\">Letter to N. J. A. Sloane, Aug. 1992</a>.",
+          "R. K. Guy, <a href=\"/A007042/a007042_1.pdf\">Parker's permutation problem involves the Catalan numbers</a>, preprint, 1992. (Annotated scanned copy)",
+          "R. K. Guy, <a href=\"https://www.jstor.org/stable/2324467\">Parker's permutation problem involves the Catalan numbers</a>, Amer. Math. Monthly 100 (1993), 287-289."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007045.java",
+          "sha256": "3fa8da4230f67c77a0613aa869e190e4debf10ad6d8f7db35e5d6eb9ee9e1c1e"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007048",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007048",
+        "sequence_identity": "Number of irreducible positions of size n in Montreal solitaire.",
+        "mathematical_class": "Montreal-solitaire triangular recurrence column",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            4,
+            11,
+            28,
+            77,
+            209,
+            573
+          ],
+          "scope": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,1), actual offset1, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,1), actual offset1, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,1), actual offset1, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Derive generating equations in n and k and a convergent operator resolvent; variable upper summation bound alone does not define complex n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007048.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a23c3d233c273670e893f34d1848b27e0d7818a6baef61d6b7f6e1afb6bc8c8a"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Cannings, J. Haigh, <a href=\"https://doi.org/10.1016/0097-3165(92)90037-U\">Montreal solitaire</a>, J. Combin. Theory Ser. A 60 (1992), no. 1, 50-66."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007048.java",
+          "sha256": "d6874da95d0aa0d563b75f2f673034481f80add387322faf2fcb83ac09ff2253"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007049",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007049",
+        "sequence_identity": "Number of irreducible positions of size n in Montreal solitaire.",
+        "mathematical_class": "Montreal-solitaire triangular recurrence column",
+        "actual_offset": "3,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            2,
+            7,
+            17,
+            49,
+            134,
+            368,
+            1017
+          ],
+          "scope": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,2), actual offset3, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,2), actual offset3, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,2), actual offset3, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Derive generating equations in n and k and a convergent operator resolvent; variable upper summation bound alone does not define complex n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007049.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "282c41927c94bf8987038750896b16eaf757c0d100afe41693bd6d37c5db4e8d"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Cannings, J. Haigh, <a href=\"https://doi.org/10.1016/0097-3165(92)90037-U\">Montreal solitaire</a>, J. Combin. Theory Ser. A 60 (1992), no. 1, 50-66."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007049.java",
+          "sha256": "242fb15deebfe70504fe8fb2dd494623b3bd4c10f1811e37b7caa02207d1a996"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007050",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007050",
+        "sequence_identity": "Number of irreducible positions of size n in Montreal solitaire.",
+        "mathematical_class": "Montreal-solitaire triangular recurrence column",
+        "actual_offset": "6,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 6,
+          "first_terms": [
+            1,
+            2,
+            7,
+            21,
+            57,
+            162,
+            452,
+            1255
+          ],
+          "scope": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,3), actual offset6, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,3), actual offset6, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,3), actual offset6, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Derive generating equations in n and k and a convergent operator resolvent; variable upper summation bound alone does not define complex n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007050.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "cd2b93365c2ee45ed32b3cf24a737ced5c80eaeebc5f6ea80a235d890dab0554"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Cannings, J. Haigh, <a href=\"https://doi.org/10.1016/0097-3165(92)90037-U\">Montreal solitaire</a>, J. Combin. Theory Ser. A 60 (1992), no. 1, 50-66."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007050.java",
+          "sha256": "af2a00dc7661b32ec9eefb5b1a08cd8b622c3765139cf4dde779d9fa9fcc47b3"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007063",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007063",
+        "sequence_identity": "Main diagonal of Kimberling's expulsion array (A035486).",
+        "mathematical_class": "Kimberling expulsion-array diagonal",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            3,
+            5,
+            4,
+            10,
+            7,
+            15,
+            8
+          ],
+          "scope": "Source fixes K(i,j)=i+j-1 if j>=2i-3; otherwise K(i-1,i-j/2-1) for even j, K(i-1,i+(j-1)/2) for odd j. a(n)=K(n,n), actual offset1 first1,3,5,4. Fourteen sparse index identities are not a full-index kernel; permutation property is conjectural. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Source fixes K(i,j)=i+j-1 if j>=2i-3; otherwise K(i-1,i-j/2-1) for even j, K(i-1,i+(j-1)/2) for odd j. a(n)=K(n,n), actual offset1 first1,3,5,4. Fourteen sparse index identities are not a full-index kernel; permutation property is conjectural. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Source fixes K(i,j)=i+j-1 if j>=2i-3; otherwise K(i-1,i-j/2-1) for even j, K(i-1,i+(j-1)/2) for odd j. a(n)=K(n,n), actual offset1 first1,3,5,4. Fourteen sparse index identities are not a full-index kernel; permutation property is conjectural. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Use parity descent to seek a block renewal equation or selected contour transform recovering every index; do not mistake sparse subsequences for full formula.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007063.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "7f69aa8de792f40ccdbaf154e4e703b699496b035317cf28bedb0b6fd299ce40"
+        },
+        "source_references": [
+          "D. Gale, Tracking the Automatic Ant: And Other Mathematical Explorations, ch. 5, p. 27. Springer, 1998.",
+          "R. K. Guy, Unsolved Problems in Number Theory, 3rd ed., Springer, 2004; Section E35, p. 359.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Enrique P\u00e9rez Herrero, <a href=\"/A007063/b007063.txt\">Table of n, a(n) for n = 1..100000</a>",
+          "Enrique P\u00e9rez Herrero, <a href=\"https://oeis.org/wiki/User:Enrique_P%C3%A9rez_Herrero/Kimberling\">Kimberling's Expulsion Array</a>",
+          "Clark Kimberling, <a href=\"https://cms.math.ca/crux/backfile/Crux_v17n02_Feb.pdf\">Problem 1615</a>, Crux Mathematicorum, Vol. 17 (2) 44 1991; <a href=\"https://cms.math.ca/crux/backfile/Crux_v18n03_Mar.pdf\">Solution to Problem 1615</a>, Crux Mathematicorum, Vol. 18, March 1992, pp. 82-83.",
+          "Eric Weisstein's World of Mathematics, <a href=\"https://mathworld.wolfram.com/KimberlingSequence.html\">Kimberling Sequence</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007063.java",
+          "sha256": "f0e55ab3fa1746a3a95e726bd719ce5d57844bcd3791ed8f7e946a329dbd421c"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007071",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007071",
+        "sequence_identity": "First row of 2-shuffle of spectral array W( sqrt 2 ).",
+        "mathematical_class": "ordered union of nested Beatty spectra",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9,
+            11
+          ],
+          "scope": "Let B(k)=floor(k*sqrt2),C(k)=B(k)+2k. Start a1=1, then increasing union of {B(B(k))} and {C(B(k))}, k>=1, excluding duplicates. Actual offset1 first1,2,3,5. Ordered-union rank inversion and irrational floors prevent immediate finite Fourier/Binet continuation. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Let B(k)=floor(k*sqrt2),C(k)=B(k)+2k. Start a1=1, then increasing union of {B(B(k))} and {C(B(k))}, k>=1, excluding duplicates. Actual offset1 first1,2,3,5. Ordered-union rank inversion and irrational floors prevent immediate finite Fourier/Binet continuation. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Let B(k)=floor(k*sqrt2),C(k)=B(k)+2k. Start a1=1, then increasing union of {B(B(k))} and {C(B(k))}, k>=1, excluding duplicates. Actual offset1 first1,2,3,5. Ordered-union rank inversion and irrational floors prevent immediate finite Fourier/Binet continuation. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+        "next_test": "Derive an exact counting/rank equation for the union and a justified analytic rank-inversion prescription, including a1=1.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007071.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "98abdd28c3afd8f9fe7216857f644c1b45a124dd8463d5e4ba3ce10fdf2c2fd8"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Aviezri S. Fraenkel and Clark Kimberling, <a href=\"https://doi.org/10.1016/0012-365X(94)90259-3\">Generalized Wythoff arrays, shuffles and interspersions</a>, Discr. Math. 126 (1-3) (1994) 137-149. [From _R. J. Mathar_, Aug 17 2009]"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007071.java",
+          "sha256": "de37958440e7b86b73330105271fb819691d30a8784afad461ae554a93d286ca"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 21,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 21,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 60,
+    "literature_selection_audits_outstanding": 21,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}

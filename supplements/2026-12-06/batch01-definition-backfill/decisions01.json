@@ -1,0 +1,128 @@
+{
+  "6772": {
+    "mathematical_class": "translation-normalized square-lattice polygon span moment",
+    "note": "For length2n self-avoiding lattice polygons up to translation, retain rotations/reflections as distinct when geometrically distinct. Sum horizontal widths max(x)-min(x) to power1. Actual offset1; n1 zero by no2-step polygon convention, n2 square gives1; n3 rotated domino widths2,1 give3. Complete pinned export examples and program postFilter inspected. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Derive a bivariate perimeter-width GF or transfer operator with a justified infinite-width limit; coefficient-index continuation is separate from width fugacity.",
+    "candidate": null
+  },
+  "6773": {
+    "mathematical_class": "translation-normalized square-lattice polygon span moment",
+    "note": "For length2n self-avoiding lattice polygons up to translation, retain rotations/reflections as distinct when geometrically distinct. Sum horizontal widths max(x)-min(x) to power2. Actual offset1; n1 zero by no2-step polygon convention, n2 square gives1; n3 rotated domino widths2,1 give5. Complete pinned export examples and program postFilter inspected. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Derive a bivariate perimeter-width GF or transfer operator with a justified infinite-width limit; coefficient-index continuation is separate from width fugacity.",
+    "candidate": null
+  },
+  "6776": {
+    "mathematical_class": "triangular-lattice self-avoiding spiral walks",
+    "note": "Directions in cyclic order (2,0),(1,1),(-1,1),(-2,0),(-1,-1),(1,-1). Fix first edge direction0; after direction t choose t,t+1,t+2 modulo6, rejecting every previously visited vertex. Actual offset1 first1,3,8. Integer coordinate packing is only an implementation limit, mathematical lattice is unbounded. Finite direction states alone do not encode visited sites. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Construct a renewal decomposition by turns and excluded-site geometry before attempting a convergent kernel; finite direction adjacency counts non-self-avoiding walks.",
+    "candidate": null
+  },
+  "6779": {
+    "mathematical_class": "cubic-lattice cyclic-direction self-avoiding spirals",
+    "note": "Directions ordered +z,+x,+y,-z,-x,-y. After t allow t,t+1,t+2 modulo6; reject all previously visited sites. Fix first+z, multiply6 by cyclic symmetry. Actual offset0 a0=1,a1=6,a2=18. Packing limits are implementation-only, not a finite graph model. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Derive a turn/renewal or transfer representation controlling self-avoidance; prove any infinite-state limit before continuing length.",
+    "candidate": null
+  },
+  "6780": {
+    "mathematical_class": "anisotropic cubic-lattice self-avoiding spirals",
+    "note": "Directions +z,+x,+y,-z,-x,-y. Allowed next sets by state: {0,1},{0,1,2,3,5},{0,1,2,3,4},{3,4},{0,2,3,4,5},{0,1,3,4,5}. Sum walks from first directions0,1,2 and multiply2 for opposite symmetry. Reject every earlier vertex. Actual a0=1,a1=6,a2=24, offset0. Model A reference trail retained, primary text unassessed. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Test geometric renewal equations respecting anisotropic transition sets; a six-state spectrum alone ignores visited sites.",
+    "candidate": null
+  },
+  "6814": {
+    "mathematical_class": "self-avoiding walk induced-contact-network statistic",
+    "note": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the number of source-to-terminal bridges (links carrying full current) in the nearest-neighbor graph induced by visited sites. Actual offset1 a1=1; this is not count over all four initial orientations. Pinned source notes a14 correction in2026; code is only structural evidence, no new enumeration.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Recover a bivariate network-statistic transfer description; reconcile exact normalization and any documented mismatch before a full-index analytic prescription.",
+    "candidate": null
+  },
+  "6815": {
+    "mathematical_class": "self-avoiding walk induced-contact-network statistic",
+    "note": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the shortest source-to-terminal graph distance after adding every nearest-neighbor contact edge. Actual offset1 a1=1; this is not count over all four initial orientations. Source and Java explicitly disagree at n9: listed27507 versus implementation27511; no choice silently substituted.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Recover a bivariate network-statistic transfer description; reconcile exact normalization and any documented mismatch before a full-index analytic prescription.",
+    "candidate": null
+  },
+  "6816": {
+    "mathematical_class": "self-avoiding walk induced-contact-network statistic",
+    "note": "Fix the first edge of a square-lattice self-avoiding walk to +x (rotation normalization), length n, and sum the total induced nearest-neighbor edge count, each undirected edge counted once. Actual offset1 a1=1; this is not count over all four initial orientations.  No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Recover a bivariate network-statistic transfer description; reconcile exact normalization and any documented mismatch before a full-index analytic prescription.",
+    "candidate": null
+  },
+  "7021": {
+    "mathematical_class": "unlabeled planar graph count with explicit small-size conventions",
+    "note": "Pinned Plantri call/filter and entire export inspected. Index is vertices; triangulations for n>=6, with required conventional a3=a4=a5=1. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Check primary Dillencourt conventions and derive structural counting GF with every small exception; do not continue an eventual graph family while dropping required prefix.",
+    "candidate": null
+  },
+  "7026": {
+    "mathematical_class": "unlabeled planar graph count with explicit small-size conventions",
+    "note": "Pinned Plantri call/filter and entire export inspected. Index is faces; ordinary4-connected polyhedra from faces>=8, with exceptional a4=1,a5=a6=a7=0. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Check primary Dillencourt conventions and derive structural counting GF with every small exception; do not continue an eventual graph family while dropping required prefix.",
+    "candidate": null
+  },
+  "7027": {
+    "mathematical_class": "unlabeled planar graph count with explicit small-size conventions",
+    "note": "Pinned Plantri call/filter and entire export inspected. Index is vertices; ordinary4-connected polyhedra for n>=6, with exceptional a4=1,a5=0. Four-connected means vertex-connectivity4 for ordinary sizes. Small conventional cases do not satisfy the literal generic predicate, so are retained separately. No proof of all-index enumeration or continuation inferred from program. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Check primary Dillencourt conventions and derive structural counting GF with every small exception; do not continue an eventual graph family while dropping required prefix.",
+    "candidate": null
+  },
+  "7035": {
+    "mathematical_class": "planar triangulations with Hamiltonian deletion property",
+    "note": "Count simplicial polyhedra failing1-Hamiltonicity (some one-vertex deletion lacks a Hamiltonian cycle). Actual offset1 has seven initial zeros then a8=1; program begins ordinary enumeration at8 after prefix zeros. Predicate is structural only; no enumeration run. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Derive a decomposition for the deletion-Hamiltonicity predicate and verify source convention before any transfer/index kernel.",
+    "candidate": null
+  },
+  "7036": {
+    "mathematical_class": "planar triangulations with toughness and Hamiltonian constraints",
+    "note": "Simplicial polyhedra that fail1-Hamiltonicity but every one-vertex deletion is1-tough: every vertex cut S creates at most |S| components. Actual offset1 nine initial zeros then a10=1. Source and pinned filter inspected; no exhaustive graph generation performed. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Check primary1-supertough convention and seek a structural counting recurrence including required zeros, rather than a fitted spectrum.",
+    "candidate": null
+  },
+  "7044": {
+    "mathematical_class": "moving coefficient of Gaussian binomial partition polynomial",
+    "note": "Let G_n(q)=product_(j=0..n-1)(1-q^(2n-j))/(1-q^(j+1)), Gaussian binomial [2n choose n]_q. a(n)=[q^(2n+2)]G_n, n>=1, initial0,0,1. Rectangle-partition recurrence in source independently fixes coefficient normalization. Variable exponent and product length both depend on index; q-variable continuation is not a(n). No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Seek a contour/constant-term kernel with parameter-dependent product limits and moving exponent; prove radius independence and all-index recovery before claiming continuation.",
+    "candidate": null
+  },
+  "7045": {
+    "mathematical_class": "moving coefficient of Gaussian binomial partition polynomial",
+    "note": "Let G_n(q)=product_(j=0..n-1)(1-q^(2n-j))/(1-q^(j+1)), Gaussian binomial [2n choose n]_q. a(n)=[q^((n-3)(n+1))]G_n, n>=3, with required exceptional a2=0 (negative exponent convention). Initial0,1,5. Rectangle-partition recurrence in source independently fixes coefficient normalization. Variable exponent and product length both depend on index; q-variable continuation is not a(n). No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Seek a contour/constant-term kernel with parameter-dependent product limits and moving exponent; prove radius independence and all-index recovery before claiming continuation.",
+    "candidate": null
+  },
+  "7048": {
+    "mathematical_class": "Montreal-solitaire triangular recurrence column",
+    "note": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,1), actual offset1, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Derive generating equations in n and k and a convergent operator resolvent; variable upper summation bound alone does not define complex n.",
+    "candidate": null
+  },
+  "7049": {
+    "mathematical_class": "Montreal-solitaire triangular recurrence column",
+    "note": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,2), actual offset3, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Derive generating equations in n and k and a convergent operator resolvent; variable upper summation bound alone does not define complex n.",
+    "candidate": null
+  },
+  "7050": {
+    "mathematical_class": "Montreal-solitaire triangular recurrence column",
+    "note": "Pinned parent fixes H(n,k)=1 for n=k(k+1)/2,0 below, otherwise sum over r>=max(1,k-1),r(r+1)<=2n of binomial(r+1,k)H(n-k,r). This accession is H(n,3), actual offset6, first1. Distinguishes three identically titled columns; recurrence-to-game proof not checked. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Derive generating equations in n and k and a convergent operator resolvent; variable upper summation bound alone does not define complex n.",
+    "candidate": null
+  },
+  "6852": {
+    "mathematical_class": "Kimberling expulsion stopping time",
+    "note": "For n>=1 initialize i=floor((n+4)/3), j=floor((2n+1)/3). While i!=j replace j by max(2i-2j,2j-2i-1), then i by i+1. Return i. Actual offset1 first1,2,2. Exact program supplies the stopping statistic but no analytic length variable; termination/array equivalence theorem not audited. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Recover the expulsion-array conjugacy; characterize stopping blocks and test a radius-independent transform rather than complexifying floor/max.",
+    "candidate": null
+  },
+  "7063": {
+    "mathematical_class": "Kimberling expulsion-array diagonal",
+    "note": "Source fixes K(i,j)=i+j-1 if j>=2i-3; otherwise K(i-1,i-j/2-1) for even j, K(i-1,i+(j-1)/2) for odd j. a(n)=K(n,n), actual offset1 first1,3,5,4. Fourteen sparse index identities are not a full-index kernel; permutation property is conjectural. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Use parity descent to seek a block renewal equation or selected contour transform recovering every index; do not mistake sparse subsequences for full formula.",
+    "candidate": null
+  },
+  "7071": {
+    "mathematical_class": "ordered union of nested Beatty spectra",
+    "note": "Let B(k)=floor(k*sqrt2),C(k)=B(k)+2k. Start a1=1, then increasing union of {B(B(k))} and {C(B(k))}, k>=1, excluding duplicates. Actual offset1 first1,2,3,5. Ordered-union rank inversion and irrational floors prevent immediate finite Fourier/Binet continuation. No full-index analytic kernel established within bounded standard rational/spectral/Gamma/moment triage; no general nonexistence claim.",
+    "next_test": "Derive an exact counting/rank equation for the union and a justified analytic rank-inversion prescription, including a1=1.",
+    "candidate": null
+  }
+}
