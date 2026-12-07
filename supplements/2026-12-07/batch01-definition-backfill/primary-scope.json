@@ -1,0 +1,189 @@
+{
+  "screening_protocol": "breadth-first-v1",
+  "audits": "Definition/normalization only; coefficient-index literature and uniqueness audits deferred.",
+  "percolation": {
+    "publication": "Essam, Guttmann, De'Bell, J.Phys.A21 (1988)3815–3832, doi10.1088/0305-4470/21/19/018",
+    "source_url": "https://www.researchgate.net/publication/231042396_On_two-dimensional_directed_percolation",
+    "read_scope": "section1 equation1.1, section2.1–2.2, Table1; author-uploaded full text. PDF direct403; readable text retained by exact source URL and mathematical transcription.",
+    "definition": "C(x,t;p) is directed source-to-site connection probability, source fixed occupied in site model. Square steps (x,t)->(x±1,t+1); triangular adds (x,t)->(x,t+2). S=sum C, mu10=sum t*C, mu20=sum t^2*C, mu02=sum x^2*C. Random bonds/sites independently occupied with probability p.",
+    "index_map": [
+      {
+        "oeis": "A006727",
+        "lattice": "square",
+        "model": "bond",
+        "moment": "S",
+        "coefficient": "[p^n]S(p)"
+      },
+      {
+        "oeis": "A006728",
+        "lattice": "square",
+        "model": "bond",
+        "moment": "mu10",
+        "coefficient": "[p^(n+1)]mu10(p)"
+      },
+      {
+        "oeis": "A006729",
+        "lattice": "square",
+        "model": "bond",
+        "moment": "mu20",
+        "coefficient": "[p^(n+1)]mu20(p)"
+      },
+      {
+        "oeis": "A006730",
+        "lattice": "square",
+        "model": "bond",
+        "moment": "mu02",
+        "coefficient": "[p^n]mu02(p)"
+      },
+      {
+        "oeis": "A006731",
+        "lattice": "square",
+        "model": "site",
+        "moment": "S",
+        "coefficient": "[p^n]S(p)"
+      },
+      {
+        "oeis": "A006732",
+        "lattice": "square",
+        "model": "site",
+        "moment": "mu10",
+        "coefficient": "[p^n]mu10(p)"
+      },
+      {
+        "oeis": "A006733",
+        "lattice": "square",
+        "model": "site",
+        "moment": "mu20",
+        "coefficient": "[p^n]mu20(p)"
+      },
+      {
+        "oeis": "A006734",
+        "lattice": "square",
+        "model": "site",
+        "moment": "mu02",
+        "coefficient": "[p^n]mu02(p)"
+      },
+      {
+        "oeis": "A006736",
+        "lattice": "triangular",
+        "model": "bond",
+        "moment": "mu10",
+        "coefficient": "[p^n]mu10(p)"
+      },
+      {
+        "oeis": "A006737",
+        "lattice": "triangular",
+        "model": "bond",
+        "moment": "mu20",
+        "coefficient": "[p^n]mu20(p)"
+      },
+      {
+        "oeis": "A006738",
+        "lattice": "triangular",
+        "model": "bond",
+        "moment": "mu02",
+        "coefficient": "[p^n]mu02(p)"
+      },
+      {
+        "oeis": "A006739",
+        "lattice": "triangular",
+        "model": "site",
+        "moment": "S",
+        "coefficient": "[p^n]S(p)"
+      },
+      {
+        "oeis": "A006740",
+        "lattice": "triangular",
+        "model": "site",
+        "moment": "mu10",
+        "coefficient": "[p^n]mu10(p)"
+      },
+      {
+        "oeis": "A006741",
+        "lattice": "triangular",
+        "model": "site",
+        "moment": "mu20",
+        "coefficient": "[p^n]mu20(p)"
+      },
+      {
+        "oeis": "A006742",
+        "lattice": "triangular",
+        "model": "site",
+        "moment": "mu02",
+        "coefficient": "[p^n]mu02(p)"
+      },
+      {
+        "oeis": "A006809",
+        "lattice": "triangular",
+        "model": "bond",
+        "moment": "S",
+        "coefficient": "[p^n]S(p)"
+      }
+    ],
+    "qualification": "No numerical critical exponents promoted to theorems. Relabeled omitted zero differs from actual offset."
+  },
+  "lunnon": {
+    "publication": "W.F.Lunnon, Math.Comp.50(1988)297–320, doi10.1090/S0025-5718-1988-0917837-5",
+    "source_url": "https://www.researchgate.net/profile/William-Lunnon/publication/243119830_Integer_sets_with_distinct_subset-sums/links/5e4c29a792851c7f7f456165/Integer-sets-with-distinct-subset-sums.pdf",
+    "read_scope": "section7, Table1 and definition of signature in section1; PDF page15 screenshot checked.",
+    "definition": "A signature-one representation uses coefficients in {-1,0,1} with coefficient sum1. After a specified initial segment choose the least greater natural number without such a representation. Table1 recurrent extensions use shifts r0,1,2,3 and settling indices n1=10,7,8,9. Greedy equivalence and SSD0 conjectures are distinct from the recurrence's definition.",
+    "initials": {
+      "A006754": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        14,
+        25,
+        45,
+        84,
+        162,
+        310
+      ],
+      "A006755": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        14,
+        25,
+        47,
+        86
+      ],
+      "A006756": [
+        0,
+        4,
+        5,
+        6,
+        8,
+        16,
+        27,
+        49,
+        92,
+        168
+      ],
+      "A006757": [
+        0,
+        8,
+        10,
+        11,
+        12,
+        16,
+        32,
+        54,
+        97,
+        183,
+        334
+      ]
+    }
+  },
+  "atkin": {
+    "publication": "A.O.L.Atkin, Glasgow Math.J.8(1967)14–32, doi10.1017/S0017089500000045",
+    "source_pdf_sha256": "94fa88ad03833b039f114e80e2eaba87f218bbdfdeb910304fdaf9802070d874",
+    "read_scope": "AppendixA eq45,46,51,56; AppendixB Table1.",
+    "definition": "f(x)=product_(m>=1)(1-x^m), p_r(n)=[x^n]f(x)^r, chi=Legendre symbol mod11. 10*g2*f^5=-sum_(n>=0)(1+chi(n-3))*p5(n)*x^n+121*x^25*f(x^121)^5. 14*(g3+g2)*f^7=-sum_(n>=0)(1+chi(2-n))*p7(n)*x^n+1331*x^35*f(x^121)^7.",
+    "qualification": "These are GF definitions, not continuations of coefficient index."
+  }
+}
