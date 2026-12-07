@@ -1,0 +1,487 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-07",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A003240",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003240",
+        "sequence_identity": "Number of partially achiral rooted trees.",
+        "mathematical_class": "partially achiral tree coefficient",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            4,
+            8,
+            16,
+            31,
+            62
+          ],
+          "scope": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. The partially achiral rooted GF is expressed through rooted-tree T and planted pi in equations28\u201329; printed Table1 n12 gives904 versus actual884. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. The partially achiral rooted GF is expressed through rooted-tree T and planted pi in equations28\u201329; printed Table1 n12 gives904 versus actual884. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen.",
+        "proof_references": [
+          "primary-third-scope.json"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. The partially achiral rooted GF is expressed through rooted-tree T and planted pi in equations28\u201329; printed Table1 n12 gives904 versus actual884. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen.",
+        "next_test": "Use the primary rooted/planted decomposition to reconcile table/formula shifts and any typographical errors; test a convergent coefficient contour or recursive moment construction, with all actual initial indices.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Primary definition sections and specific source discrepancies inspected; coefficient-index literature/selection audit remains unassessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003240.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "81959d22e38f8246347c0e26d32286564ea39250460587d128e80691bedc64d7"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Vaclav Kotesovec, <a href=\"/A003240/b003240.txt\">Table of n, a(n) for n = 1..3760</a> (terms 1..70 from Herman Jamke)",
+          "F. Harary and R. W. Robinson, <a href=\"http://gdz.sub.uni-goettingen.de/en/dms/loader/img/?PID=GDZPPN002191393\">The number of achiral trees</a>, J. Reine Angew. Math., 278 (1975), 322-335.",
+          "F. Harary and R. W. Robinson, <a href=\"/A002995/a002995_1.pdf\">The number of achiral trees</a>, J. Reine Angew. Math., 278 (1975), 322-335. (Annotated scanned copy)",
+          "<a href=\"/index/Ro#rooted\">Index entries for sequences related to rooted trees</a>",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003240.java",
+          "sha256": "8a4446c8249a10f540da24a76bac3dcc2fd1a8d7bc95293d96fd8287267f08db"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003241",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003241",
+        "sequence_identity": "Number of achiral rooted trees.",
+        "mathematical_class": "totally achiral tree coefficient",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            4,
+            8,
+            15,
+            26,
+            45
+          ],
+          "scope": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. Pinned class uses branch-count equations39\u201344, preserving the export warning that compressed equation37 may contain an error. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. Pinned class uses branch-count equations39\u201344, preserving the export warning that compressed equation37 may contain an error. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen.",
+        "proof_references": [
+          "primary-third-scope.json"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. Pinned class uses branch-count equations39\u201344, preserving the export warning that compressed equation37 may contain an error. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen.",
+        "next_test": "Use the primary rooted/planted decomposition to reconcile table/formula shifts and any typographical errors; test a convergent coefficient contour or recursive moment construction, with all actual initial indices.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Primary definition sections and specific source discrepancies inspected; coefficient-index literature/selection audit remains unassessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003241.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "e8d0158ffd0051a981c753e3e506f7c3676aad3cf4aa68a8d5b23691935abe02"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Jean-Fran\u00e7ois Alcover, <a href=\"/A003241/b003241.txt\">Table of n, a(n) for n = 1..80</a>",
+          "F. Harary and R. W. Robinson, <a href=\"https://doi.org/10.1515/crll.1975.278-279.322\">The number of achiral trees</a>, J. Reine Angew. Math., 278 (1975), 322-335.",
+          "F. Harary and R. W. Robinson, <a href=\"/A002995/a002995_1.pdf\">The number of achiral trees</a>, J. Reine Angew. Math., 278 (1975), 322-335. (Annotated scanned copy)",
+          "<a href=\"/index/Ro#rooted\">Index entries for sequences related to rooted trees</a>",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003241.java",
+          "sha256": "71fb21638e79aefa815cdf25133bf85d9ee7f07298aa30eb54f7c9672991fa0f"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003243",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003243",
+        "sequence_identity": "Number of partially achiral trees with n nodes.",
+        "mathematical_class": "partially achiral tree coefficient",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            2,
+            3,
+            6,
+            9,
+            19
+          ],
+          "scope": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. Equation30 gives alpha=Q-(pi(x)^2+pi(x^2))/(2x^2)+T(x^2). Printed Table1 n12 gives208 versus actual198. The export's conjectured rational GF is explicitly incorrect and rejected. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. Equation30 gives alpha=Q-(pi(x)^2+pi(x^2))/(2x^2)+T(x^2). Printed Table1 n12 gives208 versus actual198. The export's conjectured rational GF is explicitly incorrect and rejected. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen.",
+        "proof_references": [
+          "primary-third-scope.json"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. Equation30 gives alpha=Q-(pi(x)^2+pi(x^2))/(2x^2)+T(x^2). Printed Table1 n12 gives208 versus actual198. The export's conjectured rational GF is explicitly incorrect and rejected. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen.",
+        "next_test": "Use the primary rooted/planted decomposition to reconcile table/formula shifts and any typographical errors; test a convergent coefficient contour or recursive moment construction, with all actual initial indices.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Primary definition sections and specific source discrepancies inspected; coefficient-index literature/selection audit remains unassessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003243.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "aadbe8a5a4b05edfc47f57f027c513f299657212cef59a15d17920614cd1594a"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Vaclav Kotesovec, <a href=\"/A003243/b003243.txt\">Table of n, a(n) for n = 1..3770</a> (terms 1..73 from Herman Jamke)",
+          "F. Harary and R. W. Robinson, <a href=\"http://gdz.sub.uni-goettingen.de/en/dms/loader/img/?PID=GDZPPN002191393\">The number of achiral trees</a>, J. Reine Angew. Math., 278 (1975), 322-335.",
+          "F. Harary and R. W. Robinson, <a href=\"/A002995/a002995_1.pdf\">The number of achiral trees</a>, J. Reine Angew. Math., 278 (1975), 322-335. (Annotated scanned copy)",
+          "Simon Plouffe, <a href=\"https://arxiv.org/abs/0911.4975\">Approximations de s\u00e9ries g\u00e9n\u00e9ratrices et quelques conjectures</a>, Dissertation, Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al, 1992; arXiv:0911.4975 [math.NT], 2009.",
+          "Simon Plouffe, <a href=\"/A000051/a000051_2.pdf\">1031 Generating Functions</a>, Appendix to Thesis, Montreal, 1992",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003243.java",
+          "sha256": "0bb1856a8f6c8a9543de8b45c88d0564ea316d38c4ecd3ce118f8691f56503e2"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003244",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003244",
+        "sequence_identity": "Number of unrooted achiral trees with n nodes.",
+        "mathematical_class": "totally achiral tree coefficient",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            2,
+            3,
+            6,
+            9,
+            16
+          ],
+          "scope": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. Equation45 gives A=R-(P(x)^2-P(x^2))/(2x^2), where P is the planted totally achiral GF and R is rooted totally achiral. Source versus index shifts preserved. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. Equation45 gives A=R-(P(x)^2-P(x^2))/(2x^2), where P is the planted totally achiral GF and R is rooted totally achiral. Source versus index shifts preserved. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen.",
+        "proof_references": [
+          "primary-third-scope.json"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Harary\u2013Robinson (1975), primary pages322\u2013324,329\u2013334 now recover the missing definition: partially achiral means at least one plane embedding is reflection-invariant; achiral means every plane embedding is. Rooted reflection must preserve the distinguished root; unrooted means no distinguished vertex. Actual a1=1. Equation45 gives A=R-(P(x)^2-P(x^2))/(2x^2), where P is the planted totally achiral GF and R is rooted totally achiral. Source versus index shifts preserved. The full pinned programs and inspected formal dependencies are retained. No full coefficient-index continuation or F(i) established in this bounded screen.",
+        "next_test": "Use the primary rooted/planted decomposition to reconcile table/formula shifts and any typographical errors; test a convergent coefficient contour or recursive moment construction, with all actual initial indices.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Primary definition sections and specific source discrepancies inspected; coefficient-index literature/selection audit remains unassessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003244.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "270f16df8335483c05232119897e6f28393185fb5485e496b3401941d80b3c8a"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "F. Harary and R. W. Robinson, <a href=\"https://doi.org/10.1515/crll.1975.278-279.322\">The number of achiral trees</a>, J. Reine Angew. Math., 278 (1975), 322-335.",
+          "F. Harary and R. W. Robinson, <a href=\"/A002995/a002995_1.pdf\">The number of achiral trees</a>, J. Reine Angew. Math., 278 (1975), 322-335. (Annotated scanned copy)",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003244.java",
+          "sha256": "2cd54ccbc234d42338db7825b51d7ee8362e44aac6c440f041514fe4bf9da649"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006948",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006948",
+        "sequence_identity": "Number of zero-entropy permutations of length n.",
+        "mathematical_class": "zero-entropy permutation count",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            4,
+            12,
+            30,
+            90,
+            244,
+            776
+          ],
+          "scope": "Block\u2013Blokh\u2013Coven (1995), section1 definition and Theorem1.3, defines entropy by the connect-the-dots interval map of a permutation. Its Markov matrix has Aij=1 iff the segment joining pi(i),pi(i+1) covers [j,j+1]. Zero entropy is equivalent to every (A^k)ii<=1 for1<=k<=2n-3. The singleton is counted separately, actual a1=1. This supplies a finite exact predicate, but no fixed-size spectral formula as n grows. Pinned code's power update is nested inside its diagonal loop, so implementation equivalence still needs audit."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Block\u2013Blokh\u2013Coven (1995), section1 definition and Theorem1.3, defines entropy by the connect-the-dots interval map of a permutation. Its Markov matrix has Aij=1 iff the segment joining pi(i),pi(i+1) covers [j,j+1]. Zero entropy is equivalent to every (A^k)ii<=1 for1<=k<=2n-3. The singleton is counted separately, actual a1=1. This supplies a finite exact predicate, but no fixed-size spectral formula as n grows. Pinned code's power update is nested inside its diagonal loop, so implementation equivalence still needs audit.",
+        "proof_references": [
+          "primary-third-scope.json"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Block\u2013Blokh\u2013Coven (1995), section1 definition and Theorem1.3, defines entropy by the connect-the-dots interval map of a permutation. Its Markov matrix has Aij=1 iff the segment joining pi(i),pi(i+1) covers [j,j+1]. Zero entropy is equivalent to every (A^k)ii<=1 for1<=k<=2n-3. The singleton is counted separately, actual a1=1. This supplies a finite exact predicate, but no fixed-size spectral formula as n grows. Pinned code's power update is nested inside its diagonal loop, so implementation equivalence still needs audit.",
+        "next_test": "Use the primary strongly-connected-component/prime-loop characterization to audit a counting recurrence without the implementation's loop-order ambiguity; seek a growth-controlled coefficient kernel only after a valid recurrence.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Primary definition sections and specific source discrepancies inspected; coefficient-index literature/selection audit remains unassessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006948.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "45dbe1893110e35938dd19182619b88c69aabd7c952c42370583d9d8d5fa82ed"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "A. Blokh, E. Coven, and L. Block, <a href=\"http://people.cas.uab.edu/~ablokh/zeren1.pdf\">Zero Entropy Permutations</a>, International Journal of Bifurcation and Chaos 5 (1995), 1331-1337."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006948.java",
+          "sha256": "e33d561569207b4eacaa721f2cdf9991a6bdc5ce003d2bc2e87ca371c8984c5d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007976",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007976",
+        "sequence_identity": "Generalized Euler numbers O_n^+(2).",
+        "mathematical_class": "unitriangular-group conjugacy-class count",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            5,
+            16,
+            61,
+            275,
+            1430,
+            8506
+          ],
+          "scope": "Pak\u2013Soffer arXiv1507.00411v1 introduction/section2 and AppendixB identifies a(n)=k(U_n(F2)), where U consists of upper triangular n-by-n matrices with diagonal1. Over F2 the Borel and unitriangular groups coincide. AppendixB matches all16 displayed entries, including n7=1430 and corrected n10=432113. Initial n1 is the trivial group's single class. Polynomial dependence on field size q at a fixed n is different from continuation of matrix size n; no such continuation established here."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pak\u2013Soffer arXiv1507.00411v1 introduction/section2 and AppendixB identifies a(n)=k(U_n(F2)), where U consists of upper triangular n-by-n matrices with diagonal1. Over F2 the Borel and unitriangular groups coincide. AppendixB matches all16 displayed entries, including n7=1430 and corrected n10=432113. Initial n1 is the trivial group's single class. Polynomial dependence on field size q at a fixed n is different from continuation of matrix size n; no such continuation established here.",
+        "proof_references": [
+          "primary-third-scope.json"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 16,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pak\u2013Soffer arXiv1507.00411v1 introduction/section2 and AppendixB identifies a(n)=k(U_n(F2)), where U consists of upper triangular n-by-n matrices with diagonal1. Over F2 the Borel and unitriangular groups coincide. AppendixB matches all16 displayed entries, including n7=1430 and corrected n10=432113. Initial n1 is the trivial group's single class. Polynomial dependence on field size q at a fixed n is different from continuation of matrix size n; no such continuation established here.",
+        "next_test": "Examine the pattern-group recursions for an n-dependent analytic mechanism with an explicit convergence/domain test; do not substitute q=i into the fixed-size polynomial and call it coefficient-index continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Primary definition sections and specific source discrepancies inspected; coefficient-index literature/selection audit remains unassessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007976.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "227eb324ddca6b61e4d3ae56a414a921f7f7fd64fda19b36a7b880cd3032cf3a"
+        },
+        "source_references": [
+          "A. A. Kirillov, Variations on the triangular theme, Amer. Math. Soc. Transl., (2), Vol. 169, 1995, pp. 43-73, see p. 52.",
+          "Marcelo Aguiar, Nantel Bergeron and Nathaniel Thiem, <a href=\"https://arxiv.org/abs/1203.1572\">Hopf monoids from class functions on unitriangular matrices</a>, arXiv preprint arXiv:1203.1572 [math.CO], 2012. - From _N. J. A. Sloane_, Sep 14 2012",
+          "A. A. Kirillov, <a href=\"https://doi.org/10.1007/BF01768672\">On the combinatorics of coadjoint orbits</a>, Funct. Anal. Applic., vol. 27 1992 pages 62-64.",
+          "Igor Pak and Andrew Soffer, <a href=\"https://arxiv.org/abs/1507.00411\">On Higman's conjecture</a>, arXiv preprint arXiv:1507.00411 [math.CO], 2015, see Appendix B."
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 6,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 6,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 16,
+    "literature_selection_audits_outstanding": 6,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
