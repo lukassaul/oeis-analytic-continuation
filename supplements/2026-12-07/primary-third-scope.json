@@ -1,0 +1,28 @@
+{
+  "screening_protocol": "breadth-first-v1",
+  "audit_scope": "Primary definitions and selected formal decompositions only; all coefficient-index literature, uniqueness and independent enumeration audits remain deferred.",
+  "achiral": {
+    "publication": "Harary and Robinson, The number of achiral trees, J.Reine Angew.Math.278/279 (1975),322–335",
+    "source": "https://gdz.sub.uni-goettingen.de/fulltext/PPN243919689_0278_0279/00000326?_format=xml",
+    "read_scope": "pages322–324,329–334; full raw retrieval SHA256 manifest retained separately",
+    "definition": "Partial means some embedding; total means every embedding is achiral. Rooted embeddings/reflections preserve the root. Plane equivalence is distinguished from the underlying abstract tree.",
+    "formal_relations": "T=sum rooted_tree(n)x^n. pi=x*T(x^2)/(x-T(x^2)); Q=T(x^2)*(x+pi+(pi^2-pi(x^2))/(2*x))/x^2. alpha=Q-(pi^2+pi(x^2))/(2*x^2)+T(x^2). For total achirality use equations39–44 rather than compressed37; unrooted A=R-(P^2-P(x^2))/(2*x^2).",
+    "source_mismatches": [{"oeis":"A003240","n":12,"printed_table":904,"actual_export":884},{"oeis":"A003243","n":12,"printed_table":208,"actual_export":198}],
+    "qualification": "No source overwritten, no verified continuation promoted. Primary table discrepancy is not evidence of nonexistence."
+  },
+  "zero_entropy": {
+    "source": "https://people.cas.uab.edu/~ablokh/zeren1.pdf",
+    "publication": "Block, Blokh, Coven, Zero Entropy Permutations, IJBC5(1995)1331–1337",
+    "read_scope": "section1 definition, Lemma1.2/Theorem1.3; section4 only to distinguish matrix size from fixed-size spectrum",
+    "retrieval": "Full text readable in web PDF; direct host returns404. No fabricated PDF checksum.",
+    "definition": "Connect consecutive points (i,pi(i)); count permutations whose resulting interval map has topological entropy0. The n-1 interval Markov matrix has spectral radius1, with n1 singleton handled separately.",
+    "implementation_caution": "Pinned class advances matrix powers inside the diagonal loop. The primary finite-power criterion checks all diagonal entries at every power1..2n-3. No independent permutation enumeration performed."
+  },
+  "pak_soffer": {
+    "source": "https://arxiv.org/pdf/1507.00411v1",
+    "read_scope": "introduction, section2 definition and AppendixB; no full theorem/novelty audit",
+    "definition": "a(n) is the number of conjugacy classes of U_n(F2), upper triangular matrices with diagonal1. The group is the Borel subgroup at q2.",
+    "appendix_B_values": [1,2,5,16,61,275,1430,8506,57205,432113,3641288,34064872,352200229,4010179157,50124636035,685996839568],
+    "qualification": "Fixed-size polynomial dependence on q is not analytic continuation of size n."
+  }
+}
