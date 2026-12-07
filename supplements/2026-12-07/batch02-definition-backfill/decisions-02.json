@@ -1,0 +1,134 @@
+{
+  "2963": {
+    "mathematical_class": "Roman digit-cost residue quasipolynomial",
+    "note": "Explicit pinned PARI greedy Roman rule uses repeated M for thousands. For n=1000q+r, a(n)=4q+g(r), g=weighted costs of the three ordinary subtractive decimal blocks; weights I1,V2,X2,L2,C2,D3,M4. This fixes the large-n convention that was previously uninspected. See shared-proofs.md for a full all-index finite-Fourier continuation and domain.",
+    "next_test": "Intrinsic selection/literature audit deferred; retain the explicit repeated-M convention rather than claim all Roman conventions agree.",
+    "candidate": null
+  },
+  "2964": {
+    "mathematical_class": "inverse Roman stroke-cost minimization",
+    "note": "Repeated-M convention is now explicit. With g(r) from A002963, a(s)=min{1000q+r:q>=0,0<=r<1000,4q+g(r)=s,1000q+r>0}. This is a finite residue optimization for each s and agrees with the displayed first values. Small-stroke transients precede any eventual residue-linear tail; a tail alone is not a full index continuation.",
+    "next_test": "Derive the exact eventual period4 branches and identify all transients, then test whether a structural kernel can recover them without arbitrary finite interpolation.",
+    "candidate": null
+  },
+  "3426": {
+    "mathematical_class": "stable unlabeled trees",
+    "note": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. For n>1 a tree is stable iff it has a transposition automorphism; equivalently a pair of sibling leaves for n>2. Actual a1=a2=1 are retained. Trimmed-tree subtraction has these explicit exceptions. Bounded structural screen only; no general nonexistence claim.",
+    "next_test": "Analyze the finite-cycle/tree decomposition using the exact stability property; derive and verify the all-index counting GF before seeking a coefficient-index kernel.",
+    "candidate": null
+  },
+  "6329": {
+    "mathematical_class": "surjective alternating-word / compatible preorder count",
+    "note": "Kreweras section4.1–4.2/page20 identifies u_r^m as total preorders with r classes compatible with an alternating fence on m points: equivalently surjective words with strict alternating comparisons. Pinned diagonal is u_(n-1)^(n+1), actual n>=3; first1 counts the unique alternating binary word of length4. A fixed-r transfer spectrum does not directly continue this growing-r diagonal.",
+    "next_test": "Express the near-diagonal as a fixed-defect marked alternating-permutation construction; test a finite combination of shifted Euler-number kernels, including actual offset3.",
+    "candidate": null
+  },
+  "6544": {
+    "mathematical_class": "stable unlabeled forests",
+    "note": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. Actual empty forest is1; the printed sum of cycle indices from n>=1 has constant0 and omits that required empty object. Stable-tree Euler construction is a proposed GF route with its equivalence proof deferred. Bounded structural screen only; no general nonexistence claim.",
+    "next_test": "Analyze the finite-cycle/tree decomposition using the exact stability property; derive and verify the all-index counting GF before seeking a coefficient-index kernel.",
+    "candidate": null
+  },
+  "6545": {
+    "mathematical_class": "stable unlabeled unicyclic graphs",
+    "note": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. Actual offset3 first1 includes the triangle; no unicyclic counting kernel found in the pinned source. Bounded structural screen only; no general nonexistence claim.",
+    "next_test": "Analyze the finite-cycle/tree decomposition using the exact stability property; derive and verify the all-index counting GF before seeking a coefficient-index kernel.",
+    "candidate": null
+  },
+  "6692": {
+    "mathematical_class": "rooted strongly connected deterministic automata",
+    "note": "Pinned full A027834 recurrence with input count3 resolves S(3,m); accession a(n)=S(3,n+1)/n!, actual offset1 begins49. State1 is omitted before factorial division. This normalization corresponds to a distinguished root under label permutations; the action is free because deterministic strongly connected automata fix every state reached by a word from the root. It differs from simply relabeling an unrooted n-state count. A304313 equality is explicitly conjectural and not promoted.",
+    "next_test": "Derive a coefficient integral for the exact two-level recurrence in m, with growth and all-index normalization; do not replace the n+1-state rooted model by the ambiguous short title.",
+    "candidate": null
+  },
+  "6947": {
+    "mathematical_class": "two-row Magog / truncated monotone-triangle count",
+    "note": "Zeilberger pages4–5 defines n-by2 Magog arrays c[i,j], i<=2,j<=n-i+1, 1<=c[i,j]<=j, decreasing in i and nondecreasing in j. Actual accession n=1 begins2 and corresponds to b2(n+1); pinned class first emits b(2,1)=1, exposing a one-step shift. The source definition is recovered, but the accession-to-array identity/shift proof and complex-index kernel remain deferred.",
+    "next_test": "Use the k2 enumeration theorem cited by Zeilberger (MRR) to establish b2(n+1) for every actual index and seek its fixed-dimensional hypergeometric/moment continuation.",
+    "candidate": null
+  },
+  "6968": {
+    "mathematical_class": "Roman digit-length residue quasipolynomial",
+    "note": "Pinned 2024 Python rule and inspected Roman helper explicitly use repeated M. For n=1000q+r, a(n)=q+g(r), where g sums [0,1,2,3,2,1,2,3,4,2] over the three digits of r. This chooses the source's precise infinite convention. Shared finite-Fourier proof recovers every actual n>=1 without an exceptional patch.",
+    "next_test": "Compare the accession's A061493 convention with other large Roman numeral rules in a later selection audit.",
+    "candidate": null
+  },
+  "7098": {
+    "mathematical_class": "bisectable-tree / root-orbit weighted count",
+    "note": "All dependencies A228601/A214568 recover a(n)=sum_k binom(k+1,2)T(n+1,k), where T(m,k) counts unlabeled m-vertex trees with k distinct vertex rootings. The export's unshifted formula at n=0 gives an empty sum0, while required a0=1; code uses m=n+1. Bisection glues two isomorphic half-trees at chosen vertex-rooting orbits, giving2n+1 vertices. Bijection and complex kernel unproved in this bounded screen.",
+    "next_test": "Audit uniqueness/multiplicity of the half-tree gluing decomposition and correct the exported shift; derive a bivariate root-orbit GF before proposing index continuation.",
+    "candidate": null
+  },
+  "7164": {
+    "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+    "note": "a(n)=(P_n+2H_(n-1)+V_n)/4 for n>=1, with P_n=A003169(n), H_j=[x^j]H(x), V_n=[t^(2n)]D(t)^2/(1-D(t)^2). Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+    "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+    "candidate": null
+  },
+  "7166": {
+    "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+    "note": "Odd series S(t), B(t) are determined coefficientwise by U(t)=product_(j odd>=1)(1-t^j)^(-[t^j]S), B=t-S+oddpart(U), S=t+B^3/(1-B^2); accession a(n)=[t^(2n+1)]B, n>=0. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+    "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+    "candidate": null
+  },
+  "7167": {
+    "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+    "note": "Using the shared A007166 implicit Euler system, accession a(n)=[t^(2n+1)]S(t), n>=0. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+    "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+    "candidate": null
+  },
+  "7168": {
+    "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+    "note": "Using the shared A007166 system, accession a(n)=[t^(2n)]product_(j odd>=1)(1-t^j)^(-[t^j]S), n>=1. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+    "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+    "candidate": null
+  },
+  "7169": {
+    "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+    "note": "With beta(t)=sum_(j>=0)A003168(j)t^(2j+1), a(n)=[t^(2n)]sum_(r>=2)(1/(2r))*sum_(d|2r)phi(d)*beta(t^d)^(2r/d), n>=1. Actual a1=0 is required. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+    "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+    "candidate": null
+  },
+  "7170": {
+    "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+    "note": "a(n)=A007169(n)+(v_n-w_n)/2. Set E(t)=beta(t)-t, P(t)=sum A003169(n)t^(2n), Htilde(t)=t^2 H(t^2); v_n=[t^(2n)]E(t)^2 P(t), w_n=[t^(2n)]E(t^2)Htilde(t). Actual a1=0 retained. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+    "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+    "candidate": null
+  },
+  "7171": {
+    "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+    "note": "a1=1; for n>=2, a(n)=A007170(n)+(A003169(n-1)+[x^(n-2)]H(x))/2. Exceptional first1 is explicit source convention. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+    "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+    "candidate": null
+  },
+  "7343": {
+    "mathematical_class": "homogeneous primitive partition-identity count",
+    "note": "Primary Diaconis–Graham–Sturmfels introduction, section2/Table3 fixes homogeneous primitivity: equal-sized multisets with no proper equal-sized equal-sum subidentity, sides unordered. The bound is on the allowed largest part (parts in1..n), not necessarily maximum exactly n; degree is total terms on both sides. All homogeneous degrees are summed; actual offset3 first1 matches Table3 total column. Pinned code accumulates max-part-exact contributions, consistent with this cumulative definition. No index continuation proved.",
+    "next_test": "For fixed degree use vector partition chambers and finite inclusion-exclusion for forbidden subidentities; prove a quasipolynomial formula and its initial range before extending the index.",
+    "candidate": null
+  },
+  "7344": {
+    "mathematical_class": "homogeneous primitive partition-identity count",
+    "note": "Primary Diaconis–Graham–Sturmfels introduction, section2/Table3 fixes homogeneous primitivity: equal-sized multisets with no proper equal-sized equal-sum subidentity, sides unordered. The bound is on the allowed largest part (parts in1..n), not necessarily maximum exactly n; degree is total terms on both sides. Degree6 means three terms per side; actual offset4 first2 matches Table3 degree6 column. Pinned code accumulates max-part-exact contributions, consistent with this cumulative definition. No index continuation proved.",
+    "next_test": "For fixed degree use vector partition chambers and finite inclusion-exclusion for forbidden subidentities; prove a quasipolynomial formula and its initial range before extending the index.",
+    "candidate": null
+  },
+  "7471": {
+    "mathematical_class": "least digit-sum multiplier",
+    "note": "Full parent A003634 defines least positive m=n*digit_sum(m), or0 if none. Therefore a(n)=m/n is the least positive multiplier with digit_sum(n*a(n))=n, or0; actual offset1 first1 retained. Pinned parent only searches m<10n^2 and explicitly asks if sufficient. The definition is now precise, but this heuristic cutoff does not certify zeros or completeness, nor yield an index continuation.",
+    "next_test": "Prove a finite search bound from the decimal digit-length inequality, then analyze a digit-DP/automaton relation; do not certify exported zero entries by the heuristic search.",
+    "candidate": null
+  },
+  "7802": {
+    "mathematical_class": "primitive toric Lights-Out singular sizes",
+    "note": "Pinned A165740 and official support define the singular toric n-by-n plus-neighbor Lights-Out operator over F2; primitive means minimal under divisibility, not prime or first occurrence. A165740 closure under positive multiples is stated. Code gives a concrete F2 polynomial gcd route and excludes multiples of previously retained elements; no formula for the ordinal index is established.",
+    "next_test": "Prove the polynomial-gcd characterization against the toric operator and the primitive divisibility reduction; only then investigate an index mechanism for the ordered primitive set.",
+    "candidate": null
+  },
+  "7803": {
+    "mathematical_class": "bounded series-parallel multiset-network diagonal",
+    "note": "Pinned A391485 full support resolves equivalence: reorder components freely in both series and parallel assemblies; unit edge belongs to both. Parallel length=max child lengths, cut=sum child cuts; series reverses these. T(n,1)=1 and exact finite Euler recurrence are retained in support source. a(n)=2T(n,n)-1, actual n>=1, counts union of essentially series/parallel types once for the unit. No growing-diagonal index kernel proved.",
+    "next_test": "Study the symmetric bivariate recursion for a transform independent of finite truncation; a fixed-row Euler transform is not continuation of the diagonal index.",
+    "candidate": null
+  }
+}

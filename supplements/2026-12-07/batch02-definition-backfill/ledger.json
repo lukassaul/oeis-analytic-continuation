@@ -1,0 +1,1690 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-07",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A002963",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "4*i/1000 + sum_(k=0..999) H_k*exp(-2*pi*k/1000)",
+      "research_record": {
+        "oeis_identifier": "A002963",
+        "sequence_identity": "Number of chisel strokes required for Roman numerals for n.",
+        "mathematical_class": "Roman digit-cost residue quasipolynomial",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            3,
+            2,
+            3,
+            4,
+            5
+          ],
+          "scope": "Explicit pinned PARI greedy Roman rule uses repeated M for thousands. For n=1000q+r, a(n)=4q+g(r), g=weighted costs of the three ordinary subtractive decimal blocks; weights I1,V2,X2,L2,C2,D3,M4. This fixes the large-n convention that was previously uninspected. See shared-proofs.md for a full all-index finite-Fourier continuation and domain."
+        },
+        "explicit_continuation_formula": "F(z)=4*z/1000 + sum_(k=0..999) H_k*exp(2*pi*i*k*z/1000), H_k=(1/1000)*sum_(r=0..999)(g(r)-4*r/1000)*exp(-2*pi*i*k*r/1000).",
+        "analytic_domain_and_branches": "Entire complex plane; finite exponential sum, no branches.",
+        "derivation_proof_status": "structural_all_index_proof_verified",
+        "derivation": "Explicit pinned PARI greedy Roman rule uses repeated M for thousands. For n=1000q+r, a(n)=4q+g(r), g=weighted costs of the three ordinary subtractive decimal blocks; weights I1,V2,X2,L2,C2,D3,M4. This fixes the large-n convention that was previously uninspected. See shared-proofs.md for a full all-index finite-Fourier continuation and domain. Proof: unique division n=1000q+r and concatenated source blocks give c*q+g(r); Fourier orthogonality recovers periodic g(r)-c*r/1000 at every integer. The z term restores c*n/1000. No finite exceptional patch is used.",
+        "proof_references": [
+          "shared-proofs.md#roman-residue-fourier",
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 102,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine finite-dimensional residue Fourier continuation; novelty and intrinsic selection unassessed.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "4*i/1000 + sum_(k=0..999) H_k*exp(-2*pi*k/1000)",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Explicit pinned PARI greedy Roman rule uses repeated M for thousands. For n=1000q+r, a(n)=4q+g(r), g=weighted costs of the three ordinary subtractive decimal blocks; weights I1,V2,X2,L2,C2,D3,M4. This fixes the large-n convention that was previously uninspected. See shared-proofs.md for a full all-index finite-Fourier continuation and domain.",
+        "next_test": "Intrinsic selection/literature audit deferred; retain the explicit repeated-M convention rather than claim all Roman conventions agree.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002963.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "aad99867ced1425f041dedf6e021e336903f437119c13bf61c658498f8a418b1"
+        },
+        "source_references": [
+          "Nathaniel Johnston, <a href=\"/A002963/b002963.txt\">Table of n, a(n) for n = 1..3999</a>",
+          "Eric Weisstein's World of Mathematics, <a href=\"https://mathworld.wolfram.com/RomanNumerals.html\">Roman Numerals</a>",
+          "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Roman_numerals\">Roman numerals</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a002/A002963.java",
+          "sha256": "d66612b8fcac57bcabebdcf1204005853e787cdef4fbd7e2e2bdb824f5eb5899"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A002964",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002964",
+        "sequence_identity": "Smallest number requiring n chisel strokes for its representation in Roman numerals.",
+        "mathematical_class": "inverse Roman stroke-cost minimization",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            17,
+            18,
+            27
+          ],
+          "scope": "Repeated-M convention is now explicit. With g(r) from A002963, a(s)=min{1000q+r:q>=0,0<=r<1000,4q+g(r)=s,1000q+r>0}. This is a finite residue optimization for each s and agrees with the displayed first values. Small-stroke transients precede any eventual residue-linear tail; a tail alone is not a full index continuation."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Repeated-M convention is now explicit. With g(r) from A002963, a(s)=min{1000q+r:q>=0,0<=r<1000,4q+g(r)=s,1000q+r>0}. This is a finite residue optimization for each s and agrees with the displayed first values. Small-stroke transients precede any eventual residue-linear tail; a tail alone is not a full index continuation.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 34,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Repeated-M convention is now explicit. With g(r) from A002963, a(s)=min{1000q+r:q>=0,0<=r<1000,4q+g(r)=s,1000q+r>0}. This is a finite residue optimization for each s and agrees with the displayed first values. Small-stroke transients precede any eventual residue-linear tail; a tail alone is not a full index continuation.",
+        "next_test": "Derive the exact eventual period4 branches and identify all transients, then test whether a structural kernel can recover them without arbitrary finite interpolation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002964.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "1ee5a26f08f328feba1fe3373193592a31c1a71182f5716714f512d77dcc420c"
+        },
+        "source_references": [
+          "Harvey P. Dale, <a href=\"/A002964/b002964.txt\">Table of n, a(n) for n = 1..10000</a>",
+          "Eric Weisstein's World of Mathematics, <a href=\"https://mathworld.wolfram.com/RomanNumerals.html\">Roman Numerals</a>",
+          "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Roman_numerals\">Roman numerals</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a002/A002964.java",
+          "sha256": "6d37fd84a8f916261e1a904c23642d14e5bfc1ee8dd11bf4875542b65a88c804"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003426",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003426",
+        "sequence_identity": "Number of stable trees with n nodes.",
+        "mathematical_class": "stable unlabeled trees",
+        "actual_offset": "1,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            4,
+            8,
+            17
+          ],
+          "scope": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. For n>1 a tree is stable iff it has a transposition automorphism; equivalently a pair of sibling leaves for n>2. Actual a1=a2=1 are retained. Trimmed-tree subtraction has these explicit exceptions. Bounded structural screen only; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. For n>1 a tree is stable iff it has a transposition automorphism; equivalently a pair of sibling leaves for n>2. Actual a1=a2=1 are retained. Trimmed-tree subtraction has these explicit exceptions. Bounded structural screen only; no general nonexistence claim.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. For n>1 a tree is stable iff it has a transposition automorphism; equivalently a pair of sibling leaves for n>2. Actual a1=a2=1 are retained. Trimmed-tree subtraction has these explicit exceptions. Bounded structural screen only; no general nonexistence claim.",
+        "next_test": "Analyze the finite-cycle/tree decomposition using the exact stability property; derive and verify the all-index counting GF before seeking a coefficient-index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Selected primary definition/table sections read as stated in derivation and shared-proofs.md; coefficient-index literature not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003426.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "27d002d980544726d07c455c2d53885e87466e08aefca29d6b9a1b6f71922f91"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Alois P. Heinz, <a href=\"/A003426/b003426.txt\">Table of n, a(n) for n = 1..1000</a> (first 100 terms from Sean A. Irvine)",
+          "D. D. Grant, <a href=\"https://doi.org/10.1007/BFb0057373\">The stability index of graphs</a>, pp. 29-52 of Combinatorial Mathematics (Proceedings 2nd Australian Conf.), Lect. Notes Math. 403, 1974. Gives first 45 terms.",
+          "K. L. McAvaney, <a href=\"https://doi.org/10.1007/BFb0057379\">Counting stable trees</a>, pp. 79-85 of Combinatorial Mathematics (Proceedings 2nd Australian Conf.), Lect. Notes Math. 403, 1974.",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a003/A003426.java",
+          "sha256": "fba5aeea940e9ec185e1e9e2818c57a1ced59f8eb2b4564f6859abc68ffecb61"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006329",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006329",
+        "sequence_identity": "Total preorders.",
+        "mathematical_class": "surjective alternating-word / compatible preorder count",
+        "actual_offset": "3,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            10,
+            79,
+            602,
+            4682,
+            38072,
+            326570,
+            2964992
+          ],
+          "scope": "Kreweras section4.1\u20134.2/page20 identifies u_r^m as total preorders with r classes compatible with an alternating fence on m points: equivalently surjective words with strict alternating comparisons. Pinned diagonal is u_(n-1)^(n+1), actual n>=3; first1 counts the unique alternating binary word of length4. A fixed-r transfer spectrum does not directly continue this growing-r diagonal."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Kreweras section4.1\u20134.2/page20 identifies u_r^m as total preorders with r classes compatible with an alternating fence on m points: equivalently surjective words with strict alternating comparisons. Pinned diagonal is u_(n-1)^(n+1), actual n>=3; first1 counts the unique alternating binary word of length4. A fixed-r transfer spectrum does not directly continue this growing-r diagonal.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Kreweras section4.1\u20134.2/page20 identifies u_r^m as total preorders with r classes compatible with an alternating fence on m points: equivalently surjective words with strict alternating comparisons. Pinned diagonal is u_(n-1)^(n+1), actual n>=3; first1 counts the unique alternating binary word of length4. A fixed-r transfer spectrum does not directly continue this growing-r diagonal.",
+        "next_test": "Express the near-diagonal as a fixed-defect marked alternating-permutation construction; test a finite combination of shifted Euler-number kernels, including actual offset3.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Selected primary definition/table sections read as stated in derivation and shared-proofs.md; coefficient-index literature not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006329.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "3f3979e7a9bb5715d19dcdaf5f5102360b17bae5699a8a33961bd4e517587979"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "G. Kreweras, <a href=\"http://www.numdam.org/item?id=MSH_1976__53__5_0\">Les pr\u00e9ordres totaux compatibles avec un ordre partiel</a>, Math. Sci. Humaines No. 53 (1976), 5-30.",
+          "G. Kreweras, <a href=\"/A019538/a019538.pdf\">Les pr\u00e9ordres totaux compatibles avec un ordre partiel</a>, Math. Sci. Humaines No. 53 (1976), 5-30. (Annotated scanned copy)"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006329.java",
+          "sha256": "c9e09a728d685ba6a6dcbae6b6bd9ab80248c32a56d5ba4a9d4286ab2ad9804d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006544",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006544",
+        "sequence_identity": "Number of stable forests with n nodes.",
+        "mathematical_class": "stable unlabeled forests",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            2,
+            3,
+            5,
+            8,
+            15,
+            27
+          ],
+          "scope": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. Actual empty forest is1; the printed sum of cycle indices from n>=1 has constant0 and omits that required empty object. Stable-tree Euler construction is a proposed GF route with its equivalence proof deferred. Bounded structural screen only; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. Actual empty forest is1; the printed sum of cycle indices from n>=1 has constant0 and omits that required empty object. Stable-tree Euler construction is a proposed GF route with its equivalence proof deferred. Bounded structural screen only; no general nonexistence claim.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. Actual empty forest is1; the printed sum of cycle indices from n>=1 has constant0 and omits that required empty object. Stable-tree Euler construction is a proposed GF route with its equivalence proof deferred. Bounded structural screen only; no general nonexistence claim.",
+        "next_test": "Analyze the finite-cycle/tree decomposition using the exact stability property; derive and verify the all-index counting GF before seeking a coefficient-index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Selected primary definition/table sections read as stated in derivation and shared-proofs.md; coefficient-index literature not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006544.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "4fe00c09952837065d70b7043d7c95c61fb2100278ca740fb8966cc3abdf2995"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Alois P. Heinz, <a href=\"/A006544/b006544.txt\">Table of n, a(n) for n = 0..1000</a>",
+          "K. L. McAvaney, <a href=\"https://doi.org/10.1007/BFb0057379\">Counting stable trees</a>, pp. 79-85 of Combinatorial Mathematics (Proceedings 2nd Australian Conf.), Lect. Notes Math. 403, 1974.",
+          "K. L. McAvaney, <a href=\"/A006544/a006544.pdf\">Letter to N. J. A. Sloane, May 1975</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006545",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006545",
+        "sequence_identity": "Number of stable unicyclic graphs with n nodes.",
+        "mathematical_class": "stable unlabeled unicyclic graphs",
+        "actual_offset": "3,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            2,
+            3,
+            8,
+            22,
+            62
+          ],
+          "scope": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. Actual offset3 first1 includes the triangle; no unicyclic counting kernel found in the pinned source. Bounded structural screen only; no general nonexistence claim."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. Actual offset3 first1 includes the triangle; no unicyclic counting kernel found in the pinned source. Bounded structural screen only; no general nonexistence claim.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Holton Stable trees introduction resolves stability as a vertex deletion order in which every remaining graph automorphism group equals the original pointwise stabilizer restricted to the remaining vertices. Actual offset3 first1 includes the triangle; no unicyclic counting kernel found in the pinned source. Bounded structural screen only; no general nonexistence claim.",
+        "next_test": "Analyze the finite-cycle/tree decomposition using the exact stability property; derive and verify the all-index counting GF before seeking a coefficient-index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Selected primary definition/table sections read as stated in derivation and shared-proofs.md; coefficient-index literature not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006545.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "e38a95c41ae88dde2095e005e494ea9bf1b0bcbaea5827d5ac54a8309998235d"
+        },
+        "source_references": [
+          "K. L. McAvaney, Counting stable trees, pp. 79-85 of Combinatorial Mathematics (Proceedings 2nd Australian Conf.), Lect. Notes Math. 403, 1974.",
+          "K. L. McAvaney, personal communication.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "K. L. McAvaney, <a href=\"/A006544/a006544.pdf\">Letter to N. J. A. Sloane, May 1975</a>"
+        ]
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006692",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006692",
+        "sequence_identity": "Number of connected n-state finite automata with 3 inputs.",
+        "mathematical_class": "rooted strongly connected deterministic automata",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            49,
+            6877,
+            1854545,
+            807478656,
+            514798204147,
+            451182323794896,
+            519961864703259753,
+            762210147961330421167
+          ],
+          "scope": "Pinned full A027834 recurrence with input count3 resolves S(3,m); accession a(n)=S(3,n+1)/n!, actual offset1 begins49. State1 is omitted before factorial division. This normalization corresponds to a distinguished root under label permutations; the action is free because deterministic strongly connected automata fix every state reached by a word from the root. It differs from simply relabeling an unrooted n-state count. A304313 equality is explicitly conjectural and not promoted."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned full A027834 recurrence with input count3 resolves S(3,m); accession a(n)=S(3,n+1)/n!, actual offset1 begins49. State1 is omitted before factorial division. This normalization corresponds to a distinguished root under label permutations; the action is free because deterministic strongly connected automata fix every state reached by a word from the root. It differs from simply relabeling an unrooted n-state count. A304313 equality is explicitly conjectural and not promoted.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned full A027834 recurrence with input count3 resolves S(3,m); accession a(n)=S(3,n+1)/n!, actual offset1 begins49. State1 is omitted before factorial division. This normalization corresponds to a distinguished root under label permutations; the action is free because deterministic strongly connected automata fix every state reached by a word from the root. It differs from simply relabeling an unrooted n-state count. A304313 equality is explicitly conjectural and not promoted.",
+        "next_test": "Derive a coefficient integral for the exact two-level recurrence in m, with growth and all-index normalization; do not replace the n+1-state rooted model by the ambiguous short title.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006692.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "bb983bba57278bbec0f59a06115e879bbd9675b50a468d542bb7b6797c689579"
+        },
+        "source_references": [
+          "Robert W. Robinson, Counting strongly connected finite automata, pages 671-685 in \"Graph theory with applications to algorithms and computer science.\" Proceedings of the fifth international conference held at Western Michigan University, Kalamazoo, Mich., June 4-8, 1984. Edited by Y. Alavi, G. Chartrand, L. Lesniak [L. M. Lesniak-Foster], D. R. Lick and C. E. Wall. A Wiley-Interscience Publication. John Wiley & Sons, Inc., New York, 1985. xv+810 pp. ISBN: 0-471-81635-3; Math Review MR0812651 (86g:05026).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Hugo Pfoertner, <a href=\"/A006692/b006692.txt\">Table of n, a(n) for n = 1..200</a>",
+          "R. W. Robinson, <a href=\"/A006689/a006689_1.pdf\">Counting strongly connected finite automata</a>, pages 671-685 in \"Graph theory with applications to algorithms and computer science.\" Proceedings of the fifth international conference held at Western Michigan University, Kalamazoo, Mich., June 4-8, 1984. Edited by Y. Alavi, G. Chartrand, L. Lesniak [L. M. Lesniak-Foster], D. R. Lick and C. E. Wall. A Wiley-Interscience Publication. John Wiley & Sons, Inc., New York, 1985. xv+810 pp. ISBN: 0-471-81635-3; Math Review MR0812651. (86g:05026). [Annotated scanned copy, with permission of the author.]"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006692.java",
+          "sha256": "b75b20031b1c9e2ffca2d1b400e1ac4faf2eb34d330b9b6fc4d1aaca249e56bd"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006947",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006947",
+        "sequence_identity": "Two-rowed truncated monotone triangles.",
+        "mathematical_class": "two-row Magog / truncated monotone-triangle count",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            7,
+            35,
+            219,
+            1594,
+            12935,
+            113945,
+            1070324
+          ],
+          "scope": "Zeilberger pages4\u20135 defines n-by2 Magog arrays c[i,j], i<=2,j<=n-i+1, 1<=c[i,j]<=j, decreasing in i and nondecreasing in j. Actual accession n=1 begins2 and corresponds to b2(n+1); pinned class first emits b(2,1)=1, exposing a one-step shift. The source definition is recovered, but the accession-to-array identity/shift proof and complex-index kernel remain deferred."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Zeilberger pages4\u20135 defines n-by2 Magog arrays c[i,j], i<=2,j<=n-i+1, 1<=c[i,j]<=j, decreasing in i and nondecreasing in j. Actual accession n=1 begins2 and corresponds to b2(n+1); pinned class first emits b(2,1)=1, exposing a one-step shift. The source definition is recovered, but the accession-to-array identity/shift proof and complex-index kernel remain deferred.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Zeilberger pages4\u20135 defines n-by2 Magog arrays c[i,j], i<=2,j<=n-i+1, 1<=c[i,j]<=j, decreasing in i and nondecreasing in j. Actual accession n=1 begins2 and corresponds to b2(n+1); pinned class first emits b(2,1)=1, exposing a one-step shift. The source definition is recovered, but the accession-to-array identity/shift proof and complex-index kernel remain deferred.",
+        "next_test": "Use the k2 enumeration theorem cited by Zeilberger (MRR) to establish b2(n+1) for every actual index and seek its fixed-dimensional hypergeometric/moment continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Selected primary definition/table sections read as stated in derivation and shared-proofs.md; coefficient-index literature not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006947.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6c9590a5e5e32444b974e5dfb37cadbff7338e65bf9f42b67183ebabf254af97"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "W. H. Mills et al., <a href=\"https://doi.org/10.1016/0097-3165(86)90098-1\">Self-complementary totally symmetric plane partitions</a>, J. Combin. Theory, A 42 (1986), 277-292.",
+          "D. Zeilberger, <a href=\"https://doi.org/10.37236/1271\">Proof of the Alternating Sign Matrix Conjecture</a>, Electronic J. Comb., 3(2) R13, 1996."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006947.java",
+          "sha256": "7da78abeb3899dff9ebf77dede79c1e267205587c1e994e105c10e6f20d960c6"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006968",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "1*i/1000 + sum_(k=0..999) H_k*exp(-2*pi*k/1000)",
+      "research_record": {
+        "oeis_identifier": "A006968",
+        "sequence_identity": "Number of letters in Roman numeral representation of n.",
+        "mathematical_class": "Roman digit-length residue quasipolynomial",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            2,
+            1,
+            2,
+            3,
+            4
+          ],
+          "scope": "Pinned 2024 Python rule and inspected Roman helper explicitly use repeated M. For n=1000q+r, a(n)=q+g(r), where g sums [0,1,2,3,2,1,2,3,4,2] over the three digits of r. This chooses the source's precise infinite convention. Shared finite-Fourier proof recovers every actual n>=1 without an exceptional patch."
+        },
+        "explicit_continuation_formula": "F(z)=1*z/1000 + sum_(k=0..999) H_k*exp(2*pi*i*k*z/1000), H_k=(1/1000)*sum_(r=0..999)(g(r)-1*r/1000)*exp(-2*pi*i*k*r/1000).",
+        "analytic_domain_and_branches": "Entire complex plane; finite exponential sum, no branches.",
+        "derivation_proof_status": "structural_all_index_proof_verified",
+        "derivation": "Pinned 2024 Python rule and inspected Roman helper explicitly use repeated M. For n=1000q+r, a(n)=q+g(r), where g sums [0,1,2,3,2,1,2,3,4,2] over the three digits of r. This chooses the source's precise infinite convention. Shared finite-Fourier proof recovers every actual n>=1 without an exceptional patch. Proof: unique division n=1000q+r and concatenated source blocks give c*q+g(r); Fourier orthogonality recovers periodic g(r)-c*r/1000 at every integer. The z term restores c*n/1000. No finite exceptional patch is used.",
+        "proof_references": [
+          "shared-proofs.md#roman-residue-fourier",
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 105,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": 1,
+        "score_rationale": "Routine finite-dimensional residue Fourier continuation; novelty and intrinsic selection unassessed.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "1*i/1000 + sum_(k=0..999) H_k*exp(-2*pi*k/1000)",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned 2024 Python rule and inspected Roman helper explicitly use repeated M. For n=1000q+r, a(n)=q+g(r), where g sums [0,1,2,3,2,1,2,3,4,2] over the three digits of r. This chooses the source's precise infinite convention. Shared finite-Fourier proof recovers every actual n>=1 without an exceptional patch.",
+        "next_test": "Compare the accession's A061493 convention with other large Roman numeral rules in a later selection audit.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006968.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a1f84f1ceb18391acde26016a977a06300f6c254bca32d1b6ea4cfded87f73be"
+        },
+        "source_references": [
+          "GCHQ, The GCHQ Puzzle Book, Penguin, 2016. See page 60.",
+          "Netnews group rec.puzzles, Frequently Asked Questions (FAQ) file. (Science Section).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Nathaniel Johnston, <a href=\"/A006968/b006968.txt\">Table of n, a(n) for n = 1..3999</a>",
+          "Rec.puzzles, <a href=\"http://www.rec-puzzles.org\">Archive</a>",
+          "Gerard Schildberger, <a href=\"/A006968/a006968.txt\">The first 3999 numbers in Roman numerals</a>",
+          "Eric Weisstein's World of Mathematics, <a href=\"https://mathworld.wolfram.com/RomanNumerals.html\">Roman Numerals</a>",
+          "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Roman_numerals\">Roman numerals</a>",
+          "<a href=\"/index/Lc#letters\">Index entries for sequences related to number of letters in n</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a006/A006968.java",
+          "sha256": "50921dc2294b41308698ad0fb74e44d8975bb63f6031640b9bd330b01bd28725"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007098",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007098",
+        "sequence_identity": "Number of unlabeled bisectable trees with 2n+1 nodes.",
+        "mathematical_class": "bisectable-tree / root-orbit weighted count",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            3,
+            6,
+            19,
+            47,
+            140,
+            374
+          ],
+          "scope": "All dependencies A228601/A214568 recover a(n)=sum_k binom(k+1,2)T(n+1,k), where T(m,k) counts unlabeled m-vertex trees with k distinct vertex rootings. The export's unshifted formula at n=0 gives an empty sum0, while required a0=1; code uses m=n+1. Bisection glues two isomorphic half-trees at chosen vertex-rooting orbits, giving2n+1 vertices. Bijection and complex kernel unproved in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "All dependencies A228601/A214568 recover a(n)=sum_k binom(k+1,2)T(n+1,k), where T(m,k) counts unlabeled m-vertex trees with k distinct vertex rootings. The export's unshifted formula at n=0 gives an empty sum0, while required a0=1; code uses m=n+1. Bisection glues two isomorphic half-trees at chosen vertex-rooting orbits, giving2n+1 vertices. Bijection and complex kernel unproved in this bounded screen.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "All dependencies A228601/A214568 recover a(n)=sum_k binom(k+1,2)T(n+1,k), where T(m,k) counts unlabeled m-vertex trees with k distinct vertex rootings. The export's unshifted formula at n=0 gives an empty sum0, while required a0=1; code uses m=n+1. Bisection glues two isomorphic half-trees at chosen vertex-rooting orbits, giving2n+1 vertices. Bijection and complex kernel unproved in this bounded screen.",
+        "next_test": "Audit uniqueness/multiplicity of the half-tree gluing decomposition and correct the exported shift; derive a bivariate root-orbit GF before proposing index continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007098.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "03cd0317a6ceb4875e3b763ed278994519055b50ea48df2b6c69b014b70b73ec"
+        },
+        "source_references": [
+          "R. W. Robinson, Numerical implementation of graph counting algorithms, AGRC Grant, Math. Dept., Univ. Newcastle, Australia, 1980.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. W. Robinson, <a href=\"/A007098/b007098.txt\">Table of n, a(n) for n = 0..99</a>",
+          "F. Harary, R. W. Robinson, <a href=\"https://doi.org/10.1007/BF02579217\">Isomorphic factorizations VIII: bisectable trees</a>, Combinatorica 4 (2) (1984) 169-179.",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007098.java",
+          "sha256": "3072959c21d61520ad659239eb93d45181fea3f710f006e8df4a13c5ca91a4e0"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007164",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007164",
+        "sequence_identity": "Number of P-graphs with 2n edges.",
+        "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            7,
+            31,
+            167,
+            999,
+            6495,
+            44619
+          ],
+          "scope": "a(n)=(P_n+2H_(n-1)+V_n)/4 for n>=1, with P_n=A003169(n), H_j=[x^j]H(x), V_n=[t^(2n)]D(t)^2/(1-D(t)^2). Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "a(n)=(P_n+2H_(n-1)+V_n)/4 for n>=1, with P_n=A003169(n), H_j=[x^j]H(x), V_n=[t^(2n)]D(t)^2/(1-D(t)^2). Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "a(n)=(P_n+2H_(n-1)+V_n)/4 for n>=1, with P_n=A003169(n), H_j=[x^j]H(x), V_n=[t^(2n)]D(t)^2/(1-D(t)^2). Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007164.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "5aab2a1242dcffecf1f60e0763c367ab23f753c3b006538042b95b28f0414521"
+        },
+        "source_references": [
+          "R. C. Read, On the enumeration of a class of plane multigraphs, Aequat. Math., 31 (1986), 47-63.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007164.java",
+          "sha256": "8901096647cd9b441db34101a1b9d8875c0c0e6094c4f2da580a63831a547e57"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007166",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007166",
+        "sequence_identity": "Number of blobs with 2n+1 edges.",
+        "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            2,
+            7,
+            27,
+            118,
+            537,
+            2570
+          ],
+          "scope": "Odd series S(t), B(t) are determined coefficientwise by U(t)=product_(j odd>=1)(1-t^j)^(-[t^j]S), B=t-S+oddpart(U), S=t+B^3/(1-B^2); accession a(n)=[t^(2n+1)]B, n>=0. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Odd series S(t), B(t) are determined coefficientwise by U(t)=product_(j odd>=1)(1-t^j)^(-[t^j]S), B=t-S+oddpart(U), S=t+B^3/(1-B^2); accession a(n)=[t^(2n+1)]B, n>=0. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Odd series S(t), B(t) are determined coefficientwise by U(t)=product_(j odd>=1)(1-t^j)^(-[t^j]S), B=t-S+oddpart(U), S=t+B^3/(1-B^2); accession a(n)=[t^(2n+1)]B, n>=0. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007166.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f36090e3e5174dde15dbf6c28d5fac6a7b0ac186ac9a82c25123bd7546613a0a"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. C. Read, <a href=\"https://doi.org/10.1007/BF02188172\">On the enumeration of a class of plane multigraphs</a>, Aequat. Math. 31 (1986) no 1, 47-63."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007166.java",
+          "sha256": "48a6783272b0a92de329b53e29decad4d96c3946ef88246e2320ffd039fd9135"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007167",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007167",
+        "sequence_identity": "Number of skeins with 2n+1 edges.",
+        "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            15,
+            62,
+            271,
+            1247,
+            5938
+          ],
+          "scope": "Using the shared A007166 implicit Euler system, accession a(n)=[t^(2n+1)]S(t), n>=0. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Using the shared A007166 implicit Euler system, accession a(n)=[t^(2n+1)]S(t), n>=0. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Using the shared A007166 implicit Euler system, accession a(n)=[t^(2n+1)]S(t), n>=0. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007167.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "206c7c48b9ec6f60791f2cecaaefeb6a98a4b05f40026dcf45719905e4ad948d"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. C. Read, <a href=\"https://doi.org/10.1007/BF02188172\">On the enumeration of a class of plane multigraphs</a>, Aequat. Math. 31 (1986) no 1, 47-63."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007167.java",
+          "sha256": "98f92034d29169023aabceb019f6ceaf30563ee4c3ed9614c2eba4d566a79f75"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007168",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007168",
+        "sequence_identity": "Number of P-graphs with 2n edges.",
+        "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            7,
+            26,
+            114,
+            512,
+            2427,
+            11794
+          ],
+          "scope": "Using the shared A007166 system, accession a(n)=[t^(2n)]product_(j odd>=1)(1-t^j)^(-[t^j]S), n>=1. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Using the shared A007166 system, accession a(n)=[t^(2n)]product_(j odd>=1)(1-t^j)^(-[t^j]S), n>=1. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Using the shared A007166 system, accession a(n)=[t^(2n)]product_(j odd>=1)(1-t^j)^(-[t^j]S), n>=1. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007168.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "04a34712309566c53898fd46c4fbaa1c901f8d311fd431bed4fe7ec0f1854e16"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. C. Read, <a href=\"https://doi.org/10.1007/BF02188172\">On the enumeration of a class of plane multigraphs</a>, Aequat. Math. 31 (1986) no 1, 47-63."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007168.java",
+          "sha256": "4cd90ba6446d3128248ff660ca3a29b7aac1d61ebff89da64b844bd615241ab5"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007169",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007169",
+        "sequence_identity": "Number of Q-graphs rooted at a polygon.",
+        "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            2,
+            8,
+            43,
+            283,
+            1946,
+            14010
+          ],
+          "scope": "With beta(t)=sum_(j>=0)A003168(j)t^(2j+1), a(n)=[t^(2n)]sum_(r>=2)(1/(2r))*sum_(d|2r)phi(d)*beta(t^d)^(2r/d), n>=1. Actual a1=0 is required. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "With beta(t)=sum_(j>=0)A003168(j)t^(2j+1), a(n)=[t^(2n)]sum_(r>=2)(1/(2r))*sum_(d|2r)phi(d)*beta(t^d)^(2r/d), n>=1. Actual a1=0 is required. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "With beta(t)=sum_(j>=0)A003168(j)t^(2j+1), a(n)=[t^(2n)]sum_(r>=2)(1/(2r))*sum_(d|2r)phi(d)*beta(t^d)^(2r/d), n>=1. Actual a1=0 is required. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007169.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "c2ec5d39f6c5476f9a0225cee327c96f2738372e6fb5af4ba29afde61bdd03e1"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. C. Read, <a href=\"https://doi.org/10.1007/BF02188172\">On the enumeration of a class of plane multigraphs</a>, Aequat. Math. 31 (1986) no 1, 47-63."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007169.java",
+          "sha256": "14732eca691938711be014856783241bfd75de849da62b8132b42e5a5ea1121d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007170",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007170",
+        "sequence_identity": "Number of Q-graphs with 2n edges.",
+        "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            2,
+            8,
+            48,
+            328,
+            2335,
+            17133
+          ],
+          "scope": "a(n)=A007169(n)+(v_n-w_n)/2. Set E(t)=beta(t)-t, P(t)=sum A003169(n)t^(2n), Htilde(t)=t^2 H(t^2); v_n=[t^(2n)]E(t)^2 P(t), w_n=[t^(2n)]E(t^2)Htilde(t). Actual a1=0 retained. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "a(n)=A007169(n)+(v_n-w_n)/2. Set E(t)=beta(t)-t, P(t)=sum A003169(n)t^(2n), Htilde(t)=t^2 H(t^2); v_n=[t^(2n)]E(t)^2 P(t), w_n=[t^(2n)]E(t^2)Htilde(t). Actual a1=0 retained. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "a(n)=A007169(n)+(v_n-w_n)/2. Set E(t)=beta(t)-t, P(t)=sum A003169(n)t^(2n), Htilde(t)=t^2 H(t^2); v_n=[t^(2n)]E(t)^2 P(t), w_n=[t^(2n)]E(t^2)Htilde(t). Actual a1=0 retained. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007170.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "84e279ee2dbe3ada09405b6f9132e4a48b1529609b111d3ac64f0d1e1c3c75d4"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. C. Read, <a href=\"https://doi.org/10.1007/BF02188172\">On the enumeration of a class of plane multigraphs</a>, Aequat. Math. 31 (1986) no 1, 47-63."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007170.java",
+          "sha256": "3070f7e33f1054dbe362d56e044cc7ad022204774d23e26a338b5ef6ee16f0fc"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007171",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007171",
+        "sequence_identity": "Number of Q-graphs with 2n edges.",
+        "mathematical_class": "plane multigraph / algebraic-Euler coefficient system",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            4,
+            16,
+            89,
+            579,
+            3989,
+            28630
+          ],
+          "scope": "a1=1; for n>=2, a(n)=A007170(n)+(A003169(n-1)+[x^(n-2)]H(x))/2. Exceptional first1 is explicit source convention. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "a1=1; for n>=2, a(n)=A007170(n)+(A003169(n-1)+[x^(n-2)]H(x))/2. Exceptional first1 is explicit source convention. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "a1=1; for n>=2, a(n)=A007170(n)+(A003169(n-1)+[x^(n-2)]H(x))/2. Exceptional first1 is explicit source convention. Shared algebraic parents and exact formal source programs are retained in shared-proofs.md/support-sources and pinned Java. Graph-to-formal-GF equivalence and Read's geometric classification are not independently audited. The formal integer mechanism and actual offset are now inspected; no complex-index formula is established.",
+        "next_test": "Test coefficient moment/contour representations for the shared algebraic parents, then audit the Euler/cycle-index infinite compositions and required initial indices; do not identify a GF-variable continuation with the accession index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007171.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "b88e89e05a79c6a58224f899ae991b7071828350c118ff0cae2a09b9f728dfa6"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. C. Read, <a href=\"https://doi.org/10.1007/BF02188172\">On the enumeration of a class of plane multigraphs</a>, Aequat. Math. 31 (1986) no 1, 47-63."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007171.java",
+          "sha256": "82ca9c492802e3453d96afe24eb1115e3293c9c958790aadd447addbcd21a563"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007343",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007343",
+        "sequence_identity": "Number of homogeneous primitive partition identities with largest part n.",
+        "mathematical_class": "homogeneous primitive partition-identity count",
+        "actual_offset": "3,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            5,
+            16,
+            51,
+            127,
+            340,
+            798,
+            1830
+          ],
+          "scope": "Primary Diaconis\u2013Graham\u2013Sturmfels introduction, section2/Table3 fixes homogeneous primitivity: equal-sized multisets with no proper equal-sized equal-sum subidentity, sides unordered. The bound is on the allowed largest part (parts in1..n), not necessarily maximum exactly n; degree is total terms on both sides. All homogeneous degrees are summed; actual offset3 first1 matches Table3 total column. Pinned code accumulates max-part-exact contributions, consistent with this cumulative definition. No index continuation proved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Diaconis\u2013Graham\u2013Sturmfels introduction, section2/Table3 fixes homogeneous primitivity: equal-sized multisets with no proper equal-sized equal-sum subidentity, sides unordered. The bound is on the allowed largest part (parts in1..n), not necessarily maximum exactly n; degree is total terms on both sides. All homogeneous degrees are summed; actual offset3 first1 matches Table3 total column. Pinned code accumulates max-part-exact contributions, consistent with this cumulative definition. No index continuation proved.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Diaconis\u2013Graham\u2013Sturmfels introduction, section2/Table3 fixes homogeneous primitivity: equal-sized multisets with no proper equal-sized equal-sum subidentity, sides unordered. The bound is on the allowed largest part (parts in1..n), not necessarily maximum exactly n; degree is total terms on both sides. All homogeneous degrees are summed; actual offset3 first1 matches Table3 total column. Pinned code accumulates max-part-exact contributions, consistent with this cumulative definition. No index continuation proved.",
+        "next_test": "For fixed degree use vector partition chambers and finite inclusion-exclusion for forbidden subidentities; prove a quasipolynomial formula and its initial range before extending the index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Selected primary definition/table sections read as stated in derivation and shared-proofs.md; coefficient-index literature not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007343.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6f7c65d5504d3fb0b31c350e238f617f5342a3597deb636e2347b5f50d9fa032"
+        },
+        "source_references": [
+          "P. Diaconis, R. L. Graham and B. Sturmfels, Primitive partition identities, in Combinatorics: Paul Erd\u0151s is Eighty, Vol. 2, Bolyai Soc. Math. Stud., 2, 1996, pp. 173-192.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "P. Diaconis, R. L. Graham and B. Sturmfels, <a href=\"/A007343/a007343.pdf\">Primitive partition identities</a> [Cached copy, with permission]"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007343.java",
+          "sha256": "a5ba9ddd710a9795223b8ce253fa22208b4ccfe733addd4ac1b7e52fe0e61f1e"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007344",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007344",
+        "sequence_identity": "Number of homogeneous primitive partition identities of degree 6 with largest part n.",
+        "mathematical_class": "homogeneous primitive partition-identity count",
+        "actual_offset": "4,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            2,
+            7,
+            22,
+            54,
+            118,
+            230,
+            418,
+            710
+          ],
+          "scope": "Primary Diaconis\u2013Graham\u2013Sturmfels introduction, section2/Table3 fixes homogeneous primitivity: equal-sized multisets with no proper equal-sized equal-sum subidentity, sides unordered. The bound is on the allowed largest part (parts in1..n), not necessarily maximum exactly n; degree is total terms on both sides. Degree6 means three terms per side; actual offset4 first2 matches Table3 degree6 column. Pinned code accumulates max-part-exact contributions, consistent with this cumulative definition. No index continuation proved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Diaconis\u2013Graham\u2013Sturmfels introduction, section2/Table3 fixes homogeneous primitivity: equal-sized multisets with no proper equal-sized equal-sum subidentity, sides unordered. The bound is on the allowed largest part (parts in1..n), not necessarily maximum exactly n; degree is total terms on both sides. Degree6 means three terms per side; actual offset4 first2 matches Table3 degree6 column. Pinned code accumulates max-part-exact contributions, consistent with this cumulative definition. No index continuation proved.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Diaconis\u2013Graham\u2013Sturmfels introduction, section2/Table3 fixes homogeneous primitivity: equal-sized multisets with no proper equal-sized equal-sum subidentity, sides unordered. The bound is on the allowed largest part (parts in1..n), not necessarily maximum exactly n; degree is total terms on both sides. Degree6 means three terms per side; actual offset4 first2 matches Table3 degree6 column. Pinned code accumulates max-part-exact contributions, consistent with this cumulative definition. No index continuation proved.",
+        "next_test": "For fixed degree use vector partition chambers and finite inclusion-exclusion for forbidden subidentities; prove a quasipolynomial formula and its initial range before extending the index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated. Selected primary definition/table sections read as stated in derivation and shared-proofs.md; coefficient-index literature not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007344.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "3e35f45133d74c17fe8a6cbb620091044a387d3407cce8135fa75de5bc22281c"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Sean A. Irvine, <a href=\"/A007344/b007344.txt\">Table of n, a(n) for n = 4..120</a>",
+          "P. Diaconis, R. L. Graham and B. Sturmfels, <a href=\"http://www.math.ucsd.edu/~ronspubs/96_02_primitive_partition.pdf\">Primitive partition identities</a>, in Combinatorics: Paul Erdos is Eighty, Vol. 2, Bolyai Soc. Math. Stud., 2, 1996, pp. 173-192."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007344.java",
+          "sha256": "34f8f3c4db52d80e218411cc4a8e094dcc6f718e608f73e52eafff751233a821"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007471",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007471",
+        "sequence_identity": "Sum of digits of n a(n) is n ( = A003634/n), or 0 if no such number exists.",
+        "mathematical_class": "least digit-sum multiplier",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            9,
+            9,
+            3,
+            9,
+            9,
+            3,
+            9
+          ],
+          "scope": "Full parent A003634 defines least positive m=n*digit_sum(m), or0 if none. Therefore a(n)=m/n is the least positive multiplier with digit_sum(n*a(n))=n, or0; actual offset1 first1 retained. Pinned parent only searches m<10n^2 and explicitly asks if sufficient. The definition is now precise, but this heuristic cutoff does not certify zeros or completeness, nor yield an index continuation."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Full parent A003634 defines least positive m=n*digit_sum(m), or0 if none. Therefore a(n)=m/n is the least positive multiplier with digit_sum(n*a(n))=n, or0; actual offset1 first1 retained. Pinned parent only searches m<10n^2 and explicitly asks if sufficient. The definition is now precise, but this heuristic cutoff does not certify zeros or completeness, nor yield an index continuation.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Full parent A003634 defines least positive m=n*digit_sum(m), or0 if none. Therefore a(n)=m/n is the least positive multiplier with digit_sum(n*a(n))=n, or0; actual offset1 first1 retained. Pinned parent only searches m<10n^2 and explicitly asks if sufficient. The definition is now precise, but this heuristic cutoff does not certify zeros or completeness, nor yield an index continuation.",
+        "next_test": "Prove a finite search bound from the decimal digit-length inequality, then analyze a digit-DP/automaton relation; do not certify exported zero entries by the heuristic search.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007471.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "fe9e7fda4488566db5027c5700569e7bd22693436869f516263dcda4db20a6e5"
+        },
+        "source_references": [
+          "J. H. Conway, personal communication.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007471.java",
+          "sha256": "7585690a92627c64bd7edeff74cdadb0ca96deea5ad53501b0e23b4c9345f80d"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007802",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007802",
+        "sequence_identity": "Numbers n such that game of n X n Button Madness need have no solution; this lists only the primitive elements of the set.",
+        "mathematical_class": "primitive toric Lights-Out singular sizes",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            3,
+            5,
+            17,
+            31,
+            127,
+            257,
+            511,
+            683
+          ],
+          "scope": "Pinned A165740 and official support define the singular toric n-by-n plus-neighbor Lights-Out operator over F2; primitive means minimal under divisibility, not prime or first occurrence. A165740 closure under positive multiples is stated. Code gives a concrete F2 polynomial gcd route and excludes multiples of previously retained elements; no formula for the ordinal index is established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned A165740 and official support define the singular toric n-by-n plus-neighbor Lights-Out operator over F2; primitive means minimal under divisibility, not prime or first occurrence. A165740 closure under positive multiples is stated. Code gives a concrete F2 polynomial gcd route and excludes multiples of previously retained elements; no formula for the ordinal index is established.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned A165740 and official support define the singular toric n-by-n plus-neighbor Lights-Out operator over F2; primitive means minimal under divisibility, not prime or first occurrence. A165740 closure under positive multiples is stated. Code gives a concrete F2 polynomial gcd route and excludes multiples of previously retained elements; no formula for the ordinal index is established.",
+        "next_test": "Prove the polynomial-gcd characterization against the toric operator and the primitive divisibility reduction; only then investigate an index mechanism for the ordered primitive set.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007802.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "5e092a0ce213ba57b588ed988ee7d8ad4727636edc87d69ba4b5206e45d11a2a"
+        },
+        "source_references": [
+          "N. J. A. Sloane, <a href=\"/A007802/b007802.txt\">Table of n, a(n) for n = 1..42</a> [Copied from Brouwer's MAD numbers web page]",
+          "Andries E. Brouwer, <a href=\"http://www.win.tue.nl/~aeb/ca/madness/mad.html\">MAD numbers</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007802.java",
+          "sha256": "2fcb19f3a24700a7b79f154fda29c03d6fb6f85c4f41ec47d65cca4d05ba6136"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007803",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007803",
+        "sequence_identity": "Number of connected series-parallel graphs with a longest path of at most n edges and also a largest cut set of at most n edges.",
+        "mathematical_class": "bounded series-parallel multiset-network diagonal",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            7,
+            87,
+            3503,
+            425803,
+            154793519,
+            168237515231,
+            562653589699325
+          ],
+          "scope": "Pinned A391485 full support resolves equivalence: reorder components freely in both series and parallel assemblies; unit edge belongs to both. Parallel length=max child lengths, cut=sum child cuts; series reverses these. T(n,1)=1 and exact finite Euler recurrence are retained in support source. a(n)=2T(n,n)-1, actual n>=1, counts union of essentially series/parallel types once for the unit. No growing-diagonal index kernel proved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned A391485 full support resolves equivalence: reorder components freely in both series and parallel assemblies; unit edge belongs to both. Parallel length=max child lengths, cut=sum child cuts; series reverses these. T(n,1)=1 and exact finite Euler recurrence are retained in support source. a(n)=2T(n,n)-1, actual n>=1, counts union of essentially series/parallel types once for the unit. No growing-diagonal index kernel proved.",
+        "proof_references": [
+          "shared-proofs.md"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned A391485 full support resolves equivalence: reorder components freely in both series and parallel assemblies; unit edge belongs to both. Parallel length=max child lengths, cut=sum child cuts; series reverses these. T(n,1)=1 and exact finite Euler recurrence are retained in support source. a(n)=2T(n,n)-1, actual n>=1, counts union of essentially series/parallel types once for the unit. No growing-diagonal index kernel proved.",
+        "next_test": "Study the symmetric bivariate recursion for a transform independent of finite truncation; a fixed-row Euler transform is not continuation of the diagonal index.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Literature, uniqueness and independent enumeration deferred. Pinned class inspected; primary publication contents and dependency equivalence proofs unassessed unless explicitly stated.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007803.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6471c514481bfb1be913e30577f44b864fed3a7b19bfcd92875f4af7d94f7433"
+        },
+        "source_references": [
+          "E. Detjens, G. Gannot, R. Rudell, A. Sangiovanni-Vincentelli, and A. Wang, \"Technology Mapping in MIS\", Proc. 1987 IEEE Internat. Conf. Computer-Aided Design, pp. 116-119.",
+          "Andrew Howroyd, <a href=\"/A007803/b007803.txt\">Table of n, a(n) for n = 1..60</a>"
+        ],
+        "implementation_provenance": {
+          "commit": "99286179ae5dddb69cc2c6418f770e66da092bd3",
+          "url": "https://raw.githubusercontent.com/archmageirvine/joeis/99286179ae5dddb69cc2c6418f770e66da092bd3/src/irvine/oeis/a007/A007803.java",
+          "sha256": "9cf308a3d6ed872ffe3b43d1ebeffceb76751eeb4b38e9d68aba02181728ef22"
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 22,
+    "verified_positives": 2,
+    "rigorous": 2,
+    "candidates": 0,
+    "bounded_unresolved": 20,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 241,
+    "literature_selection_audits_outstanding": 22,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
