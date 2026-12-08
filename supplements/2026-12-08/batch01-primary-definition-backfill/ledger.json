@@ -1,0 +1,1873 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-08",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A002833",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002833",
+        "sequence_identity": "Number of threshold functions of n variables.",
+        "mathematical_class": "Canonical positive major threshold-function classes",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            1,
+            2,
+            8,
+            44,
+            490,
+            14074,
+            1349228
+          ],
+          "scope": "Muroga-Tsuboi-Baugh p823 TableVI identifies0,1,2,8,44,490,14074,1349228 as canonical positive MAJOR threshold functions of exactly1..8 variables, NOT all threshold functions of n variables. Actual OEIS offset0 therefore labels variable count n+1. Primary p823 defines major classes under input complementation/permutation and output complementation; TableI total-threshold counts are different. No full complex-index continuation found for the class count in bounded scope."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Muroga-Tsuboi-Baugh p823 TableVI identifies0,1,2,8,44,490,14074,1349228 as canonical positive MAJOR threshold functions of exactly1..8 variables, NOT all threshold functions of n variables. Actual OEIS offset0 therefore labels variable count n+1. Primary p823 defines major classes under input complementation/permutation and output complementation; TableI total-threshold counts are different. No full complex-index continuation found for the class count in bounded scope.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Muroga-Tsuboi-Baugh p823 TableVI identifies0,1,2,8,44,490,14074,1349228 as canonical positive MAJOR threshold functions of exactly1..8 variables, NOT all threshold functions of n variables. Actual OEIS offset0 therefore labels variable count n+1. Primary p823 defines major classes under input complementation/permutation and output complementation; TableI total-threshold counts are different. No full complex-index continuation found for the class count in bounded scope.",
+        "next_test": "Formalize canonical-major normalization for arbitrary arity n+1 and obtain an all-index count identity before any analytic extension.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002833.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "473c87cc541d677b884b77b3d967ec27b45b9aebd6e3b1bbe6de6a48d9c776f1"
+        },
+        "source_references": [
+          "S. Muroga, T. Tsuboi and C. R. Baugh, Enumeration of threshold functions of eight variables, IEEE Trans. Computers, 19 (1970), 818-825.",
+          "N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "S. Muroga, T. Tsuboi and C. R. Baugh, <a href=\"/A002077/a002077.pdf\">Enumeration of threshold functions of eight variables</a>, IEEE Trans. Computers, 19 (1970), 818-825. [Annotated scanned copy]"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "muroga",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A002876",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002876",
+        "sequence_identity": "Number of weighted linear spaces of total weight n.",
+        "mathematical_class": "Unlabeled weighted finite linear spaces",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            36,
+            85,
+            239
+          ],
+          "scope": "Robillard pp227-228,233-234 defines positive integer point weights, unique line through each pair, lines of at least two points, weight/incidence preserving isomorphism. Connected means no decomposition into two disjoint nonempty line-closed varieties, not incidence-graph connectivity. Table3 M(n),Mc(n), n1..8 exactly matches both exports. Theorem7 gives multiset/Euler identity M(x)=prod_(j>=1)(1-x^j)^(-Mc(j)); this is an integer coefficient relation, not a complex-index formula. No routine polynomial, finite spectrum, Gamma or fixed moment kernel identified in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Robillard pp227-228,233-234 defines positive integer point weights, unique line through each pair, lines of at least two points, weight/incidence preserving isomorphism. Connected means no decomposition into two disjoint nonempty line-closed varieties, not incidence-graph connectivity. Table3 M(n),Mc(n), n1..8 exactly matches both exports. Theorem7 gives multiset/Euler identity M(x)=prod_(j>=1)(1-x^j)^(-Mc(j)); this is an integer coefficient relation, not a complex-index formula. No routine polynomial, finite spectrum, Gamma or fixed moment kernel identified in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Robillard pp227-228,233-234 defines positive integer point weights, unique line through each pair, lines of at least two points, weight/incidence preserving isomorphism. Connected means no decomposition into two disjoint nonempty line-closed varieties, not incidence-graph connectivity. Table3 M(n),Mc(n), n1..8 exactly matches both exports. Theorem7 gives multiset/Euler identity M(x)=prod_(j>=1)(1-x^j)^(-Mc(j)); this is an integer coefficient relation, not a complex-index formula. No routine polynomial, finite spectrum, Gamma or fixed moment kernel identified in this bounded screen.",
+        "next_test": "Test a structural coefficient-index representation for connected weighted spaces before transporting the Euler transform; do not substitute a complex GF variable for n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002876.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "360b85793aa2ff3acc09fe976d7911ee98a340d8fa229cba323ac9bd7cc422d5"
+        },
+        "source_references": [
+          "Robillard, Pierre; On the weighted finite linear spaces. Bull. Soc. Math. Belg. 22 (1970), 227-241.",
+          "N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Robillard, Pierre, <a href=\"/A001548/a001548.pdf\">On the weighted finite linear spaces</a>, Bull. Soc. Math. Belg. 22 (1970), 227-241. [Annotated and scanned copy]"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "robillard",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A002877",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002877",
+        "sequence_identity": "Number of connected weighted linear spaces of total weight n.",
+        "mathematical_class": "Unlabeled weighted finite linear spaces",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            3,
+            6,
+            13,
+            35,
+            116
+          ],
+          "scope": "Robillard pp227-228,233-234 defines positive integer point weights, unique line through each pair, lines of at least two points, weight/incidence preserving isomorphism. Connected means no decomposition into two disjoint nonempty line-closed varieties, not incidence-graph connectivity. Table3 M(n),Mc(n), n1..8 exactly matches both exports. Theorem7 gives multiset/Euler identity M(x)=prod_(j>=1)(1-x^j)^(-Mc(j)); this is an integer coefficient relation, not a complex-index formula. No routine polynomial, finite spectrum, Gamma or fixed moment kernel identified in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Robillard pp227-228,233-234 defines positive integer point weights, unique line through each pair, lines of at least two points, weight/incidence preserving isomorphism. Connected means no decomposition into two disjoint nonempty line-closed varieties, not incidence-graph connectivity. Table3 M(n),Mc(n), n1..8 exactly matches both exports. Theorem7 gives multiset/Euler identity M(x)=prod_(j>=1)(1-x^j)^(-Mc(j)); this is an integer coefficient relation, not a complex-index formula. No routine polynomial, finite spectrum, Gamma or fixed moment kernel identified in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Robillard pp227-228,233-234 defines positive integer point weights, unique line through each pair, lines of at least two points, weight/incidence preserving isomorphism. Connected means no decomposition into two disjoint nonempty line-closed varieties, not incidence-graph connectivity. Table3 M(n),Mc(n), n1..8 exactly matches both exports. Theorem7 gives multiset/Euler identity M(x)=prod_(j>=1)(1-x^j)^(-Mc(j)); this is an integer coefficient relation, not a complex-index formula. No routine polynomial, finite spectrum, Gamma or fixed moment kernel identified in this bounded screen.",
+        "next_test": "Test a structural coefficient-index representation for connected weighted spaces before transporting the Euler transform; do not substitute a complex GF variable for n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002877.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "9f45dd786ca88d9442fccc79241b14e037bd9c1ded57b8fec11e6b50c23831d8"
+        },
+        "source_references": [
+          "Robillard, Pierre; On the weighted finite linear spaces. Bull. Soc. Math. Belg. 22 (1970), 227-241.",
+          "N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Robillard, Pierre, <a href=\"/A001548/a001548.pdf\">On the weighted finite linear spaces</a>, Bull. Soc. Math. Belg. 22 (1970), 227-241. [Annotated and scanned copy]"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "robillard",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A002976",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002976",
+        "sequence_identity": "Number of certain self-avoiding walks with n steps on square lattice (see reference for precise definition).",
+        "mathematical_class": "Restricted irreducible minimal self-avoiding square-lattice walks",
+        "actual_offset": "4,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            0,
+            1,
+            0,
+            2,
+            0,
+            5,
+            9,
+            21
+          ],
+          "scope": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 17,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one.",
+        "next_test": "Derive an all-index generating/renewal identity from the exact boundary/split predicates; audit original-paper equivalence before using a transfer kernel. No independent enumeration performed.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002976.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "516ffdf8b3f5b0e4ca17507000864ab643f4f2d71f80f326dc60d29e9f5a720f"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "W. A. Beyer, <a href=\"/A005208/a005208.pdf\">Letter to N. J. A. Sloane, 1980</a>",
+          "W. A. Beyer and M. B. Wells, <a href=\"https://doi.org/10.1016/0097-3165(72)90024-6\">Lower bound for the connective constant of a self-avoiding walk on a square lattice</a>, J. Combin. Theory, A 13 (1972), 176-182.",
+          "Bert Dobbelaere, <a href=\"/A002976/a002976.cpp.txt\">C++ program</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "saw",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A002987",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002987",
+        "sequence_identity": "a(1) = 1; a(2) = 2; a(n) == a(k) (mod n-k) for all 1 < k < n.",
+        "mathematical_class": "Recursive compatible Chinese-remainder residues",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            1,
+            4,
+            5,
+            46,
+            37,
+            176
+          ],
+          "scope": "Pinned Mathematica program initializes1,2 and chooses ChineseRemainder of prior terms with moduli n-1,...,1; this resolves the otherwise underdetermined congruence title as a least nonnegative residue modulo lcm(1,...,n-1). The title excludes k1 whereas the supplied program includes it; retain this discrepancy. Exact small implementation diagnostics can check the published convention but do not prove compatibility/existence for every n. No analytic index mechanism established for changing-modulus CRT."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned Mathematica program initializes1,2 and chooses ChineseRemainder of prior terms with moduli n-1,...,1; this resolves the otherwise underdetermined congruence title as a least nonnegative residue modulo lcm(1,...,n-1). The title excludes k1 whereas the supplied program includes it; retain this discrepancy. Exact small implementation diagnostics can check the published convention but do not prove compatibility/existence for every n. No analytic index mechanism established for changing-modulus CRT.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 20,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned Mathematica program initializes1,2 and chooses ChineseRemainder of prior terms with moduli n-1,...,1; this resolves the otherwise underdetermined congruence title as a least nonnegative residue modulo lcm(1,...,n-1). The title excludes k1 whereas the supplied program includes it; retain this discrepancy. Exact small implementation diagnostics can check the published convention but do not prove compatibility/existence for every n. No analytic index mechanism established for changing-modulus CRT.",
+        "next_test": "Prove compatibility and intended representative for all n; compare including/excluding k1, then seek an index transform rather than interpolate the residues.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002987.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "34643bc49c5b486c43fb354e393baf7346f14566604e0012ddc06ff9c7abe4c8"
+        },
+        "source_references": [
+          "S. A. Burr, personal communication.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "T. D. Noe, <a href=\"/A002987/b002987.txt\">Table of n, a(n) for n = 1..200</a>"
+        ],
+        "primary_evidence": null
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003217",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003217",
+        "sequence_identity": "Maximum of minimum total weight for threshold functions of n Boolean variables.",
+        "mathematical_class": "Threshold functions: extremal optimum total input weight",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            1,
+            3,
+            5,
+            9,
+            17,
+            35,
+            79
+          ],
+          "scope": "Muroga Table9.3.2.1 p268 identifies total input weight column3,5,9,17,35,79,209 for n2..8, matching actual a2..8; a0=0,a1=1 remain explicit OEIS initial conventions. Muroga-Tsuboi-Baugh pp818-820 gives the linear program minimizing W=sum_(i=0)^n w_i under signed truth-table margin constraints and nonnegative canonical weights, followed by maximization over threshold functions. LP optima can be fractional/multiple for8 variables, so integer-majority and real-margin prescriptions must be kept distinct. No uniform Gamma/polynomial or index kernel found."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Muroga Table9.3.2.1 p268 identifies total input weight column3,5,9,17,35,79,209 for n2..8, matching actual a2..8; a0=0,a1=1 remain explicit OEIS initial conventions. Muroga-Tsuboi-Baugh pp818-820 gives the linear program minimizing W=sum_(i=0)^n w_i under signed truth-table margin constraints and nonnegative canonical weights, followed by maximization over threshold functions. LP optima can be fractional/multiple for8 variables, so integer-majority and real-margin prescriptions must be kept distinct. No uniform Gamma/polynomial or index kernel found.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 7,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Muroga Table9.3.2.1 p268 identifies total input weight column3,5,9,17,35,79,209 for n2..8, matching actual a2..8; a0=0,a1=1 remain explicit OEIS initial conventions. Muroga-Tsuboi-Baugh pp818-820 gives the linear program minimizing W=sum_(i=0)^n w_i under signed truth-table margin constraints and nonnegative canonical weights, followed by maximization over threshold functions. LP optima can be fractional/multiple for8 variables, so integer-majority and real-margin prescriptions must be kept distinct. No uniform Gamma/polynomial or index kernel found.",
+        "next_test": "Audit exact integer versus real normalization and nonunique LP choices for every n before proposing an analytic extremal-value formula.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003217.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "83d5268462b5a793786776154b3b6285a19b75f3f3aa994e6547a10b9cbf40fc"
+        },
+        "source_references": [
+          "S. Muroga, Threshold Logic and Its Applications. Wiley, NY, 1971, p. 268.",
+          "S. Muroga, T. Tsuboi and C. R. Baugh, \"Enumeration of threshold functions of eight variables,\" IEEE Transactions on Computers, 19 (1970), 818-825.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Noga Alon and Van H. Vu, <a href=\"https://doi.org/10.1006/jcta.1997.2780\">Anti-Hadamard Matrices, Coin Weighing, Threshold Gates, and Indecomposable Hypergraphs</a>, Journal of Combinatorial Theory, Series A, Volume 79, Issue 1, July 1997, Pages 133-160."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "muroga",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003218",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003218",
+        "sequence_identity": "Weights of threshold functions.",
+        "mathematical_class": "Threshold functions: extremal optimum component weights",
+        "actual_offset": "2,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            1,
+            2,
+            3,
+            5,
+            9,
+            18,
+            42
+          ],
+          "scope": "Muroga p268 Table9.3.2.1 maximum optimum-weight column is1,2,3,5,9,18,42 at n2..8, exactly matching actual offset2. This is a component-weight statistic of optimized threshold representations, distinct from total weight A003217. Primary pp820-822 discuss multiple and fractional optimal solutions; the endpoint42 is associated with a canonical positive self-dual9-variable representative of an8-variable function. No all-index formula proved. The displayed conjectural cubic rational GF is merely a finite fit and is not promoted."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Muroga p268 Table9.3.2.1 maximum optimum-weight column is1,2,3,5,9,18,42 at n2..8, exactly matching actual offset2. This is a component-weight statistic of optimized threshold representations, distinct from total weight A003217. Primary pp820-822 discuss multiple and fractional optimal solutions; the endpoint42 is associated with a canonical positive self-dual9-variable representative of an8-variable function. No all-index formula proved. The displayed conjectural cubic rational GF is merely a finite fit and is not promoted.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 7,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Muroga p268 Table9.3.2.1 maximum optimum-weight column is1,2,3,5,9,18,42 at n2..8, exactly matching actual offset2. This is a component-weight statistic of optimized threshold representations, distinct from total weight A003217. Primary pp820-822 discuss multiple and fractional optimal solutions; the endpoint42 is associated with a canonical positive self-dual9-variable representative of an8-variable function. No all-index formula proved. The displayed conjectural cubic rational GF is merely a finite fit and is not promoted.",
+        "next_test": "Specify the extremization over nonunique optimum structures, then test the conjectural GF against independently justified later values or a structural theorem.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003218.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "702a95944ca78f78517d14ae1f456e93e6ca4a993967028b1fc3f7d49569c950"
+        },
+        "source_references": [
+          "S. Muroga, Threshold Logic and Its Applications. Wiley, NY, 1971, p. 268.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Simon Plouffe, <a href=\"https://arxiv.org/abs/0911.4975\">Approximations de séries génératrices et quelques conjectures</a>, Dissertation, Université du Québec à Montréal, 1992; arXiv:0911.4975 [math.NT], 2009.",
+          "Simon Plouffe, <a href=\"/A000051/a000051_2.pdf\">1031 Generating Functions</a>, Appendix to Thesis, Montreal, 1992."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "muroga",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006142",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006142",
+        "sequence_identity": "Number of certain self-avoiding walks with n steps on square lattice (see reference for precise definition).",
+        "mathematical_class": "Restricted irreducible minimal self-avoiding square-lattice walks",
+        "actual_offset": "4,9",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "scope": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 17,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one.",
+        "next_test": "Derive an all-index generating/renewal identity from the exact boundary/split predicates; audit original-paper equivalence before using a transfer kernel. No independent enumeration performed.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006142.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6ad219eeaecf27203e09e38a5772949fa104a3def892e9641467c3536766622c"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "W. A. Beyer and M. B. Wells, <a href=\"https://doi.org/10.1016/0097-3165(72)90024-6\">Lower bound for the connective constant of a self-avoiding walk on a square lattice</a>, J. Combin. Theory, A 13 (1972), 176-182, Table I."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "saw",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006143",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006143",
+        "sequence_identity": "Number of certain self-avoiding walks with n steps on square lattice (see reference for precise definition).",
+        "mathematical_class": "Restricted irreducible minimal self-avoiding square-lattice walks",
+        "actual_offset": "4,7",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            7
+          ],
+          "scope": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 17,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one.",
+        "next_test": "Derive an all-index generating/renewal identity from the exact boundary/split predicates; audit original-paper equivalence before using a transfer kernel. No independent enumeration performed.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006143.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "3159643eacddbd5dcaa48fdaac85ceb43486e2435abd1d8bbf62fff02c965c92"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "W. A. Beyer and M. B. Wells, <a href=\"https://doi.org/10.1016/0097-3165(72)90024-6\">Lower bound for the connective constant of a self-avoiding walk on a square lattice</a>, J. Combin. Theory, A 13 (1972), 176-182, Table I."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "saw",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006144",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006144",
+        "sequence_identity": "Number of certain self-avoiding walks with n steps on square lattice (see reference for precise definition).",
+        "mathematical_class": "Restricted irreducible minimal self-avoiding square-lattice walks",
+        "actual_offset": "4,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            4,
+            5,
+            6
+          ],
+          "scope": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 17,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Full Dobbelaere C++ inspected: nearest-neighbor self-avoiding paths from(0,0), x>=0, final x=max x, first vertical step upward; minimality uses a vertical edge at each required x and horizontal edge across each required y, with edge y=0 exempted. pending_x_return/split states impose irreducibility. At a leaf both boundary lines have a vertex above or below the endpoint. count[1][1] has both above and below on each boundary (A006142); count[0][1] only one side left and both right(A006143); count[0][0] one side each(A006144). A002976 sums all four sectors with symmetry count[0][1]=count[1][0]. Operational predicates and full source retained, equivalence to original Kesten/Beyer-Wells definitions not independently proved. Published arrays cover n4..20 and agree with actual offset4 including initial zero. No n-independent spectral/moment/Gamma mechanism established; finite enumeration bounds cannot prove one.",
+        "next_test": "Derive an all-index generating/renewal identity from the exact boundary/split predicates; audit original-paper equivalence before using a transfer kernel. No independent enumeration performed.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006144.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "877f24ad1d96673c4424032b355373b4800021bb331724d280632db989f2c10a"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "W. A. Beyer and M. B. Wells, <a href=\"https://doi.org/10.1016/0097-3165(72)90024-6\">Lower bound for the connective constant of a self-avoiding walk on a square lattice</a>, J. Combin. Theory, A 13 (1972), 176-182, Table I."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "saw",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006182",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006182",
+        "sequence_identity": "Deficiencies of partial Steiner triple systems of order n.",
+        "mathematical_class": "Distinct unlabeled leaves of maximal partial Steiner triple systems",
+        "actual_offset": "3,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            4,
+            9,
+            22
+          ],
+          "scope": "Colbourn-Rosa sections1-2 identify the sequence as distinct isomorphism types of LEAVES, not systems or number of missing triples. A leave consists of uncovered pairs; maximality means its leave is triangle-free. Primary table n3..11 is1,1,1,2,2,4,9,22,85, matching actual offset3. Any number of systems sharing a leave contributes only once. No all-index coefficient-index continuation found from this finite catalogue; Burnside sums change dimension with n."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Colbourn-Rosa sections1-2 identify the sequence as distinct isomorphism types of LEAVES, not systems or number of missing triples. A leave consists of uncovered pairs; maximality means its leave is triangle-free. Primary table n3..11 is1,1,1,2,2,4,9,22,85, matching actual offset3. Any number of systems sharing a leave contributes only once. No all-index coefficient-index continuation found from this finite catalogue; Burnside sums change dimension with n.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 9,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Colbourn-Rosa sections1-2 identify the sequence as distinct isomorphism types of LEAVES, not systems or number of missing triples. A leave consists of uncovered pairs; maximality means its leave is triangle-free. Primary table n3..11 is1,1,1,2,2,4,9,22,85, matching actual offset3. Any number of systems sharing a leave contributes only once. No all-index coefficient-index continuation found from this finite catalogue; Burnside sums change dimension with n.",
+        "next_test": "Develop a structural class-count formula for realizable triangle-free leaves and assess an index kernel; do not treat finite table interpolation as continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006182.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "bebff30c73be244edc04b6c57b34ede9c51f7bcabbcd3d585322ec2d46d6af66"
+        },
+        "source_references": [
+          "C. J. Colbourn and A. Rosa, Maximal partial Steiner triple systems of order v <= 11, Ars. Comb., 20 (1985), 5-11.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. J. Colbourn and A. Rosa, <a href=\"/A006181/a006181.pdf\">Maximal partial Steiner triple systems of order v <= 11</a>, Ars. Comb., 20 (1985), 5-11. (Annotated scanned copy)",
+          "<a href=\"/index/St#Steiner\">Index entries for sequences related to Steiner systems</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "steiner",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006188",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006188",
+        "sequence_identity": "Maximal cycles in trivalent graphs.",
+        "mathematical_class": "Extremal graph cycle counts at fixed cyclomatic number",
+        "actual_offset": "3,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            7,
+            15,
+            29,
+            57,
+            109,
+            213
+          ],
+          "scope": "Entringer-Slater pp289-292 defines psi(n)=max number of simple cycles over simple connected graphs with q-p+1=n. Theorem2 realizes the maximum in a cubic graph on2n-2 vertices. Thus n is cyclomatic number, not vertex number. Table1 established n3..8 values7,15,29,57,109,213 exactly matches export. Later displayed n13,15,16 extrema are conjectural and not used. Pizza-graph lower bound 2^(n-1)+n^2-3n+3 is not an equality for the sequence. No analytic max-over-changing-graphs kernel established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Entringer-Slater pp289-292 defines psi(n)=max number of simple cycles over simple connected graphs with q-p+1=n. Theorem2 realizes the maximum in a cubic graph on2n-2 vertices. Thus n is cyclomatic number, not vertex number. Table1 established n3..8 values7,15,29,57,109,213 exactly matches export. Later displayed n13,15,16 extrema are conjectural and not used. Pizza-graph lower bound 2^(n-1)+n^2-3n+3 is not an equality for the sequence. No analytic max-over-changing-graphs kernel established.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 6,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Entringer-Slater pp289-292 defines psi(n)=max number of simple cycles over simple connected graphs with q-p+1=n. Theorem2 realizes the maximum in a cubic graph on2n-2 vertices. Thus n is cyclomatic number, not vertex number. Table1 established n3..8 values7,15,29,57,109,213 exactly matches export. Later displayed n13,15,16 extrema are conjectural and not used. Pizza-graph lower bound 2^(n-1)+n^2-3n+3 is not an equality for the sequence. No analytic max-over-changing-graphs kernel established.",
+        "next_test": "Test a justified structural description of extremal graphs beyond tabulated n; keep lower bounds and conjectures separate from all-index identities.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006188.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "3b9d238fbf1051a568e8bf261ac05c04c0999b13f63970815b83506de1bd67a2"
+        },
+        "source_references": [
+          "R. C. Entringer and P. J. Slater, On the maximum number of cycles in a graph, Ars Combin., 11 (1981), 289-294.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. C. Entringer and P. J. Slater, <a href=\"/A006188/a006188.pdf\">On the maximum number of cycles in a graph</a>, Ars Combin., 11 (1981), 289-294. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "cycles",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006688",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006688",
+        "sequence_identity": "Number of self-dual equivalence classes switching functions of exactly n+1 variables.",
+        "mathematical_class": "Self-duality equivalence classes of Boolean functions",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            2,
+            4,
+            76,
+            109875
+          ],
+          "scope": "Muroga p38 Table2.3.2 row22 and primary TableI p821 identify self-duality types of exactly n+1 variables, paired with equivalent nonselfdual n-variable functions. Table values n1..5=0,2,4,76,109875 match export; at n0 book row prints0 while primary1970 table and OEIS print1. This initial source discrepancy remains explicit. Self-duality equivalence is not ordinary NPN equivalence, whose rows differ. No full-index formula or arbitrary origin repair used."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Muroga p38 Table2.3.2 row22 and primary TableI p821 identify self-duality types of exactly n+1 variables, paired with equivalent nonselfdual n-variable functions. Table values n1..5=0,2,4,76,109875 match export; at n0 book row prints0 while primary1970 table and OEIS print1. This initial source discrepancy remains explicit. Self-duality equivalence is not ordinary NPN equivalence, whose rows differ. No full-index formula or arbitrary origin repair used.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Muroga p38 Table2.3.2 row22 and primary TableI p821 identify self-duality types of exactly n+1 variables, paired with equivalent nonselfdual n-variable functions. Table values n1..5=0,2,4,76,109875 match export; at n0 book row prints0 while primary1970 table and OEIS print1. This initial source discrepancy remains explicit. Self-duality equivalence is not ordinary NPN equivalence, whose rows differ. No full-index formula or arbitrary origin repair used.",
+        "next_test": "Recover the exact self-duality equivalence generators and zero-variable convention, then assess a Burnside-to-index mechanism.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006688.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "74553ecd1bb56e363c664f79e1b59481689d524c28fec0f96855213160cd7ad6"
+        },
+        "source_references": [
+          "S. Muroga, Threshold Logic and Its Applications. Wiley, NY, 1971, p. 38, Table 2.3.2. - Row 22.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Toda, On the number of types of self-dual logical functions, IEEE Trans. Electron. Comput., 11 (1962), 282-284.",
+          "S. Muroga, <a href=\"/A000371/a000371.pdf\">Threshold Logic and Its Applications</a>, Wiley, NY, 1971 [Annotated scans of a few pages]",
+          "<a href=\"/index/Bo#Boolean\">Index entries for sequences related to Boolean functions</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "muroga",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006993",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006993",
+        "sequence_identity": "n! in base n.",
+        "mathematical_class": "Finite decimal encoding of factorial base representations",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            10,
+            20,
+            120,
+            440,
+            3200,
+            20460,
+            116600
+          ],
+          "scope": "Export explicitly fini/full, n1..10 only, with a1=1 conventional unary exception. For2<=n<=10 take base-n digits of n! and read them as decimal digits; all ten listed values checked exactly. At n11 the representation has a digit greater than9, and the source explicitly terminates. No infinite digit-encoding rule is inferred and no arbitrary interpolation through this finite list is proposed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Export explicitly fini/full, n1..10 only, with a1=1 conventional unary exception. For2<=n<=10 take base-n digits of n! and read them as decimal digits; all ten listed values checked exactly. At n11 the representation has a digit greater than9, and the source explicitly terminates. No infinite digit-encoding rule is inferred and no arbitrary interpolation through this finite list is proposed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Export explicitly fini/full, n1..10 only, with a1=1 conventional unary exception. For2<=n<=10 take base-n digits of n! and read them as decimal digits; all ten listed values checked exactly. At n11 the representation has a digit greater than9, and the source explicitly terminates. No infinite digit-encoding rule is inferred and no arbitrary interpolation through this finite list is proposed.",
+        "next_test": "If future work supplies a structurally meaningful continuation of the encoding beyond the finite definition, treat it as a new convention and audit it separately.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006993.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "bdcf08e2ee3d7a800cac4721fde5c59bd472c5558ce0979c9dd2a9b7d0a31ce0"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "L. J. Upton, <a href=\"/A006993/a006993_1.pdf\">Letter to N. J. A. Sloane with attachments, Oct. 1993</a>",
+          "R. G. Wilson v, <a href=\"/A006993/a006993.pdf\">Letter to N. J. A. Sloane, n.d.</a>",
+          "<a href=\"/index/Fa#factorial\">Index entries for sequences related to factorial numbers</a>"
+        ],
+        "primary_evidence": null
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007078",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007078",
+        "sequence_identity": "Optimal cost of search tree.",
+        "mathematical_class": "Variable-cost minimax binary search",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            12,
+            15,
+            19
+          ],
+          "scope": "Knight letter July25,1991 defines M(0,t)=0 and M(n,t)=min_(1<=r<=n)[P(r+t)+max(M(r-1,t),M(n-r,r+t))]. Here P(k)=k and a(n)=M(n,0), actual offset1. Primary table n1..20 matches1,3,5,7,9,12,...,62. It is minimax total probe cost, not expected cost S(n,0), nor node count. Formula P(n)+P(n-1) in the letter is for other penalty functions and does not apply to P(k)=k. No analytic index continuation from the nonlinear two-variable minimum recurrence found."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Knight letter July25,1991 defines M(0,t)=0 and M(n,t)=min_(1<=r<=n)[P(r+t)+max(M(r-1,t),M(n-r,r+t))]. Here P(k)=k and a(n)=M(n,0), actual offset1. Primary table n1..20 matches1,3,5,7,9,12,...,62. It is minimax total probe cost, not expected cost S(n,0), nor node count. Formula P(n)+P(n-1) in the letter is for other penalty functions and does not apply to P(k)=k. No analytic index continuation from the nonlinear two-variable minimum recurrence found.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 20,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Knight letter July25,1991 defines M(0,t)=0 and M(n,t)=min_(1<=r<=n)[P(r+t)+max(M(r-1,t),M(n-r,r+t))]. Here P(k)=k and a(n)=M(n,0), actual offset1. Primary table n1..20 matches1,3,5,7,9,12,...,62. It is minimax total probe cost, not expected cost S(n,0), nor node count. Formula P(n)+P(n-1) in the letter is for other penalty functions and does not apply to P(k)=k. No analytic index continuation from the nonlinear two-variable minimum recurrence found.",
+        "next_test": "Seek a rigorously normalized functional/transform equation for the minimax recurrence; use exact finite recurrence checks only as indexing diagnostics.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007078.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d6d4faa80df17f0e2e52290dd51661f82ec05607d27688c4338dc6ede5fdc836"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "William J. Knight, <a href=\"https://doi.org/10.1137/0217076\">Search in an ordered array having variable probe cost</a>, SIAM J. Comput. 17 (1988), no. 6, 1203-1214.",
+          "W. J. Knight, <a href=\"/A007077/a007077.pdf\">Letter to N. J. A. Sloane, Jul. 1991</a>",
+          "<a href=\"/index/Ro#rooted\">Index entries for sequences related to rooted trees</a>",
+          "<a href=\"/index/Tra#trees\">Index entries for sequences related to trees</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "knight",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007156",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007156",
+        "sequence_identity": "Spectrum of a certain 3-element algebra.",
+        "mathematical_class": "Free spectrum and essential arity counts of a three-element algebra",
+        "actual_offset": "0,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            3,
+            11,
+            197,
+            129615,
+            430904428717
+          ],
+          "scope": "Berman1983 catalogue entry222 p37 gives A007156=s(n)=3,11,197,129615,430904428717. Basis on{0,1,2}: constants0,1,2; unary(210); binary truth table(000 011 012), the minimum operation. Thus it is the regular-function fragment of the Slupecki variant of Lukasiewicz logic. A007159 is the exact binomial inverse sum_i(-1)^(n-i) C(n,i)s(i), counting essentially n-ary term operations. Actual offset0 gives three constant operations for both. The finite algebra is fixed, but arity n changes truth-table dimension; no fixed-index continuation found. No formula inferred from the five terms."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Berman1983 catalogue entry222 p37 gives A007156=s(n)=3,11,197,129615,430904428717. Basis on{0,1,2}: constants0,1,2; unary(210); binary truth table(000 011 012), the minimum operation. Thus it is the regular-function fragment of the Slupecki variant of Lukasiewicz logic. A007159 is the exact binomial inverse sum_i(-1)^(n-i) C(n,i)s(i), counting essentially n-ary term operations. Actual offset0 gives three constant operations for both. The finite algebra is fixed, but arity n changes truth-table dimension; no fixed-index continuation found. No formula inferred from the five terms.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Berman1983 catalogue entry222 p37 gives A007156=s(n)=3,11,197,129615,430904428717. Basis on{0,1,2}: constants0,1,2; unary(210); binary truth table(000 011 012), the minimum operation. Thus it is the regular-function fragment of the Slupecki variant of Lukasiewicz logic. A007159 is the exact binomial inverse sum_i(-1)^(n-i) C(n,i)s(i), counting essentially n-ary term operations. Actual offset0 gives three constant operations for both. The finite algebra is fixed, but arity n changes truth-table dimension; no fixed-index continuation found. No formula inferred from the five terms.",
+        "next_test": "Look for a structural count of regular term functions by arity and a convergent transform for its binomial inverse; retain distinction between algebra size3 and variable arity.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007156.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "95c94d9ae23e303ebd51969cce957868045f6d78583f9704c9d5b6ce2fa803b2"
+        },
+        "source_references": [
+          "J. Berman, ``Free spectra of 3-element algebras,'' in R. S. Freese and O. C. Garcia, editors, Universal Algebra and Lattice Theory (Puebla, 1982), Lect. Notes Math. Vol. 1004, 1983.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "J. Berman, <a href=\"/A007153/a007153.pdf\">Free spectra of 3-element algebras</a>, R. S. Freese and O. C. Garcia, editors, Universal Algebra and Lattice Theory (Puebla, 1982), Lect. Notes Math. Vol. 1004, 1983. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "berman",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007159",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007159",
+        "sequence_identity": "Essentially n-ary operations in a certain 3-element algebra.",
+        "mathematical_class": "Free spectrum and essential arity counts of a three-element algebra",
+        "actual_offset": "0,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            3,
+            8,
+            178,
+            129054,
+            430903911398
+          ],
+          "scope": "Berman1983 catalogue entry222 p37 gives A007156=s(n)=3,11,197,129615,430904428717. Basis on{0,1,2}: constants0,1,2; unary(210); binary truth table(000 011 012), the minimum operation. Thus it is the regular-function fragment of the Slupecki variant of Lukasiewicz logic. A007159 is the exact binomial inverse sum_i(-1)^(n-i) C(n,i)s(i), counting essentially n-ary term operations. Actual offset0 gives three constant operations for both. The finite algebra is fixed, but arity n changes truth-table dimension; no fixed-index continuation found. No formula inferred from the five terms."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Berman1983 catalogue entry222 p37 gives A007156=s(n)=3,11,197,129615,430904428717. Basis on{0,1,2}: constants0,1,2; unary(210); binary truth table(000 011 012), the minimum operation. Thus it is the regular-function fragment of the Slupecki variant of Lukasiewicz logic. A007159 is the exact binomial inverse sum_i(-1)^(n-i) C(n,i)s(i), counting essentially n-ary term operations. Actual offset0 gives three constant operations for both. The finite algebra is fixed, but arity n changes truth-table dimension; no fixed-index continuation found. No formula inferred from the five terms.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Berman1983 catalogue entry222 p37 gives A007156=s(n)=3,11,197,129615,430904428717. Basis on{0,1,2}: constants0,1,2; unary(210); binary truth table(000 011 012), the minimum operation. Thus it is the regular-function fragment of the Slupecki variant of Lukasiewicz logic. A007159 is the exact binomial inverse sum_i(-1)^(n-i) C(n,i)s(i), counting essentially n-ary term operations. Actual offset0 gives three constant operations for both. The finite algebra is fixed, but arity n changes truth-table dimension; no fixed-index continuation found. No formula inferred from the five terms.",
+        "next_test": "Look for a structural count of regular term functions by arity and a convergent transform for its binomial inverse; retain distinction between algebra size3 and variable arity.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007159.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "dff9648ed60128b8f698d29d8265980185fded89114ec7d8c1b262da700368d9"
+        },
+        "source_references": [
+          "J. Berman, ``Free spectra of 3-element algebras,'' in R. S. Freese and O. C. Garcia, editors, Universal Algebra and Lattice Theory (Puebla, 1982), Lect. Notes Math. Vol. 1004, 1983.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "J. Berman, <a href=\"/A007153/a007153.pdf\">Free spectra of 3-element algebras</a>, R. S. Freese and O. C. Garcia, editors, Universal Algebra and Lattice Theory (Puebla, 1982), Lect. Notes Math. Vol. 1004, 1983. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "berman",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007214",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007214",
+        "sequence_identity": "Low temperature antiferromagnetic susceptibility for honeycomb lattice.",
+        "mathematical_class": "Low-temperature Ising antiferromagnetic susceptibility coefficients",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            3,
+            2,
+            12,
+            24,
+            80,
+            222
+          ],
+          "scope": "Domb p418 Eq2.129 and p422 TableXII identify honeycomb(q=3), series variable sqrt(u). chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n)."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Domb p418 Eq2.129 and p422 TableXII identify honeycomb(q=3), series variable sqrt(u). chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Domb p418 Eq2.129 and p422 TableXII identify honeycomb(q=3), series variable sqrt(u). chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "next_test": "Seek an exact coefficient-index kernel with growth/domain and origin normalization; retain lattice-specific expansion variable and prefactor.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007214.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "0e23e70a6f64073d27f95940219dcf4996dc07bf9e5438439cca715eb5e5a467"
+        },
+        "source_references": [
+          "C. Domb, Ising model, in Phase Transitions and Critical Phenomena, vol. 3, ed. C. Domb and M. S. Green, Academic Press, 1974; p. 421.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "L. J. De Jongh (Ed.), Magnetic Properties of Layered Transition Metal Compounds, Kluwer Academic, Dordrecht, 1989, page 175. [Gives incorrect a(14)-a(18): they actually belong to A002978, i.e. differ by a factor of 4.]",
+          "C. Domb, <a href=\"/A007239/a007239.pdf\">Ising model</a>, Phase Transitions and Critical Phenomena 3 (1974), 257, 380-381, 384-387, 390-391, 412-423. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "domb",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007215",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007215",
+        "sequence_identity": "Low temperature antiferromagnetic susceptibility for square lattice.",
+        "mathematical_class": "Low-temperature Ising antiferromagnetic susceptibility coefficients",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            4,
+            8,
+            39,
+            152,
+            672,
+            3016
+          ],
+          "scope": "Domb p418 Eq2.129 and p422 TableXII identify square(q=4), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n)."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Domb p418 Eq2.129 and p422 TableXII identify square(q=4), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Domb p418 Eq2.129 and p422 TableXII identify square(q=4), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "next_test": "Seek an exact coefficient-index kernel with growth/domain and origin normalization; retain lattice-specific expansion variable and prefactor.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007215.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2ae7d336d9eafa149d10528c960e6938ed91a10994e06bdf6952ad830312230a"
+        },
+        "source_references": [
+          "C. Domb, Ising model, in Phase Transitions and Critical Phenomena, vol. 3, ed. C. Domb and M. S. Green, Academic Press, 1974; p. 421.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Domb, <a href=\"/A007239/a007239.pdf\">Ising model</a>, Phase Transitions and Critical Phenomena 3 (1974), 257, 380-381, 384-387, 390-391, 412-423. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "domb",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007216",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007216",
+        "sequence_identity": "Low temperature antiferromagnetic susceptibility for diamond.",
+        "mathematical_class": "Low-temperature Ising antiferromagnetic susceptibility coefficients",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            4,
+            0,
+            16,
+            24,
+            122,
+            348
+          ],
+          "scope": "Domb p418 Eq2.129 and p422 TableXII identify diamond(q=4), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n)."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Domb p418 Eq2.129 and p422 TableXII identify diamond(q=4), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Domb p418 Eq2.129 and p422 TableXII identify diamond(q=4), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "next_test": "Seek an exact coefficient-index kernel with growth/domain and origin normalization; retain lattice-specific expansion variable and prefactor.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007216.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "e04a877e9814787ae5a40e1378ecca72cef96259262c774b1ae4bf00ed6e3fbd"
+        },
+        "source_references": [
+          "C. Domb, Ising model, in Phase Transitions and Critical Phenomena, vol. 3, ed. C. Domb and M. S. Green, Academic Press, 1974; p. 421.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Domb, <a href=\"/A007239/a007239.pdf\">Ising model</a>, Phase Transitions and Critical Phenomena 3 (1974), 257, 380-381, 384-387, 390-391, 412-423. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "domb",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007217",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007217",
+        "sequence_identity": "Low temperature antiferromagnetic susceptibility for cubic lattice.",
+        "mathematical_class": "Low-temperature Ising antiferromagnetic susceptibility coefficients",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            0,
+            -2,
+            15,
+            -36,
+            104,
+            -312
+          ],
+          "scope": "Domb p418 Eq2.129 and p422 TableXII identify simple cubic(q=6), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n)."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Domb p418 Eq2.129 and p422 TableXII identify simple cubic(q=6), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Domb p418 Eq2.129 and p422 TableXII identify simple cubic(q=6), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "next_test": "Seek an exact coefficient-index kernel with growth/domain and origin normalization; retain lattice-specific expansion variable and prefactor.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007217.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "892468ebc121feb181ddea1983cb818a33497983f1be5391ee064ccb6cbcebe5"
+        },
+        "source_references": [
+          "C. Domb, Ising model, in Phase Transitions and Critical Phenomena, vol. 3, ed. C. Domb and M. S. Green, Academic Press, 1974; p. 421.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Domb, <a href=\"/A007239/a007239.pdf\">Ising model</a>, Phase Transitions and Critical Phenomena 3 (1974), 257, 380-381, 384-387, 390-391, 412-423. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "domb",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007218",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007218",
+        "sequence_identity": "Low temperature series for spin-1/2 Ising antiferromagnetic susceptibility for 3-dimensional b.c.c. lattice.",
+        "mathematical_class": "Low-temperature Ising antiferromagnetic susceptibility coefficients",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            28,
+            -64
+          ],
+          "scope": "Domb p418 Eq2.129 and p422 TableXII identify body-centered cubic(q=8), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n)."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Domb p418 Eq2.129 and p422 TableXII identify body-centered cubic(q=8), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Domb p418 Eq2.129 and p422 TableXII identify body-centered cubic(q=8), variable u. chi0^(a)=4*beta*m^2*u^(q/2)*sum_r b_ra^(2)*u^r, with honeycomb half-power variable as explicitly footnoted. Actual offset0 retains b0=1 and b1=0; published table prefixes checked against the export, including signs. These are normalized coefficient indices, not physical temperature arguments. No finite-spectrum/Gamma all-index expression or justified Mellin kernel found; singularities of chi(u) alone do not supply F(n).",
+        "next_test": "Seek an exact coefficient-index kernel with growth/domain and origin normalization; retain lattice-specific expansion variable and prefactor.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007218.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "968f734981d8b3b2f79986bbb722badeba5ce9e9f2d9b57d4d48782478fe6f05"
+        },
+        "source_references": [
+          "C. Domb, Ising model, in Phase Transitions and Critical Phenomena, vol. 3, ed. C. Domb and M. S. Green, Academic Press, 1974; p. 421.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Domb, <a href=\"/A007239/a007239.pdf\">Ising model</a>, Phase Transitions and Critical Phenomena 3 (1974), 257, 380-381, 384-387, 390-391, 412-423. (Annotated scanned copy)",
+          "<a href=\"/index/Ba#bcc\">Index entries for sequences related to b.c.c. lattice</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "domb",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007239",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007239",
+        "sequence_identity": "Energy function for hexagonal lattice.",
+        "mathematical_class": "Triangular-lattice Ising energy coefficients",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            3,
+            6,
+            12,
+            24,
+            54,
+            138,
+            378,
+            1080
+          ],
+          "scope": "Domb p386 TableIV third column labels r*v_r for the plane triangular lattice, matching a1..20=3,6,12,24,...,1280618784. Honeycomb is a different column. The data are the logarithmic-derivative/energy coefficients rather than the unweighted free-energy coefficients v_r. No full coefficient-index analytic formula established from the graph expansion; a holomorphic thermodynamic GF in v is not continuation in r."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Domb p386 TableIV third column labels r*v_r for the plane triangular lattice, matching a1..20=3,6,12,24,...,1280618784. Honeycomb is a different column. The data are the logarithmic-derivative/energy coefficients rather than the unweighted free-energy coefficients v_r. No full coefficient-index analytic formula established from the graph expansion; a holomorphic thermodynamic GF in v is not continuation in r.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 20,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Domb p386 TableIV third column labels r*v_r for the plane triangular lattice, matching a1..20=3,6,12,24,...,1280618784. Honeycomb is a different column. The data are the logarithmic-derivative/energy coefficients rather than the unweighted free-energy coefficients v_r. No full coefficient-index analytic formula established from the graph expansion; a holomorphic thermodynamic GF in v is not continuation in r.",
+        "next_test": "Recover an exact integral/period representation for the normalized energy GF and test whether coefficient extraction yields a justified full-index transform including n1.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007239.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6e7a319dfbc0a2264994abc80d2ef52062ed5bce08aeb2eaccd7cecc27093e7e"
+        },
+        "source_references": [
+          "C. Domb, Ising model, in Phase Transitions and Critical Phenomena, vol. 3, ed. C. Domb and M. S. Green, Academic Press, 1974; p. 386.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Domb, <a href=\"/A007239/a007239.pdf\">Ising model</a>, Phase Transitions and Critical Phenomena 3 (1974), 257, 380-381, 384-387, 390-391, 412-423. (Annotated scanned copy)",
+          "G. Nebe and N. J. A. Sloane, <a href=\"http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/A2.html\">Home page for hexagonal (or triangular) lattice A2</a>",
+          "M. F. Sykes, <a href=\"https://doi.org/10.1063/1.1724212\">Some counting theorems in the theory of the Ising problem and the excluded volume problem</a>, J. Math. Phys., 2 (1961), 52-62."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "domb",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007270",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007270",
+        "sequence_identity": "Low-temperature series for magnetization in zero-field 3-state Potts model on cubic lattice.",
+        "mathematical_class": "Three-state Potts spontaneous magnetization coefficients",
+        "actual_offset": "0,7",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -3,
+            0
+          ],
+          "scope": "Guttmann-Enting hep-lat/9312083 section5 Eqs2,5 and Table1 identify q=3 simple-cubic nearest-neighbor model; z=exp(-DeltaE/kT), each unequal neighboring pair costs DeltaE, field penalizes nonzero spins. Lambda=Lambda0+x Lambda1+..., x=1-exp(-H/kT), M=1+(q/(q-1))*Lambda1/Lambda0. Actual offset0 constant1 and first nonzero correction -3z^6 retained. Table1 mn agrees with listed coefficients but omits n36; OEIS correction explicitly inserts that later value. No full n-index continuation follows from physical partition function or Dlog-Pade approximants."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Guttmann-Enting hep-lat/9312083 section5 Eqs2,5 and Table1 identify q=3 simple-cubic nearest-neighbor model; z=exp(-DeltaE/kT), each unequal neighboring pair costs DeltaE, field penalizes nonzero spins. Lambda=Lambda0+x Lambda1+..., x=1-exp(-H/kT), M=1+(q/(q-1))*Lambda1/Lambda0. Actual offset0 constant1 and first nonzero correction -3z^6 retained. Table1 mn agrees with listed coefficients but omits n36; OEIS correction explicitly inserts that later value. No full n-index continuation follows from physical partition function or Dlog-Pade approximants.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 20,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Guttmann-Enting hep-lat/9312083 section5 Eqs2,5 and Table1 identify q=3 simple-cubic nearest-neighbor model; z=exp(-DeltaE/kT), each unequal neighboring pair costs DeltaE, field penalizes nonzero spins. Lambda=Lambda0+x Lambda1+..., x=1-exp(-H/kT), M=1+(q/(q-1))*Lambda1/Lambda0. Actual offset0 constant1 and first nonzero correction -3z^6 retained. Table1 mn agrees with listed coefficients but omits n36; OEIS correction explicitly inserts that later value. No full n-index continuation follows from physical partition function or Dlog-Pade approximants.",
+        "next_test": "Seek an exact coefficient-index kernel for the normalized magnetization with all coefficients/exceptional n36 accounted for, beyond finite low-temperature enumeration.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007270.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "e384ce35e189932eb5a4722035e4b450d89dc5f034f2566e1d90438962bcc728"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Andrei Zabolotskii, <a href=\"/A007270/b007270.txt\">Table of n, a(n) for n = 0..56</a> (using data from Vohwinkel)",
+          "A. J. Guttmann and I. G. Enting, <a href=\"https://doi.org/10.1088/0305-4470/27/17/014\">Series studies of the Potts model: III. The 3-state model on the simple cubic lattice</a>, J. Phys. A: Math. Gen., 27 (1994), 5801-5812; arXiv:<a href=\"https://arxiv.org/abs/hep-lat/9312083\">hep-lat/9312083</a>, 1993. See Table 1; note that row 36 is missing, see Kim.",
+          "Seung-Yeon Kim, <a href=\"https://doi.org/10.1016/S0550-3213(02)00465-0\">Partition function zeros of the Q-state Potts model on the simple-cubic lattice</a>, Nuclear Physics B, 637 (2002), 409-426; arXiv:<a href=\"https://arxiv.org/abs/cond-mat/0205451\">cond-mat/0205451</a>, 2002. See the note to Ref. [58].",
+          "S. Miyashita, D. D. Betts and C. J. Elliott, <a href=\"https://doi.org/10.1088/0305-4470/12/9/026\">High-field series expansions and critical properties for the three-state Potts model</a>, J. Phys. A 12 (1979), 1605-1622.",
+          "C. Vohwinkel, <a href=\"https://doi.org/10.1016/0370-2693(93)90690-J\">Yet another way to obtain low temperature expansions for discrete spin systems</a>, Physics Letters B, 301 (1993), 208-212; arXiv:<a href=\"https://arxiv.org/abs/hep-lat/9211052\">hep-lat/9211052</a>, 1992. See Table 4: multiply by 3/2 to get this sequence."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "potts",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007303",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007303",
+        "sequence_identity": "Earliest monotonic sequence fixed (apart from signs) under reversion.",
+        "mathematical_class": "Lexicographically least increasing self-reverting series",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            4,
+            7,
+            10,
+            12,
+            18,
+            40
+          ],
+          "scope": "Bernstein-Sloane arXiv math/0205301 defines REVERT by y=sum a_n*x^n and x=sum(-1)^(n+1)*b_n*y^n. S44/tableI and epsilon convention identify the lexicographically earliest strictly increasing integer fixed point a1=1, so A^(-1)(x)=-A(-x). Actual offset1 prefix1,2,4,7,10,12,18,... retained. Formal inverse or iterates in x do not continue coefficient index n. No standard finite-spectrum/Gamma/moment route found in bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Bernstein-Sloane arXiv math/0205301 defines REVERT by y=sum a_n*x^n and x=sum(-1)^(n+1)*b_n*y^n. S44/tableI and epsilon convention identify the lexicographically earliest strictly increasing integer fixed point a1=1, so A^(-1)(x)=-A(-x). Actual offset1 prefix1,2,4,7,10,12,18,... retained. Formal inverse or iterates in x do not continue coefficient index n. No standard finite-spectrum/Gamma/moment route found in bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Bernstein-Sloane arXiv math/0205301 defines REVERT by y=sum a_n*x^n and x=sum(-1)^(n+1)*b_n*y^n. S44/tableI and epsilon convention identify the lexicographically earliest strictly increasing integer fixed point a1=1, so A^(-1)(x)=-A(-x). Actual offset1 prefix1,2,4,7,10,12,18,... retained. Formal inverse or iterates in x do not continue coefficient index n. No standard finite-spectrum/Gamma/moment route found in bounded screen.",
+        "next_test": "Derive coefficient-growth and a justified index kernel from the canonical reversion selection; do not assume the formal GF identity is an analytic coefficient-index prescription.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007303.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2f966d9e15d73b66764beb0520ce4df07492b1a5bf8210f0de908fd2fabc6cc7"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "M. Bernstein and N. J. A. Sloane, <a href=\"http://arXiv.org/abs/math.CO/0205301\">Some canonical sequences of integers</a>, Linear Alg. Applications, 226-228 (1995), 57-72; erratum 320 (2000), 210. [Link to arXiv version]",
+          "M. Bernstein and N. J. A. Sloane, <a href=\"/A003633/a003633_1.pdf\">Some canonical sequences of integers</a>, Linear Alg. Applications, 226-228 (1995), 57-72; erratum 320 (2000), 210. [Link to Lin. Alg. Applic. version together with omitted figures]",
+          "<a href=\"/index/Res#revert\">Index entries for reversions of series</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "canonical",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 25,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 25,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 286,
+    "literature_selection_audits_outstanding": 25,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}

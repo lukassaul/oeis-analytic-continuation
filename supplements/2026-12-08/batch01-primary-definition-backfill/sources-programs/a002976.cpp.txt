@@ -1,0 +1,283 @@
+// C++ program by Bert Dobbelaere to compute the following sequences:
+// A002976 - Number of certain self-avoiding walks with n steps on square lattice (see reference for precise definition).
+// A006142 - Number of certain self-avoiding walks with n steps on square lattice (see reference for precise definition).
+// A006143 - Number of certain self-avoiding walks with n steps on square lattice (see reference for precise definition).
+// A006144 - Number of certain self-avoiding walks with n steps on square lattice (see reference for precise definition).
+// ref: https://dx.doi.org/10.1016/0097-3165(72)90024-6
+//
+// The program is rather complex because of optimisations and restrictions imposed by the sequence definitions.
+//
+// As a testimony to how much computing hardware has changed: 
+// this single core program runs about 100000 times faster on an AMD Ryzen 7 5700G than
+// the original implementation (written in the Mapcap language) on the Maniac II. 
+
+#include <cstdio>
+#include <cassert>
+#include <cstring>
+#include <algorithm>
+
+const int MAXN = 50;
+
+using std::min, std::max;
+
+typedef unsigned long long SeqTerm_t;
+
+const int deltas[4][2]={{1,0},{0,1},{-1,0},{0,-1}};
+const int YOFFS=MAXN+2;
+
+// For sanity checking: do we reproduce all historical terms ?
+const int oeis_offset=4;
+const int oeis_expected_maxn=20;
+const SeqTerm_t expected_terms_a2976[]={0, 1, 0, 2, 0, 5, 9, 21, 42, 76, 174, 396, 888, 2023, 4345, 9921, 22566};
+const SeqTerm_t expected_terms_a6142[]={0, 0, 0, 0, 0, 1, 0, 1, 7, 17, 30, 49, 124, 321, 761, 1721, 3815};
+const SeqTerm_t expected_terms_a6143[]={0, 0, 0, 1, 0, 0, 2, 7, 12, 14, 36, 95, 226, 501, 1056, 2377, 5448};
+const SeqTerm_t expected_terms_a6144[]={0, 1, 0, 0, 0, 4, 5, 6, 11, 31, 72, 157, 312, 700, 1472, 3446, 7855};
+
+SeqTerm_t count[2][2];
+
+int K,maxx,miny,maxy, pending_x_return;
+
+struct {
+	int x, y;
+} trace[MAXN+1];
+
+struct Xinfo_t{
+	int l,h;    // low and high bounds for y on this x
+	bool vedge; // vertical edge on this x
+} xinfo[MAXN+1];
+
+bool hedge[2*YOFFS]; // horizontal edge on this y
+bool field[MAXN+1][2*YOFFS]; // Marking used coordinates - y with offset so index remains positive
+
+struct SplitInfo{
+	bool active;  // We need to return to a potential split at splitx,splity
+	int x,y; // coordinates of potential split
+	bool H,L; // At the start of split, were there prior values above and/or below point (splitx,splity) ?
+} split;
+
+void solve(int lvl, bool had_vertical)
+{
+	int xpos = trace[lvl].x, ypos = trace[lvl].y;
+	
+	//Need to end at maximum x value
+	if(xpos+(K-lvl)<maxx)
+	{
+		return;
+	}
+
+	// Minimality check: no vertical edge for x < current x. Also checking for x=0 because that's needed for the type 0 / type 1 left edge condition.
+	int xbt=xpos;
+	int v_edges_missing=0;
+	for(int x=xpos-1;x>=0;x--)
+	{
+		if(!xinfo[x].vedge)
+		{
+			xbt=x;
+			v_edges_missing+=1;
+		}
+	}
+
+	// Irreducibility: we could decompose the path if not lowering x to at most pending_x_return
+	if(pending_x_return<xbt)
+	{
+		xbt=pending_x_return;
+		if(v_edges_missing==0)
+			v_edges_missing=1; // If we lower x, there must be at least one change in y before returning to maxx
+	}
+	if(split.active && (split.x < xbt))
+	{
+		xbt=split.x;
+		if(v_edges_missing==0)
+			v_edges_missing=1; // If we lower x, there must be at least one change in y before returning to maxx		
+	}
+
+	int mindist_x;
+	if(xbt<xpos)
+	{
+		mindist_x = xpos+maxx-2*xbt; // Go to xbt and reach maxx
+	}
+	else
+	{
+		mindist_x = maxx-xpos; // Proceed to maxx
+	}
+
+	// Vertical minimality
+	int ybt_h=ypos, ybt_l=ypos;
+	int h_edges_missing=0;
+	
+	for(int y=ypos-1;y>=miny;y--)
+	{
+		if(!hedge[y+YOFFS])
+		{
+			ybt_l=y;
+			h_edges_missing++;
+		}
+	}
+	for(int y=ypos;y<=maxy;y++)
+	{
+		if(!hedge[y+YOFFS])
+		{
+			ybt_h=y;
+			h_edges_missing++;
+		}
+	}
+
+	int mindist_y = (ybt_h-ybt_l) + min(ybt_h-ypos,ypos-ybt_l);  // We need to visit both extremes (one or both may be current y position)
+		
+	// Distance we still need to travel must cover minimality restrictions, irreducibility + type condition at left boundary
+	if((K-lvl) < (max(mindist_x,h_edges_missing-1)+max(mindist_y,v_edges_missing)))
+	{
+		return;
+	}
+
+	if(lvl==K) //leaf node
+	{
+		int xK=trace[K].x, yK = trace[K].y;
+		
+		bool lpos = (xinfo[0].h>0);
+		bool lneg = (xinfo[0].l<0);
+		bool rpos = (xinfo[xK].h>yK);
+		bool rneg = (xinfo[xK].l<yK);
+		
+		if((lpos||lneg) && (rpos||rneg)) // Type 0 and 1 only
+		{
+			// Kesten's condition (ii) seems useless to check because there must be an i>0 for which x_i=0 and y_i!=0 "type 0" and "type 1" left boundary
+			// Irreducibility check
+			if(split.active && ((split.x!=xK)||(split.y!=yK)))
+				return;
+			// Increment right counter	- note indices are inverted wrt paper	
+			count[lpos && lneg][rpos && rneg]++;
+		}
+	}
+	else // branch node
+	{
+		for(int d=0;d<4;d++)
+		{
+			int dx=deltas[d][0], dy=deltas[d][1];
+			
+			int x = trace[lvl].x+dx, y=trace[lvl].y+dy;
+			if((x<0) || (!had_vertical && (dy<0)))
+			{
+				continue; // No negative x allowed and first vertical step is up
+			}
+			if(!field[x][YOFFS+y])
+			{
+				int prevmaxx=maxx, prevminy=miny, prevmaxy=maxy, prevpending_x_return=pending_x_return;
+				Xinfo_t oldxinfo = xinfo[x];
+				bool oldhedge = hedge[y+YOFFS];
+				SplitInfo oldsplit=split;
+
+				field[x][YOFFS+y]=true;
+
+				if(x>maxx)
+				{
+					if(pending_x_return==MAXN)
+					{
+						pending_x_return=maxx; // Need to reduce x in the future to value before increment
+					}
+					maxx=x;
+				}
+				if(x<=pending_x_return)
+				{
+					pending_x_return=MAXN; // "clear"
+				}
+				if(y>maxy)
+				{
+					maxy=y;
+				}
+				else if(y<miny)
+				{
+					miny=y;
+				}
+				trace[lvl+1].x=x ; trace[lvl+1].y=y;
+				xinfo[x].l = min(oldxinfo.l,y);
+				xinfo[x].h = max(oldxinfo.h,y);
+				xinfo[x].vedge = oldxinfo.vedge || (dy!=0);
+				hedge[y+YOFFS] = oldhedge || (dx!=0);
+
+				if(split.active)
+				{
+					if(x<split.x)
+					{
+						split.active=false;
+					}
+					else if(x==split.x)
+					{
+						if((y>split.y)&&split.H)
+						{
+							split.active=false;
+						}
+						if((y<split.y)&&split.L)
+						{
+							split.active=false;
+						}
+					}
+				}
+				else
+				{
+					if(x==maxx)
+					{
+						split.active=true;
+						split.x=x;
+						split.y=y;
+						split.H = (xinfo[x].h>split.y);
+						split.L = (xinfo[x].l<split.y);
+					}
+				}
+				
+				solve(lvl+1, had_vertical || (dy!=0) ); // One level deeper
+				
+				split=oldsplit;
+				maxx=prevmaxx;
+				miny=prevminy;
+				maxy=prevmaxy;
+				pending_x_return=prevpending_x_return;
+				field[x][YOFFS+y]=false;
+				xinfo[x]=oldxinfo;
+				hedge[y+YOFFS] = oldhedge;
+			}
+		}
+	}
+}		
+
+int main()
+{
+	printf(" n       A006142(n)       A006143(n)       A006144(n)       A002976(n)\n");
+	for(K=4;K<=MAXN;K++)
+	{
+		memset(count,0,sizeof(count));
+		maxx=miny=maxy=0;
+		pending_x_return=MAXN;
+		memset(trace,0,sizeof(trace));
+		memset(field,false,sizeof(field));
+
+		for(int x=0;x<=K;x++)  // minimum and maximum y observed for this x, vert edge for this x value observed ?
+		{
+			xinfo[x].l = MAXN;
+			xinfo[x].h = -MAXN;
+			xinfo[x].vedge = false;
+		}
+
+		xinfo[0].l=xinfo[0].h=0;
+
+		memset(hedge,false,sizeof(hedge));
+
+		hedge[YOFFS]=true; // No horizontal edge needed for y=0 (edge node)
+		field[0][YOFFS+0]=true;
+		split.active=false;
+		solve(0,false);
+		assert(count[0][1]==count[1][0]); // Sanity check: equality implied by symmetry of the problem
+
+		SeqTerm_t sumcount=count[0][0]+count[0][1]+count[1][0]+count[1][1];
+		if((K>=oeis_offset)&&(K<=oeis_expected_maxn))
+		{
+			assert( count[1][1] == expected_terms_a6142[K-oeis_offset]);
+			assert( count[0][1] == expected_terms_a6143[K-oeis_offset]);
+			assert( count[0][0] == expected_terms_a6144[K-oeis_offset]);
+			assert( sumcount    == expected_terms_a2976[K-oeis_offset]);
+		}
+		printf("%2d %16llu %16llu %16llu %16llu\n",K,count[1][1],count[0][1],count[0][0], sumcount);
+	}
+}
+
+
