@@ -1,0 +1,1207 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-08",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A003505",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003505",
+        "sequence_identity": "Number of simple tournaments with n nodes.",
+        "mathematical_class": "Published simple-tournament isomorphism counts",
+        "actual_offset": "1,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            0,
+            3,
+            15,
+            203,
+            3785
+          ],
+          "scope": "Muller-Nesetril-Pelant1975 pp38,65 defines simple tournaments through homomorphisms/congruences: every endomorphism is constant or an automorphism. This differs from rigid tournaments (a separate R(n) column). TableI S(n) n1..8=1,1,1,0,3,15,203,3785 exactly matches export. OEIS warning that modern A280772 with the same title differs remains unresolved; no silent replacement or claim that every published count is correct. No n-index continuation found from the growing tournament class or asymptotic density theorem."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Muller-Nesetril-Pelant1975 pp38,65 defines simple tournaments through homomorphisms/congruences: every endomorphism is constant or an automorphism. This differs from rigid tournaments (a separate R(n) column). TableI S(n) n1..8=1,1,1,0,3,15,203,3785 exactly matches export. OEIS warning that modern A280772 with the same title differs remains unresolved; no silent replacement or claim that every published count is correct. No n-index continuation found from the growing tournament class or asymptotic density theorem.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Muller-Nesetril-Pelant1975 pp38,65 defines simple tournaments through homomorphisms/congruences: every endomorphism is constant or an automorphism. This differs from rigid tournaments (a separate R(n) column). TableI S(n) n1..8=1,1,1,0,3,15,203,3785 exactly matches export. OEIS warning that modern A280772 with the same title differs remains unresolved; no silent replacement or claim that every published count is correct. No n-index continuation found from the growing tournament class or asymptotic density theorem.",
+        "next_test": "Compare exact congruence/simple conventions and modern corrected enumeration before deriving any all-index formula; preserve the published-but-possibly-erroneous accession separately.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003505.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "4847e328b6f6f377f21289b295879da31ea4ec4db40f16051475bc6847bcae96"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Vladimír Müller, Jaroslav Nešetřil, Jan Pelant, <a href=\"https://doi.org/10.1016/0012-365X(75)90104-1\">Either tournaments or algebras?</a>, Discrete Math. 11 (1975), 37-66. See table 1 on page 65.",
+          "Vladimír Müller, Jaroslav Nešetřil, Jan Pelant, <a href=\"/A003505/a003505.pdf\">Either tournaments or algebras?</a>, Discrete Math. 11 (1975), 37-66. [Annotated copy] See table 1 on page 65.",
+          "<a href=\"/index/To#tournament\">Index entries for sequences related to tournaments</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "tournaments",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006660",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006660",
+        "sequence_identity": "Number of meanders in which first bridge is 3.",
+        "mathematical_class": "Plane meanders with specified first bridge",
+        "actual_offset": "3,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            1,
+            2,
+            3,
+            7,
+            14,
+            36,
+            81
+          ],
+          "scope": "Lando-Zvonkin sections1.1,1.7 pp287-293 define oriented plane meanders by bridge labels west-to-east along the highway and traversal along a river from southwest toward east. Here a(n)=m_(n,3), fixing the first bridge label to3; n counts total bridges, not half the crossings. Actual offset3, including equal first two terms, is checked against row3 of the primary table. Reflections relate rows but are not a quotient identifying meanders. Connectedness of the river is required; Catalan-squared counts of disconnected meander systems do not apply. No full coefficient-index kernel found from these finite enumerations; parity relations are not full analytic continuations."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Lando-Zvonkin sections1.1,1.7 pp287-293 define oriented plane meanders by bridge labels west-to-east along the highway and traversal along a river from southwest toward east. Here a(n)=m_(n,3), fixing the first bridge label to3; n counts total bridges, not half the crossings. Actual offset3, including equal first two terms, is checked against row3 of the primary table. Reflections relate rows but are not a quotient identifying meanders. Connectedness of the river is required; Catalan-squared counts of disconnected meander systems do not apply. No full coefficient-index kernel found from these finite enumerations; parity relations are not full analytic continuations.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 16,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Lando-Zvonkin sections1.1,1.7 pp287-293 define oriented plane meanders by bridge labels west-to-east along the highway and traversal along a river from southwest toward east. Here a(n)=m_(n,3), fixing the first bridge label to3; n counts total bridges, not half the crossings. Actual offset3, including equal first two terms, is checked against row3 of the primary table. Reflections relate rows but are not a quotient identifying meanders. Connectedness of the river is required; Catalan-squared counts of disconnected meander systems do not apply. No full coefficient-index kernel found from these finite enumerations; parity relations are not full analytic continuations.",
+        "next_test": "Seek a justified meander transfer/renewal kernel with the fixed initial bridge, and audit both parity sectors/actual initial term. No new independent meander enumeration.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006660.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "538c125aa5a7c1941f36435aaf62ce1170f074b443edc8461b43569c5d10306e"
+        },
+        "source_references": [
+          "S. K. Lando and A. K. Zvonkin \"Plane and projective meanders\", Séries Formelles et Combinatoire Algébrique. Laboratoire Bordelais de Recherche Informatique, Université Bordeaux I, 1991, pp. 287-303.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "S. K. Lando and A. K. Zvonkin , <a href=\"/A005316/a005316_1.pdf\">Plane and projective meanders</a>, Séries Formelles et Combinatoire Algébrique. Laboratoire Bordelais de Recherche Informatique, Université Bordeaux I, 1991, pp. 287-303. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "meanders",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006661",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006661",
+        "sequence_identity": "Number of meanders in which first bridge is 5.",
+        "mathematical_class": "Plane meanders with specified first bridge",
+        "actual_offset": "5,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 5,
+          "first_terms": [
+            3,
+            3,
+            7,
+            11,
+            28,
+            57,
+            155,
+            353
+          ],
+          "scope": "Lando-Zvonkin sections1.1,1.7 pp287-293 define oriented plane meanders by bridge labels west-to-east along the highway and traversal along a river from southwest toward east. Here a(n)=m_(n,5), fixing the first bridge label to5; n counts total bridges, not half the crossings. Actual offset5, including equal first two terms, is checked against row5 of the primary table. Reflections relate rows but are not a quotient identifying meanders. Connectedness of the river is required; Catalan-squared counts of disconnected meander systems do not apply. No full coefficient-index kernel found from these finite enumerations; parity relations are not full analytic continuations."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Lando-Zvonkin sections1.1,1.7 pp287-293 define oriented plane meanders by bridge labels west-to-east along the highway and traversal along a river from southwest toward east. Here a(n)=m_(n,5), fixing the first bridge label to5; n counts total bridges, not half the crossings. Actual offset5, including equal first two terms, is checked against row5 of the primary table. Reflections relate rows but are not a quotient identifying meanders. Connectedness of the river is required; Catalan-squared counts of disconnected meander systems do not apply. No full coefficient-index kernel found from these finite enumerations; parity relations are not full analytic continuations.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 14,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Lando-Zvonkin sections1.1,1.7 pp287-293 define oriented plane meanders by bridge labels west-to-east along the highway and traversal along a river from southwest toward east. Here a(n)=m_(n,5), fixing the first bridge label to5; n counts total bridges, not half the crossings. Actual offset5, including equal first two terms, is checked against row5 of the primary table. Reflections relate rows but are not a quotient identifying meanders. Connectedness of the river is required; Catalan-squared counts of disconnected meander systems do not apply. No full coefficient-index kernel found from these finite enumerations; parity relations are not full analytic continuations.",
+        "next_test": "Seek a justified meander transfer/renewal kernel with the fixed initial bridge, and audit both parity sectors/actual initial term. No new independent meander enumeration.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006661.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "0eefdc460e65da27464686369384bd3e59b800ee043d7c18e728b112a4df0f47"
+        },
+        "source_references": [
+          "S. K. Lando and A. K. Zvonkin \"Plane and projective meanders\", Séries Formelles et Combinatoire Algébrique. Laboratoire Bordelais de Recherche Informatique, Université Bordeaux I, 1991, pp. 287-303.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Andrew Howroyd, <a href=\"/A006661/b006661.txt\">Table of n, a(n) for n = 5..40</a>",
+          "S. K. Lando and A. K. Zvonkin , <a href=\"/A005316/a005316_1.pdf\">Plane and projective meanders</a>, Séries Formelles et Combinatoire Algébrique. Laboratoire Bordelais de Recherche Informatique, Université Bordeaux I, 1991, pp. 287-303. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "meanders",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006662",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006662",
+        "sequence_identity": "Number of meanders in which first bridge is 7.",
+        "mathematical_class": "Plane meanders with specified first bridge",
+        "actual_offset": "7,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 7,
+          "first_terms": [
+            14,
+            14,
+            36,
+            57,
+            155,
+            316,
+            902,
+            2053
+          ],
+          "scope": "Lando-Zvonkin sections1.1,1.7 pp287-293 define oriented plane meanders by bridge labels west-to-east along the highway and traversal along a river from southwest toward east. Here a(n)=m_(n,7), fixing the first bridge label to7; n counts total bridges, not half the crossings. Actual offset7, including equal first two terms, is checked against row7 of the primary table. Reflections relate rows but are not a quotient identifying meanders. Connectedness of the river is required; Catalan-squared counts of disconnected meander systems do not apply. No full coefficient-index kernel found from these finite enumerations; parity relations are not full analytic continuations."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Lando-Zvonkin sections1.1,1.7 pp287-293 define oriented plane meanders by bridge labels west-to-east along the highway and traversal along a river from southwest toward east. Here a(n)=m_(n,7), fixing the first bridge label to7; n counts total bridges, not half the crossings. Actual offset7, including equal first two terms, is checked against row7 of the primary table. Reflections relate rows but are not a quotient identifying meanders. Connectedness of the river is required; Catalan-squared counts of disconnected meander systems do not apply. No full coefficient-index kernel found from these finite enumerations; parity relations are not full analytic continuations.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Lando-Zvonkin sections1.1,1.7 pp287-293 define oriented plane meanders by bridge labels west-to-east along the highway and traversal along a river from southwest toward east. Here a(n)=m_(n,7), fixing the first bridge label to7; n counts total bridges, not half the crossings. Actual offset7, including equal first two terms, is checked against row7 of the primary table. Reflections relate rows but are not a quotient identifying meanders. Connectedness of the river is required; Catalan-squared counts of disconnected meander systems do not apply. No full coefficient-index kernel found from these finite enumerations; parity relations are not full analytic continuations.",
+        "next_test": "Seek a justified meander transfer/renewal kernel with the fixed initial bridge, and audit both parity sectors/actual initial term. No new independent meander enumeration.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006662.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "97007efab6b42c9fdd287ca01414d990a5a4db8e0a01d2519ccffca4d86ab5a9"
+        },
+        "source_references": [
+          "S. K. Lando and A. K. Zvonkin \"Plane and projective meanders\", Séries Formelles et Combinatoire Algébrique. Laboratoire Bordelais de Recherche Informatique, Université Bordeaux I, 1991, pp. 287-303.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "S. K. Lando and A. K. Zvonkin , <a href=\"/A005316/a005316_1.pdf\">Plane and projective meanders</a>, Séries Formelles et Combinatoire Algébrique. Laboratoire Bordelais de Recherche Informatique, Université Bordeaux I, 1991, pp. 287-303. (Annotated scanned copy)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "meanders",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006795",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006795",
+        "sequence_identity": "A subclass of 2n-node trivalent planar graphs without triangles.",
+        "mathematical_class": "Triangle-free cubic3-connected planar graph subclasses",
+        "actual_offset": "7,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 7,
+          "first_terms": [
+            1,
+            2,
+            9,
+            43,
+            212,
+            1115,
+            6156,
+            34693
+          ],
+          "scope": "Holton-McKay1988 pp306,309 TableI identifies with a nontrivial3-edge-cut (n_3). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Holton-McKay1988 pp306,309 TableI identifies with a nontrivial3-edge-cut (n_3). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 9,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Holton-McKay1988 pp306,309 TableI identifies with a nontrivial3-edge-cut (n_3). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found.",
+        "next_test": "Derive an all-index recursive class specification with edge-cut/a-edge conditions, including any later exceptional conventions, before extending graph order analytically.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006795.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "fd0377408f9926df7fc5361a2eb6c91a6e91999f47bb3339d44642e1f12ba390"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. A. Holton and B. D. McKay, <a href=\"https://doi.org/10.1016/0095-8956(88)90075-5\">The smallest non-hamiltonian 3-connected cubic planar graphs have 38 vertices</a>, J. Combinat. Theory B vol 45, iss. 3 (1988) 305-319.",
+          "D. A. Holton and B. D. McKay, <a href=\"https://doi.org/10.1016/0095-8956(89)90025-7\">Erratum</a>, J. Combinat. Theory B vol 47, iss. 2 (1989) 248."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "holton38",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006796",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006796",
+        "sequence_identity": "A subclass of 2n-node trivalent planar graphs without triangles.",
+        "mathematical_class": "Triangle-free cubic3-connected planar graph subclasses",
+        "actual_offset": "6,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 6,
+          "first_terms": [
+            2,
+            3,
+            8,
+            22,
+            77,
+            285,
+            1259,
+            5863
+          ],
+          "scope": "Holton-McKay1988 pp306,309 TableI identifies with an essential4-edge-cut and no nontrivial3-cut (n_e4). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Holton-McKay1988 pp306,309 TableI identifies with an essential4-edge-cut and no nontrivial3-cut (n_e4). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Holton-McKay1988 pp306,309 TableI identifies with an essential4-edge-cut and no nontrivial3-cut (n_e4). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found.",
+        "next_test": "Derive an all-index recursive class specification with edge-cut/a-edge conditions, including any later exceptional conventions, before extending graph order analytically.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006796.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "b3bec26eb5fbedc5953bc18fdee0b00d6542602d41680a2815f1c032ee9978bb"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. A. Holton and B. D. McKay, <a href=\"https://doi.org/10.1016/0095-8956(88)90075-5\">The smallest non-hamiltonian 3-connected cubic planar graphs have 38 vertices</a>, J. Combinat. Theory B vol 45, iss. 3 (1988) 305-319.",
+          "D. A. Holton and B. D. McKay, <a href=\"https://doi.org/10.1016/0095-8956(89)90025-7\">Erratum</a>, J. Combinat. Theory B vol 47, iss. 2 (1989) 248."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "holton38",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006797",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006797",
+        "sequence_identity": "A subclass of 2n-node trivalent planar graphs without triangles.",
+        "mathematical_class": "Triangle-free cubic3-connected planar graph subclasses",
+        "actual_offset": "4,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            3,
+            9,
+            28
+          ],
+          "scope": "Holton-McKay1988 pp306,309 TableI identifies with no essential4-cut or nontrivial3-cut (n_4). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Holton-McKay1988 pp306,309 TableI identifies with no essential4-cut or nontrivial3-cut (n_4). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Holton-McKay1988 pp306,309 TableI identifies with no essential4-cut or nontrivial3-cut (n_4). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found.",
+        "next_test": "Derive an all-index recursive class specification with edge-cut/a-edge conditions, including any later exceptional conventions, before extending graph order analytically.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006797.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6bf7d38afa07f5db987831010838b1734564c8cd67abb5a37abdb830db9b9f4f"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. A. Holton and B. D. McKay, <a href=\"https://doi.org/10.1016/0095-8956(88)90075-5\">The smallest non-hamiltonian 3-connected cubic planar graphs have 38 vertices</a>, J. Combinat. Theory B vol 45, iss. 3 (1988) 305-319.",
+          "D. A. Holton and B. D. McKay, <a href=\"https://doi.org/10.1016/0095-8956(89)90025-7\">Erratum</a>, J. Combinat. Theory B vol 47, iss. 2 (1989) 248."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "holton38",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006798",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006798",
+        "sequence_identity": "A subclass of 2n-node trivalent planar graphs without triangles.",
+        "mathematical_class": "Triangle-free cubic3-connected planar graph subclasses",
+        "actual_offset": "8,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 8,
+          "first_terms": [
+            1,
+            1,
+            4,
+            13,
+            58,
+            279,
+            1406,
+            7525
+          ],
+          "scope": "Holton-McKay1988 pp306,309 TableI identifies with at least one a-edge, an edge belonging to every Hamiltonian cycle (n_a). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Holton-McKay1988 pp306,309 TableI identifies with at least one a-edge, an edge belonging to every Hamiltonian cycle (n_a). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Holton-McKay1988 pp306,309 TableI identifies with at least one a-edge, an edge belonging to every Hamiltonian cycle (n_a). Graphs are counted up to abstract graph isomorphism, on2n vertices. A k-cut is a minimal disconnecting set of k EDGES; nontrivial means both components contain cycles; essential additionally means both components have more than k vertices. Actual OEIS offsets7/6/4/8 are retained individually and every displayed table column matches its full export prefix. A006797 comment incorrectly adds non-Hamiltonian: all these small graphs are Hamiltonian by Theorem1.1, and TableI counts the full structural subclass. For A006798, later non-Hamiltonian/vacuous a-edge conventions need explicit audit. No dimension-independent spectral/Gamma/index kernel found.",
+        "next_test": "Derive an all-index recursive class specification with edge-cut/a-edge conditions, including any later exceptional conventions, before extending graph order analytically.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006798.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f0f399217ccf68c90d2284afe3ecd70d1c5758413e9dbb684d1a402af6ebfcd4"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "P. Flajolet and R. Schott, <a href=\"http://algo.inria.fr/flajolet/Publications/publist.html\">Non-overlapping Partitions, Continued Fractions, Bessel Functions and a Divergent Series</a> In European Journal of Combinatorics, Vol. 11, 1990, pp. 412-432.",
+          "D. A. Holton and B. D. McKay, <a href=\"https://doi.org/10.1016/0095-8956(88)90075-5\">The smallest non-hamiltonian 3-connected cubic planar graphs have 38 vertices</a>, J. Combinat. Theory B vol 45, iss. 3 (1988) 305-319.",
+          "D. A. Holton and B. D. McKay, <a href=\"https://doi.org/10.1016/0095-8956(89)90025-7\">Erratum</a>, J. Combinat. Theory B vol 47, iss. 2 (1989) 248."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "holton38",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007084",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007084",
+        "sequence_identity": "Number of unlabeled trivalent 3-connected bipartite planar graphs with 2n nodes without subgraphs R2 and R4.",
+        "mathematical_class": "Cubic3-connected bipartite planar graphs with forbidden configurations",
+        "actual_offset": "2,8",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            4
+          ],
+          "scope": "Holton-Manvel-McKay1985 Fig2 p281 and TableI p295 recover c2: exclude R2=three adjacent squares, the2x4 ladder and R4 (cube with one vertex removed, three4-faces meeting at a vertex). Boundary stubs indicate the external cubic edges; these are graph configurations, not a requirement that the entire graph be the motif. Counts are unlabeled abstract C3CBPs. IMPORTANT actual offset2 data align with physical vertex count2*(n+3), not title2n: a6 in A007084 is the physical18-vertex count1, and a9 in A007085 is physical24-vertex count1. The pinned implementations skip three parent terms. This shift is retained as a source/title indexing ambiguity, not a positive identification theorem. The primary physical40 c2 entry5941 differs from corrected OEIS A007084 a17=5931; retain the discrepancy and later correction, do not substitute the old table. No full-index continuation found from forbidden-subgraph enumeration."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Holton-Manvel-McKay1985 Fig2 p281 and TableI p295 recover c2: exclude R2=three adjacent squares, the2x4 ladder and R4 (cube with one vertex removed, three4-faces meeting at a vertex). Boundary stubs indicate the external cubic edges; these are graph configurations, not a requirement that the entire graph be the motif. Counts are unlabeled abstract C3CBPs. IMPORTANT actual offset2 data align with physical vertex count2*(n+3), not title2n: a6 in A007084 is the physical18-vertex count1, and a9 in A007085 is physical24-vertex count1. The pinned implementations skip three parent terms. This shift is retained as a source/title indexing ambiguity, not a positive identification theorem. The primary physical40 c2 entry5941 differs from corrected OEIS A007084 a17=5931; retain the discrepancy and later correction, do not substitute the old table. No full-index continuation found from forbidden-subgraph enumeration.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 2,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Holton-Manvel-McKay1985 Fig2 p281 and TableI p295 recover c2: exclude R2=three adjacent squares, the2x4 ladder and R4 (cube with one vertex removed, three4-faces meeting at a vertex). Boundary stubs indicate the external cubic edges; these are graph configurations, not a requirement that the entire graph be the motif. Counts are unlabeled abstract C3CBPs. IMPORTANT actual offset2 data align with physical vertex count2*(n+3), not title2n: a6 in A007084 is the physical18-vertex count1, and a9 in A007085 is physical24-vertex count1. The pinned implementations skip three parent terms. This shift is retained as a source/title indexing ambiguity, not a positive identification theorem. The primary physical40 c2 entry5941 differs from corrected OEIS A007084 a17=5931; retain the discrepancy and later correction, do not substitute the old table. No full-index continuation found from forbidden-subgraph enumeration.",
+        "next_test": "Establish a class grammar or justified transfer representation that preserves forbidden motifs and initial zeros; compare later correction at n40 without assuming old table exact.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007084.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "8dffe63341134846c06f4d1d2ed9607602f6deb8a1d90aea2477795bf84fbb63"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. A. Holton et al., <a href=\"https://doi.org/10.1016/0095-8956(85)90072-3\">Hamiltonian cycles in cubic 3-connected bipartite planar graphs</a>, J. Combin. Theory, B 38 (1985), 279-297."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "holtonbipartite",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007085",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007085",
+        "sequence_identity": "Number of unlabeled trivalent 3-connected bipartite planar graphs with 2n nodes without subgraphs R1 and R4.",
+        "mathematical_class": "Cubic3-connected bipartite planar graphs with forbidden configurations",
+        "actual_offset": "2,12",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "scope": "Holton-Manvel-McKay1985 Fig2 p281 and TableI p295 recover c3: exclude R1=two adjacent squares, the2x3 ladder and R4 (cube with one vertex removed, three4-faces meeting at a vertex). Boundary stubs indicate the external cubic edges; these are graph configurations, not a requirement that the entire graph be the motif. Counts are unlabeled abstract C3CBPs. IMPORTANT actual offset2 data align with physical vertex count2*(n+3), not title2n: a6 in A007084 is the physical18-vertex count1, and a9 in A007085 is physical24-vertex count1. The pinned implementations skip three parent terms. This shift is retained as a source/title indexing ambiguity, not a positive identification theorem. The primary physical40 c2 entry5941 differs from corrected OEIS A007084 a17=5931; retain the discrepancy and later correction, do not substitute the old table. No full-index continuation found from forbidden-subgraph enumeration."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Holton-Manvel-McKay1985 Fig2 p281 and TableI p295 recover c3: exclude R1=two adjacent squares, the2x3 ladder and R4 (cube with one vertex removed, three4-faces meeting at a vertex). Boundary stubs indicate the external cubic edges; these are graph configurations, not a requirement that the entire graph be the motif. Counts are unlabeled abstract C3CBPs. IMPORTANT actual offset2 data align with physical vertex count2*(n+3), not title2n: a6 in A007084 is the physical18-vertex count1, and a9 in A007085 is physical24-vertex count1. The pinned implementations skip three parent terms. This shift is retained as a source/title indexing ambiguity, not a positive identification theorem. The primary physical40 c2 entry5941 differs from corrected OEIS A007084 a17=5931; retain the discrepancy and later correction, do not substitute the old table. No full-index continuation found from forbidden-subgraph enumeration.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 18,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Holton-Manvel-McKay1985 Fig2 p281 and TableI p295 recover c3: exclude R1=two adjacent squares, the2x3 ladder and R4 (cube with one vertex removed, three4-faces meeting at a vertex). Boundary stubs indicate the external cubic edges; these are graph configurations, not a requirement that the entire graph be the motif. Counts are unlabeled abstract C3CBPs. IMPORTANT actual offset2 data align with physical vertex count2*(n+3), not title2n: a6 in A007084 is the physical18-vertex count1, and a9 in A007085 is physical24-vertex count1. The pinned implementations skip three parent terms. This shift is retained as a source/title indexing ambiguity, not a positive identification theorem. The primary physical40 c2 entry5941 differs from corrected OEIS A007084 a17=5931; retain the discrepancy and later correction, do not substitute the old table. No full-index continuation found from forbidden-subgraph enumeration.",
+        "next_test": "Establish a class grammar or justified transfer representation that preserves forbidden motifs and initial zeros; compare later correction at n40 without assuming old table exact.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007085.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2884466b6a716d03c8e8aa630febf0f6e4eff366d33100391bfed6f61fe0f2a0"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. A. Holton et al., <a href=\"https://doi.org/10.1016/0095-8956(85)90072-3\">Hamiltonian cycles in cubic 3-connected bipartite planar graphs</a>, J. Combin. Theory, B 38 (1985), 279-297."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "holtonbipartite",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007230",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007230",
+        "sequence_identity": "Number of free subsets of multiplicative group of GF(2^n).",
+        "mathematical_class": "Maximum square-free subset size in finite fields",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            2,
+            7,
+            12,
+            30,
+            54,
+            127
+          ],
+          "scope": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(2^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(2^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(2^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(2^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(2^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(2^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen.",
+        "next_test": "Test whether the order/divisor decomposition admits a convergent kernel covering all n; source empirical odd/residue subsequences alone are not a full continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007230.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2e9be95ce408e65677c7ca9ace834fa3233c7c73ab7f471df92834a0278c5eae"
+        },
+        "source_references": [
+          "P. Bouchard and Y.-N. Yeh, Finding f-free subsets of maximal cardinality, Séries Formelles et Combinatoire Algébrique, 4th colloquium, 15-19 Juin 1992, Montréal, Université du Québec à Montréal, pp. 11-17.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "ffree",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007231",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007231",
+        "sequence_identity": "Number of free subsets of multiplicative group of GF(3^n).",
+        "mathematical_class": "Maximum square-free subset size in finite fields",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            5,
+            13,
+            52,
+            121,
+            455,
+            1093,
+            4305
+          ],
+          "scope": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(3^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(3^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(3^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(3^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(3^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(3^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen.",
+        "next_test": "Test whether the order/divisor decomposition admits a convergent kernel covering all n; source empirical odd/residue subsequences alone are not a full continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007231.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "40b6fe1be314ce8019319ae36a2f0c763cadf2163ef54e70dc9c53dab026ffd0"
+        },
+        "source_references": [
+          "P. Bouchard and Y.-N. Yeh, Finding f-free subsets of maximal cardinality, Séries Formelles et Combinatoire Algébrique, 4th colloquium, 15-19 Juin 1992, Montréal, Université du Québec à Montréal, pp. 11-17.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "ffree",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007232",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007232",
+        "sequence_identity": "Number of free subsets of multiplicative group of GF(5^n).",
+        "mathematical_class": "Maximum square-free subset size in finite fields",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            2,
+            15,
+            74,
+            409,
+            1951,
+            9765,
+            48827,
+            256347
+          ],
+          "scope": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(5^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(5^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(5^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(5^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(5^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(5^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen.",
+        "next_test": "Test whether the order/divisor decomposition admits a convergent kernel covering all n; source empirical odd/residue subsequences alone are not a full continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007232.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "c7fd57bcba6447ccd8f826a70498989e52c5767c645a75f15b4e24b07dc22838"
+        },
+        "source_references": [
+          "P. Bouchard and Y.-N. Yeh, Finding f-free subsets of maximal cardinality, Séries Formelles et Combinatoire Algébrique, 4th colloquium, 15-19 Juin 1992, Montréal, Université du Québec à Montréal, pp. 11-17.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "ffree",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007233",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007233",
+        "sequence_identity": "Number of free subsets of multiplicative group of GF(7^n).",
+        "mathematical_class": "Maximum square-free subset size in finite fields",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            3,
+            31,
+            171,
+            1575,
+            8403,
+            77206,
+            411771,
+            3828187
+          ],
+          "scope": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(7^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(7^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(7^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(7^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Bouchard-Yeh1992 sections2-3 Example2, Proposition3.1 and p15 table resolve the export as MAXIMUM CARDINALITY, not number of subsets, for f(x)=x^2 on GF(7^n)^*. A set must have no x and x^2 together, including fixed-point exclusion. Adding field zero changes nothing because it is a forbidden loop. Cyclic exponents identify the functional graph with x->2x on Z/(7^n-1). Actual offset1 and first10 published values match. For N=p^n-1=2^m*r, r odd, the exact integer formula is r*sum_(j=0..floor((m-1)/2))2^(m-1-2j) + 1_(m even)*sum_(d|r)phi(d)*floor(ord_d(2)/2)/ord_d(2), with d1 contribution0. Changing factorization/order terms prevent automatic extension in n; no coefficient-index analytic formula found in this bounded screen.",
+        "next_test": "Test whether the order/divisor decomposition admits a convergent kernel covering all n; source empirical odd/residue subsequences alone are not a full continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007233.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "c92f0d321d7b3ea1a3c7e57a5ee5a7ff6b5ed49a00817346b86028b3024d816a"
+        },
+        "source_references": [
+          "P. Bouchard and Y.-N. Yeh, Finding f-free subsets of maximal cardinality, Séries Formelles et Combinatoire Algébrique, 4th colloquium, 15-19 Juin 1992, Montréal, Université du Québec à Montréal, pp. 11-17.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "ffree",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007234",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007234",
+        "sequence_identity": "Number of (x -> x^2)-free subsets of symmetric group.",
+        "mathematical_class": "Maximum square-free subset size in symmetric groups",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            4,
+            16,
+            72,
+            522,
+            3642,
+            30753
+          ],
+          "scope": "Bouchard-Yeh Example4 pp16-17 resolves the count as maximum size of a subset of S_n avoiding both sigma and sigma^2, not the number of admissible subsets. Functional graph components are grouped by cycle type, with cycle-length k multiplicity n!/(k*prod_i i^a_i*a_i!). The n6 calculation6*20+2*36+210+6*20=522 and n1..8 table0,1,4,16,72,522,3642,30753 match export. Maximum is distinct from inclusion-maximal. No fixed finite-spectrum/Gamma kernel found for changing n! state space."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Bouchard-Yeh Example4 pp16-17 resolves the count as maximum size of a subset of S_n avoiding both sigma and sigma^2, not the number of admissible subsets. Functional graph components are grouped by cycle type, with cycle-length k multiplicity n!/(k*prod_i i^a_i*a_i!). The n6 calculation6*20+2*36+210+6*20=522 and n1..8 table0,1,4,16,72,522,3642,30753 match export. Maximum is distinct from inclusion-maximal. No fixed finite-spectrum/Gamma kernel found for changing n! state space.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Bouchard-Yeh Example4 pp16-17 resolves the count as maximum size of a subset of S_n avoiding both sigma and sigma^2, not the number of admissible subsets. Functional graph components are grouped by cycle type, with cycle-length k multiplicity n!/(k*prod_i i^a_i*a_i!). The n6 calculation6*20+2*36+210+6*20=522 and n1..8 table0,1,4,16,72,522,3642,30753 match export. Maximum is distinct from inclusion-maximal. No fixed finite-spectrum/Gamma kernel found for changing n! state space.",
+        "next_test": "Construct a justified arity-index transform of the cycle-type functional-graph decomposition; do not replace n by z in finite permutation enumerations.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007234.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "55708b8af3286ed7d9466ec0572e946695818c8a4bf086bf8e718e08a1416c5d"
+        },
+        "source_references": [
+          "P. Bouchard and Y.-N. Yeh, Finding f-free subsets of maximal cardinality, Séries Formelles et Combinatoire Algébrique, 4th colloquium, 15-19 Juin 1992, Montréal, Université du Québec à Montréal, pp. 11-17.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "ffree",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007411",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007411",
+        "sequence_identity": "Number of matrices with n columns whose rows do not cover each other. Also antichain covers of an unlabeled n-set.",
+        "mathematical_class": "Unlabeled Boolean antichain matrix classes",
+        "actual_offset": "2,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            1,
+            4,
+            19,
+            179,
+            16142,
+            489996794,
+            1392195548399980209,
+            789204635842035039135545297410259321
+          ],
+          "scope": "Hofri May1994 scanned statement gives0/1 matrices with n columns, every row having at least two ones, pairwise incomparable distinct rows, quotient by BOTH row and column permutations. No requirement excluding zero columns is stated, and the five n2..6 counts1,4,19,179,16142 match export. A row-support family is an antichain of subsets of size>=2; this clarifies the ambiguous phrase antichain covers. Source relation to A003182 and A006602 is retained as an integer count identity only. Burnside dimension changes with n, and no analytic index expression was established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Hofri May1994 scanned statement gives0/1 matrices with n columns, every row having at least two ones, pairwise incomparable distinct rows, quotient by BOTH row and column permutations. No requirement excluding zero columns is stated, and the five n2..6 counts1,4,19,179,16142 match export. A row-support family is an antichain of subsets of size>=2; this clarifies the ambiguous phrase antichain covers. Source relation to A003182 and A006602 is retained as an integer count identity only. Burnside dimension changes with n, and no analytic index expression was established.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 5,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Hofri May1994 scanned statement gives0/1 matrices with n columns, every row having at least two ones, pairwise incomparable distinct rows, quotient by BOTH row and column permutations. No requirement excluding zero columns is stated, and the five n2..6 counts1,4,19,179,16142 match export. A row-support family is an antichain of subsets of size>=2; this clarifies the ambiguous phrase antichain covers. Source relation to A003182 and A006602 is retained as an integer count identity only. Burnside dimension changes with n, and no analytic index expression was established.",
+        "next_test": "Audit the Burnside/unate-function count identity including unused columns and nonempty-family convention, then look for an all-index transform.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007411.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "ccb0f2c17b7143d96ee29bf61e89778a3cc9d689c8ade1f6d8396ece5532477d"
+        },
+        "source_references": [
+          "V. Jovovic and G. Kilibarda, On enumeration of the class of all monotone Boolean functions, in preparation.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "M. Hofri, <a href=\"/A007411/a007411.pdf\">Email to N. J. A. Sloane, May 1994</a>.",
+          "V. Jovovic and G. Kilibarda, <a href=\"http://mi.mathnet.ru/eng/dm/v11/i4/p127\">On the number of Boolean functions in the Post classes F^{mu}_8</a>, in Russian, Diskretnaya Matematika, 11 (1999), no. 4, 127-138.",
+          "V. Jovovic and G. Kilibarda, <a href=\"https://doi.org/10.1515/dma.1999.9.6.593\">On the number of Boolean functions in the Post classes F^{mu}_8</a>, English translation, in Discrete Mathematics and Applications, 9, (1999), no. 6, 593-605."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "hofri",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 16,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 16,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 162,
+    "literature_selection_audits_outstanding": 16,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
