@@ -1,0 +1,87 @@
+{
+  "sources": [
+    {
+      "log": "primary-retrieval6.json",
+      "entries": {
+        "entries": [
+          {
+            "name": "knot-table",
+            "url": "https://www.math.utoronto.ca/drorbn/papers/table/table.pdf",
+            "bytes": 221977,
+            "sha256": "4573fe949aa5d54ed207478a51d835a4054c3d926964fb80c16ab0e1b6946e49",
+            "seconds": 4.607340078000107,
+            "status": "retrieved",
+            "file": "/workspace/scratch/8287caf98d1e/run-2026-12-08/primary/knot-table.pdf"
+          },
+          {
+            "name": "kneissler",
+            "url": "https://arxiv.org/pdf/q-alg/9706022v1",
+            "bytes": 431916,
+            "sha256": "2fc33587c610874a6520993d4e7b9edafe2fd831e86cb7cf11b03ac8f2da9f68",
+            "seconds": 5.05252072799999,
+            "status": "retrieved",
+            "file": "/workspace/scratch/8287caf98d1e/run-2026-12-08/primary/kneissler.pdf"
+          },
+          {
+            "name": "knot-problems",
+            "url": "https://msp.org/gtm/2002/04/gtm-2002-04-016p.pdf",
+            "bytes": 175069,
+            "sha256": "471cd8f2c1e7db523544ca1cfadc9ba2fd00be2223dd8f3bf285bb21151d8fdb",
+            "seconds": 5.374992221000184,
+            "status": "retrieved",
+            "file": "/workspace/scratch/8287caf98d1e/run-2026-12-08/primary/knot-problems.pdf"
+          },
+          {
+            "name": "knuthtitle",
+            "url": "https://oeis.org/A002835/a002835.pdf",
+            "status": "failed",
+            "error": "HTTP Error 404: Not Found",
+            "seconds": 4.641966445999969
+          }
+        ],
+        "wall_seconds": 5.425969195000107
+      }
+    },
+    {
+      "log": "primary-retrieval7.json",
+      "entries": {
+        "entries": [
+          {
+            "name": "finch",
+            "url": "https://oeis.org/A000084/a000084_2.pdf",
+            "bytes": 191223,
+            "sha256": "55cdcf4dc104f356d75350c7e5d79187126dab4638f4cc3d55774f4d764859df",
+            "seconds": 5.351337846000206,
+            "status": "retrieved",
+            "file": "/workspace/scratch/8287caf98d1e/run-2026-12-08/primary/finch.pdf"
+          },
+          {
+            "name": "stanley-letter",
+            "url": "https://oeis.org/A003277/a003277.pdf",
+            "bytes": 422890,
+            "sha256": "1594d30eff8546c40ca9440151e3188f82b1eb8362ea8b549886f9e86aca7ef6",
+            "seconds": 5.42348442499997,
+            "status": "retrieved",
+            "file": "/workspace/scratch/8287caf98d1e/run-2026-12-08/primary/stanley-letter.pdf"
+          }
+        ],
+        "wall_seconds": 5.430869997000173
+      }
+    },
+    {
+      "log": "stanley-retrieval.json",
+      "entries": {
+        "url": "https://math.mit.edu/~rstan/pubs/pubfiles/20.pdf",
+        "bytes": 295327,
+        "sha256": "cbf39c254b37d1112a492b577a6cfd6372f9bf4aac8b9906cfee87439c54dd54",
+        "wall_seconds": 3.5240905360001307
+      }
+    }
+  ],
+  "audit_scope": "Primary definitions and selected tables only; full coefficient-index literature and selection audits unassessed.",
+  "notes": [
+    "Kneissler ranks A_n^r (unframed), A_n (framed), P_n (primitive framed); P_0=0 while actual A007478 a0=1 is retained separately.",
+    "Stanley1974 pages295-296 inspected visually: nonvoid irreducible isomorphism classes, a0=0; actual A003431 has separately retained a0=1. Finch section0.5 finite nonempty prefix compared.",
+    "MSP download named knot-problems is a different Roberts paper and was not used as knot evidence."
+  ]
+}

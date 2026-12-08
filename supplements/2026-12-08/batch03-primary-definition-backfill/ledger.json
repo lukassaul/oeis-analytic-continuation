@@ -1,0 +1,344 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-08",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A003431",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003431",
+        "sequence_identity": "Number of isomorphism classes of connected irreducible posets with n labeled points.",
+        "mathematical_class": "Unlabeled connected disjoint-sum/ordinal-sum irreducible posets",
+        "actual_offset": "0,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            12,
+            104,
+            956
+          ],
+          "scope": "Stanley1974 pp295-296 defines nonempty(+ , ordinal-sum)-irreducible posets; Finch2003 section0.5 gives the class of unlabeled posets that cannot be written as a disjoint union or an ordinal sum of two nonempty posets. Counting isomorphism classes removes labels; the current title mentioning labeled points must not be interpreted as labeled enumeration. Nonempty GF begins x+x^4+12x^5+104x^6+956x^7+10037x^8+...; actual a0=1 is the2022 OEIS convention, separately retained rather than silently replaced by the nonempty GF constant0. General-poset decomposition relations do not supply an analytic coefficient-index kernel. No full-index continuation found under this bounded source/transform screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Stanley1974 pp295-296 defines nonempty(+ , ordinal-sum)-irreducible posets; Finch2003 section0.5 gives the class of unlabeled posets that cannot be written as a disjoint union or an ordinal sum of two nonempty posets. Counting isomorphism classes removes labels; the current title mentioning labeled points must not be interpreted as labeled enumeration. Nonempty GF begins x+x^4+12x^5+104x^6+956x^7+10037x^8+...; actual a0=1 is the2022 OEIS convention, separately retained rather than silently replaced by the nonempty GF constant0. General-poset decomposition relations do not supply an analytic coefficient-index kernel. No full-index continuation found under this bounded source/transform screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Stanley1974 pp295-296 defines nonempty(+ , ordinal-sum)-irreducible posets; Finch2003 section0.5 gives the class of unlabeled posets that cannot be written as a disjoint union or an ordinal sum of two nonempty posets. Counting isomorphism classes removes labels; the current title mentioning labeled points must not be interpreted as labeled enumeration. Nonempty GF begins x+x^4+12x^5+104x^6+956x^7+10037x^8+...; actual a0=1 is the2022 OEIS convention, separately retained rather than silently replaced by the nonempty GF constant0. General-poset decomposition relations do not supply an analytic coefficient-index kernel. No full-index continuation found under this bounded source/transform screen.",
+        "next_test": "Audit the poset decomposition GF and exceptional empty object, then test a convergent coefficient-index representation; do not infer a finite rational GF from the short prefix.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003431.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a95f685d5b2317458dca760e8574e2325458ba5a3346de5f489e9a048eda9b85"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "S. R. Finch, <a href=\"http://www.people.fas.harvard.edu/~sfinch/\">Series-parallel networks</a>",
+          "S. R. Finch, <a href=\"/A000084/a000084_2.pdf\">Series-parallel networks</a>, July 7, 2003. [Cached copy, with permission of the author]",
+          "R. P. Stanley, <a href=\"https://doi.org/10.1090/S0002-9939-1974-0351928-7\">Enumeration of posets generated by disjoint unions and ordinal sums</a>, Proc. Amer. Math. Soc. 45 (1974), 295-299.",
+          "R. P. Stanley, <a href=\"/A003277/a003277.pdf\">Letter to N. J. A. Sloane, c. 1991</a>",
+          "J. A. Wright, <a href=\"/A000798/a000798_4.pdf\">Letter to N. J. A. Sloane, Apr 06 1972, listing 18 sequences</a>",
+          "<a href=\"/index/Pos#posets\">Index entries for sequences related to posets</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "stanley/finch",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007293",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007293",
+        "sequence_identity": "Dimension of space of weight systems of chord diagrams.",
+        "mathematical_class": "Unframed rational chord-diagram weight-system dimensions",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            1,
+            1,
+            3,
+            4,
+            9,
+            14
+          ],
+          "scope": "Bar-Natan1996 table pp1-2 and Kneissler1997 Def1.4/Theorem1.5/section2.1 identify a(n)=rank A_n^r over Q: chord/circle diagrams modulo4T (equivalently AS/IHX/STU formulation) and framing independence/isolated-chord relation. It is the dimension of the degree-n graded quotient, not all invariants of degree<=n and not framed A_n. Actual a0=1(empty diagram), a1=0. All13 values n0..12 match Kneissler table. No analytic continuation in the diagram degree follows from the Kontsevich integration theorem or coefficient Hilbert series. Broadhurst explicit GF is conjectural and not newly proved/read here."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Bar-Natan1996 table pp1-2 and Kneissler1997 Def1.4/Theorem1.5/section2.1 identify a(n)=rank A_n^r over Q: chord/circle diagrams modulo4T (equivalently AS/IHX/STU formulation) and framing independence/isolated-chord relation. It is the dimension of the degree-n graded quotient, not all invariants of degree<=n and not framed A_n. Actual a0=1(empty diagram), a1=0. All13 values n0..12 match Kneissler table. No analytic continuation in the diagram degree follows from the Kontsevich integration theorem or coefficient Hilbert series. Broadhurst explicit GF is conjectural and not newly proved/read here.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 26,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Bar-Natan1996 table pp1-2 and Kneissler1997 Def1.4/Theorem1.5/section2.1 identify a(n)=rank A_n^r over Q: chord/circle diagrams modulo4T (equivalently AS/IHX/STU formulation) and framing independence/isolated-chord relation. It is the dimension of the degree-n graded quotient, not all invariants of degree<=n and not framed A_n. Actual a0=1(empty diagram), a1=0. All13 values n0..12 match Kneissler table. No analytic continuation in the diagram degree follows from the Kontsevich integration theorem or coefficient Hilbert series. Broadhurst explicit GF is conjectural and not newly proved/read here.",
+        "next_test": "Compare the exact conjectured Hilbert series with rigorous dimension bounds, then seek an actual coefficient-index mechanism preserving n0 and n1. Full specialist literature and selection audits deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007293.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f35fca123928b4c75651aaaa645a952c1aaa079da6d612e9571a5717859a5efb"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. Bar-Natan, <a href=\"https://doi.org/10.1016/0040-9383(95)93237-2\">On the Vassiliev Knot Invariants</a>, Topology 34 (1995) 423-472.",
+          "D. Bar-Natan, <a href=\"http://www.pdmi.ras.ru/~duzhin/VasBib/\">Bibliography of Vassiliev Invariants</a>.",
+          "J. S. Birman, <a href=\"/A007293/a007293.pdf\">Letter to N. J. A. Sloane, Apr 09 1994</a>",
+          "J. S. Birman, <a href=\"https://www.ams.org/journals/bull/1993-28-02/S0273-0979-1993-00389-6/home.html\">New points of view in knot theory.</a>. Bulletin of the American Mathematical Society 28.2 (1993): 253-287.",
+          "D. J. Broadhurst, <a href=\"http://arXiv.org/abs/q-alg/9709031\">Conjectured enumeration of Vassiliev invariants.</a>",
+          "Jan Kneissler, <a href=\"https://arxiv.org/abs/q-alg/9706022v1\">The number of primitive Vassiliev invariants of degree up to 12</a>",
+          "T. Ohtsuki (ed.), <a href=\"https://arxiv.org/abs/math/0406190\">Problems on invariants of knots and 3-manifolds</a>, arXiv:math/0406190 [math.GT], (2004); see Table 3 on p.408.",
+          "Evert Stenlund, <a href=\"http://www.evertstenlund.se/knots/On%20the%20Vassiliev%20Invariant.pdf\">On the Vassiliev Invariants</a>, June 2017.",
+          "S. D. Tyurina, <a href=\"https://doi.org/10.1007/s10958-006-0095-9\">Diagram invariants of knots and the Kontsevich integral</a>, J. Math. Sci. 134 (2) (2006) 2017-2017, Table 1.",
+          "<a href=\"/index/K#knots\">Index entries for sequences related to knots</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "knot-table/kneissler",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007473",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007473",
+        "sequence_identity": "Dimension of space of Vassiliev knot invariants of order n.",
+        "mathematical_class": "Framed rational chord-diagram graded dimensions",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            2,
+            3,
+            6,
+            10,
+            19,
+            33
+          ],
+          "scope": "Bar-Natan1996 table and Kneissler1997 section2.1 identify a(n)=rank A_n, the FRAMED graded diagram algebra, with a0=1,a1=1. This is not the cumulative unframed Vassiliev filtration despite the abbreviated OEIS title. All13 n0..12 entries match primary table; unframing gives A7293(n)=a(n)-a(n-1), with degree0 separate. The free commutative Hopf-algebra product prod_(m>=1)(1-x^m)^(-p_m) is a structural integer Hilbert-series identity, not analytic continuation of the coefficient index. No full index kernel or proven explicit GF found in bounded scope."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Bar-Natan1996 table and Kneissler1997 section2.1 identify a(n)=rank A_n, the FRAMED graded diagram algebra, with a0=1,a1=1. This is not the cumulative unframed Vassiliev filtration despite the abbreviated OEIS title. All13 n0..12 entries match primary table; unframing gives A7293(n)=a(n)-a(n-1), with degree0 separate. The free commutative Hopf-algebra product prod_(m>=1)(1-x^m)^(-p_m) is a structural integer Hilbert-series identity, not analytic continuation of the coefficient index. No full index kernel or proven explicit GF found in bounded scope.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 26,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Bar-Natan1996 table and Kneissler1997 section2.1 identify a(n)=rank A_n, the FRAMED graded diagram algebra, with a0=1,a1=1. This is not the cumulative unframed Vassiliev filtration despite the abbreviated OEIS title. All13 n0..12 entries match primary table; unframing gives A7293(n)=a(n)-a(n-1), with degree0 separate. The free commutative Hopf-algebra product prod_(m>=1)(1-x^m)^(-p_m) is a structural integer Hilbert-series identity, not analytic continuation of the coefficient index. No full index kernel or proven explicit GF found in bounded scope.",
+        "next_test": "Audit any conjectured explicit Hilbert series against framed/unframed conventions and higher-degree bounds before using rational/Gamma coefficient handlers.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007473.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f7015399011a488ab8af2279c49b4896c0c33f050832735ce5522ffa0a2f7b16"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Dror Bar-Natan, <a href=\"https://doi.org/10.1016/0040-9383(95)93237-2\">On the Vassiliev Knot Invariants</a>, Topology 34 (1995) 423-472.",
+          "Dror Bar-Natan, <a href=\"http://www.math.toronto.edu/~drorbn/VasBib/VasBib.html\">Bibliography of Vassiliev Invariants</a>",
+          "D. J. Broadhurst, <a href=\"http://arXiv.org/abs/q-alg/9709031\">Conjectured enumeration of Vassiliev invariants</a>, arXiv:q-alg/9709031, 1997.",
+          "Maksim Karev, <a href=\"https://arxiv.org/abs/2307.00468\">On the primitive subspace of Lando framed graph bialgebra</a>, arXiv:2307.00468 [math.CO], 2023.",
+          "Jan Kneissler, <a href=\"https://arxiv.org/abs/q-alg/9706022\">The number of primitive Vassiliev invariants of degree up to 12</a>, arXiv:q-alg/9706022, 1997.",
+          "Eric Weisstein's World of Mathematics, <a href=\"https://mathworld.wolfram.com/VassilievInvariant.html\">Vassiliev Invariant.</a>",
+          "<a href=\"/index/K#knots\">Index entries for sequences related to knots</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "knot-table/kneissler",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007478",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007478",
+        "sequence_identity": "Dimension of primitive Vassiliev knot invariants of order n.",
+        "mathematical_class": "Primitive framed rational diagram dimensions with exceptional degree0",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            3,
+            5,
+            8
+          ],
+          "scope": "Kneissler1997 Def1.1,Def1.4,Theorem1.5 and table section2.1 identify p_n=rank P_n for n>=1. A007478 keeps actual a0=1, while this primary table gives rank P0=0; the older Bar-Natan table prints1 as the same catalogue convention. Preserve this exception: the unit is not a Hopf primitive in characteristic0. Positive-index n1..12 values1,1,1,2,3,5,8,12,18,27,39,55 match. Early Fibonacci resemblance is explicitly only coincidence; no Binet continuation proposed. No structural coefficient-index formula including the exceptional origin established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Kneissler1997 Def1.1,Def1.4,Theorem1.5 and table section2.1 identify p_n=rank P_n for n>=1. A007478 keeps actual a0=1, while this primary table gives rank P0=0; the older Bar-Natan table prints1 as the same catalogue convention. Preserve this exception: the unit is not a Hopf primitive in characteristic0. Positive-index n1..12 values1,1,1,2,3,5,8,12,18,27,39,55 match. Early Fibonacci resemblance is explicitly only coincidence; no Binet continuation proposed. No structural coefficient-index formula including the exceptional origin established.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Kneissler1997 Def1.1,Def1.4,Theorem1.5 and table section2.1 identify p_n=rank P_n for n>=1. A007478 keeps actual a0=1, while this primary table gives rank P0=0; the older Bar-Natan table prints1 as the same catalogue convention. Preserve this exception: the unit is not a Hopf primitive in characteristic0. Positive-index n1..12 values1,1,1,2,3,5,8,12,18,27,39,55 match. Early Fibonacci resemblance is explicitly only coincidence; no Binet continuation proposed. No structural coefficient-index formula including the exceptional origin established.",
+        "next_test": "Seek a proven full-degree dimension formula or justified transform with origin normalization; keep p0=0 for the primitive Hilbert product separate from accession a0=1. Do not patch it by arbitrary interpolation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007478.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "18e9a3d0287ffbab11cf5985bd6748653a6a77a4a1e313176ef3226c5f1a24cd"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "D. Bar-Natan, <a href=\"https://doi.org/10.1016/0040-9383(95)93237-2\">On the Vassiliev Knot Invariants</a>, Topology 34 (1995) 423-472.",
+          "D. Bar-Natan, <a href=\"http://www.pdmi.ras.ru/~duzhin/VasBib/\">Bibliography of Vassiliev Invariants</a>.",
+          "Joan S. Birman, <a href=\"https://doi.org/10.1090/S0273-0979-1993-00389-6\">New points of view in knot theory</a>, Bull. Amer. Math. Soc. (N.S.) 28 (1993), no. 2, 253-287; <a href=\"https://web.archive.org/web/20070527131321 /http://www.ams.org/journals/bull/pre-1996-data/199328-2/Birman\">TeX source</a>.",
+          "D. J. Broadhurst, <a href=\"https://arxiv.org/abs/q-alg/9709031\">Conjectured enumeration of Vassiliev invariants</a>, arXiv:q-alg/9709031, 1997.",
+          "S. Chmutov and S. Duzhin, <a href=\"https://doi.org/10.1016/S0166-8641(97)00249-6\">A lower bound for the number of Vassiliev knot invariants</a>, Topology and its Applications, Volume 92, Number 3, 14 April 1999, pp. 201-223(23).",
+          "Jan Kneissler, <a href=\"https://arxiv.org/abs/q-alg/9706022\">The number of primitive Vassiliev invariants of degree up to 12</a>, arXiv:q-alg/9706022, 1997.",
+          "T. Ohtsuki (ed.), <a href=\"https://arxiv.org/abs/math/0406190\">Problems on invariants of knots and 3-manifolds</a>, arXiv:math/0406190 [math.GT], (2004); see Table 2 on p.407.",
+          "<a href=\"/index/K#knots\">Index entries for sequences related to knots</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "knot-table/kneissler",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 4,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 4,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 74,
+    "literature_selection_audits_outstanding": 4,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
