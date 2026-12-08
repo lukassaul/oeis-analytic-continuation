@@ -1,0 +1,12 @@
+async function(b,message){
+const repo=load("repo8"),old=load("head8"),oldt=load("tree8"),t=Date.now();
+const h=JSON.parse((await tools.mcp__codex_apps__github_fetch({url:"https://api.github.com/repos/"+repo+"/git/ref/heads/main"})).structuredContent.content).object.sha;if(h!==old)throw Error("Expected-head mismatch");
+const tr=await tools.mcp__codex_apps__github_create_tree({repository_full_name:repo,base_tree_sha:oldt.sha,tree_elements:b.tree_elements});store("treeResponse8",tr);let z=tr.structuredContent; if(!z?.sha&&z?.structuredContent)z=z.structuredContent; if(!z?.sha)throw Error("No tree sha "+JSON.stringify(tr).slice(0,500));
+const cr=await tools.mcp__codex_apps__github_create_commit({repository_full_name:repo,parent_sha:old,tree_sha:z.sha,message});store("commitResponse8",cr);let c=cr.structuredContent;if(!c?.sha&&c?.structuredContent)c=c.structuredContent;if(!c?.sha)throw Error("No commit sha "+JSON.stringify(cr).slice(0,500));
+await tools.mcp__codex_apps__github_update_ref({repository_full_name:repo,branch_name:"main",expected_sha:old,sha:c.sha,force:false});
+const nt=JSON.parse((await tools.mcp__codex_apps__github_fetch({url:"https://api.github.com/repos/"+repo+"/git/trees/"+c.sha+"?recursive=1"})).structuredContent.content);if(nt.truncated)throw Error("Truncated verification tree");const map=new Map(nt.tree.map(x=>[x.path,x.sha]));
+for(const [p,sha]of Object.entries(b.expected_blobs))if(map.get(p)!==sha)throw Error("Changed blob mismatch "+p);
+for(const x of oldt.tree)if(x.type==="blob"&&!Object.hasOwn(b.expected_blobs,x.path)&&map.get(x.path)!==x.sha)throw Error("Unrelated blob changed "+x.path);
+let exact=0;for(const e of b.tree_elements.filter(x=>/(ledger|resume|RUN-SUMMARY|verified-run-receipt)\.json$/.test(x.path))){const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:repo,path:e.path,ref:c.sha});if(r.structuredContent.content!==e.content)throw Error("Readback mismatch "+e.path);exact++;}
+const final=JSON.parse((await tools.mcp__codex_apps__github_fetch({url:"https://api.github.com/repos/"+repo+"/git/ref/heads/main"})).structuredContent.content).object.sha;if(final!==c.sha)throw Error("Final head mismatch");
+store("head8",c.sha);store("tree8",nt);const receipt={commit:c.sha,parent:old,changed_blobs:b.tree_elements.length,exact_readbacks:exact,publication_readback_seconds:(Date.now()-t)/1000,elapsed_seconds:(Date.now()-load("s8"))/1000};store("receipts8",[...load("receipts8"),receipt]);return receipt;}
