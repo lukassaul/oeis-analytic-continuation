@@ -3,7 +3,8 @@ import json,hashlib,shutil,time,sys
 R=Path(__file__).parent;inp=json.load(open(R/'inputs.json'));P=inp['pointer'];dec=json.load(open(R/(sys.argv[1] if len(sys.argv)>1 else 'decisions.json')));batch=sys.argv[2] if len(sys.argv)>2 else 'batch01-definition-backfill';D=R/batch;D.mkdir(exist_ok=True);(D/'sources').mkdir(exist_ok=True);t=time.perf_counter()
 def sha(b):return hashlib.sha256(b).hexdigest()
 def save(p,v):p.write_text(json.dumps(v,indent=2,ensure_ascii=False)+'\n')
-diag=json.load(open(R/'diagnostics.json'));entries=[];checks={z['oeis']:len(z['actual']) for z in diag['tests']}
+diag=json.load(open(R/'diagnostics.json'));entries=[];checks={}
+for z in diag['tests']:checks[z['oeis']]=checks.get(z['oeis'],0)+len(z['actual'])
 for ns,v in dec.items():
  a=f'A{int(ns):06}';assert a in P['pending_definition_gaps_inherited_and_new']+P['historical_gap_backfill_pending']+P['historical_gap_backfill_pending'];f=R/'sources'/f'{a}.seq';b=f.read_bytes();raw=b.decode();fields={}
  for l in raw.splitlines():

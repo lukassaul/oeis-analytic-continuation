@@ -1,0 +1,30 @@
+{
+  "7293": {
+    "mathematical_class": "Unframed rational chord-diagram weight-system dimensions",
+    "note": "Bar-Natan1996 table pp1-2 and Kneissler1997 Def1.4/Theorem1.5/section2.1 identify a(n)=rank A_n^r over Q: chord/circle diagrams modulo4T (equivalently AS/IHX/STU formulation) and framing independence/isolated-chord relation. It is the dimension of the degree-n graded quotient, not all invariants of degree<=n and not framed A_n. Actual a0=1(empty diagram), a1=0. All13 values n0..12 match Kneissler table. No analytic continuation in the diagram degree follows from the Kontsevich integration theorem or coefficient Hilbert series. Broadhurst explicit GF is conjectural and not newly proved/read here.",
+    "next_test": "Compare the exact conjectured Hilbert series with rigorous dimension bounds, then seek an actual coefficient-index mechanism preserving n0 and n1. Full specialist literature and selection audits deferred.",
+    "candidate": null,
+    "primary": "knot-table/kneissler"
+  },
+  "7473": {
+    "mathematical_class": "Framed rational chord-diagram graded dimensions",
+    "note": "Bar-Natan1996 table and Kneissler1997 section2.1 identify a(n)=rank A_n, the FRAMED graded diagram algebra, with a0=1,a1=1. This is not the cumulative unframed Vassiliev filtration despite the abbreviated OEIS title. All13 n0..12 entries match primary table; unframing gives A7293(n)=a(n)-a(n-1), with degree0 separate. The free commutative Hopf-algebra product prod_(m>=1)(1-x^m)^(-p_m) is a structural integer Hilbert-series identity, not analytic continuation of the coefficient index. No full index kernel or proven explicit GF found in bounded scope.",
+    "next_test": "Audit any conjectured explicit Hilbert series against framed/unframed conventions and higher-degree bounds before using rational/Gamma coefficient handlers.",
+    "candidate": null,
+    "primary": "knot-table/kneissler"
+  },
+  "7478": {
+    "mathematical_class": "Primitive framed rational diagram dimensions with exceptional degree0",
+    "note": "Kneissler1997 Def1.1,Def1.4,Theorem1.5 and table section2.1 identify p_n=rank P_n for n>=1. A007478 keeps actual a0=1, while this primary table gives rank P0=0; the older Bar-Natan table prints1 as the same catalogue convention. Preserve this exception: the unit is not a Hopf primitive in characteristic0. Positive-index n1..12 values1,1,1,2,3,5,8,12,18,27,39,55 match. Early Fibonacci resemblance is explicitly only coincidence; no Binet continuation proposed. No structural coefficient-index formula including the exceptional origin established.",
+    "next_test": "Seek a proven full-degree dimension formula or justified transform with origin normalization; keep p0=0 for the primitive Hilbert product separate from accession a0=1. Do not patch it by arbitrary interpolation.",
+    "candidate": null,
+    "primary": "knot-table/kneissler"
+  },
+  "3431": {
+    "mathematical_class": "Unlabeled connected disjoint-sum/ordinal-sum irreducible posets",
+    "note": "Stanley1974 pp295-296 defines nonempty(+ , ordinal-sum)-irreducible posets; Finch2003 section0.5 gives the class of unlabeled posets that cannot be written as a disjoint union or an ordinal sum of two nonempty posets. Counting isomorphism classes removes labels; the current title mentioning labeled points must not be interpreted as labeled enumeration. Nonempty GF begins x+x^4+12x^5+104x^6+956x^7+10037x^8+...; actual a0=1 is the2022 OEIS convention, separately retained rather than silently replaced by the nonempty GF constant0. General-poset decomposition relations do not supply an analytic coefficient-index kernel. No full-index continuation found under this bounded source/transform screen.",
+    "next_test": "Audit the poset decomposition GF and exceptional empty object, then test a convergent coefficient-index representation; do not infer a finite rational GF from the short prefix.",
+    "candidate": null,
+    "primary": "stanley/finch"
+  }
+}
