@@ -1,0 +1,698 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-09",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A007193",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007193",
+        "sequence_identity": "Number of strict n-node animals on cubic lattice.",
+        "mathematical_class": "Directed lattice animals / heaps: cubic hexagon-tile strict",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            6,
+            45,
+            365,
+            3101,
+            27144,
+            242636,
+            2202873
+          ],
+          "scope": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p40 strict column; actual offset1."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p40 strict column; actual offset1.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p40 strict column; actual offset1.",
+        "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007193.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "9d0aeb5636db1b6ed7ba32c35430939d09bb335a5b23a880d1e3fbf7e3cadc16"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Dutour, <a href=\"http://www.labri.fr/~dutour/Publis/DEA_Dutour.html\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I.",
+          "Isabelle Dutour, <a href=\"/A007193/a007193.pdf\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I [Cached copy, no title pages, included with permission. Source for sequences A006193, A007193-A007199]",
+          "G. S. Joyce, <a href=\"https://doi.org/10.1088/0305-4470/22/19/001\">On the Dhar directed-site animals-enumeration problem for the simple cubic lattice</a>, J Phys A: Math Gen 22 (1989) vol. 19, L919-L924 [Gives 24 terms]"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Dutour1992 secs5.1-5.3, tables pp40-42",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007194",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007194",
+        "sequence_identity": "Number of primitive n-node animals on cubic lattice.",
+        "mathematical_class": "Directed lattice animals / heaps: cubic hexagon-tile primitive",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            1,
+            6,
+            45,
+            374,
+            3300,
+            30282,
+            285682
+          ],
+          "scope": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p40 primitive column; actual offset0 includes required empty term0; positive terms match size1 onward."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p40 primitive column; actual offset0 includes required empty term0; positive terms match size1 onward.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 15,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p40 primitive column; actual offset0 includes required empty term0; positive terms match size1 onward.",
+        "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007194.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "394709d0a2813e841bd2ee6ab9a8fd75eab8973dc61a47065cf3732af52baa8e"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Dutour, <a href=\"http://www.labri.fr/~dutour/Publis/DEA_Dutour.html\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I.",
+          "Isabelle Dutour, <a href=\"/A007193/a007193.pdf\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I [Cached copy, no title pages, included with permission. Source for sequences A006193, A007193-A007199]"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Dutour1992 secs5.1-5.3, tables pp40-42",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007195",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007195",
+        "sequence_identity": "Number of strict n-node animals on b.c.c. lattice.",
+        "mathematical_class": "Directed lattice animals / heaps: body-centered square-tile strict",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            4,
+            22,
+            130,
+            807,
+            5163,
+            33742,
+            224002
+          ],
+          "scope": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 strict column, actual offset1."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 strict column, actual offset1.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 15,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 strict column, actual offset1.",
+        "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007195.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "aabd50d6674f2f3148becf7de0eddb7de4c4a3cfd8af2046eac1350975cfe572"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Dutour, <a href=\"http://www.labri.fr/~dutour/Publis/DEA_Dutour.html\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I.",
+          "Isabelle Dutour, <a href=\"/A007193/a007193.pdf\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I [Cached copy, no title pages, included with permission. Source for sequences A006193, A007193-A007199]",
+          "<a href=\"/index/Ba#bcc\">Index entries for sequences related to b.c.c. lattice</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Dutour1992 secs5.1-5.3, tables pp40-42",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007196",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007196",
+        "sequence_identity": "Number of primitive n-node animals on b.c.c. lattice.",
+        "mathematical_class": "Directed lattice animals / heaps: body-centered square-tile primitive",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            4,
+            22,
+            136,
+            897,
+            6168,
+            43670,
+            315956
+          ],
+          "scope": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 primitive column, actual offset1."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 primitive column, actual offset1.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 14,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 primitive column, actual offset1.",
+        "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007196.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2e52b88e7574adeb63dd65f44a6abcf66eb308201c9fbcbe61e07801458efc99"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Dutour, <a href=\"http://www.labri.fr/~dutour/Publis/DEA_Dutour.html\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I.",
+          "Isabelle Dutour, <a href=\"/A007193/a007193.pdf\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I [Cached copy, no title pages, included with permission. Source for sequences A006193, A007193-A007199]",
+          "<a href=\"/index/Ba#bcc\">Index entries for sequences related to b.c.c. lattice</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Dutour1992 secs5.1-5.3, tables pp40-42",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007197",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007197",
+        "sequence_identity": "Number of n-node animals on b.c.c. lattice.",
+        "mathematical_class": "Directed lattice animals / heaps: body-centered square-tile large",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            5,
+            31,
+            209,
+            1476,
+            10739,
+            79780,
+            601905
+          ],
+          "scope": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 large column. OEIS gas density z*d(log kappa)/dz has alternating signed coefficients; absolute positive animal counts are this sequence, not literal gas Taylor coefficients."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 large column. OEIS gas density z*d(log kappa)/dz has alternating signed coefficients; absolute positive animal counts are this sequence, not literal gas Taylor coefficients.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 14,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 large column. OEIS gas density z*d(log kappa)/dz has alternating signed coefficients; absolute positive animal counts are this sequence, not literal gas Taylor coefficients.",
+        "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007197.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "882a74198d409785fac8fd8134d57585625c08eaf614f24f3fd7218412c53503"
+        },
+        "source_references": [
+          "R. J. Baxter, I. G. Enting and S. K. Tsang, Hard-square lattice gas, J. Stat. Phys. 22 (1980) 465-489",
+          "J.-G. Penaud, Arbres et Animaux. Ph.D. Dissertation, Université Bordeaux I, 1990.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Dutour, <a href=\"http://www.labri.fr/~dutour/Publis/DEA_Dutour.html\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I.",
+          "Isabelle Dutour, <a href=\"/A007193/a007193.pdf\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I [Cached copy, no title pages, included with permission. Source for sequences A006193, A007193-A007199]",
+          "<a href=\"/index/Ba#bcc\">Index entries for sequences related to b.c.c. lattice</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Dutour1992 secs5.1-5.3, tables pp40-42",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007198",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007198",
+        "sequence_identity": "Number of n-node animals on f.c.c. lattice.",
+        "mathematical_class": "Directed lattice animals / heaps: alternating-cubic triangle-tile strict (OEIS f.c.c.)",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            3,
+            12,
+            52,
+            238,
+            1125,
+            5438,
+            26715
+          ],
+          "scope": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p42 strict column identifies the precise class missing from title. Do not infer ordinary undirected f.c.c. animals."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p42 strict column identifies the precise class missing from title. Do not infer ordinary undirected f.c.c. animals.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 17,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p42 strict column identifies the precise class missing from title. Do not infer ordinary undirected f.c.c. animals.",
+        "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007198.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "0c4ae6a3077e478c09aa4c9fe4619fc127be5b6079f755d5970e9b8a0bc0a6da"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Dutour, <a href=\"http://www.labri.fr/~dutour/Publis/DEA_Dutour.html\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I.",
+          "Isabelle Dutour, <a href=\"/A007193/a007193.pdf\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I [Cached copy, no title pages, included with permission. Source for sequences A006193, A007193-A007199]",
+          "<a href=\"/index/Fa#fcc\">Index entries for sequences related to f.c.c. lattice</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Dutour1992 secs5.1-5.3, tables pp40-42",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007199",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007199",
+        "sequence_identity": "Number of n-node animals on f.c.c. lattice.",
+        "mathematical_class": "Directed lattice animals / heaps: alternating-cubic triangle-tile primitive (OEIS f.c.c.)",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            3,
+            12,
+            55,
+            273,
+            1425,
+            7695,
+            42576
+          ],
+          "scope": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p42 primitive column, different from strict at size4:55 vs52; title alone does not distinguish them."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p42 primitive column, different from strict at size4:55 vs52; title alone does not distinguish them.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 16,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p42 primitive column, different from strict at size4:55 vs52; title alone does not distinguish them.",
+        "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007199.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "83586dff770717aa21c18696359289854d8f46c878f19af965f1fae897b2345c"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Dutour, <a href=\"http://www.labri.fr/~dutour/Publis/DEA_Dutour.html\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I.",
+          "Isabelle Dutour, <a href=\"/A007193/a007193.pdf\">Animaux dirigés et approximations de séries génératrices</a>, Mémoire de DEA, 1992, Université Bordeaux I [Cached copy, no title pages, included with permission. Source for sequences A006193, A007193-A007199]",
+          "<a href=\"/index/Fa#fcc\">Index entries for sequences related to f.c.c. lattice</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Dutour1992 secs5.1-5.3, tables pp40-42",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007281",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007281",
+        "sequence_identity": "Number of `(n,2)'-sequences of length 2n.",
+        "mathematical_class": "Equivalence classes of generalized Welch-Costas permutations",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            2,
+            2,
+            5,
+            4,
+            8,
+            6
+          ],
+          "scope": "Song-Golomb1994 Definition1.1: permutation of0..2n-1, pairs comparable when floor(value/n) agrees; at each positive lag, comparable differences modn must be distinct. Section3 quotients by separate translations within each block, common unit multiplication modn, reversal and block interchange. These are essentially distinct sequences, not raw permutation counts. Primary Table1 differs at n4:3 versus actual2; first3 and n5..10 agree. Preserve actual offset1 and discrepancy; no silent replacement or global enumeration certification. Finite-field construction when2n+1 prime gives existence only, not full enumeration or complex-index formula. No continuation found in bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Song-Golomb1994 Definition1.1: permutation of0..2n-1, pairs comparable when floor(value/n) agrees; at each positive lag, comparable differences modn must be distinct. Section3 quotients by separate translations within each block, common unit multiplication modn, reversal and block interchange. These are essentially distinct sequences, not raw permutation counts. Primary Table1 differs at n4:3 versus actual2; first3 and n5..10 agree. Preserve actual offset1 and discrepancy; no silent replacement or global enumeration certification. Finite-field construction when2n+1 prime gives existence only, not full enumeration or complex-index formula. No continuation found in bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Song-Golomb1994 Definition1.1: permutation of0..2n-1, pairs comparable when floor(value/n) agrees; at each positive lag, comparable differences modn must be distinct. Section3 quotients by separate translations within each block, common unit multiplication modn, reversal and block interchange. These are essentially distinct sequences, not raw permutation counts. Primary Table1 differs at n4:3 versus actual2; first3 and n5..10 agree. Preserve actual offset1 and discrepancy; no silent replacement or global enumeration certification. Finite-field construction when2n+1 prime gives existence only, not full enumeration or complex-index formula. No continuation found in bounded screen.",
+        "next_test": "Compare2000 Song-Lee classification and exact n4 equivalence convention; then derive counting kernel, not just prime-case existence.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007281.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2471dcefd9cee19ee72e108e709396d9f71c35b7eeb1562f91b7455538475f9f"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "H.-Y. Song and S. W. Golomb, Generalized Welch-Costas sequences and their application to Vatican arrays, in Proc. 2nd International Conference on Finite Fields: Theory, Algorithms and Applications (Las Vegas 1993) Contemp. Math. vol. 168 348 1994.",
+          "H. Y. Song and S. W. Golomb, <a href=\"/A007281/a007281.pdf\">Generalized Welch-Costas sequences and their application to Vatican arrays</a>, Preprint, 1994. (Annotated scanned copy)",
+          "Hong-Yeop Song and J. Bok Lee, <a href=\"https://doi.org/10.1016/S0166-218X(00)00183-9\">On (n,k)-sequences</a>, Discrete Appl. Math. 105 (2000), no. 1-3, 183-192."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Song-Golomb1994 Definition1.1,section3,Table1",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008286",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008286",
+        "sequence_identity": "Number of different parameter sets for orthogonal arrays with 2^n runs.",
+        "mathematical_class": "Mixed orthogonal-array feasible parameter lattices",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            2,
+            5,
+            14,
+            61,
+            320,
+            3037
+          ],
+          "scope": "Rains-Sloane-Stufken2000 section1 defines strength2 mixed OAs and feasible parameter sets (N,s1^k1 s2^k2...), allowing trivial (N,1^1). Count lattice nodes T(2^n), not isomorphism classes of arrays and not all arithmetically admissible parameter tuples. Actual n0 gives T(1)=1. Table1 gives1,2,5,14,61,320,3037. Divisibility/Rao necessary conditions alone do not prove existence; expansive replacement is a parameter-order operation, not an index continuation. No full-index continuation found under bounded formula/transform screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Rains-Sloane-Stufken2000 section1 defines strength2 mixed OAs and feasible parameter sets (N,s1^k1 s2^k2...), allowing trivial (N,1^1). Count lattice nodes T(2^n), not isomorphism classes of arrays and not all arithmetically admissible parameter tuples. Actual n0 gives T(1)=1. Table1 gives1,2,5,14,61,320,3037. Divisibility/Rao necessary conditions alone do not prove existence; expansive replacement is a parameter-order operation, not an index continuation. No full-index continuation found under bounded formula/transform screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 7,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Rains-Sloane-Stufken2000 section1 defines strength2 mixed OAs and feasible parameter sets (N,s1^k1 s2^k2...), allowing trivial (N,1^1). Count lattice nodes T(2^n), not isomorphism classes of arrays and not all arithmetically admissible parameter tuples. Actual n0 gives T(1)=1. Table1 gives1,2,5,14,61,320,3037. Divisibility/Rao necessary conditions alone do not prove existence; expansive replacement is a parameter-order operation, not an index continuation. No full-index continuation found under bounded formula/transform screen.",
+        "next_test": "Determine whether a recursive feasibility classification for powers of2 gives an all-index size kernel; separate counts from necessary-condition upper bounds.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008286.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "0569d7e06ef9ca892694af0ec774ac0ee4f55f749ce9abee34e80fb6236cf5c7"
+        },
+        "source_references": [
+          "Calculated by M. Colgan, E. M. Rains and N. J. A. Sloane, August 1999.",
+          "E. M. Rains, N. J. A. Sloane and J. Stufken, The Lattice of N-Run Orthogonal Arrays, J. Stat. Planning Inference, 102 (2002), 477-500 (<a href=\"http://neilsloane.com/doc/rao.txt\">Abstract</a>, <a href=\"http://neilsloane.com/doc/rao.pdf\">pdf</a>, <a href=\"http://neilsloane.com/doc/rao.ps\">ps</a>)"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Rains-Sloane-Stufken2000 section1, Table1",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 9,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 9,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 120,
+    "literature_selection_audits_outstanding": 9,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}

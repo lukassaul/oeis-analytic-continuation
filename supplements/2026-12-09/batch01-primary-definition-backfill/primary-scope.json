@@ -1,0 +1,140 @@
+{
+  "audit_scope": "Full9 official exports; selected primary definitions and tables, not full coefficient-index literature/selection audits.",
+  "sources": [
+    {
+      "entries": [
+        {
+          "name": "dutour",
+          "url": "https://oeis.org/A007193/a007193.pdf",
+          "error": "HTTP Error 403: Forbidden",
+          "seconds": 4.249447783000008
+        },
+        {
+          "name": "song",
+          "url": "https://coding.yonsei.ac.kr/publications/international_conference/pdf/inter_conf_2.pdf",
+          "bytes": 205273,
+          "sha256": "36398b940b49679ae26f03858f00b5f0dc850e927daa1a6b5d9de6d30ae7b335",
+          "seconds": 6.061281895000008,
+          "format": "PDF"
+        },
+        {
+          "name": "buchmann",
+          "url": "https://www.ams.org/journals/mcom/1987-48-177/S0025-5718-1987-0866097-1/S0025-5718-1987-0866097-1.pdf",
+          "error": "HTTP Error 403: Forbidden",
+          "seconds": 4.050536577999992
+        },
+        {
+          "name": "cameron",
+          "url": "https://cs.uwaterloo.ca/journals/JIS/VOL3/groups.html",
+          "bytes": 41821,
+          "sha256": "aaf8af9eb23d9ce927f96586a309d97475e49bdd4a1cb00cd0a0f27c51e49f7d",
+          "seconds": 4.782591017999991,
+          "format": "text"
+        },
+        {
+          "name": "shanks",
+          "url": "https://oeis.org/A003419/a003419.pdf",
+          "error": "HTTP Error 403: Forbidden",
+          "seconds": 3.0302054180000084
+        }
+      ],
+      "wall_seconds": 7.088347028999991
+    },
+    {
+      "entries": [
+        {
+          "name": "dutourps",
+          "url": "https://www.labri.fr/perso/dutour/Publis/DEA_preprint.ps.gz",
+          "bytes": 119808,
+          "sha256": "fb93efe51d0a31e4067c8176ee9dd3b7333d57262cb1f9ef3c8ceae56e066595",
+          "seconds": 6.04002930499999
+        },
+        {
+          "name": "buchmannmirror",
+          "url": "https://www.ams.org/mcom/1987-48-177/S0025-5718-1987-0866097-1/S0025-5718-1987-0866097-1.pdf",
+          "error": "HTTP Error 403: Forbidden",
+          "seconds": 3.429551987000025
+        },
+        {
+          "name": "covington",
+          "url": "https://www.maths.qmul.ac.uk/~pjc/preprints/nfree.pdf",
+          "error": "HTTP Error 503: Service Unavailable",
+          "seconds": 4.033432779999998
+        },
+        {
+          "name": "rao",
+          "url": "https://neilsloane.com/doc/rao.pdf",
+          "bytes": 263957,
+          "sha256": "a018a84da9e622a0f3474054d1a0322a4b0506e54fda8f8c93b84e5be372f859",
+          "seconds": 4.8255055170000105
+        }
+      ],
+      "wall_seconds": 6.045460501999997
+    }
+  ],
+  "notes": {
+    "7193": {
+      "mathematical_class": "Directed lattice animals / heaps: cubic hexagon-tile strict",
+      "note": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p40 strict column; actual offset1.",
+      "candidate": null,
+      "primary": "Dutour1992 secs5.1-5.3, tables pp40-42",
+      "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred."
+    },
+    "7194": {
+      "mathematical_class": "Directed lattice animals / heaps: cubic hexagon-tile primitive",
+      "note": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p40 primitive column; actual offset0 includes required empty term0; positive terms match size1 onward.",
+      "candidate": null,
+      "primary": "Dutour1992 secs5.1-5.3, tables pp40-42",
+      "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred."
+    },
+    "7195": {
+      "mathematical_class": "Directed lattice animals / heaps: body-centered square-tile strict",
+      "note": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 strict column, actual offset1.",
+      "candidate": null,
+      "primary": "Dutour1992 secs5.1-5.3, tables pp40-42",
+      "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred."
+    },
+    "7196": {
+      "mathematical_class": "Directed lattice animals / heaps: body-centered square-tile primitive",
+      "note": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 primitive column, actual offset1.",
+      "candidate": null,
+      "primary": "Dutour1992 secs5.1-5.3, tables pp40-42",
+      "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred."
+    },
+    "7197": {
+      "mathematical_class": "Directed lattice animals / heaps: body-centered square-tile large",
+      "note": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p41 large column. OEIS gas density z*d(log kappa)/dz has alternating signed coefficients; absolute positive animal counts are this sequence, not literal gas Taylor coefficients.",
+      "candidate": null,
+      "primary": "Dutour1992 secs5.1-5.3, tables pp40-42",
+      "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred."
+    },
+    "7198": {
+      "mathematical_class": "Directed lattice animals / heaps: alternating-cubic triangle-tile strict (OEIS f.c.c.)",
+      "note": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p42 strict column identifies the precise class missing from title. Do not infer ordinary undirected f.c.c. animals.",
+      "candidate": null,
+      "primary": "Dutour1992 secs5.1-5.3, tables pp40-42",
+      "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred."
+    },
+    "7199": {
+      "mathematical_class": "Directed lattice animals / heaps: alternating-cubic triangle-tile primitive (OEIS f.c.c.)",
+      "note": "Dutour1992 sections5.1-5.3: fixed source directed animals coded as pyramids of tiles; strict means no directly superposed tile, primitive means no tile projects onto the maximal tile, large removes those restrictions. Size is number of sites; translations normalized at one source. The heap generating-variable/gas-fugacity correspondence is not a continuation of size index. No justified all-index Mellin, Gamma, rational-spectrum or special-function size kernel found in this bounded screen. Table p42 primitive column, different from strict at size4:55 vs52; title alone does not distinguish them.",
+      "candidate": null,
+      "primary": "Dutour1992 secs5.1-5.3, tables pp40-42",
+      "next_test": "Recover exact gas/heap functional equation and test a size-index integral kernel including every actual initial term; full proof and selection deferred."
+    },
+    "8286": {
+      "mathematical_class": "Mixed orthogonal-array feasible parameter lattices",
+      "note": "Rains-Sloane-Stufken2000 section1 defines strength2 mixed OAs and feasible parameter sets (N,s1^k1 s2^k2...), allowing trivial (N,1^1). Count lattice nodes T(2^n), not isomorphism classes of arrays and not all arithmetically admissible parameter tuples. Actual n0 gives T(1)=1. Table1 gives1,2,5,14,61,320,3037. Divisibility/Rao necessary conditions alone do not prove existence; expansive replacement is a parameter-order operation, not an index continuation. No full-index continuation found under bounded formula/transform screen.",
+      "candidate": null,
+      "primary": "Rains-Sloane-Stufken2000 section1, Table1",
+      "next_test": "Determine whether a recursive feasibility classification for powers of2 gives an all-index size kernel; separate counts from necessary-condition upper bounds."
+    },
+    "7281": {
+      "mathematical_class": "Equivalence classes of generalized Welch-Costas permutations",
+      "note": "Song-Golomb1994 Definition1.1: permutation of0..2n-1, pairs comparable when floor(value/n) agrees; at each positive lag, comparable differences modn must be distinct. Section3 quotients by separate translations within each block, common unit multiplication modn, reversal and block interchange. These are essentially distinct sequences, not raw permutation counts. Primary Table1 differs at n4:3 versus actual2; first3 and n5..10 agree. Preserve actual offset1 and discrepancy; no silent replacement or global enumeration certification. Finite-field construction when2n+1 prime gives existence only, not full enumeration or complex-index formula. No continuation found in bounded screen.",
+      "candidate": null,
+      "primary": "Song-Golomb1994 Definition1.1,section3,Table1",
+      "next_test": "Compare2000 Song-Lee classification and exact n4 equivalence convention; then derive counting kernel, not just prime-case existence."
+    }
+  }
+}
