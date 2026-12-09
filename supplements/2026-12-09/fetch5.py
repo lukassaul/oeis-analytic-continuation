@@ -1,0 +1,3 @@
+exec(open('run-2026-12-09/fetch.py').read().split('t=time.perf_counter();out=')[0])
+urls={'A000905.seq':'https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A000/A000905.seq','A001032.seq':'https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A001/A001032.seq','hamilton':'https://arxiv.org/pdf/2003.00589','orchard':'https://neilsloane.com/doc/ORCHARD/orchard.html','steinhaus2':'https://www.cs.uic.edu/~dasgupta/resume/publ/papers/send_bipartite.pdf'}
+t=time.perf_counter();out=list(concurrent.futures.ThreadPoolExecutor(4).map(get,urls.items()));json.dump(dict(entries=out,wall_seconds=time.perf_counter()-t),open(R/'retrieval5.json','w'),indent=2);print(out)

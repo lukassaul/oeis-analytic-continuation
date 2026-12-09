@@ -1,0 +1,107 @@
+{
+  "run_date": "2026-12-09",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "counts": {
+    "first_pass_screens": 15,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 15,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 222,
+    "literature_selection_audits_outstanding": 15,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "new_supplemental_screens": 13,
+  "new_historical_screens": 2,
+  "remaining_supplemental": 111,
+  "remaining_historical": 51,
+  "earliest_pending": "A002823",
+  "next_untouched_supplemental_cursor": null,
+  "untouched_frame_exhausted": true,
+  "milestone_10000_screened": false,
+  "master_totals": null,
+  "verified_checkpoints": [
+    {
+      "commit": "03b51561fe2a42824cf728b7491731f8a17708cb",
+      "parent": "a21abc9a3da6d5b5e72906c45a38f208af215362",
+      "changed_blobs": 30,
+      "exact_readbacks": 3,
+      "publication_readback_seconds": 17.761,
+      "elapsed_seconds": 262.212
+    },
+    {
+      "commit": "485012b6461cf5dad8a854154c345108299bfe31",
+      "parent": "03b51561fe2a42824cf728b7491731f8a17708cb",
+      "changed_blobs": 39,
+      "exact_readbacks": 3,
+      "publication_readback_seconds": 16.517,
+      "elapsed_seconds": 589.561
+    }
+  ],
+  "cohort": "New first-pass screens of previously pending gaps, separate from earlier deep audits.",
+  "audit_scope": "Full15 official pinned exports, selected primary definitions/tables; full coefficient-index literature, selection, novelty and independent enumeration unassessed. All15 bounded unresolved outcomes mean only this screen, not nonexistence.",
+  "proportions": {
+    "found_screened": "0/15",
+    "rigorous_screened": "0/15",
+    "rigorous_found": "0/0 undefined",
+    "distinguished_screened": "0/15",
+    "distinguished_found": "0/0 undefined",
+    "fully_audited_screened": "0/15",
+    "literature_selection_outstanding": "15/15"
+  },
+  "diagnostics": "222 exact small comparisons/substitutions:120 batch01,102 batch02. Source/index diagnostics only; no all-index proofs or independent enumeration. One Song-Golomb Table1 mismatch n4 primary3 versus actual2 retained.",
+  "sources": "177 cached official exports checked against fresh committed Git blob identities,15 full screened exports and2 dependencies saved in batches; primary source hashes/URLs and mathematical definition/table evidence retained. Retrieval alone not counted.",
+  "final_official_accession_retrieval_failures": 0,
+  "pending_attempts": {
+    "A006828": "Buchmann1987 section10/Table1 identifies coefficients E1..E4 of a fundamental unit, omitting d=4*k^4; n is compressed ordinal, not literal radicand. Mirrored primary transcription read, AMS/direct mirror blocked403. Choice among associated fundamental units and exact branch/sign convention beyond table still unresolved. Remains PENDING; obtain original Table1 scan and a deterministic normalization before screening.",
+    "A006829": "Buchmann1987 section10/Table1 identifies coefficients E1..E4 of a fundamental unit, omitting d=4*k^4; n is compressed ordinal, not literal radicand. Mirrored primary transcription read, AMS/direct mirror blocked403. Choice among associated fundamental units and exact branch/sign convention beyond table still unresolved. Remains PENDING; obtain original Table1 scan and a deterministic normalization before screening.",
+    "A006830": "Buchmann1987 section10/Table1 identifies coefficients E1..E4 of a fundamental unit, omitting d=4*k^4; n is compressed ordinal, not literal radicand. Mirrored primary transcription read, AMS/direct mirror blocked403. Choice among associated fundamental units and exact branch/sign convention beyond table still unresolved. Remains PENDING; obtain original Table1 scan and a deterministic normalization before screening.",
+    "A006831": "Buchmann1987 section10/Table1 identifies coefficients E1..E4 of a fundamental unit, omitting d=4*k^4; n is compressed ordinal, not literal radicand. Mirrored primary transcription read, AMS/direct mirror blocked403. Choice among associated fundamental units and exact branch/sign convention beyond table still unresolved. Remains PENDING; obtain original Table1 scan and a deterministic normalization before screening.",
+    "A002835": "Knuth primary AMS/Stanford unavailable; new electronicsandbooks mirror503, also web inaccessible. Two-plane convention/table still unverified. Keep pending.",
+    "A006627": "New institutional report URL https://research.tue.nl/files/2498383/252951.pdf returned403. Cohomology convention still pending.",
+    "A007866": "Cameron2000 main paper retrieved but does not itself recover full homogenization predicates from Covington; guessed author PDF503. Keep pending.",
+    "A007867": "Pinned comment suspects erroneous version A241156, but not certified; do not mark obsolete or screen from suspicion alone. Covington precise class still pending.",
+    "A007812": "Direct cited publisher403, alternate research PDF404. Title/index and labeled-vs-isomorphic convention still need source. Do not extrapolate an offset repair from a small prefix.",
+    "A004071": "New guessed Vakil author PDF404. Existing decimal/token convention remains pending.",
+    "A004072": "Inherited A004071 rewrite ambiguity remains.",
+    "A004073": "Inherited post-digit9 token/append convention remains.",
+    "A006291": "No new exact pseudo-brick definition recovered; cited Walsh1982 not retrieved in this run.",
+    "A006292": "No new exact pseudo-brick definition recovered; cited Walsh1982 not retrieved in this run.",
+    "A006293": "No new exact pseudo-brick definition recovered; cited Walsh1982 not retrieved in this run.",
+    "A006302": "Walsh-LehmanII publisher retrieval403; exact map statistic still pending.",
+    "A006303": "Walsh-LehmanII publisher retrieval403; exact map statistic still pending.",
+    "A003419": "Shanks primary attempt403; discriminant/fundamental/record-minimum conventions remain pending."
+  },
+  "persistence_failure": null,
+  "timing": {
+    "elapsed_through_summary_preparation_seconds": 685.8327255249023,
+    "model_reasoning_seconds": null,
+    "primary_web_seconds": null,
+    "cache_validation_seconds": null,
+    "source_retrieval_wall_seconds": {
+      "retrieval4.json": 6.014409046000026,
+      "retrieval7.json": 5.42542697500005,
+      "retrieval6.json": 4.2375557619999995,
+      "retrieval5.json": 7.743367789999979,
+      "retrieval2.json": 6.045460501999997,
+      "retrieval3.json": 8.835870548999992,
+      "retrieval.json": 7.088347028999991
+    },
+    "checkpoint_publication_readback_seconds": [
+      17.761,
+      16.517
+    ],
+    "observed_screens_per_elapsed_minute_at_summary_preparation": 1.3122733379501317,
+    "qualification": "Measured retrieval windows overlap setup/analysis/persistence; no invented residual or old20-entry baseline. Cache validation time not separately instrumented. Local script syntax/temp-directory errors corrected before publication, no Git saving failure.",
+    "old20_entry_comparison_baseline": null,
+    "population_yield_claim": false
+  },
+  "preserved": "Old specialist/proof/selection queue, Dec2/Nov28/Nov23 source corrections, Dec8 diagnostic correction, Nov7/8/9 full-record reconciliation. No approved live Library master/schema references; original identities unchanged.",
+  "scope_stop": "Available shared primary definitions received bounded screens; other attempted sources/conventions retained pending rather than extending into deep per-entry investigation. Approx100 is a pilot target, not completion quota. No frame expansion, public release, submission, messages, fitting edits or schedule changes."
+}
