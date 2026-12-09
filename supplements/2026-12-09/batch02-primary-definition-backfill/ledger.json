@@ -1,0 +1,479 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-09",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A002560",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002560",
+        "sequence_identity": "Number of polygonal graphs.",
+        "mathematical_class": "Historical polygonal/circulant graph multiplier classes",
+        "actual_offset": "4,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            1,
+            4,
+            2,
+            7,
+            5,
+            15,
+            6
+          ],
+          "scope": "Sainte-Lague1926 sections7,28,31-33: polygonal normal graphs are connected circulant graphs with no loops,multiedges,degree2 passage vertices,bridges or articulations. Section31 explicitly restricts enumeration to regular multiplier correspondences, not all possible graph isomorphisms; section33 table matches all27 actual n4..30 terms. Source title/date/page in pinned export is misleading: recovered monograph1926 pp17-21, not1923 p41. A cycle has forbidden passage vertices; do not subtract the complete graph instead. Multiplier-orbit Burnside sums are integer-count mechanisms, not analytic continuation in changing modulus n. No full-index formula found in bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Sainte-Lague1926 sections7,28,31-33: polygonal normal graphs are connected circulant graphs with no loops,multiedges,degree2 passage vertices,bridges or articulations. Section31 explicitly restricts enumeration to regular multiplier correspondences, not all possible graph isomorphisms; section33 table matches all27 actual n4..30 terms. Source title/date/page in pinned export is misleading: recovered monograph1926 pp17-21, not1923 p41. A cycle has forbidden passage vertices; do not subtract the complete graph instead. Multiplier-orbit Burnside sums are integer-count mechanisms, not analytic continuation in changing modulus n. No full-index formula found in bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 27,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Sainte-Lague1926 sections7,28,31-33: polygonal normal graphs are connected circulant graphs with no loops,multiedges,degree2 passage vertices,bridges or articulations. Section31 explicitly restricts enumeration to regular multiplier correspondences, not all possible graph isomorphisms; section33 table matches all27 actual n4..30 terms. Source title/date/page in pinned export is misleading: recovered monograph1926 pp17-21, not1923 p41. A cycle has forbidden passage vertices; do not subtract the complete graph instead. Multiplier-orbit Burnside sums are integer-count mechanisms, not analytic continuation in changing modulus n. No full-index formula found in bounded screen.",
+        "next_test": "Derive exact multiplier-orbit count with connected/normal restrictions; compare irregular-isomorphism quotient before any coefficient-index kernel.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002560.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "403958f68327b0d0b06a1b0a60f39d47e801a1c72df12e718bd61aa08caa0c64"
+        },
+        "source_references": [
+          "N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "M. A. Sainte-Laguë, <a href=\"https://eudml.org/doc/192551\">Les Réseaux (ou Graphes)</a>, Mémorial des Sciences Mathématiques, Fasc. 18, Gauthier-Villars, Paris, 1923, 64 pages. See p. 41.",
+          "M. A. Sainte-Laguë, <a href=\"/A002560/a002560.pdf\">Les Réseaux (ou Graphes)</a>, Mémorial des Sciences Mathématiques, Fasc. 18, Gauthier-Villars, Paris, 1923, 64 pages. See p. 41. [Incomplete annotated scan of title page and pages 18-51]"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Sainte-Lague1926 secs7,28,31-33",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003119",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003119",
+        "sequence_identity": "High-temperature series for spin-1/2 Ising magnetic susceptibility on diamond structure.",
+        "mathematical_class": "High-temperature Ising susceptibility coefficients on diamond lattice",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            4,
+            12,
+            36,
+            108,
+            324,
+            948,
+            2772
+          ],
+          "scope": "Domb1974 p381 TableII diamond column gives coefficients of the dimensionless spin-half zero-field susceptibility in the high-temperature variable v=tanh(K), normalized to constant1. Equivalently sum of two-point correlations for spins normalized to plus/minus1 with coupling K in that convention. Actual offset0 includes a0=1; all22 positive-degree table entries match. The full physical susceptibility carries its temperature/spin scale separately. High-temperature graph expansion supplies a formal coefficient identity; continuation of susceptibility in v is not continuation of Taylor coefficient index. No justified all-index spectral/Mellin coefficient kernel found in bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Domb1974 p381 TableII diamond column gives coefficients of the dimensionless spin-half zero-field susceptibility in the high-temperature variable v=tanh(K), normalized to constant1. Equivalently sum of two-point correlations for spins normalized to plus/minus1 with coupling K in that convention. Actual offset0 includes a0=1; all22 positive-degree table entries match. The full physical susceptibility carries its temperature/spin scale separately. High-temperature graph expansion supplies a formal coefficient identity; continuation of susceptibility in v is not continuation of Taylor coefficient index. No justified all-index spectral/Mellin coefficient kernel found in bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 23,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Domb1974 p381 TableII diamond column gives coefficients of the dimensionless spin-half zero-field susceptibility in the high-temperature variable v=tanh(K), normalized to constant1. Equivalently sum of two-point correlations for spins normalized to plus/minus1 with coupling K in that convention. Actual offset0 includes a0=1; all22 positive-degree table entries match. The full physical susceptibility carries its temperature/spin scale separately. High-temperature graph expansion supplies a formal coefficient identity; continuation of susceptibility in v is not continuation of Taylor coefficient index. No justified all-index spectral/Mellin coefficient kernel found in bounded screen.",
+        "next_test": "Recover a proven coefficient-index kernel from a lattice correlation representation, preserving a0=1 and v normalization.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003119.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "dbacf02f0035f0d9d66f1540af2e2ae2e6e600a940bbbd57ffc8cb014fc789f3"
+        },
+        "source_references": [
+          "C. Domb, Ising model, in Phase Transitions and Critical Phenomena, vol. 3, ed. C. Domb and M. S. Green, Academic Press, 1974; p. 381.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Domb, <a href=\"/A007239/a007239.pdf\">Ising model</a>, Phase Transitions and Critical Phenomena 3 (1974), 257, 380-381, 384-387, 390-391, 412-423. (Annotated scanned copy)",
+          "J. W. Essam and M. F. Sykes, <a href=\"https://doi.org/10.1016/S0031-8914(63)80297-9\">The crystal statistics of the diamond lattice</a>, Physica, 29 (1963), 378-388.",
+          "D. S. Gaunt and M. F. Sykes, <a href=\"https://iopscience.iop.org/article/10.1088/0305-4470/6/10/010\">Estimation of Critical Indices for the Three-Dimensional Ising Model</a>, J. Phys. A 6 (1973), 1517-1526.",
+          "Peter Young, <a href=\"https://web.archive.org/web/20150912072903/http://www.apyoung.com/~peter/219/series.dat\">Coefficients in the series expansions</a>."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Domb1974 p381 TableII; cached source checksum revalidated",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006719",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006719",
+        "sequence_identity": "a(n) = A000905(n) + 1.",
+        "mathematical_class": "Shifted Hamilton numbers / extended Hilbert functions",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            3,
+            4,
+            6,
+            12,
+            48,
+            924,
+            409620,
+            83763206256
+          ],
+          "scope": "Ananyan-Hochster2020 sec4 Eq4.1 defines ell0=3 and ell_(r+1)=1+sum_(j=0..r)(-1)^j binomial(ell_(r-j),j+2). Actual a(n)=ell_(n-1), n>=1, equivalently H_n+1, so source ell index is shifted by1. Initial11 values agree exactly. Double-exponential recursive growth is documented, not itself an obstruction to general analytic continuation. Recurrence has growing summation length and recursively generated upper arguments; standard fixed rational spectrum and Gamma substitutions do not directly extend it. No full-index continuation found in bounded recurrence/transform screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Ananyan-Hochster2020 sec4 Eq4.1 defines ell0=3 and ell_(r+1)=1+sum_(j=0..r)(-1)^j binomial(ell_(r-j),j+2). Actual a(n)=ell_(n-1), n>=1, equivalently H_n+1, so source ell index is shifted by1. Initial11 values agree exactly. Double-exponential recursive growth is documented, not itself an obstruction to general analytic continuation. Recurrence has growing summation length and recursively generated upper arguments; standard fixed rational spectrum and Gamma substitutions do not directly extend it. No full-index continuation found in bounded recurrence/transform screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 11,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Ananyan-Hochster2020 sec4 Eq4.1 defines ell0=3 and ell_(r+1)=1+sum_(j=0..r)(-1)^j binomial(ell_(r-j),j+2). Actual a(n)=ell_(n-1), n>=1, equivalently H_n+1, so source ell index is shifted by1. Initial11 values agree exactly. Double-exponential recursive growth is documented, not itself an obstruction to general analytic continuation. Recurrence has growing summation length and recursively generated upper arguments; standard fixed rational spectrum and Gamma substitutions do not directly extend it. No full-index continuation found in bounded recurrence/transform screen.",
+        "next_test": "Test a justified analytic iteration or functional equation with exact integer normalization; no arbitrary interpolation or numerical limit promoted.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006719.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "9804384c6c8f42abf874d573aaef2c5d566258ba78c73cd9ca0703ce250534dd"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "J. J. Sylvester, Collected Mathematical Papers, Vols. 1-4, Cambridge Univ. Press, 1904-1912, Vol. 4, p. 551.",
+          "J. J. Sylvester, The collected mathematical papers of James Joseph Sylvester, <a href=\"http://www.hti.umich.edu/cgi/t/text/text-idx?sid=b88432273f115fb346725f1a42422e19;c=umhistmath;idno=AAS8085.0002.001\">vol. 2</a>, <a href=\"http://www.hti.umich.edu/cgi/t/text/text-idx?sid=b88432273f115fb346725f1a42422e19;c=umhistmath;idno=AAS8085.0003.001\">vol. 3</a>, <a href=\"http://www.hti.umich.edu/cgi/t/text/text-idx?sid=b88432273f115fb346725f1a42422e19;c=umhistmath;idno=AAS8085.0004.001\">vol. 4</a>."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "arXiv2003.00589 section4 Eq4.1 and table",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007475",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007475",
+        "sequence_identity": "a(n) is the smallest positive number such that the sum of A001032(n) consecutive squares starting with a(n)^2 is a square.",
+        "mathematical_class": "Ordinal minimum solutions of generalized Pell equations",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            3,
+            18,
+            7,
+            1,
+            25,
+            7,
+            539
+          ],
+          "scope": "Pinned dependency A001032 is the increasing list of positive lengths m for which S(m,a)=m*a^2+m*(m-1)*a+m*(m-1)*(2*m-1)/6 is a square for positive integer a. This record selects the least such a for m=A001032(n). Thus n is the ordinal of admissible lengths, not length m or Pell-solution index. Actual offset1 gives a1=1,a2=3,a3=18. Algebraic sum-of-squares identity holds all integer m,a; it does not give an analytic continuation of the minimum/ordinal sequence. Small substitutions only test square membership, not global minimality or completeness. No full-index continuation found in bounded Pell/transform screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Pinned dependency A001032 is the increasing list of positive lengths m for which S(m,a)=m*a^2+m*(m-1)*a+m*(m-1)*(2*m-1)/6 is a square for positive integer a. This record selects the least such a for m=A001032(n). Thus n is the ordinal of admissible lengths, not length m or Pell-solution index. Actual offset1 gives a1=1,a2=3,a3=18. Algebraic sum-of-squares identity holds all integer m,a; it does not give an analytic continuation of the minimum/ordinal sequence. Small substitutions only test square membership, not global minimality or completeness. No full-index continuation found in bounded Pell/transform screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 12,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Pinned dependency A001032 is the increasing list of positive lengths m for which S(m,a)=m*a^2+m*(m-1)*a+m*(m-1)*(2*m-1)/6 is a square for positive integer a. This record selects the least such a for m=A001032(n). Thus n is the ordinal of admissible lengths, not length m or Pell-solution index. Actual offset1 gives a1=1,a2=3,a3=18. Algebraic sum-of-squares identity holds all integer m,a; it does not give an analytic continuation of the minimum/ordinal sequence. Small substitutions only test square membership, not global minimality or completeness. No full-index continuation found in bounded Pell/transform screen.",
+        "next_test": "Recover exact Pell minimal-solution selection and admissible-length ordering; distinguish complex m from ordinal n.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007475.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "06441b8e0ddfdd4774c3c99a3b0432e713201d0661f58283cea27d5adf72f398"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Christopher E. Thompson, <a href=\"/A007475/b007475.txt\">Table of n, a(n) for n = 1..10438</a>",
+          "Laurent Beeckmans, <a href=\"https://www.jstor.org/stable/2974904\">Squares Expressible as Sum of Consecutive Squares</a>, Am. Math. Monthly, Volume 101, Number 5, pp. 437-442, May 1994.",
+          "<a href=\"/index/Su#ssq\">Index entries for sequences related to sums of squares</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Full pinned A001032 dependency and defining A007475 example",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007888",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007888",
+        "sequence_identity": "Euler characteristic of mapping class group Gamma_n.",
+        "mathematical_class": "Ordinary Euler characteristics of unpunctured mapping class groups",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            3,
+            2,
+            3,
+            4,
+            1,
+            -6
+          ],
+          "scope": "Harer-Zagier1986 section6 defines ordinary rational-cohomology Euler characteristic e(Gamma_g), distinct from the rational orbifold/Wall characteristic chi(Gamma_g). Ordinary unpunctured genus g values in tablep484 match actual n1..15. Theorem5 and5-prime add torsion-centralizer contributions; replacing with B_(2g)/(2g*(2g-2)) computes only an orbifold term and misses the integer sequence. Changing genus in the finite divisor/ramification sums requires justification; no coefficient-index/genus continuation found in bounded Bernoulli/zeta/finite-sum screen. Actualoffset1 and small genera retained."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Harer-Zagier1986 section6 defines ordinary rational-cohomology Euler characteristic e(Gamma_g), distinct from the rational orbifold/Wall characteristic chi(Gamma_g). Ordinary unpunctured genus g values in tablep484 match actual n1..15. Theorem5 and5-prime add torsion-centralizer contributions; replacing with B_(2g)/(2g*(2g-2)) computes only an orbifold term and misses the integer sequence. Changing genus in the finite divisor/ramification sums requires justification; no coefficient-index/genus continuation found in bounded Bernoulli/zeta/finite-sum screen. Actualoffset1 and small genera retained.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 15,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Harer-Zagier1986 section6 defines ordinary rational-cohomology Euler characteristic e(Gamma_g), distinct from the rational orbifold/Wall characteristic chi(Gamma_g). Ordinary unpunctured genus g values in tablep484 match actual n1..15. Theorem5 and5-prime add torsion-centralizer contributions; replacing with B_(2g)/(2g*(2g-2)) computes only an orbifold term and misses the integer sequence. Changing genus in the finite divisor/ramification sums requires justification; no coefficient-index/genus continuation found in bounded Bernoulli/zeta/finite-sum screen. Actualoffset1 and small genera retained.",
+        "next_test": "Analyze torsion correction sums as a genus-dependent arithmetic family; prove a common-domain index prescription including g1 before evaluating Fi.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007888.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "fe9dcb2075b0ee25beee12b5685a7c0384f40255a6fc5bccd5cd1ca7f6cbceb5"
+        },
+        "source_references": [
+          "Harer, J., The cohomology of the moduli space of curves, Lecture Notes in Math., Vol. 1337, Springer-Verlag, NY, pp. 138-221",
+          "Sean A. Irvine, <a href=\"/A007888/b007888.txt\">Table of n, a(n) for n = 1..37</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Harer-Zagier1986 section6, Theorems5/5prime and p484 table",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008997",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008997",
+        "sequence_identity": "Orchard problem with 5 trees in a row.",
+        "mathematical_class": "Geometric extremal exact-five-point line arrangements",
+        "actual_offset": "1,9",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "scope": "Interpret as maximum number of distinct straight lines containing exactly5 of n distinct plane points; not counts of arrangements and not abstract hypergraph packing numbers. Burr-Grunbaum-Sloane1974 introduction defines exact-three lines, and Friedman author table generalizes row length k; k5 initial values agree with pinned list. Bounds and constructions in the primary sources are not a proof of all later OEIS optimality claims. Actual offset1 includes0 for n1..4 and1 atn5. No all-index polynomial, rational spectrum or justified integral kernel found in bounded extremal/transform screen; polynomial bounds do not identify the sequence."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Interpret as maximum number of distinct straight lines containing exactly5 of n distinct plane points; not counts of arrangements and not abstract hypergraph packing numbers. Burr-Grunbaum-Sloane1974 introduction defines exact-three lines, and Friedman author table generalizes row length k; k5 initial values agree with pinned list. Bounds and constructions in the primary sources are not a proof of all later OEIS optimality claims. Actual offset1 includes0 for n1..4 and1 atn5. No all-index polynomial, rational spectrum or justified integral kernel found in bounded extremal/transform screen; polynomial bounds do not identify the sequence.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 14,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Interpret as maximum number of distinct straight lines containing exactly5 of n distinct plane points; not counts of arrangements and not abstract hypergraph packing numbers. Burr-Grunbaum-Sloane1974 introduction defines exact-three lines, and Friedman author table generalizes row length k; k5 initial values agree with pinned list. Bounds and constructions in the primary sources are not a proof of all later OEIS optimality claims. Actual offset1 includes0 for n1..4 and1 atn5. No all-index polynomial, rational spectrum or justified integral kernel found in bounded extremal/transform screen; polynomial bounds do not identify the sequence.",
+        "next_test": "Locate exact-five-row convention and primary optimum certificates for later entries; test a structural extremal characterization rather than extrapolating bounds.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008997.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "991bba191088581707d7fdbbfd83ed1bf503e39f62d8cf1311b714cc0ee7a65f"
+        },
+        "source_references": [
+          "S. A. Burr, B. Grünbaum and N. J. A. Sloane, The Orchard Problem, Geometriae Dedicata, 2 (1974), 397-424.",
+          "M. Gardner, Time Travel and Other Mathematical Bewilderments. Freeman, NY, 1988, Chap. 22.",
+          "P. Berloquin, <a href=\"/A008997/a008997.jpg\">a(21) >= 12</a> (from an article in Jeux & Stratégies from 1983 - see Fig. 13)",
+          "Thomas Bloom, <a href=\"https://www.erdosproblems.com/669\">Problem 669</a>, Erdős Problems.",
+          "Stefan A. Burr, Branko Grünbaum and N. J. A. Sloane, <a href=\"http://neilsloane.com/doc/ORCHARD/orchard.html\">The Orchard Problem</a>, Geometriae Dedicata, 2 (1974), 397-424.",
+          "Zhao Hui Du, <a href=\"https://bbs.emath.ac.cn/thread-50370-1-1.html\">Orchard planting problem 5 trees per row</a> (in Chinese).",
+          "Erdős problems database contributors, <a href=\"https://github.com/teorth/erdosproblems/blob/main/README.md#table\">Erdős problem database</a>, see no. 669.",
+          "Erich Friedman, <a href=\"https://erich-friedman.github.io/packing/trees/\">Table of values and bounds for up to 21 trees</a>",
+          "Eric Weisstein's World of Mathematics, <a href=\"https://mathworld.wolfram.com/Orchard-PlantingProblem.html\">Orchard-Planting Problem</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Burr-Grunbaum-Sloane1974 intro p397; Friedman Tree Planting Problems k5 table",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 6,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 6,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 102,
+    "literature_selection_audits_outstanding": 6,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}

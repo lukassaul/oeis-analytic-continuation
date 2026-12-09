@@ -1,0 +1,44 @@
+{
+  "2560": {
+    "mathematical_class": "Historical polygonal/circulant graph multiplier classes",
+    "note": "Sainte-Lague1926 sections7,28,31-33: polygonal normal graphs are connected circulant graphs with no loops,multiedges,degree2 passage vertices,bridges or articulations. Section31 explicitly restricts enumeration to regular multiplier correspondences, not all possible graph isomorphisms; section33 table matches all27 actual n4..30 terms. Source title/date/page in pinned export is misleading: recovered monograph1926 pp17-21, not1923 p41. A cycle has forbidden passage vertices; do not subtract the complete graph instead. Multiplier-orbit Burnside sums are integer-count mechanisms, not analytic continuation in changing modulus n. No full-index formula found in bounded screen.",
+    "primary": "Sainte-Lague1926 secs7,28,31-33",
+    "next_test": "Derive exact multiplier-orbit count with connected/normal restrictions; compare irregular-isomorphism quotient before any coefficient-index kernel.",
+    "candidate": null
+  },
+  "6719": {
+    "mathematical_class": "Shifted Hamilton numbers / extended Hilbert functions",
+    "note": "Ananyan-Hochster2020 sec4 Eq4.1 defines ell0=3 and ell_(r+1)=1+sum_(j=0..r)(-1)^j binomial(ell_(r-j),j+2). Actual a(n)=ell_(n-1), n>=1, equivalently H_n+1, so source ell index is shifted by1. Initial11 values agree exactly. Double-exponential recursive growth is documented, not itself an obstruction to general analytic continuation. Recurrence has growing summation length and recursively generated upper arguments; standard fixed rational spectrum and Gamma substitutions do not directly extend it. No full-index continuation found in bounded recurrence/transform screen.",
+    "primary": "arXiv2003.00589 section4 Eq4.1 and table",
+    "next_test": "Test a justified analytic iteration or functional equation with exact integer normalization; no arbitrary interpolation or numerical limit promoted.",
+    "candidate": null
+  },
+  "7475": {
+    "mathematical_class": "Ordinal minimum solutions of generalized Pell equations",
+    "note": "Pinned dependency A001032 is the increasing list of positive lengths m for which S(m,a)=m*a^2+m*(m-1)*a+m*(m-1)*(2*m-1)/6 is a square for positive integer a. This record selects the least such a for m=A001032(n). Thus n is the ordinal of admissible lengths, not length m or Pell-solution index. Actual offset1 gives a1=1,a2=3,a3=18. Algebraic sum-of-squares identity holds all integer m,a; it does not give an analytic continuation of the minimum/ordinal sequence. Small substitutions only test square membership, not global minimality or completeness. No full-index continuation found in bounded Pell/transform screen.",
+    "primary": "Full pinned A001032 dependency and defining A007475 example",
+    "next_test": "Recover exact Pell minimal-solution selection and admissible-length ordering; distinguish complex m from ordinal n.",
+    "candidate": null
+  },
+  "3119": {
+    "mathematical_class": "High-temperature Ising susceptibility coefficients on diamond lattice",
+    "note": "Domb1974 p381 TableII diamond column gives coefficients of the dimensionless spin-half zero-field susceptibility in the high-temperature variable v=tanh(K), normalized to constant1. Equivalently sum of two-point correlations for spins normalized to plus/minus1 with coupling K in that convention. Actual offset0 includes a0=1; all22 positive-degree table entries match. The full physical susceptibility carries its temperature/spin scale separately. High-temperature graph expansion supplies a formal coefficient identity; continuation of susceptibility in v is not continuation of Taylor coefficient index. No justified all-index spectral/Mellin coefficient kernel found in bounded screen.",
+    "primary": "Domb1974 p381 TableII; cached source checksum revalidated",
+    "next_test": "Recover a proven coefficient-index kernel from a lattice correlation representation, preserving a0=1 and v normalization.",
+    "candidate": null
+  },
+  "7888": {
+    "mathematical_class": "Ordinary Euler characteristics of unpunctured mapping class groups",
+    "note": "Harer-Zagier1986 section6 defines ordinary rational-cohomology Euler characteristic e(Gamma_g), distinct from the rational orbifold/Wall characteristic chi(Gamma_g). Ordinary unpunctured genus g values in tablep484 match actual n1..15. Theorem5 and5-prime add torsion-centralizer contributions; replacing with B_(2g)/(2g*(2g-2)) computes only an orbifold term and misses the integer sequence. Changing genus in the finite divisor/ramification sums requires justification; no coefficient-index/genus continuation found in bounded Bernoulli/zeta/finite-sum screen. Actualoffset1 and small genera retained.",
+    "primary": "Harer-Zagier1986 section6, Theorems5/5prime and p484 table",
+    "candidate": null,
+    "next_test": "Analyze torsion correction sums as a genus-dependent arithmetic family; prove a common-domain index prescription including g1 before evaluating Fi."
+  },
+  "8997": {
+    "mathematical_class": "Geometric extremal exact-five-point line arrangements",
+    "note": "Interpret as maximum number of distinct straight lines containing exactly5 of n distinct plane points; not counts of arrangements and not abstract hypergraph packing numbers. Burr-Grunbaum-Sloane1974 introduction defines exact-three lines, and Friedman author table generalizes row length k; k5 initial values agree with pinned list. Bounds and constructions in the primary sources are not a proof of all later OEIS optimality claims. Actual offset1 includes0 for n1..4 and1 atn5. No all-index polynomial, rational spectrum or justified integral kernel found in bounded extremal/transform screen; polynomial bounds do not identify the sequence.",
+    "primary": "Burr-Grunbaum-Sloane1974 intro p397; Friedman Tree Planting Problems k5 table",
+    "candidate": null,
+    "next_test": "Locate exact-five-row convention and primary optimum certificates for later entries; test a structural extremal characterization rather than extrapolating bounds."
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "scope": "Full6 pinned entries; selected primary definitions/table scopes below; no full literature/selection or optimum/minimality certification.",
+  "notes": {
+    "2560": {
+      "mathematical_class": "Historical polygonal/circulant graph multiplier classes",
+      "note": "Sainte-Lague1926 sections7,28,31-33: polygonal normal graphs are connected circulant graphs with no loops,multiedges,degree2 passage vertices,bridges or articulations. Section31 explicitly restricts enumeration to regular multiplier correspondences, not all possible graph isomorphisms; section33 table matches all27 actual n4..30 terms. Source title/date/page in pinned export is misleading: recovered monograph1926 pp17-21, not1923 p41. A cycle has forbidden passage vertices; do not subtract the complete graph instead. Multiplier-orbit Burnside sums are integer-count mechanisms, not analytic continuation in changing modulus n. No full-index formula found in bounded screen.",
+      "primary": "Sainte-Lague1926 secs7,28,31-33",
+      "next_test": "Derive exact multiplier-orbit count with connected/normal restrictions; compare irregular-isomorphism quotient before any coefficient-index kernel.",
+      "candidate": null
+    },
+    "6719": {
+      "mathematical_class": "Shifted Hamilton numbers / extended Hilbert functions",
+      "note": "Ananyan-Hochster2020 sec4 Eq4.1 defines ell0=3 and ell_(r+1)=1+sum_(j=0..r)(-1)^j binomial(ell_(r-j),j+2). Actual a(n)=ell_(n-1), n>=1, equivalently H_n+1, so source ell index is shifted by1. Initial11 values agree exactly. Double-exponential recursive growth is documented, not itself an obstruction to general analytic continuation. Recurrence has growing summation length and recursively generated upper arguments; standard fixed rational spectrum and Gamma substitutions do not directly extend it. No full-index continuation found in bounded recurrence/transform screen.",
+      "primary": "arXiv2003.00589 section4 Eq4.1 and table",
+      "next_test": "Test a justified analytic iteration or functional equation with exact integer normalization; no arbitrary interpolation or numerical limit promoted.",
+      "candidate": null
+    },
+    "7475": {
+      "mathematical_class": "Ordinal minimum solutions of generalized Pell equations",
+      "note": "Pinned dependency A001032 is the increasing list of positive lengths m for which S(m,a)=m*a^2+m*(m-1)*a+m*(m-1)*(2*m-1)/6 is a square for positive integer a. This record selects the least such a for m=A001032(n). Thus n is the ordinal of admissible lengths, not length m or Pell-solution index. Actual offset1 gives a1=1,a2=3,a3=18. Algebraic sum-of-squares identity holds all integer m,a; it does not give an analytic continuation of the minimum/ordinal sequence. Small substitutions only test square membership, not global minimality or completeness. No full-index continuation found in bounded Pell/transform screen.",
+      "primary": "Full pinned A001032 dependency and defining A007475 example",
+      "next_test": "Recover exact Pell minimal-solution selection and admissible-length ordering; distinguish complex m from ordinal n.",
+      "candidate": null
+    },
+    "3119": {
+      "mathematical_class": "High-temperature Ising susceptibility coefficients on diamond lattice",
+      "note": "Domb1974 p381 TableII diamond column gives coefficients of the dimensionless spin-half zero-field susceptibility in the high-temperature variable v=tanh(K), normalized to constant1. Equivalently sum of two-point correlations for spins normalized to plus/minus1 with coupling K in that convention. Actual offset0 includes a0=1; all22 positive-degree table entries match. The full physical susceptibility carries its temperature/spin scale separately. High-temperature graph expansion supplies a formal coefficient identity; continuation of susceptibility in v is not continuation of Taylor coefficient index. No justified all-index spectral/Mellin coefficient kernel found in bounded screen.",
+      "primary": "Domb1974 p381 TableII; cached source checksum revalidated",
+      "next_test": "Recover a proven coefficient-index kernel from a lattice correlation representation, preserving a0=1 and v normalization.",
+      "candidate": null
+    },
+    "7888": {
+      "mathematical_class": "Ordinary Euler characteristics of unpunctured mapping class groups",
+      "note": "Harer-Zagier1986 section6 defines ordinary rational-cohomology Euler characteristic e(Gamma_g), distinct from the rational orbifold/Wall characteristic chi(Gamma_g). Ordinary unpunctured genus g values in tablep484 match actual n1..15. Theorem5 and5-prime add torsion-centralizer contributions; replacing with B_(2g)/(2g*(2g-2)) computes only an orbifold term and misses the integer sequence. Changing genus in the finite divisor/ramification sums requires justification; no coefficient-index/genus continuation found in bounded Bernoulli/zeta/finite-sum screen. Actualoffset1 and small genera retained.",
+      "primary": "Harer-Zagier1986 section6, Theorems5/5prime and p484 table",
+      "candidate": null,
+      "next_test": "Analyze torsion correction sums as a genus-dependent arithmetic family; prove a common-domain index prescription including g1 before evaluating Fi."
+    },
+    "8997": {
+      "mathematical_class": "Geometric extremal exact-five-point line arrangements",
+      "note": "Interpret as maximum number of distinct straight lines containing exactly5 of n distinct plane points; not counts of arrangements and not abstract hypergraph packing numbers. Burr-Grunbaum-Sloane1974 introduction defines exact-three lines, and Friedman author table generalizes row length k; k5 initial values agree with pinned list. Bounds and constructions in the primary sources are not a proof of all later OEIS optimality claims. Actual offset1 includes0 for n1..4 and1 atn5. No all-index polynomial, rational spectrum or justified integral kernel found in bounded extremal/transform screen; polynomial bounds do not identify the sequence.",
+      "primary": "Burr-Grunbaum-Sloane1974 intro p397; Friedman Tree Planting Problems k5 table",
+      "candidate": null,
+      "next_test": "Locate exact-five-row convention and primary optimum certificates for later entries; test a structural extremal characterization rather than extrapolating bounds."
+    }
+  },
+  "sources": [
+    {
+      "entries": [
+        {
+          "name": "sainte",
+          "url": "https://www.numdam.org/item/MSM_1926__18__1_0.pdf",
+          "bytes": 4199347,
+          "sha256": "bc34309a54d9c38efae4ce427b542f4f3a7cc03a45effcf39aa717a25c7e768a",
+          "seconds": 5.55299248,
+          "format": "PDF"
+        },
+        {
+          "name": "shanksthesis",
+          "url": "https://www.ams.org/pspum/024/0330013/pspum024-0330013.pdf",
+          "error": "HTTP Error 403: Forbidden",
+          "seconds": 3.641757374000008
+        },
+        {
+          "name": "walsh",
+          "url": "https://www.sciencedirect.com/science/article/pii/0095895672900494/pdf",
+          "error": "HTTP Error 403: Forbidden",
+          "seconds": 3.4872223170000325
+        },
+        {
+          "name": "kubo",
+          "url": "https://math.stanford.edu/~vakil/files/conway.pdf",
+          "error": "HTTP Error 404: Not Found",
+          "seconds": 4.614169595999954
+        },
+        {
+          "name": "knuth",
+          "url": "https://www-cs-faculty.stanford.edu/~knuth/papers/solidpartitions.pdf",
+          "error": "HTTP Error 404: Not Found",
+          "seconds": 3.841895318000013
+        },
+        {
+          "name": "steinhaus",
+          "url": "https://www.sciencedirect.com/science/article/pii/0012365X93E0211L/pdf",
+          "error": "HTTP Error 403: Forbidden",
+          "seconds": 3.176938449999966
+        },
+        {
+          "name": "costas",
+          "url": "https://coding.yonsei.ac.kr/publications/international_journal/pdf/inter_jour_16.pdf",
+          "error": "HTTP Error 404: Not Found",
+          "seconds": 3.757980672999963
+        },
+        {
+          "name": "cutting",
+          "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/33655/0000164.pdf",
+          "error": "HTTP Error 403: Forbidden",
+          "seconds": 3.277860110000006
+        }
+      ],
+      "wall_seconds": 8.835870548999992
+    },
+    {
+      "entries": [
+        {
+          "name": "A000905.seq",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A000/A000905.seq",
+          "bytes": 4592,
+          "sha256": "33b4e21090db2e2286d5ab17dc8fedb8a06c91d9e3984123c35e6809d1d4dccd",
+          "seconds": 3.669084530999953,
+          "format": "text"
+        },
+        {
+          "name": "A001032.seq",
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A001/A001032.seq",
+          "bytes": 7585,
+          "sha256": "2545c54b1a4d9ddee039cc8d95e3287667cc62ccce4916d49d5cc47d653971e2",
+          "seconds": 3.7054291449999823,
+          "format": "text"
+        },
+        {
+          "name": "hamilton",
+          "url": "https://arxiv.org/pdf/2003.00589",
+          "bytes": 243161,
+          "sha256": "29fb3f480ea13bfaf7c03d0b1ed4042c4a59bdaca2b75325eaf7fcbb5c6caa8d",
+          "seconds": 3.638006569999959,
+          "format": "PDF"
+        },
+        {
+          "name": "orchard",
+          "url": "https://neilsloane.com/doc/ORCHARD/orchard.html",
+          "bytes": 2331,
+          "sha256": "3485f2f41c48ea1a2f9290954854bf82a658d5373e0593302a8197f860501138",
+          "seconds": 3.509493329999998,
+          "format": "text"
+        },
+        {
+          "name": "steinhaus2",
+          "url": "https://www.cs.uic.edu/~dasgupta/resume/publ/papers/send_bipartite.pdf",
+          "error": "HTTP Error 404: Not Found",
+          "seconds": 4.22683149400001
+        }
+      ],
+      "wall_seconds": 7.743367789999979
+    },
+    {
+      "entries": [
+        {
+          "name": "orchard397",
+          "url": "https://neilsloane.com/doc/ORCHARD/hp_scanDS_63519353959.jpg",
+          "sha256": "271a09c5f655d5293dcf93d880969a61e30339fd5bda5dbb86317468450bdd0b",
+          "bytes": 1272098,
+          "seconds": 4.0220485779999535
+        },
+        {
+          "name": "orchard398",
+          "url": "https://neilsloane.com/doc/ORCHARD/scan_63519388_1.jpg",
+          "sha256": "4d8f0a592da8d9b282775da5b2571a7909f0f4f403355077a870ba31d6fd710d",
+          "bytes": 199150,
+          "seconds": 4.232437922000031
+        }
+      ],
+      "wall_seconds": 4.2375557619999995
+    },
+    {
+      "entries": [
+        {
+          "name": "harer",
+          "url": "https://people.mpim-bonn.mpg.de/zagier/files/doi/10.1007/BF01390325/fulltext.pdf",
+          "bytes": 1155878,
+          "sha256": "6a92d04deb689272c48ba844a41cf36a2661087c65e5b369de444f6db9bd876b",
+          "seconds": 5.419575710000004,
+          "format": "PDF"
+        },
+        {
+          "name": "orchard421",
+          "url": "https://neilsloane.com/doc/ORCHARD/scan_635201518_1.jpg",
+          "bytes": 323072,
+          "sha256": "e5e29559cfa0d4989fbb91633c036579b389d221d10b88d199e42abdb6603f64",
+          "seconds": 3.918668012000012,
+          "format": "text"
+        },
+        {
+          "name": "orchard422",
+          "url": "https://neilsloane.com/doc/ORCHARD/scan_635202623_1.jpg",
+          "bytes": 342866,
+          "sha256": "182938b2893865b1bcf91a9b260ed744e58eb2f484d5bb24615e815c8c9ce2dd",
+          "seconds": 3.9213516319999826,
+          "format": "text"
+        }
+      ],
+      "wall_seconds": 5.42542697500005
+    }
+  ],
+  "cached_source": {
+    "source": "https://oeis.org/A007239/a007239.pdf",
+    "sha256": "f23384df45656e2e736f5b7c72b269c21371dec7076d4d70bd606f7659431c4c",
+    "cache_validation": "Matched pinned prior retrieval manifest SHA256; p381 TableII diamond inspected visually in current run."
+  },
+  "web_primary_table": {
+    "url": "https://erich-friedman.github.io/packing/trees/",
+    "scope": "k5 row initial14 matches, later bounds not certificates of optimality."
+  }
+}
