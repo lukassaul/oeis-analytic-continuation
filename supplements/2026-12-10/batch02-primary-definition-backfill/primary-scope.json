@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "url": "https://abcdocz.com/doc/1605070/metropolis--stein-and-stein--j.comb.-math-a-15--1973",
+      "source": "MSS1973 section6(3), Eq6.2, TableIII",
+      "raw_sha256": null,
+      "access": "Web-readable primary mirror; direct request403",
+      "evidence": "MSS 1973 section 6(3), equation (6.2) and Table III identify this as the limiting zero-flat-top map T_lambda(x)=2*lambda*min(x,1-x), with 1/2<lambda<1. Count parameter solutions whose critical point 1/2 has least return period n under T_lambda; the period-2 solution and harmonics and their generated patterns have disappeared. This is not the complete U-sequence Table II and not the number of all periodic points of one fixed map. Actual offset 3, first 1; all 13 published Table III counts agree through n=15. Iteration-time or parameter-variable continuation does not continue these counts in n. The general word algorithm and harmonic deletion give structural clues but no analytic coefficient-index identity was established in this bounded screen."
+    },
+    {
+      "url": "https://physics.nist.gov/cuu/pdf/all.pdf",
+      "source": "NIST CODATA2022 extensive listing pp1-4",
+      "raw_sha256": null,
+      "access": "Web-readable primary PDF; direct403",
+      "values_and_uncertainties": {
+        "Bohr_radius_m": "5.29177210544(82)e-11",
+        "electron_mass_u": "5.485799090441(97)e-4",
+        "alpha": "7.2973525643(11)e-3",
+        "neutron_mass_u": "1.00866491606(40)",
+        "proton_mass_u": "1.0072764665789(83)",
+        "neutron_electron_ratio": "1838.68366200(74)",
+        "neutron_proton_ratio": "1.00137841946(40)"
+      },
+      "scope": "Units, offsets and finite prefixes; no inferred exact digits past uncertainty"
+    },
+    {
+      "url": "https://www.moi.math.bas.bg/moiuser/~ACCT2012/b30.pdf",
+      "sha256": "98294178d6c923dbdcac0012e2e6745e69e15d570d4758d5902139d74437bd5b",
+      "source": "Kapralov ACCT2012 pp173-174",
+      "evidence": "Tuscan-k rows are permutations; an ordered pair at each distance1..k occurs at most once. Standard form has natural-order top row and left column. k1 table n2..7:1,0,1,0,736,466144."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1312.1523",
+      "sha256": "ab83dc929bdc8487ff06d27d6c3ea56548cc1943e6176c9cc6e6793b9dac2880",
+      "source": "Averbuch et al section1",
+      "evidence": "Averbuch-Hollander Shabtai-Roditty arXiv1312.1523 section1 defines simple connected graphs, synchronous one-unit calls, one call per vertex per round and arbitrary parallel disjoint calls. Broadcast time is the maximum over all originators; minimize edges subject to time ceil(log2 n). Actual n=1 gives 0 edges, and n=2 gives 1. The two exported formulas cover sparse sizes 2^k and 2^k-2 only, not all n. Bounded-call B_2 tables from the 1991 source are a different invariant and were not substituted. No full-index continuation found in this bounded definition/partial-formula inspection."
+    },
+    {
+      "url": "https://arxiv.org/pdf/0805.1259",
+      "sha256": "3bbe344016502f6b4bd0c5996671edb29951699feb78492fa97acfe0e7905720",
+      "source": "James et al sections1-3,Eq7-8,p7",
+      "evidence": "James-Jensen-Guttmann arXiv0805.1259 sections1-3 distinguish concavity m by perimeter minus minimum bounding-rectangle perimeter=2m and use half-perimeter n. The algebraic C_2 expression in Eq7-8 supplies a structural route, but its literal printed plus sign gives coefficient -48 at x^2. Visual page7 confirms that sign. Replacing the rational term by its negative, while retaining the algebraic term, gives zero coefficients through n=7 and all 14 exported values at actual n=8..21, first6. This is an indexing diagnostic supporting identification with m=2, not proof of a corrected identity. Published factorization proof and sign normalization need audit; no full analytic continuation or F(i) claimed.",
+      "formula": "polygon-diagnostic.py"
+    },
+    {
+      "url": "https://coding.yonsei.ac.kr/publications/international_conference/pdf/inter_conf_2.pdf",
+      "sha256": "36398b940b49679ae26f03858f00b5f0dc850e927daa1a6b5d9de6d30ae7b335",
+      "saved_reference": "supplements/2026-12-09/batch01-primary-definition-backfill/retrieval.json",
+      "scope": "Fresh manifest read and local rawPDF hash match; p2 Florentine rows and distance condition; Vatican adds columns."
+    },
+    {
+      "url": "https://electronicsandbooks.com/edt/manual/Magazine/M/Mathematics%20of%20Computation/1960-2002/pdf/1970_v024_n112/2004628.pdf",
+      "raw_sha256": null,
+      "access": "Web-readable scan; direct503",
+      "evidence": "Knuth1970 c-prime column Table1 n0..28 reproduced in verify-next.py. Coordinatewise N^3 P-partitions, at most two planes; theorem/corollary counts topological-sequence numerator over partition product."
+    },
+    {
+      "url": "https://mail.ericmoorhouse.org/pub/planes27/",
+      "raw_sha256": null,
+      "scope": "Author classification list seven translation planes, separately five extra duals and Figueroa; no current classification completeness survey."
+    },
+    {
+      "url": "https://www.maths.tcd.ie/EMIS/journals/INTEGERS/papers/kg1/kg1.pdf",
+      "sha256": "7ab3e4d3814b4ec5e54a7bcae412485f5ddd69a5e0a6285c305eded0b2b799ca",
+      "scope": "Bersani2010 single-suit Mousetrap rules/section6/Table6, source counts in verify-next.py. Exactly-one column excludes cycles; actual n2 first1 retains fixed-cycle exception."
+    },
+    {
+      "url": "https://www.worldofnumbers.com/subsquar.htm",
+      "sha256": "b4bf5e66cfc2b7212749c765b24a4cf4c213eca6fd7b8e0544a9a9b66638f495",
+      "scope": "Asymmetric-family program and n9 root examples; no classification proof."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A399/A399450.seq",
+      "sha256": "4ee72c8c99225a5b4d0882dd5dae55f58d97349714fc576a9cc812d4dfe4ad39",
+      "scope": "Full pinned supporting export kept; no outside-frame screen."
+    },
+    {
+      "source_reference": "supplements/2026-12-06/java/A007573.java",
+      "git_blob_sha1": "37c3b0a459310a2bde8df0f76b8944bb32768632",
+      "sha256": "f8c16265ce3b185cfb268e7154239b23f0392f15639a1ffdb7aa1f045184a708",
+      "scope": "Full implementation inspected, mathematical identification and all-index convergence not assumed."
+    },
+    {
+      "source_reference": "supplements/2026-12-06/java/A007072.java",
+      "git_blob_sha1": "af9ae51428308e670568f2f37293e86d67e6636e",
+      "sha256": "516386038b6e885cec3cbd369a37a0884a8a106ad38a2795adff66ef6d81acf6",
+      "scope": "Full implementation inspected, mathematical identification and all-index convergence not assumed."
+    },
+    {
+      "source_reference": "supplements/2026-12-06/java/A007073.java",
+      "git_blob_sha1": "bf52713e95171e806be8593b003ae10a4fd2f841",
+      "sha256": "1277a360f50a38f0bb9db781c8d0f169097302deba3f5eeb3fa2465b00bf3a29",
+      "scope": "Full implementation inspected, mathematical identification and all-index convergence not assumed."
+    },
+    {
+      "source_reference": "supplements/2026-12-06/java/A007074.java",
+      "git_blob_sha1": "b824226fa98eccbc724a988cc976005159272c43",
+      "sha256": "b116cdb76c6cdf9d68bd5c4046a0645e475609ede4aa8f8417d1c51c9e5925ef",
+      "scope": "Full implementation inspected, mathematical identification and all-index convergence not assumed."
+    }
+  ],
+  "literature_scope": "Definitions and selected formulas/tables only; full coefficient-index searches/selection/novelty unassessed."
+}
