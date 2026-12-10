@@ -1,0 +1,58 @@
+{
+  "2835": {
+    "mathematical_class": "Solid P-partitions supported in at most two planes",
+    "note": "Knuth1970 pp959-960 identifies P=N^3 ordered coordinatewise, with finite nonnegative order-reversing labels summing to n; c-prime counts those restricted to at most two planes. The bound applies to one coordinate of the indexing array, not to the sum or an unordered pair of arbitrary planes. Coordinate permutation symmetry makes the chosen coordinate immaterial, without dividing by permutations. Actual n=0 has the empty partition1. Table1 c-prime column matches all29 overlapping exported values n0..28. The P-partition theorem factors the OGF by the ordinary partition product with a topological-sequence numerator; that numerator is itself an unresolved count. This does not supply a coefficient-index continuation; no continuation found within this definition/theorem/table screen.",
+    "next_test": "Use the poset {0,1} x N x N to derive a controlled transform or exact numerator mechanism valid for all n; ordinary GF analyticity is not index continuation.",
+    "primary": "Knuth, A Note on Solid Partitions, Math.Comp24 (1970), Table1 p956, theorem/corollary pp958-959 and at-most-two-plane statement p960; web-readable scan mirror.",
+    "candidate": null
+  },
+  "7375": {
+    "mathematical_class": "Isomorphism classes of finite translation planes at prime-power orders",
+    "note": "Interpret the argument as the ordinal in the increasing prime-power list q=2,3,4,5,7,8,9,11,13,16,17,19,23,25,27,29,31, rather than literal integer q. Actual offset1 first1 corresponds to q2. The counts at q9,16,25,27 are2,8,21,7. Moorhouse primary data page for order27 explicitly separates its seven translation planes from their five additional duals and from the Figueroa plane; the value7 therefore does not count all projective planes or all dual additions. Classification is up to incidence isomorphism with translation-plane structure, not a labelled array count. No uniform analytic dependence on this compressed order index was established by the bounded export/definition/classification inspection.",
+    "next_test": "Recover an all-order structural counting expression and its dependence on the prime-power ordering before testing an analytic mechanism; do not interpolate the classification table.",
+    "primary": "Moorhouse, Projective Planes of Order27, classification list I-VII citing Dempwolff; exported Mathon-Royle/Ostrom reference trails only beyond this definition check.",
+    "candidate": null
+  },
+  "7573": {
+    "mathematical_class": "Decimal asymmetric families of palindromic squares",
+    "note": "Pinned jOEIS A007573 supplies the missing base-root convention: put m=n-2; for j=0..m and every binary word X of length m-j, test root 1 X 0 9^(j+1) 0^j 1 reverse(X) 1 for a palindromic square. Root length is 2m+5=2n+1, so actual n3 first1 uses m1, not m3. The published De Geest family program and examples identify the asymmetric family and distinguish it from binary/ternary/even-root families and sporadic squares. The explicit roots1109111,110091011,111091111 have lengths7,9,9 and palindromic squares; these are membership/index diagnostics, not proof of a complete family classification. Finite digit filtering gives a concrete combinatorial mechanism but no verified analytic n-kernel in this bounded screen.",
+    "next_test": "Audit the family classification and derive a carry-state counting system uniform in root length; then test whether its state space stabilizes to a rational or matrix family.",
+    "primary": "Pinned jOEIS99286179 A007573 full source; De Geest Subsets of Palindromic Squares, asymmetric-family program and length9 examples; Keith1990 primary classification not read.",
+    "candidate": null
+  },
+  "7712": {
+    "mathematical_class": "Exactly-once Mousetrap reformation counts with initial cycle convention",
+    "note": "Bersani2010 rules use a one-suit deck1..n: count from1, move nonmatching cards to bottom, set matches aside and reset count; lose at count n+1. The output order of a winning deck is its reformation. For n>=3 the accession is the Table6 exactly-one reformation column, not all winning decks and not Modular Mousetrap. Actual n2 first1 is the exceptional fixed-cycle12: the paper separates this from the zero in its exactly-one column. For n3..16 all14 remaining exported terms equal that column, including14 at n5 versus15 total winning decks. This exception is retained, not silently replaced. No coefficient-index identity, selection theorem or F(i) found within the bounded rules/table inspection.",
+    "next_test": "Develop a full-order counting recurrence for decks that win once and then lose, with the actual n2 cycle exception handled structurally; distinguish iteration-time dynamics from the deck-size index.",
+    "primary": "Bersani, INTEGERS10 (2010) G01 pp575-578 rules, section6 terminology and Table6 p612, explicit OEIS column mapping.",
+    "candidate": null
+  },
+  "7791": {
+    "mathematical_class": "Normalized Gauss sums of 5-by-5 circulant determinants",
+    "note": "Newer pinned supporting export A399450 defines T(N,k)=1/N sum over x in (Z/NZ)^k of exp(2*pi*i*det(circ(x))/N), with circ(x)[i,j]=x[(j-i) mod k]. Its declared column5 is A007791. Actual accession offset0 means a(n)=T(n+1,5); first1 is modulus1, not a modular expression at modulus0. The supporting explicit table for moduli1..8 matches the first8 exported terms1,1,1,16,0,1,1,256. CRT multiplicativity and exact finite Ramanujan-sum evaluation in the program are integer-modulus tools, not complex continuation in the shifted modulus. No verified analytic index formula found within this export/finite-table screen; author Zenodo papers are reference trails, not read.",
+    "next_test": "Check the primary Gauss-sum derivation and local prime-power formulas, with the n+1 shift, then test a selected Dirichlet/Mellin mechanism without mistaking a Dirichlet-series variable for the modulus index.",
+    "primary": "A399450 full official pinned export, definition, explicit table and PARI Ramanujan expression; outside-frame support only, no new review of A399450.",
+    "candidate": null
+  },
+  "7072": {
+    "mathematical_class": "Boxed first-occurrence extraction from ordered Fibonacci rows",
+    "note": "Pinned jOEIS full class gives rows r0=a,r1=b,r(k+2)=r(k+1)+r(k), with a>b>=0, ordered by increasing a+phi*b (equivalently eventual Fibonacci dominance). In row order, mark the first value from column r3 onward absent from all earlier rows; sort these marked values increasingly for the accession. Actual offset1 first1 retained. This is the first column of the associated extracted array, not the raw seed column of A160271. A shared exact finite diagnostic on seed values a<=160 matches the first20 exported terms, with exact quadratic comparison for phi. The monotonic implementation explicitly uses a finite-lookahead heuristic, and the lexicographic implementations question global coverage; no global convergence/termination proof is inferred. Binet continues each fixed row, but does not continue the boxed-rank index. No continuation found in this bounded structural/operational screen.",
+    "next_test": "Compare the pinned row-extraction convention to Kimberling1993 full definitions and prove a finite dependency bound for each reported rank; only then test a rank-index kernel or automaton.",
+    "primary": "Pinned jOEIS99286179 A007072-A007074 entire classes, fresh Git-blob validation; Kimberling-authored supporting A160271 ordering definition; full1993 chapter deferred.",
+    "candidate": null
+  },
+  "7073": {
+    "mathematical_class": "Boxed first-occurrence extraction from ordered Fibonacci rows",
+    "note": "Pinned jOEIS full class gives rows r0=a,r1=b,r(k+2)=r(k+1)+r(k), with a>b>=0, ordered by increasing a, then increasing b. In row order, mark the first value from column r3 onward absent from all earlier rows; sort these marked values increasingly for the accession. Actual offset1 first1 retained. This is the first column of the associated extracted array, not the raw seed column of A160271. A shared exact finite diagnostic on seed values a<=160 matches the first20 exported terms, with exact quadratic comparison for phi. The monotonic implementation explicitly uses a finite-lookahead heuristic, and the lexicographic implementations question global coverage; no global convergence/termination proof is inferred. Binet continues each fixed row, but does not continue the boxed-rank index. No continuation found in this bounded structural/operational screen.",
+    "next_test": "Compare the pinned row-extraction convention to Kimberling1993 full definitions and prove a finite dependency bound for each reported rank; only then test a rank-index kernel or automaton.",
+    "primary": "Pinned jOEIS99286179 A007072-A007074 entire classes, fresh Git-blob validation; Kimberling-authored supporting A160271 ordering definition; full1993 chapter deferred.",
+    "candidate": null
+  },
+  "7074": {
+    "mathematical_class": "Boxed first-occurrence extraction from ordered Fibonacci rows",
+    "note": "Pinned jOEIS full class gives rows r0=a,r1=b,r(k+2)=r(k+1)+r(k), with a>b>=0, ordered by increasing a, then decreasing b. In row order, mark the first value from column r3 onward absent from all earlier rows; sort these marked values increasingly for the accession. Actual offset1 first1 retained. This is the first column of the associated extracted array, not the raw seed column of A160271. A shared exact finite diagnostic on seed values a<=160 matches the first20 exported terms, with exact quadratic comparison for phi. The monotonic implementation explicitly uses a finite-lookahead heuristic, and the lexicographic implementations question global coverage; no global convergence/termination proof is inferred. Binet continues each fixed row, but does not continue the boxed-rank index. No continuation found in this bounded structural/operational screen.",
+    "next_test": "Compare the pinned row-extraction convention to Kimberling1993 full definitions and prove a finite dependency bound for each reported rank; only then test a rank-index kernel or automaton.",
+    "primary": "Pinned jOEIS99286179 A007072-A007074 entire classes, fresh Git-blob validation; Kimberling-authored supporting A160271 ordering definition; full1993 chapter deferred.",
+    "candidate": null
+  }
+}

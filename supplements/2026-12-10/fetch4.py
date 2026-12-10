@@ -1,0 +1,3 @@
+exec(open('run-2026-12-10/fetch2.py').read().split('t=time.perf_counter();out=')[0])
+us={'knuth':'https://electronicsandbooks.com/edt/manual/Magazine/M/Mathematics%20of%20Computation/1960-2002/pdf/1970_v024_n112/2004628.pdf','polys1992':'https://www.ms.unimelb.edu.au/~iwan/polygons/series/2-convex-anisotropic.txt','palin':'https://www.worldofnumbers.com/subsquar.htm','circulant':'https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A399/A399450.seq','mousetrap':'https://www1.mat.uniroma1.it/people/bersani/mousetrap.html'}
+t=time.perf_counter();out=list(concurrent.futures.ThreadPoolExecutor(4).map(get,us.items()));json.dump(dict(entries=out,wall_seconds=time.perf_counter()-t),open(R/'retrieval4.json','w'),indent=2);print(out)

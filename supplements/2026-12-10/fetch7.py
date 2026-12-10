@@ -1,0 +1,3 @@
+exec(open('run-2026-12-10/fetch2.py').read().split('t=time.perf_counter();out=')[0])
+us={'potts4':'https://electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Physics%20A%20Mathematical%20and%20Theoretical/1979%20Volume%2012/0305-4470_12_9_002.pdf','pearson':'https://journals.aps.org/prb/pdf/10.1103/PhysRevB.26.6285','supportarray':'https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A160/A160271.seq'}
+t=time.perf_counter();out=list(concurrent.futures.ThreadPoolExecutor(4).map(get,us.items()));json.dump(dict(entries=out,wall_seconds=time.perf_counter()-t),open(R/'retrieval7.json','w'),indent=2);print(out)

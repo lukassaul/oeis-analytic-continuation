@@ -1,0 +1,3 @@
+exec(open('run-2026-12-10/fetch2.py').read().split('t=time.perf_counter();out=')[0])
+us={'animals1982':'https://electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Physics%20A%20Mathematical%20and%20Theoretical/1982%20Volume%2015/0305-4470_15_6_006.pdf','animals1995':'https://electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Physics%20A%20Mathematical%20and%20Theoretical/1995%20Volume%2028/0305-4470_28_4_003.pdf'}
+t=time.perf_counter();out=list(concurrent.futures.ThreadPoolExecutor(4).map(get,us.items()));json.dump(dict(entries=out,wall_seconds=time.perf_counter()-t),open(R/'retrieval8.json','w'),indent=2);print(out)
