@@ -1,0 +1,927 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-10",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A002823",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002823",
+        "sequence_identity": "Number of period-n solutions to a certain \"universal\" equation related to transformations on the unit interval.",
+        "mathematical_class": "Parameter counts for the critical orbit of a tent map",
+        "actual_offset": "3,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 3,
+          "first_terms": [
+            1,
+            1,
+            3,
+            4,
+            9,
+            14,
+            27,
+            48
+          ],
+          "scope": "MSS 1973 section 6(3), equation (6.2) and Table III identify this as the limiting zero-flat-top map T_lambda(x)=2*lambda*min(x,1-x), with 1/2<lambda<1. Count parameter solutions whose critical point 1/2 has least return period n under T_lambda; the period-2 solution and harmonics and their generated patterns have disappeared. This is not the complete U-sequence Table II and not the number of all periodic points of one fixed map. Actual offset 3, first 1; all 13 published Table III counts agree through n=15. Iteration-time or parameter-variable continuation does not continue these counts in n. The general word algorithm and harmonic deletion give structural clues but no analytic coefficient-index identity was established in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "MSS 1973 section 6(3), equation (6.2) and Table III identify this as the limiting zero-flat-top map T_lambda(x)=2*lambda*min(x,1-x), with 1/2<lambda<1. Count parameter solutions whose critical point 1/2 has least return period n under T_lambda; the period-2 solution and harmonics and their generated patterns have disappeared. This is not the complete U-sequence Table II and not the number of all periodic points of one fixed map. Actual offset 3, first 1; all 13 published Table III counts agree through n=15. Iteration-time or parameter-variable continuation does not continue these counts in n. The general word algorithm and harmonic deletion give structural clues but no analytic coefficient-index identity was established in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "MSS 1973 section 6(3), equation (6.2) and Table III identify this as the limiting zero-flat-top map T_lambda(x)=2*lambda*min(x,1-x), with 1/2<lambda<1. Count parameter solutions whose critical point 1/2 has least return period n under T_lambda; the period-2 solution and harmonics and their generated patterns have disappeared. This is not the complete U-sequence Table II and not the number of all periodic points of one fixed map. Actual offset 3, first 1; all 13 published Table III counts agree through n=15. Iteration-time or parameter-variable continuation does not continue these counts in n. The general word algorithm and harmonic deletion give structural clues but no analytic coefficient-index identity was established in this bounded screen.",
+        "next_test": "Derive an exact symbolic kneading-pattern counting identity for the surviving parameter solutions, including composite periods; then test a Dirichlet or transfer mechanism without replacing counts by orbit counts.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002823.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "c6354bf05af400c439d3e974ce06bfed3691d3f6b2f33d74f6b53dddda085d4b"
+        },
+        "source_references": [
+          "N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "N. Metropolis, M. L. Stein and P. R. Stein, <a href=\"https://doi.org/10.1016/0097-3165(73)90033-2\">On finite limit sets for transformations on the unit interval</a>, J. Combin. Theory, A 15 (1973), 25-44; reprinted in P. Cvitanovic, ed., Universality in Chaos, Hilger, Bristol, 1986, pp. 187-206.",
+          "P. R. Stein, <a href=\"/A000048/a000048.pdf\">Letter to N. J. A. Sloane, Jun 02 1971</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "MSS1973 section 6(3), Eq (6.2), Table III; primary mirror, section 4 Eq (4.1).",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003671",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003671",
+        "sequence_identity": "Decimal expansion of Bohr radius (meters).",
+        "mathematical_class": "Empirical physical-constant decimal digits",
+        "actual_offset": "0,11",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "scope": "Bohr radius in meters; CODATA2022 central estimate 0.0000000000529177210544. The exported first fractional digit is labelled n=0; ten leading zero digits precede 5. Offset0 is not an integer-part digit. Exported rounded 2018 prefix is retained; the 2022 central estimate has a different later tail. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Bohr radius in meters; CODATA2022 central estimate 0.0000000000529177210544. The exported first fractional digit is labelled n=0; ten leading zero digits precede 5. Offset0 is not an integer-part digit. Exported rounded 2018 prefix is retained; the 2022 central estimate has a different later tail. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 19,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Bohr radius in meters; CODATA2022 central estimate 0.0000000000529177210544. The exported first fractional digit is labelled n=0; ten leading zero digits precede 5. Offset0 is not an integer-part digit. Exported rounded 2018 prefix is retained; the 2022 central estimate has a different later tail. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "next_test": "First specify a reproducible exact mathematical value or a deliberately versioned finite measurement convention; then reassess the digit-index problem. Further significant digits alone are not an all-index proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003671.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "32925c9fa38261fde2d40dae6ab26da394be4cc3f5be446315cb255d959b66ec"
+        },
+        "source_references": [
+          "H. J. Fischbeck and K. Fischbeck, Formulas. Facts and Constants, Springer-Verlag, NY, 2nd ed., 1987.",
+          "K. R. Lang, Astrophysical Data: Planets and Stars, Springer-Verlag, NY, 1991.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "NIST Physics Laboratory, <a href=\"http://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0\">Bohr Radius</a>.",
+          "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Bohr_radius\">Bohr radius</a>."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "NIST CODATA2022 extensive listing all.pdf pp1-4, values and nonzero uncertainties; RMP97 025002 (2025) opening description of least-squares adjustment. Only value/unit/uncertainty scope, not physics literature audit.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003672",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003672",
+        "sequence_identity": "Decimal expansion of electron mass (mass units).",
+        "mathematical_class": "Empirical physical-constant decimal digits",
+        "actual_offset": "0,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            0,
+            5,
+            4,
+            8,
+            5,
+            7
+          ],
+          "scope": "electron mass in unified atomic mass units; CODATA2022 central estimate 0.0005485799090441. Actual offset0 labels fractional digits; three leading zero digits precede 5. The pinned finite prefix matches the central estimate, not a known exact value. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "electron mass in unified atomic mass units; CODATA2022 central estimate 0.0005485799090441. Actual offset0 labels fractional digits; three leading zero digits precede 5. The pinned finite prefix matches the central estimate, not a known exact value. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "electron mass in unified atomic mass units; CODATA2022 central estimate 0.0005485799090441. Actual offset0 labels fractional digits; three leading zero digits precede 5. The pinned finite prefix matches the central estimate, not a known exact value. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "next_test": "First specify a reproducible exact mathematical value or a deliberately versioned finite measurement convention; then reassess the digit-index problem. Further significant digits alone are not an all-index proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003672.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "06ac40773f0760c53834e794cf4b294b7d5a8f88d192874d1f11c4facc7b6dfa"
+        },
+        "source_references": [
+          "J. Borwein and P. Borwein, A Dictionary of Real Numbers, Wadsworth, Pacific Grove, Calif., 1990, p. v.",
+          "H. J. Fischbeck and K. Fischbeck, Formulas. Facts and Constants, Springer-Verlag, NY, 2nd ed., 1987.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "NIST, <a href=\"http://physics.nist.gov/cgi-bin/cuu/Value?meu\">CODATA Value: electron mass in u</a>",
+          "<a href=\"/index/Na\">Index entries for natural constants</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "NIST CODATA2022 extensive listing all.pdf pp1-4, values and nonzero uncertainties; RMP97 025002 (2025) opening description of least-squares adjustment. Only value/unit/uncertainty scope, not physics literature audit.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003673",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003673",
+        "sequence_identity": "Decimal expansion of fine-structure constant alpha.",
+        "mathematical_class": "Empirical physical-constant decimal digits",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            0,
+            0,
+            7,
+            2,
+            9,
+            7,
+            3,
+            5
+          ],
+          "scope": "fine-structure constant; CODATA2022 central estimate 0.0072973525643. Actual offset0 labels fractional digits; two leading zero digits precede 7. Source alpha formula uses reduced Planck constant, so the 4*pi denominator is consistent; this physical formula does not give an exact decimal digit-index kernel. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "fine-structure constant; CODATA2022 central estimate 0.0072973525643. Actual offset0 labels fractional digits; two leading zero digits precede 7. Source alpha formula uses reduced Planck constant, so the 4*pi denominator is consistent; this physical formula does not give an exact decimal digit-index kernel. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 11,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "fine-structure constant; CODATA2022 central estimate 0.0072973525643. Actual offset0 labels fractional digits; two leading zero digits precede 7. Source alpha formula uses reduced Planck constant, so the 4*pi denominator is consistent; this physical formula does not give an exact decimal digit-index kernel. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "next_test": "First specify a reproducible exact mathematical value or a deliberately versioned finite measurement convention; then reassess the digit-index problem. Further significant digits alone are not an all-index proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003673.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f6edaf2ae606373dd05fa991bb3a89294264dc83bdbccffef744a6fc1b4b5fc8"
+        },
+        "source_references": [
+          "John Barrow, The Constants of Nature, 367pp, Jonathan Cape, 2002.",
+          "H. J. Fischbeck and K. Fischbeck, Formulas. Facts and Constants, Springer-Verlag, NY, 2nd ed., 1987.",
+          "K. R. Lang, Astrophysical Data: Planets and Stars, Springer-Verlag, NY, 1991.",
+          "Martin J. Rees. Just Six Numbers: the deep forces that shape the universe. Phoenix. 1999",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "NIST, <a href=\"http://physics.nist.gov/cgi-bin/cuu/Value?alph\">fine-structure constant</a>",
+          "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Fine_Structure_Constant\">Fine-structure constant</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "NIST CODATA2022 extensive listing all.pdf pp1-4, values and nonzero uncertainties; RMP97 025002 (2025) opening description of least-squares adjustment. Only value/unit/uncertainty scope, not physics literature audit.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003675",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003675",
+        "sequence_identity": "Decimal expansion of neutron mass (mass units).",
+        "mathematical_class": "Empirical physical-constant decimal digits",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            0,
+            0,
+            8,
+            6,
+            6,
+            4,
+            9
+          ],
+          "scope": "neutron mass in unified atomic mass units; CODATA2022 central estimate 1.00866491606. Actual offset1 includes the leading integer digit1; the 9 exported digits agree with the central estimate. The source itself records uncertainty in later digits. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "neutron mass in unified atomic mass units; CODATA2022 central estimate 1.00866491606. Actual offset1 includes the leading integer digit1; the 9 exported digits agree with the central estimate. The source itself records uncertainty in later digits. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 9,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "neutron mass in unified atomic mass units; CODATA2022 central estimate 1.00866491606. Actual offset1 includes the leading integer digit1; the 9 exported digits agree with the central estimate. The source itself records uncertainty in later digits. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "next_test": "First specify a reproducible exact mathematical value or a deliberately versioned finite measurement convention; then reassess the digit-index problem. Further significant digits alone are not an all-index proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003675.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "c728d78c6e16703996e6601e4254cf77be030dfd6dea613fb80f0136800e11a5"
+        },
+        "source_references": [
+          "J. Borwein and P. Borwein, A Dictionary of Real Numbers, Wadsworth, Pacific Grove, Calif., 1990, p. v.",
+          "H. J. Fischbeck and K. Fischbeck, Formulas. Facts and Constants, Springer-Verlag, NY, 2nd ed., 1987.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "NIST, <a href=\"https://physics.nist.gov/cgi-bin/cuu/Value?mnu\">CODATA Value: neutron mass in u</a>",
+          "<a href=\"/index/Na\">Index entries for natural constants</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "NIST CODATA2022 extensive listing all.pdf pp1-4, values and nonzero uncertainties; RMP97 025002 (2025) opening description of least-squares adjustment. Only value/unit/uncertainty scope, not physics literature audit.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003677",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003677",
+        "sequence_identity": "Decimal expansion of proton mass (mass units).",
+        "mathematical_class": "Empirical physical-constant decimal digits",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            0,
+            0,
+            7,
+            2,
+            7,
+            6,
+            4
+          ],
+          "scope": "proton mass in unified atomic mass units; CODATA2022 central estimate 1.0072764665789. Actual offset1 includes integer digit1; all 10 exported digits match the central estimate. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "proton mass in unified atomic mass units; CODATA2022 central estimate 1.0072764665789. Actual offset1 includes integer digit1; all 10 exported digits match the central estimate. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "proton mass in unified atomic mass units; CODATA2022 central estimate 1.0072764665789. Actual offset1 includes integer digit1; all 10 exported digits match the central estimate. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "next_test": "First specify a reproducible exact mathematical value or a deliberately versioned finite measurement convention; then reassess the digit-index problem. Further significant digits alone are not an all-index proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003677.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "5cfc9fbf29809094840ffc5c908277f755cb968508e3788c01329e51b64ea5ee"
+        },
+        "source_references": [
+          "J. Borwein and P. Borwein, A Dictionary of Real Numbers, Wadsworth, Pacific Grove, Calif., 1990, p. v.",
+          "H. J. Fischbeck and K. Fischbeck, Formulas. Facts and Constants, Springer-Verlag, NY, 2nd ed., 1987.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "NIST, <a href=\"https://physics.nist.gov/cgi-bin/cuu/Value?mpu\">CODATA value: proton mass in u</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "NIST CODATA2022 extensive listing all.pdf pp1-4, values and nonzero uncertainties; RMP97 025002 (2025) opening description of least-squares adjustment. Only value/unit/uncertainty scope, not physics literature audit.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A004078",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A004078",
+        "sequence_identity": "Number of Tuscan squares of order n.",
+        "mathematical_class": "Standard-form Tuscan-1 square enumeration",
+        "actual_offset": "2,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            1,
+            0,
+            1,
+            0,
+            736,
+            466144
+          ],
+          "scope": "Kapralov ACCT2012 Definitions 1-2 define rows as permutations and require each ordered symbol pair at distance 1 at most once. Standard form fixes both top row and left column to natural order. Its k=1 table exactly matches all 6 exported terms at actual n=2..7, including zeros at 3 and 5. These are normalized squares, not all labelled arrays or Latin squares. No finite-rational, Gamma or moment identity follows from this constrained enumeration; no index continuation found within this definition/table screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Kapralov ACCT2012 Definitions 1-2 define rows as permutations and require each ordered symbol pair at distance 1 at most once. Standard form fixes both top row and left column to natural order. Its k=1 table exactly matches all 6 exported terms at actual n=2..7, including zeros at 3 and 5. These are normalized squares, not all labelled arrays or Latin squares. No finite-rational, Gamma or moment identity follows from this constrained enumeration; no index continuation found within this definition/table screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 6,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Kapralov ACCT2012 Definitions 1-2 define rows as permutations and require each ordered symbol pair at distance 1 at most once. Standard form fixes both top row and left column to natural order. Its k=1 table exactly matches all 6 exported terms at actual n=2..7, including zeros at 3 and 5. These are normalized squares, not all labelled arrays or Latin squares. No finite-rational, Gamma or moment identity follows from this constrained enumeration; no index continuation found within this definition/table screen.",
+        "next_test": "Recover a transfer or inclusion-exclusion expression for standard-form Tuscan-1 arrays valid for all orders; examine its size parameter rather than extrapolate six counts.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004078.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a6a60d28040c167c931ceb1349e8e8d75c9aff804920cd92178501b79a0f2b04"
+        },
+        "source_references": [
+          "CRC Handbook of Combinatorial Designs, 1996, p. 480."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Kapralov, The non-existence of Tuscan-2 squares of order 9, ACCT2012 pp173-174, definitions and k=1 table.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A004079",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A004079",
+        "sequence_identity": "a(n) = maximal m such that an m X n Florentine rectangle exists.",
+        "mathematical_class": "Extremal Florentine rectangle size",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            2,
+            4,
+            4,
+            6,
+            6,
+            7
+          ],
+          "scope": "A Florentine rectangle has permutation rows and, for every ordered distinct pair and every distance 1..n-1, at most one row realizing that separation. Song-Golomb1994 p2 explicitly distinguishes this from the extra column condition of Vatican arrays. This accession maximizes row count, not number of arrays. Actual n=1 first 1 needs the conventional nonrepeated-row interpretation: otherwise unlimited duplicate one-symbol rows would be vacuously possible. Retain this exception explicitly; n>=2 pair restrictions exclude repeated rows. No all-index analytic identity established from the extremal definition or the 12 supplied values."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "A Florentine rectangle has permutation rows and, for every ordered distinct pair and every distance 1..n-1, at most one row realizing that separation. Song-Golomb1994 p2 explicitly distinguishes this from the extra column condition of Vatican arrays. This accession maximizes row count, not number of arrays. Actual n=1 first 1 needs the conventional nonrepeated-row interpretation: otherwise unlimited duplicate one-symbol rows would be vacuously possible. Retain this exception explicitly; n>=2 pair restrictions exclude repeated rows. No all-index analytic identity established from the extremal definition or the 12 supplied values.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "A Florentine rectangle has permutation rows and, for every ordered distinct pair and every distance 1..n-1, at most one row realizing that separation. Song-Golomb1994 p2 explicitly distinguishes this from the extra column condition of Vatican arrays. This accession maximizes row count, not number of arrays. Actual n=1 first 1 needs the conventional nonrepeated-row interpretation: otherwise unlimited duplicate one-symbol rows would be vacuously possible. Retain this exception explicitly; n>=2 pair restrictions exclude repeated rows. No all-index analytic identity established from the extremal definition or the 12 supplied values.",
+        "next_test": "Check the Handbook maximum-row convention at n=1 and collect exact extremal identities for whole classes of orders before attempting an analytic mechanism.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A004/A004079.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "556077e23e10e28c6bf307559a496610b3ee5ce36070c6ac763f80f18cb713cb"
+        },
+        "source_references": [
+          "CRC Handbook of Combinatorial Designs, 1996, p. 483."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Song-Golomb1994 p2 Florentine/Vatican definition; Kapralov ACCT2012 Definition1 with k=n-1. The n=1 convention remains explicit, not certified from these papers.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006833",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006833",
+        "sequence_identity": "Decimal expansion of neutron-to-electron mass ratio.",
+        "mathematical_class": "Empirical physical-constant decimal digits",
+        "actual_offset": "4,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            1,
+            8,
+            3,
+            8,
+            6,
+            8,
+            3,
+            6
+          ],
+          "scope": "neutron/electron mass ratio; CODATA2022 central estimate 1838.68366200. Actual offset4 labels the first of four integer digits; it is not a shift to the fourth fractional digit. All 10 exported digits match the central estimate. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "neutron/electron mass ratio; CODATA2022 central estimate 1838.68366200. Actual offset4 labels the first of four integer digits; it is not a shift to the fourth fractional digit. All 10 exported digits match the central estimate. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "neutron/electron mass ratio; CODATA2022 central estimate 1838.68366200. Actual offset4 labels the first of four integer digits; it is not a shift to the fourth fractional digit. All 10 exported digits match the central estimate. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "next_test": "First specify a reproducible exact mathematical value or a deliberately versioned finite measurement convention; then reassess the digit-index problem. Further significant digits alone are not an all-index proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006833.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d3ffc57c149de51b5a593ac5ac7144b035c384bdd826b9c9095845920af3862f"
+        },
+        "source_references": [
+          "E. R. Cohen and B. N. Taylor, The 1986 adjustment of the fundamental physical constants, Rev. Modern Phys., 59 (1987), 1121-1148.",
+          "K. R. Lang, Astrophysical Data: Planets and Stars, Springer-Verlag, NY, 1991.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "NIST, <a href=\"https://physics.nist.gov/cgi-bin/cuu/Value?mnsme\">CODATA Value: neutron-electron mass ratio</a>."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "NIST CODATA2022 extensive listing all.pdf pp1-4, values and nonzero uncertainties; RMP97 025002 (2025) opening description of least-squares adjustment. Only value/unit/uncertainty scope, not physics literature audit.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006834",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006834",
+        "sequence_identity": "Decimal expansion of neutron-to-proton mass ratio.",
+        "mathematical_class": "Empirical physical-constant decimal digits",
+        "actual_offset": "1,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            0,
+            0,
+            1,
+            3,
+            7,
+            8,
+            4
+          ],
+          "scope": "neutron/proton mass ratio; CODATA2022 central estimate 1.00137841946. Actual offset1 includes integer digit1. All 10 exported digits match the central estimate, incorporating the source 2022 update. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "neutron/proton mass ratio; CODATA2022 central estimate 1.00137841946. Actual offset1 includes integer digit1. All 10 exported digits match the central estimate, incorporating the source 2022 update. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "neutron/proton mass ratio; CODATA2022 central estimate 1.00137841946. Actual offset1 includes integer digit1. All 10 exported digits match the central estimate, incorporating the source 2022 update. These are experimentally adjusted quantities with nonzero stated uncertainty. Their true infinite digit strings are not supplied by a finite rounded table; no exact all-index digit formula or admissible analytic continuation is established. The attempted finite-Fourier/rational route for a rounded rational was rejected because it would change the intended physical sequence. Bounded unresolved outcome, not nonexistence; no replacement of exported digits or invented zero tail.",
+        "next_test": "First specify a reproducible exact mathematical value or a deliberately versioned finite measurement convention; then reassess the digit-index problem. Further significant digits alone are not an all-index proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006834.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "e0ba4f12c232009353b7308786bfcdc30a86d69eccbb18f73e6986339139f23a"
+        },
+        "source_references": [
+          "E. R. Cohen and B. N. Taylor, The 1986 adjustment of the fundamental physical constants, Rev. Modern Phys., 59 (1987), 1121-1148.",
+          "K. R. Lang, Astrophysical Data: Planets and Stars, Springer-Verlag, NY, 1991.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "NIST, <a href=\"https://physics.nist.gov/cgi-bin/cuu/Value?mnsmp\">CODATA Value: neutron-proton mass ratio</a>."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "NIST CODATA2022 extensive listing all.pdf pp1-4, values and nonzero uncertainties; RMP97 025002 (2025) opening description of least-squares adjustment. Only value/unit/uncertainty scope, not physics literature audit.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007192",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007192",
+        "sequence_identity": "Number of edges in minimal broadcast graph with n nodes.",
+        "mathematical_class": "Minimum-edge telephone broadcast graphs",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "scope": "Averbuch-Hollander Shabtai-Roditty arXiv1312.1523 section1 defines simple connected graphs, synchronous one-unit calls, one call per vertex per round and arbitrary parallel disjoint calls. Broadcast time is the maximum over all originators; minimize edges subject to time ceil(log2 n). Actual n=1 gives 0 edges, and n=2 gives 1. The two exported formulas cover sparse sizes 2^k and 2^k-2 only, not all n. Bounded-call B_2 tables from the 1991 source are a different invariant and were not substituted. No full-index continuation found in this bounded definition/partial-formula inspection."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Averbuch-Hollander Shabtai-Roditty arXiv1312.1523 section1 defines simple connected graphs, synchronous one-unit calls, one call per vertex per round and arbitrary parallel disjoint calls. Broadcast time is the maximum over all originators; minimize edges subject to time ceil(log2 n). Actual n=1 gives 0 edges, and n=2 gives 1. The two exported formulas cover sparse sizes 2^k and 2^k-2 only, not all n. Bounded-call B_2 tables from the 1991 source are a different invariant and were not substituted. No full-index continuation found in this bounded definition/partial-formula inspection.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 4,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Averbuch-Hollander Shabtai-Roditty arXiv1312.1523 section1 defines simple connected graphs, synchronous one-unit calls, one call per vertex per round and arbitrary parallel disjoint calls. Broadcast time is the maximum over all originators; minimize edges subject to time ceil(log2 n). Actual n=1 gives 0 edges, and n=2 gives 1. The two exported formulas cover sparse sizes 2^k and 2^k-2 only, not all n. Bounded-call B_2 tables from the 1991 source are a different invariant and were not substituted. No full-index continuation found in this bounded definition/partial-formula inspection.",
+        "next_test": "Look for a structural formula or recurrence for B(n) on all orders; any partial-size extension must retain the minimization and worst-originator requirement.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007192.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "497f8e4a5a1cde046e8a8e1bc105ca018787f57d8eec7776ac7e03dc8b942f80"
+        },
+        "source_references": [
+          "Bermond, Jean-Claude; Fraigniaud, Pierre; and Peters, Joseph G., Antepenultimate broadcasting Networks 26 (1995), 125-137.",
+          "Bermond, Jean-Claude; Hell, Pavol; Liestman, Arthur L.; Peters, Joseph G. Broadcasting in bounded degree graphs. SIAM J. Discrete Math. 5 (1992), no. 1, 10-24.",
+          "Farley, Arthur; Hedetniemi, Stephen; Mitchell, Sandra; Proskurowski, Andrzej Minimum broadcast graphs. Discrete Math. 25 (1979), 189-193.",
+          "S. M. Hedetniemi, S. T. Hedetniemi and A. L. Liestman, A survey of gossiping and broadcasting in communication networks, Networks, 18 (1988), 319-349.",
+          "A. L. Liestman and J. G. Peters, Broadcast networks of bounded degree, SIAM J. Discrete Math., 1 (1988), 531-540.",
+          "Maheo, M. and Sacle, J.-F., Some minimum broadcast graphs, in Proceedings International Workshop on Broadcasting and Gossiping 1990 (Sechelt, BC). Discrete Appl. Math. 53 (1994), 275-285.",
+          "Mitchell, Sandra and Hedetniemi, Stephen, A census of minimum broadcast graphs. J. Combin. Inform. System Sci. 5 (1980), no. 2, 141-151.",
+          "Sacle, J.-F., Lower bounds for the size in four families of minimum broadcast graphs. Selected papers in honour of Paul Erdős on the occasion of his 80th birthday (Keszthely, 1993). Discrete Math. 150 (1996), 359-369.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "J.-G. Zhou and K.-M. Zhang, A minimum broadcast graph on 26 vertices, Appl. Math. Lett. 14 (2001), 1023-1026."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "arXiv1312.1523v1 section1, pp1-3; 1991 bounded-call report inspected as a rejected normalization alternative.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007221",
+      "review_status": "SCREENED",
+      "continuation": "CANDIDATE",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007221",
+        "sequence_identity": "Almost-convex polygons of perimeter 2n on square lattice.",
+        "mathematical_class": "Square-lattice self-avoiding polygons with concavity index2",
+        "actual_offset": "8,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 8,
+          "first_terms": [
+            6,
+            216,
+            3706,
+            44060,
+            417486,
+            3386912,
+            24554562,
+            163587572
+          ],
+          "scope": "James-Jensen-Guttmann arXiv0805.1259 sections1-3 distinguish concavity m by perimeter minus minimum bounding-rectangle perimeter=2m and use half-perimeter n. The algebraic C_2 expression in Eq7-8 supplies a structural route, but its literal printed plus sign gives coefficient -48 at x^2. Visual page7 confirms that sign. Replacing the rational term by its negative, while retaining the algebraic term, gives zero coefficients through n=7 and all 14 exported values at actual n=8..21, first6. This is an indexing diagnostic supporting identification with m=2, not proof of a corrected identity. Published factorization proof and sign normalization need audit; no full analytic continuation or F(i) claimed."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "candidate_proof_deferred",
+        "derivation": "James-Jensen-Guttmann arXiv0805.1259 sections1-3 distinguish concavity m by perimeter minus minimum bounding-rectangle perimeter=2m and use half-perimeter n. The algebraic C_2 expression in Eq7-8 supplies a structural route, but its literal printed plus sign gives coefficient -48 at x^2. Visual page7 confirms that sign. Replacing the rational term by its negative, while retaining the algebraic term, gives zero coefficients through n=7 and all 14 exported values at actual n=8..21, first6. This is an indexing diagnostic supporting identification with m=2, not proof of a corrected identity. Published factorization proof and sign normalization need audit; no full analytic continuation or F(i) claimed.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 15,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "candidate_formula",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": "Conditional corrected algebraic generating function C2(x)=-A2(x)/((1-x)^7*(1-2*x)*(1-3*x+x^2)^3*(1-4*x)^4)+B2(x)/((1-x)^3*(1-4*x)^(7/2)), A2,B2 exactly transcribed in polygon-diagnostic.py. GF-variable formula only; coefficient-index conversion and all-index corrected identity deferred.",
+        "attempted_methods": "James-Jensen-Guttmann arXiv0805.1259 sections1-3 distinguish concavity m by perimeter minus minimum bounding-rectangle perimeter=2m and use half-perimeter n. The algebraic C_2 expression in Eq7-8 supplies a structural route, but its literal printed plus sign gives coefficient -48 at x^2. Visual page7 confirms that sign. Replacing the rational term by its negative, while retaining the algebraic term, gives zero coefficients through n=7 and all 14 exported values at actual n=8..21, first6. This is an indexing diagnostic supporting identification with m=2, not proof of a corrected identity. Published factorization proof and sign normalization need audit; no full analytic continuation or F(i) claimed.",
+        "next_test": "Audit the isotropic specialization of the proved anisotropic identity to settle the sign, then derive a coefficient-index Gamma/hypergeometric or kernel formula covering every n>=8 and a domain containing i.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007221.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "43d36f5502ebcbca82693478c1fd434faf8da5b4629ba8bef9255df7c8bdbbc6"
+        },
+        "source_references": [
+          "I. G. Enting, A. J. Guttmann, L. B. Richmond and N. C. Wormald, Enumeration of almost-convex polygons on the square lattice, Random Structures Algorithms 3 (1992), 445-461.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "arXiv0805.1259v1 sections1-3, Eq7-8 p7, visually inspected sign; later proof not audited.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 12,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 1,
+    "bounded_unresolved": 11,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 120,
+    "literature_selection_audits_outstanding": 12,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
