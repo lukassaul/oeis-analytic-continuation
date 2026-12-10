@@ -1,0 +1,316 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-10",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A007276",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007276",
+        "sequence_identity": "Expansion of free energy series related to Potts model.",
+        "mathematical_class": "High-temperature four-state Potts free energy graph part coefficients",
+        "actual_offset": "4,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 4,
+          "first_terms": [
+            18,
+            72,
+            336,
+            1728,
+            9981,
+            57624,
+            359412,
+            2271552
+          ],
+          "scope": "Ditzian-Kadanoff1979 studies the ferromagnetic four-state Potts model on the infinite hypercubic lattice in dimension 4. Its Ashkin-Teller parametrization has J2=J4=J, K=beta*J, v=tanh(K), and expansion variable V=(v+v^2)/(1+v^3)=(exp(4*K)-1)/(exp(4*K)+3). This is a high-temperature expansion in V, not an expansion directly in K. The accession is the Table1 d4 coefficient column of the nontrivial graph contribution to free energy, after removing the analytic background ln(4)+d*ln(cosh(K)^3+sinh(K)^3). Actual offset4 begins with18; all8 published coefficients through n11 match. The removed background must not be included or arbitrarily assigned to the missing earlier indices. The paper supplies a finite series and physical coefficient definition, not an analytic function of coefficient index. No full-index continuation found within this bounded definition/variable/table inspection; series-variable continuation is separate."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Ditzian-Kadanoff1979 studies the ferromagnetic four-state Potts model on the infinite hypercubic lattice in dimension 4. Its Ashkin-Teller parametrization has J2=J4=J, K=beta*J, v=tanh(K), and expansion variable V=(v+v^2)/(1+v^3)=(exp(4*K)-1)/(exp(4*K)+3). This is a high-temperature expansion in V, not an expansion directly in K. The accession is the Table1 d4 coefficient column of the nontrivial graph contribution to free energy, after removing the analytic background ln(4)+d*ln(cosh(K)^3+sinh(K)^3). Actual offset4 begins with18; all8 published coefficients through n11 match. The removed background must not be included or arbitrarily assigned to the missing earlier indices. The paper supplies a finite series and physical coefficient definition, not an analytic function of coefficient index. No full-index continuation found within this bounded definition/variable/table inspection; series-variable continuation is separate.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Ditzian-Kadanoff1979 studies the ferromagnetic four-state Potts model on the infinite hypercubic lattice in dimension 4. Its Ashkin-Teller parametrization has J2=J4=J, K=beta*J, v=tanh(K), and expansion variable V=(v+v^2)/(1+v^3)=(exp(4*K)-1)/(exp(4*K)+3). This is a high-temperature expansion in V, not an expansion directly in K. The accession is the Table1 d4 coefficient column of the nontrivial graph contribution to free energy, after removing the analytic background ln(4)+d*ln(cosh(K)^3+sinh(K)^3). Actual offset4 begins with18; all8 published coefficients through n11 match. The removed background must not be included or arbitrarily assigned to the missing earlier indices. The paper supplies a finite series and physical coefficient definition, not an analytic function of coefficient index. No full-index continuation found within this bounded definition/variable/table inspection; series-variable continuation is separate.",
+        "next_test": "Derive an all-order coefficient mechanism with the stated dimension, V variable and background convention before testing an index transform; finite critical-series fitting is not proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007276.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "392a80765771855e3f622c50b35c700a0de918c491fd76f22b52afe8ffecb04d"
+        },
+        "source_references": [
+          "R. V. Ditzian and L. P. Kadanoff, Series studies of the four-state Potts model, J. Phys. A 12 (1979), L229-L233.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Ditzian-Kadanoff, J.Phys.A12 (1979) L229-L233, Ashkin-Teller parametrization and Tables1-2; web-readable primary PDF, direct retrieval503.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007277",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007277",
+        "sequence_identity": "Expansion of susceptibility series related to Potts model.",
+        "mathematical_class": "High-temperature four-state Potts susceptibility coefficients",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            3,
+            18,
+            105,
+            636,
+            3807,
+            23094,
+            140469,
+            857736
+          ],
+          "scope": "Ditzian-Kadanoff1979 studies the ferromagnetic four-state Potts model on the infinite hypercubic lattice in dimension 3. Its Ashkin-Teller parametrization has J2=J4=J, K=beta*J, v=tanh(K), and expansion variable V=(v+v^2)/(1+v^3)=(exp(4*K)-1)/(exp(4*K)+3). This is a high-temperature expansion in V, not an expansion directly in K. The accession is precisely the Table2 d3 susceptibility coefficient column in the normalization printed there; the constant/background term is outside the accession because actual offset1 begins with3. All10 published coefficients through n10 match. The normalization is defined by that table, rather than an unspecified conventional magnetic susceptibility. The paper supplies a finite series and physical coefficient definition, not an analytic function of coefficient index. No full-index continuation found within this bounded definition/variable/table inspection; series-variable continuation is separate."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Ditzian-Kadanoff1979 studies the ferromagnetic four-state Potts model on the infinite hypercubic lattice in dimension 3. Its Ashkin-Teller parametrization has J2=J4=J, K=beta*J, v=tanh(K), and expansion variable V=(v+v^2)/(1+v^3)=(exp(4*K)-1)/(exp(4*K)+3). This is a high-temperature expansion in V, not an expansion directly in K. The accession is precisely the Table2 d3 susceptibility coefficient column in the normalization printed there; the constant/background term is outside the accession because actual offset1 begins with3. All10 published coefficients through n10 match. The normalization is defined by that table, rather than an unspecified conventional magnetic susceptibility. The paper supplies a finite series and physical coefficient definition, not an analytic function of coefficient index. No full-index continuation found within this bounded definition/variable/table inspection; series-variable continuation is separate.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Ditzian-Kadanoff1979 studies the ferromagnetic four-state Potts model on the infinite hypercubic lattice in dimension 3. Its Ashkin-Teller parametrization has J2=J4=J, K=beta*J, v=tanh(K), and expansion variable V=(v+v^2)/(1+v^3)=(exp(4*K)-1)/(exp(4*K)+3). This is a high-temperature expansion in V, not an expansion directly in K. The accession is precisely the Table2 d3 susceptibility coefficient column in the normalization printed there; the constant/background term is outside the accession because actual offset1 begins with3. All10 published coefficients through n10 match. The normalization is defined by that table, rather than an unspecified conventional magnetic susceptibility. The paper supplies a finite series and physical coefficient definition, not an analytic function of coefficient index. No full-index continuation found within this bounded definition/variable/table inspection; series-variable continuation is separate.",
+        "next_test": "Derive an all-order coefficient mechanism with the stated dimension, V variable and background convention before testing an index transform; finite critical-series fitting is not proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007277.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "716dc318e3ca63d1629e4390939d1e44a307669efce93e7e042f7ebe9a885501"
+        },
+        "source_references": [
+          "R. V. Ditzian and L. P. Kadanoff, Series studies of the four-state Potts model, J. Phys. A 12 (1979), L229-L233.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Ditzian-Kadanoff, J.Phys.A12 (1979) L229-L233, Ashkin-Teller parametrization and Tables1-2; web-readable primary PDF, direct retrieval503.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007278",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007278",
+        "sequence_identity": "Expansion of susceptibility series related to Potts model.",
+        "mathematical_class": "High-temperature four-state Potts susceptibility coefficients",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            4,
+            32,
+            252,
+            2032,
+            16292,
+            132000,
+            1070716,
+            8729216
+          ],
+          "scope": "Ditzian-Kadanoff1979 studies the ferromagnetic four-state Potts model on the infinite hypercubic lattice in dimension 4. Its Ashkin-Teller parametrization has J2=J4=J, K=beta*J, v=tanh(K), and expansion variable V=(v+v^2)/(1+v^3)=(exp(4*K)-1)/(exp(4*K)+3). This is a high-temperature expansion in V, not an expansion directly in K. The accession is precisely the Table2 d4 susceptibility coefficient column in the normalization printed there; the constant/background term is outside the accession because actual offset1 begins with4. All10 published coefficients through n10 match. The normalization is defined by that table, rather than an unspecified conventional magnetic susceptibility. The paper supplies a finite series and physical coefficient definition, not an analytic function of coefficient index. No full-index continuation found within this bounded definition/variable/table inspection; series-variable continuation is separate."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Ditzian-Kadanoff1979 studies the ferromagnetic four-state Potts model on the infinite hypercubic lattice in dimension 4. Its Ashkin-Teller parametrization has J2=J4=J, K=beta*J, v=tanh(K), and expansion variable V=(v+v^2)/(1+v^3)=(exp(4*K)-1)/(exp(4*K)+3). This is a high-temperature expansion in V, not an expansion directly in K. The accession is precisely the Table2 d4 susceptibility coefficient column in the normalization printed there; the constant/background term is outside the accession because actual offset1 begins with4. All10 published coefficients through n10 match. The normalization is defined by that table, rather than an unspecified conventional magnetic susceptibility. The paper supplies a finite series and physical coefficient definition, not an analytic function of coefficient index. No full-index continuation found within this bounded definition/variable/table inspection; series-variable continuation is separate.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 10,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Ditzian-Kadanoff1979 studies the ferromagnetic four-state Potts model on the infinite hypercubic lattice in dimension 4. Its Ashkin-Teller parametrization has J2=J4=J, K=beta*J, v=tanh(K), and expansion variable V=(v+v^2)/(1+v^3)=(exp(4*K)-1)/(exp(4*K)+3). This is a high-temperature expansion in V, not an expansion directly in K. The accession is precisely the Table2 d4 susceptibility coefficient column in the normalization printed there; the constant/background term is outside the accession because actual offset1 begins with4. All10 published coefficients through n10 match. The normalization is defined by that table, rather than an unspecified conventional magnetic susceptibility. The paper supplies a finite series and physical coefficient definition, not an analytic function of coefficient index. No full-index continuation found within this bounded definition/variable/table inspection; series-variable continuation is separate.",
+        "next_test": "Derive an all-order coefficient mechanism with the stated dimension, V variable and background convention before testing an index transform; finite critical-series fitting is not proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007278.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "de43a0b6968ac2c5eebf7f049f3cd5576bd1e487351a24c355d67d0dd7d78831"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "R. V. Ditzian and L. P. Kadanoff, <a href=\"https://doi.org/10.1088/0305-4470/12/9/002\">Series studies of the four-state Potts model</a>, J. Phys. A 12 (1979), L229-L233."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Ditzian-Kadanoff, J.Phys.A12 (1979) L229-L233, Ashkin-Teller parametrization and Tables1-2; web-readable primary PDF, direct retrieval503.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008551",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008551",
+        "sequence_identity": "Number of times n-th energy state appears in statistical sum of Ising model on 4 X 4 X 4 cube.",
+        "mathematical_class": "Finite-volume periodic cubic Ising density of states",
+        "actual_offset": "0,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            2,
+            0,
+            0,
+            128,
+            0,
+            384,
+            3648,
+            1920
+          ],
+          "scope": "The primary Pearson1982 title/abstract fixes periodic boundary conditions on a4x4x4 simple cubic lattice; Itzykson-Pearson-Zuber1983 Eq2.1-2.2 and Fig1 specify spin +/-1, zero field, t=exp(-2*beta), u=t^2, and the finite partition polynomial. The graph is C4 Cartesian-product C4 Cartesian-product C4, with64 sites and192 bonds. Thus Z(u)=sum over spin subsets S of u^(|delta(S)|/2), where delta is the set of disagreeing bonds. The even cut size follows from degree6. Actual offset0 first2 counts the two constant spin assignments. This is a finite sequence (keyword fini), not an infinite-volume high-temperature series. The exported26 coefficients were inspected; full density-of-states enumeration was not repeated. Its finite partition polynomial and complex-temperature zeros do not establish continuation in the energy coefficient index. No full-index continuation found in this bounded graph/Hamiltonian/initial-term inspection; no arbitrary finite interpolation is used."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "The primary Pearson1982 title/abstract fixes periodic boundary conditions on a4x4x4 simple cubic lattice; Itzykson-Pearson-Zuber1983 Eq2.1-2.2 and Fig1 specify spin +/-1, zero field, t=exp(-2*beta), u=t^2, and the finite partition polynomial. The graph is C4 Cartesian-product C4 Cartesian-product C4, with64 sites and192 bonds. Thus Z(u)=sum over spin subsets S of u^(|delta(S)|/2), where delta is the set of disagreeing bonds. The even cut size follows from degree6. Actual offset0 first2 counts the two constant spin assignments. This is a finite sequence (keyword fini), not an infinite-volume high-temperature series. The exported26 coefficients were inspected; full density-of-states enumeration was not repeated. Its finite partition polynomial and complex-temperature zeros do not establish continuation in the energy coefficient index. No full-index continuation found in this bounded graph/Hamiltonian/initial-term inspection; no arbitrary finite interpolation is used.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 1,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "The primary Pearson1982 title/abstract fixes periodic boundary conditions on a4x4x4 simple cubic lattice; Itzykson-Pearson-Zuber1983 Eq2.1-2.2 and Fig1 specify spin +/-1, zero field, t=exp(-2*beta), u=t^2, and the finite partition polynomial. The graph is C4 Cartesian-product C4 Cartesian-product C4, with64 sites and192 bonds. Thus Z(u)=sum over spin subsets S of u^(|delta(S)|/2), where delta is the set of disagreeing bonds. The even cut size follows from degree6. Actual offset0 first2 counts the two constant spin assignments. This is a finite sequence (keyword fini), not an infinite-volume high-temperature series. The exported26 coefficients were inspected; full density-of-states enumeration was not repeated. Its finite partition polynomial and complex-temperature zeros do not establish continuation in the energy coefficient index. No full-index continuation found in this bounded graph/Hamiltonian/initial-term inspection; no arbitrary finite interpolation is used.",
+        "next_test": "Recover the full exact finite partition polynomial and energy-index convention from Pearson1982; determine whether a structurally selected coefficient-index construction exists without arbitrary interpolation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008551.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "22f40fb3ad66f9484772498c9cc0ca61ae647f3da93e3c13460282c8ea422bda"
+        },
+        "source_references": [
+          "C. Itzykson, R. Pearson and J. Zuber, <a href=\"https://doi.org/10.1016/0550-3213(83)90499-6\">Distribution of zeros in Ising and gauge models</a>, Nuclear Physics B 220 (1983), p. 415-433 ."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Pearson, Phys.Rev.B26 (1982)6285, primary abstract; Itzykson-Pearson-Zuber, Nucl.Phys.B220 (1983)415-433, Eq2.1-2.2 and Fig1. Full Pearson PDF403; IPZ author PDF read.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 4,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 4,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 29,
+    "literature_selection_audits_outstanding": 4,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
