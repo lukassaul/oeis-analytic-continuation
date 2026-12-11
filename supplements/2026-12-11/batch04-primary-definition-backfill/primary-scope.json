@@ -1,0 +1,91 @@
+{
+  "screening_protocol": "breadth-first-v1",
+  "sources": [
+    {
+      "name": "orbits",
+      "url": "https://neilsloane.com/doc/Me220.pdf",
+      "bytes": 5490991,
+      "sha256": "e5ec18d8fc55831ee8a74cd9f03b6ac1e7807fc211eae1a490fe42064e1edcc1",
+      "seconds": 6.383136441999994,
+      "pdf": true
+    },
+    {
+      "name": "heat",
+      "url": "https://iopscience.iop.org/article/10.1088/1361-648X/aab22c/pdf",
+      "error": "HTTP Error 403: Forbidden",
+      "seconds": 5.231338061000002
+    },
+    {
+      "name": "heisenberg",
+      "url": "https://hal.science/hal-02390804/document",
+      "bytes": 457391,
+      "sha256": "2ca00495c739907098e4edef8ddffe4b3e49281e4230992cf370908512ee09fd",
+      "seconds": 6.933122468000022,
+      "pdf": true
+    },
+    {
+      "name": "ccd",
+      "url": "https://matthbeck.github.io/papers/ccd.pdf",
+      "bytes": 1831201,
+      "sha256": "a4f300a86d80f057214e7d83b8ab759879baae3899a9f567a28ad861238ee4c8",
+      "seconds": 5.022147265000058,
+      "pdf": true
+    },
+    {
+      "name": "siegal",
+      "url": "https://projecteuclid.org/journals/nagoya-mathematical-journal/volume-121/issue-none/Siegel-modular-forms-and-theta-series-attached-to-quaternion-algebras/nmj/1118782781.pdf",
+      "bytes": 1159,
+      "sha256": "f6b651b002e6528787ec78bbc3d81d3c9981de69fb5cd69c4e594f1c6b174aeb",
+      "seconds": 4.381397299000014,
+      "pdf": false
+    },
+    {
+      "name": "vote",
+      "url": "https://www.labri.fr/perso/loeb/vote.html",
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 4.559853312999962
+    },
+    {
+      "name": "humphries",
+      "url": "https://uamte.math.byu.edu/~steve/",
+      "error": "HTTP Error 503: Service Unavailable",
+      "seconds": 4.594541933999949
+    },
+    {
+      "name": "potts3",
+      "url": "https://electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Physics%20A%20Mathematical%20and%20Theoretical/1979%20Volume%2012/0305-4470_12_9_026.pdf",
+      "error": "HTTP Error 503: Service Unavailable",
+      "seconds": 7.4078865899999755
+    },
+    {
+      "name": "siegalcam",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2F4A3BBE8A6237461BAEE99D233A5757/S0027763000003391a.pdf/div-class-title-siegel-modular-forms-and-theta-series-attached-to-quaternion-algebras-div.pdf",
+      "bytes": 4871453,
+      "sha256": "279fb13b998183d9ae0e7a1ca80539968006a1cc2214d28ee586006eee784dad",
+      "seconds": 7.056454959999996,
+      "pdf": true
+    }
+  ],
+  "web_only": [
+    {
+      "url": "https://www.academia.edu/86164918/On_the_enumeration_of_finite_maximal_connected_topologies",
+      "raw_sha256": null,
+      "scope": "Primary paper mirrored as readable text: pp184-193 definitions, Lemma4, total first6 coefficients; full literature audit deferred."
+    },
+    {
+      "url": "https://electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Physics%20A%20Mathematical%20and%20Theoretical/1979%20Volume%2012/0305-4470_12_9_026.pdf",
+      "raw_sha256": null,
+      "evidence": "Miyashita-Betts-Elliott1979 Table1 identifies the accession as the BCC-lattice spontaneous magnetisation column, not a generic three-state Potts free energy. Three allowed unit spins have angles0,2*pi/3,4*pi/3; ferromagnetic nearest-neighbor coupling is -J sum s_i dot s_j. Set the non-ordering field to0 and take the ordered zero-field limit in the selected ground-state direction. The variable is z=exp(-3*beta*J/2), and the field fugacity in the high-field expansion is y=exp(-3*beta*H/2). Actual offset0 first1 is the saturated magnetisation, with coefficients1,0,...,0,-3 at degree8; all42 degree0..41 Table1 BCC magnetisation terms match the export. Initial susceptibility, simple cubic columns, and the high-field-polynomial index are different quantities. No coefficient-index continuation found in this bounded Hamiltonian/variable/table screen; critical-temperature or field analyticity is not index continuation.",
+      "scope": "Definition/normalization/Table1 only; primary full coefficient-index literature audit deferred."
+    }
+  ],
+  "pending_notes": {
+    "A008369": "D4 signed-permutation chamber count matches all13 terms, but full automorphism group has additional triality; Weyl vs signed permutations vs full group must be stated explicitly. No screen counted.",
+    "A002922": "Oitmaa2018 abstract accessible and distinguishes spin1/2,1,3/2 and physical/staggered observables, but full Table2 still inaccessible; factorial/sign/temperature convention unresolved.",
+    "A002883": "No exact McClellan1971 allomorph convention recovered in bounded search; unrelated geometric use of allomorphic not substituted.",
+    "A003279": "Joyce1972 chapter full normalization not recovered; generic spherical-model solution does not identify the listed coefficient variable.",
+    "A006476": "Primary Corollary9.3 and remarks5, tablep87 recovered: all60 listed N match the export, with positive dimTheta^(3,3)_(N,1). Remarks identify Hashimoto computations of central-L vanishing eigenspaces. However the text calls these some results, and no explicit exhaustive infinite ordinal predicate/range is stated for the OEIS list. Remain pending precise completeness/convention; do not treat prime N or modular variable as accession index.",
+    "A007364": "Loeb report link404; maximal/tight voting equivalence not recovered. No screen.",
+    "A007991": "Humphries author homepage503; paper-specific braid group, grading and Lie quotient not recovered. No screen."
+  }
+}
