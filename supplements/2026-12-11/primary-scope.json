@@ -1,0 +1,112 @@
+{
+  "screening_protocol": "breadth-first-v1",
+  "sources": [
+    {
+      "name": "orbits",
+      "url": "https://neilsloane.com/doc/Me220.pdf",
+      "bytes": 5490991,
+      "sha256": "e5ec18d8fc55831ee8a74cd9f03b6ac1e7807fc211eae1a490fe42064e1edcc1",
+      "seconds": 6.383136441999994,
+      "pdf": true
+    },
+    {
+      "name": "heat",
+      "url": "https://iopscience.iop.org/article/10.1088/1361-648X/aab22c/pdf",
+      "error": "HTTP Error 403: Forbidden",
+      "seconds": 5.231338061000002
+    },
+    {
+      "name": "heisenberg",
+      "url": "https://hal.science/hal-02390804/document",
+      "bytes": 457391,
+      "sha256": "2ca00495c739907098e4edef8ddffe4b3e49281e4230992cf370908512ee09fd",
+      "seconds": 6.933122468000022,
+      "pdf": true
+    },
+    {
+      "name": "ccd",
+      "url": "https://matthbeck.github.io/papers/ccd.pdf",
+      "bytes": 1831201,
+      "sha256": "a4f300a86d80f057214e7d83b8ab759879baae3899a9f567a28ad861238ee4c8",
+      "seconds": 5.022147265000058,
+      "pdf": true
+    },
+    {
+      "name": "siegal",
+      "url": "https://projecteuclid.org/journals/nagoya-mathematical-journal/volume-121/issue-none/Siegel-modular-forms-and-theta-series-attached-to-quaternion-algebras/nmj/1118782781.pdf",
+      "bytes": 1159,
+      "sha256": "f6b651b002e6528787ec78bbc3d81d3c9981de69fb5cd69c4e594f1c6b174aeb",
+      "seconds": 4.381397299000014,
+      "pdf": false
+    },
+    {
+      "name": "vote",
+      "url": "https://www.labri.fr/perso/loeb/vote.html",
+      "error": "HTTP Error 404: Not Found",
+      "seconds": 4.559853312999962
+    },
+    {
+      "name": "humphries",
+      "url": "https://uamte.math.byu.edu/~steve/",
+      "error": "HTTP Error 503: Service Unavailable",
+      "seconds": 4.594541933999949
+    },
+    {
+      "name": "potts3",
+      "url": "https://electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Physics%20A%20Mathematical%20and%20Theoretical/1979%20Volume%2012/0305-4470_12_9_026.pdf",
+      "error": "HTTP Error 503: Service Unavailable",
+      "seconds": 7.4078865899999755
+    },
+    {
+      "name": "siegalcam",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2F4A3BBE8A6237461BAEE99D233A5757/S0027763000003391a.pdf/div-class-title-siegel-modular-forms-and-theta-series-attached-to-quaternion-algebras-div.pdf",
+      "bytes": 4871453,
+      "sha256": "279fb13b998183d9ae0e7a1ca80539968006a1cc2214d28ee586006eee784dad",
+      "seconds": 7.056454959999996,
+      "pdf": true
+    }
+  ],
+  "web_only": [
+    {
+      "url": "https://www.academia.edu/86164918/On_the_enumeration_of_finite_maximal_connected_topologies",
+      "raw_sha256": null,
+      "scope": "Primary paper mirrored as readable text: pp184-193 definitions, Lemma4, total first6 coefficients; full literature audit deferred."
+    },
+    {
+      "url": "https://electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Physics%20A%20Mathematical%20and%20Theoretical/1979%20Volume%2012/0305-4470_12_9_026.pdf",
+      "raw_sha256": null,
+      "evidence": "Miyashita-Betts-Elliott1979 Table1 identifies the accession as the BCC-lattice spontaneous magnetisation column, not a generic three-state Potts free energy. Three allowed unit spins have angles0,2*pi/3,4*pi/3; ferromagnetic nearest-neighbor coupling is -J sum s_i dot s_j. Set the non-ordering field to0 and take the ordered zero-field limit in the selected ground-state direction. The variable is z=exp(-3*beta*J/2), and the field fugacity in the high-field expansion is y=exp(-3*beta*H/2). Actual offset0 first1 is the saturated magnetisation, with coefficients1,0,...,0,-3 at degree8; all42 degree0..41 Table1 BCC magnetisation terms match the export. Initial susceptibility, simple cubic columns, and the high-field-polynomial index are different quantities. No coefficient-index continuation found in this bounded Hamiltonian/variable/table screen; critical-temperature or field analyticity is not index continuation.",
+      "scope": "Definition/normalization/Table1 only; primary full coefficient-index literature audit deferred."
+    }
+  ],
+  "pending_notes": {
+    "A008369": "D4 signed-permutation chamber count matches all13 terms, but full automorphism group has additional triality; Weyl vs signed permutations vs full group must be stated explicitly. No screen counted.",
+    "A002922": "Oitmaa2018 abstract accessible and distinguishes spin1/2,1,3/2 and physical/staggered observables, but full Table2 still inaccessible; factorial/sign/temperature convention unresolved.",
+    "A002883": "No exact McClellan1971 allomorph convention recovered in bounded search; unrelated geometric use of allomorphic not substituted.",
+    "A003279": "Joyce1972 chapter full normalization not recovered; generic spherical-model solution does not identify the listed coefficient variable.",
+    "A006476": "Primary Corollary9.3 and remarks5, tablep87 recovered: all60 listed N match the export, with positive dimTheta^(3,3)_(N,1). Remarks identify Hashimoto computations of central-L vanishing eigenspaces. However the text calls these some results, and no explicit exhaustive infinite ordinal predicate/range is stated for the OEIS list. Remain pending precise completeness/convention; do not treat prime N or modular variable as accession index.",
+    "A007364": "Loeb report404, precise maximal/tight-voting equivalence still missing.",
+    "A007991": "Humphries author site503; exact Lie algebra/grading/quotient not recovered.",
+    "A002888": "Cutting-center primary abstract recovered, but exact cut-number convention and minimizing-tree uniqueness not read: original one-page scan and full paper both403. Remain pending.",
+    "A003322": "Export distinguishes replacement choices modulo stabilizer BEFORE each bead replacement from resulting-necklace sequences A397015. Knuth/Gould correspondence full scan unavailable403, so the process/initial necklace convention remains pending.",
+    "A003270": "Yaglom/Dejean references and scan contents index located, but full construction/seed not read; alleged identification with A099054 remains unproved.",
+    "A006536": "Read1976 ten-page scan is available to web as image-only but direct403; digraph switching operation and size shift remain unresolved (a1=2 already excludes ordinary loopless one-vertex digraph count).",
+    "A007402": "Wilson letters403; unclear whether the values count optimal placements, a quotient of placements, or another no-three-in-line statistic. No substitution of maximum cardinality.",
+    "A003647": "Full Buell table not recovered. Literal D=4n+1 hits square9 at n2, and compressed nonsquare discriminants are a plausible clue; do not assign a square class number or infer narrow/proper convention from finite agreement.",
+    "A003648": "Buell definition/table still required to resolve compressed n congruent2,3 mod4 and narrow/proper class convention.",
+    "A007006": "Maximal-intersecting-family graph primary Loeb/Meyerowitz PDF403; adjacency convention not recovered, no graph-edge screen counted.",
+    "A008926": "Fishburn-Roberts five-page scan403; positive integer normalization, strictness and meaning of uniquely agreeing not recovered. Similar qualitative-probability terminology is not enough.",
+    "A006901": "Boe1991 metadata and modern code-theory reference list found; actual casket equivalence/order definition unavailable. Caskets not assumed to be unlabeled graphs.",
+    "A003191": "Export itself suggests erroneous A000438 variant; primary Gridgeman quotient convention not recovered. Do not label obsolete on this suggestion alone.",
+    "A007545": "Export provides pseudo-legal rules for early terms and special normal-castling restrictions at plies7/8, but explicitly lacks a precise global rule set. Remain pending rather than extending those finite data.",
+    "A007577": "Export explicitly lacks exact rules and prefers A048987. No reviewed/obsolete claim inferred.",
+    "A007565": "Empty19x19 board, pass inclusion and partial-sum relation recovered from export; ko/superko, terminal-pass convention and history dependence remain unspecified. No state-matrix continuation claimed.",
+    "A007871": "Unbounded-height juggling-state graph has arbitrarily long one-ball cycles, incompatible with first1 under naive simple-cycle interpretation. Need actual finite/simple pattern convention.",
+    "A009734": "No specified year/leap-year treatment or month-end rule. Initial31,30,29,28 values suggest clamp-to-month-end in a nonleap year but do not define annual repetition; finite Fourier extension not promoted.",
+    "A008792": "Primary Yan1991 abstract gives coding analogy and numbers below64, but does not recover all20 assignments. Treat finite biological codebook as pending rather than arbitrary20-point interpolation.",
+    "A003488": "Watson1972 p136 unavailable; two square-lattice surface series differ, so surface orientation/normalization/temperature variable cannot be guessed. Same issue affects A003489-A003493.",
+    "A007287": "1979 free-surface paper URL inaccessible; layer depth and susceptibility normalization unresolved.",
+    "A007288": "1980 free-surface paper URL inaccessible; layer depth/normalization unresolved; do not replace it with an ordinary bulk susceptibility.",
+    "A006861": "Dhar-Phani-Barma1982 author-uploaded primary text recovered via ResearchGate; Eq5 and source-sublattice caption still require visual verification of incoming/outgoing labels. Author-upload PDF403, IAS repository403; no extra screen. The six-neighbor triangular graph in the export comment is not silently substituted for directed honeycomb."
+  }
+}

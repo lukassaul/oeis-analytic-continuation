@@ -1,0 +1,132 @@
+{
+  "run_date": "2026-12-11",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "counts": {
+    "first_pass_screens": 10,
+    "verified_positives": 7,
+    "rigorous": 7,
+    "candidates": 0,
+    "bounded_unresolved": 3,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 146,
+    "literature_selection_audits_outstanding": 10,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "new_supplemental_first_pass_screens": 8,
+  "new_historical_first_pass_screens": 2,
+  "prior_same_run_screens_receiving_routine_proof_followup": 6,
+  "proof_followup_is_not_additional_screen": true,
+  "positive_accessions": [
+    "A008370",
+    "A008371",
+    "A008372",
+    "A008373",
+    "A008374",
+    "A008375",
+    "A008337"
+  ],
+  "fully_audited": 0,
+  "new_manuscript_or_ranked_leads": 0,
+  "remaining_supplemental": 88,
+  "remaining_historical": 40,
+  "earliest_pending": "A002883",
+  "next_untouched_supplemental_cursor": null,
+  "untouched_frame_exhausted_through": "A010000",
+  "screening_milestone_10000": false,
+  "master_cumulative_totals": null,
+  "proportions": {
+    "verified_among_screened": "7/10",
+    "rigorous_among_screened": "7/10",
+    "rigorous_among_found": "7/7",
+    "distinguished_among_screened": "0/10",
+    "distinguished_among_found": "0/7",
+    "fully_audited_among_screened": "0/10"
+  },
+  "unaudited": {
+    "literature_and_selection": 10,
+    "fully_audited": 0,
+    "selection_status": "Not assessed; rigorous existence proof does not imply intrinsic selection or novelty."
+  },
+  "diagnostics": {
+    "screened_small_comparisons": 146,
+    "pending_definition_comparisons": 73,
+    "total_small_comparisons": 219,
+    "samples_are_not_proof": true,
+    "independent_combinatorial_enumeration": false,
+    "E8_vertices_exactly_enumerated": 11,
+    "scope": "6 D5-D10 prefixes,14 Heisenberg table entries,6 topology table entries,6 E8 shell checks and42 Potts table entries; pending D4 has13 checks and modular table60, not screens."
+  },
+  "proof_scope": "Shared finite Ehrhart/Fourier construction for D5-D10 and E8 chambers; rational denominator certificate and reciprocity establish actual n0=1, all-index existence and entire branch-free domain. Exact finite Fi retained; coefficients and numerical evaluation deferred. Not arbitrary finite-prefix interpolation. No novelty or full literature/selection clearance.",
+  "bounded_unresolved": "A002923 factorial-normalized diamond Heisenberg susceptibility; A003097 critical connected T0 topologies; A007271 BCC spontaneous magnetisation. Only bounded index-mechanism screens, no nonexistence claims.",
+  "pending_scope": "Remaining definitions/equivalence/initial conventions not recovered stay pending. Auxiliary403/404/503, image-only scans, broad or incomplete tables retained; no final official accession retrieval failures.",
+  "sources": {
+    "official_cached_exports_verified_against_fresh_committed_blobs": 138,
+    "primary_sources_and_checksums": "primary-scope.json; retrieval*.json",
+    "full_primary_PDFs": "Raw primary URLs and SHA256 retained; selected mathematical evidence transcribed, full article/book text not duplicated."
+  },
+  "timing": {
+    "retrieval_wall_seconds": {
+      "retrieval4.json": 7.4129322109999976,
+      "retrieval6.json": 5.425169687000107,
+      "retrieval5.json": 5.682130227000016,
+      "retrieval2.json": 9.614239232999978,
+      "retrieval3.json": 8.983555117000037,
+      "retrieval.json": 6.943171524000007
+    },
+    "final_source_verification_seconds": 0.025905800999908024,
+    "chamber_diagnostics_seconds": 0.1458503020000137,
+    "E8_rational_vertex_and_small_shell_diagnostics_seconds": 0.4587582700000894,
+    "checkpoint_publication_readback_seconds": [
+      16.574,
+      21.116,
+      21.64,
+      29.658
+    ],
+    "elapsed_through_summary_inputs_seconds": 1139.4841005802155,
+    "screened_per_elapsed_minute": 0.5265540780204702,
+    "model_reasoning_seconds": null,
+    "primary_web_seconds": null,
+    "scope": "Actual measured wall windows overlap source inspection, setup and persistence. Initial cache materialization was not separately timed; final source verification was. No invented residual model time, previous20-entry speedup baseline or population-yield claim."
+  },
+  "checkpoint_commits": [
+    {
+      "commit": "34d47df05d92f65e15d19f12c1d32ca0bd94705a",
+      "parent": "cd9812e1434106b6aebddd3effe5f8e2bd250f2a",
+      "changed_blobs": 30,
+      "exact_readbacks": 3,
+      "publication_readback_seconds": 16.574,
+      "elapsed_seconds": 281.835
+    },
+    {
+      "commit": "5e882218b1866704f16fb5b6a16976459e16e297",
+      "parent": "34d47df05d92f65e15d19f12c1d32ca0bd94705a",
+      "changed_blobs": 16,
+      "exact_readbacks": 3,
+      "publication_readback_seconds": 21.116,
+      "elapsed_seconds": 486.173
+    },
+    {
+      "commit": "d1893b6fa9a2ccde5a7e662248a9bfddf076df37",
+      "parent": "5e882218b1866704f16fb5b6a16976459e16e297",
+      "changed_blobs": 31,
+      "exact_readbacks": 3,
+      "publication_readback_seconds": 21.64,
+      "elapsed_seconds": 631.166
+    },
+    {
+      "commit": "90fa94f0e2c21e9018ac922aa3e855cc6cc9f44f",
+      "parent": "d1893b6fa9a2ccde5a7e662248a9bfddf076df37",
+      "changed_blobs": 29,
+      "exact_readbacks": 3,
+      "publication_readback_seconds": 29.658,
+      "elapsed_seconds": 821.915
+    }
+  ],
+  "persistence_failure": null,
+  "preserved": "Specialist/proof/selection queues; Dec2/Nov28/Nov23 source corrections, Dec8 diagnostics; Nov7/8/9 full-record reconciliation. Master/schema approved live Library reads/version guards unavailable; original identities unchanged. No public release, messages, submission, fitting edits or schedule changes."
+}
