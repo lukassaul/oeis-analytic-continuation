@@ -1,0 +1,489 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-11",
+  "cohort": "Routine proof follow-up of six screens created earlier in this same run; no additional first-pass screens.",
+  "entries": [
+    {
+      "oeis": "A008370",
+      "review_status": "SCREENED_PROOF_FOLLOWUP",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=5, M=120",
+      "research_record": {
+        "oeis_identifier": "A008370",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_5 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_5 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            7,
+            14,
+            22,
+            37,
+            53
+          ],
+          "scope": "B(0)=1; Ehrhart reciprocity gives B(-1)=0 since interior(P) has no lattice points, so F(0)=1. Full proof in shared-proofs.md."
+        },
+        "explicit_continuation_formula": "F_d(z)=Q_d(z)-Q_d(z-1); Q_d=sum_(r=0)^(M-1) E_r(z)*p_r((z-r)/M), E_r=(1/M)*sum_(k=0)^(M-1)exp(2*pi*i*k*(z-r)/M), p_r(w)=sum_(j=0)^d B_d(r+M*j)*product_(h!=j,0<=h<=d)(w-h)/(j-h). B_d(t)=sum_(t>=x1>=...>=xd>=0;sum x_i even;sum x_i<=2t)1. d=5, M=120",
+        "analytic_domain_and_branches": "Entire C; finite sums of polynomials and exponentials; no branches.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "shared-proofs.md: signed-permutation chambers, rational polytope with period dividing M, Ehrhart Theorem3.23, finite residue interpolation justified by degree, reciprocity Theorem4.1 proves Q(-1)=0 and F(0)=1.",
+        "proof_references": [
+          "shared-proofs.md",
+          "Conway-Sloane1997 Theorem3.2",
+          "Beck-Robins2020 Theorems3.23 and4.1"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_routine_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=5, M=120",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=5, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Expand fixed Ehrhart constants efficiently if useful; audit exact-publication and selection status later. Neither is required for this existence proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full all-index existence/domain/branches/initial proof, plus the earlier bounded definition screen; literature/selection not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008370.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a2a4a9bc89881b613a3e05dc8dfb809caf320f8be349bfa415985931f5c36e34"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        },
+        "numerical_F_i_evaluation": "deferred",
+        "expanded_coefficients": "deferred"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008371",
+      "review_status": "SCREENED_PROOF_FOLLOWUP",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=6, M=120",
+      "research_record": {
+        "oeis_identifier": "A008371",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_6 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_6 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            16,
+            27,
+            47,
+            72
+          ],
+          "scope": "B(0)=1; Ehrhart reciprocity gives B(-1)=0 since interior(P) has no lattice points, so F(0)=1. Full proof in shared-proofs.md."
+        },
+        "explicit_continuation_formula": "F_d(z)=Q_d(z)-Q_d(z-1); Q_d=sum_(r=0)^(M-1) E_r(z)*p_r((z-r)/M), E_r=(1/M)*sum_(k=0)^(M-1)exp(2*pi*i*k*(z-r)/M), p_r(w)=sum_(j=0)^d B_d(r+M*j)*product_(h!=j,0<=h<=d)(w-h)/(j-h). B_d(t)=sum_(t>=x1>=...>=xd>=0;sum x_i even;sum x_i<=2t)1. d=6, M=120",
+        "analytic_domain_and_branches": "Entire C; finite sums of polynomials and exponentials; no branches.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "shared-proofs.md: signed-permutation chambers, rational polytope with period dividing M, Ehrhart Theorem3.23, finite residue interpolation justified by degree, reciprocity Theorem4.1 proves Q(-1)=0 and F(0)=1.",
+        "proof_references": [
+          "shared-proofs.md",
+          "Conway-Sloane1997 Theorem3.2",
+          "Beck-Robins2020 Theorems3.23 and4.1"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_routine_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=6, M=120",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=6, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Expand fixed Ehrhart constants efficiently if useful; audit exact-publication and selection status later. Neither is required for this existence proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full all-index existence/domain/branches/initial proof, plus the earlier bounded definition screen; literature/selection not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008371.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2415809ead6d436c458a42336485a1bbef69ce2c2151fae824d3404353a92848"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        },
+        "numerical_F_i_evaluation": "deferred",
+        "expanded_coefficients": "deferred"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008372",
+      "review_status": "SCREENED_PROOF_FOLLOWUP",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=7, M=840",
+      "research_record": {
+        "oeis_identifier": "A008372",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_7 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_7 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            17,
+            30,
+            54,
+            86
+          ],
+          "scope": "B(0)=1; Ehrhart reciprocity gives B(-1)=0 since interior(P) has no lattice points, so F(0)=1. Full proof in shared-proofs.md."
+        },
+        "explicit_continuation_formula": "F_d(z)=Q_d(z)-Q_d(z-1); Q_d=sum_(r=0)^(M-1) E_r(z)*p_r((z-r)/M), E_r=(1/M)*sum_(k=0)^(M-1)exp(2*pi*i*k*(z-r)/M), p_r(w)=sum_(j=0)^d B_d(r+M*j)*product_(h!=j,0<=h<=d)(w-h)/(j-h). B_d(t)=sum_(t>=x1>=...>=xd>=0;sum x_i even;sum x_i<=2t)1. d=7, M=840",
+        "analytic_domain_and_branches": "Entire C; finite sums of polynomials and exponentials; no branches.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "shared-proofs.md: signed-permutation chambers, rational polytope with period dividing M, Ehrhart Theorem3.23, finite residue interpolation justified by degree, reciprocity Theorem4.1 proves Q(-1)=0 and F(0)=1.",
+        "proof_references": [
+          "shared-proofs.md",
+          "Conway-Sloane1997 Theorem3.2",
+          "Beck-Robins2020 Theorems3.23 and4.1"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_routine_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=7, M=840",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=7, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Expand fixed Ehrhart constants efficiently if useful; audit exact-publication and selection status later. Neither is required for this existence proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full all-index existence/domain/branches/initial proof, plus the earlier bounded definition screen; literature/selection not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008372.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d91c3fe997680be970b78179f1b1d5962f208aada7bb8efec8f9f458a9ac921a"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        },
+        "numerical_F_i_evaluation": "deferred",
+        "expanded_coefficients": "deferred"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008373",
+      "review_status": "SCREENED_PROOF_FOLLOWUP",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=8, M=1680",
+      "research_record": {
+        "oeis_identifier": "A008373",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_8 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_8 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            18,
+            32,
+            59,
+            97
+          ],
+          "scope": "B(0)=1; Ehrhart reciprocity gives B(-1)=0 since interior(P) has no lattice points, so F(0)=1. Full proof in shared-proofs.md."
+        },
+        "explicit_continuation_formula": "F_d(z)=Q_d(z)-Q_d(z-1); Q_d=sum_(r=0)^(M-1) E_r(z)*p_r((z-r)/M), E_r=(1/M)*sum_(k=0)^(M-1)exp(2*pi*i*k*(z-r)/M), p_r(w)=sum_(j=0)^d B_d(r+M*j)*product_(h!=j,0<=h<=d)(w-h)/(j-h). B_d(t)=sum_(t>=x1>=...>=xd>=0;sum x_i even;sum x_i<=2t)1. d=8, M=1680",
+        "analytic_domain_and_branches": "Entire C; finite sums of polynomials and exponentials; no branches.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "shared-proofs.md: signed-permutation chambers, rational polytope with period dividing M, Ehrhart Theorem3.23, finite residue interpolation justified by degree, reciprocity Theorem4.1 proves Q(-1)=0 and F(0)=1.",
+        "proof_references": [
+          "shared-proofs.md",
+          "Conway-Sloane1997 Theorem3.2",
+          "Beck-Robins2020 Theorems3.23 and4.1"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_routine_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=8, M=1680",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=8, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Expand fixed Ehrhart constants efficiently if useful; audit exact-publication and selection status later. Neither is required for this existence proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full all-index existence/domain/branches/initial proof, plus the earlier bounded definition screen; literature/selection not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008373.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2c1fcd542dffeeaa3af34585aaa6c923072b86fbbbd0c9dae4882c028844439d"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        },
+        "numerical_F_i_evaluation": "deferred",
+        "expanded_coefficients": "deferred"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008374",
+      "review_status": "SCREENED_PROOF_FOLLOWUP",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=9, M=5040",
+      "research_record": {
+        "oeis_identifier": "A008374",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_9 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_9 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            18,
+            33,
+            62,
+            104
+          ],
+          "scope": "B(0)=1; Ehrhart reciprocity gives B(-1)=0 since interior(P) has no lattice points, so F(0)=1. Full proof in shared-proofs.md."
+        },
+        "explicit_continuation_formula": "F_d(z)=Q_d(z)-Q_d(z-1); Q_d=sum_(r=0)^(M-1) E_r(z)*p_r((z-r)/M), E_r=(1/M)*sum_(k=0)^(M-1)exp(2*pi*i*k*(z-r)/M), p_r(w)=sum_(j=0)^d B_d(r+M*j)*product_(h!=j,0<=h<=d)(w-h)/(j-h). B_d(t)=sum_(t>=x1>=...>=xd>=0;sum x_i even;sum x_i<=2t)1. d=9, M=5040",
+        "analytic_domain_and_branches": "Entire C; finite sums of polynomials and exponentials; no branches.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "shared-proofs.md: signed-permutation chambers, rational polytope with period dividing M, Ehrhart Theorem3.23, finite residue interpolation justified by degree, reciprocity Theorem4.1 proves Q(-1)=0 and F(0)=1.",
+        "proof_references": [
+          "shared-proofs.md",
+          "Conway-Sloane1997 Theorem3.2",
+          "Beck-Robins2020 Theorems3.23 and4.1"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_routine_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=9, M=5040",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=9, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Expand fixed Ehrhart constants efficiently if useful; audit exact-publication and selection status later. Neither is required for this existence proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full all-index existence/domain/branches/initial proof, plus the earlier bounded definition screen; literature/selection not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008374.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6b0f206a810c623e0d85d1256bea822311b82fb77679d3d0908625ae0939c0b3"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        },
+        "numerical_F_i_evaluation": "deferred",
+        "expanded_coefficients": "deferred"
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008375",
+      "review_status": "SCREENED_PROOF_FOLLOWUP",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=10, M=5040",
+      "research_record": {
+        "oeis_identifier": "A008375",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_10 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_10 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            18,
+            34,
+            64,
+            109
+          ],
+          "scope": "B(0)=1; Ehrhart reciprocity gives B(-1)=0 since interior(P) has no lattice points, so F(0)=1. Full proof in shared-proofs.md."
+        },
+        "explicit_continuation_formula": "F_d(z)=Q_d(z)-Q_d(z-1); Q_d=sum_(r=0)^(M-1) E_r(z)*p_r((z-r)/M), E_r=(1/M)*sum_(k=0)^(M-1)exp(2*pi*i*k*(z-r)/M), p_r(w)=sum_(j=0)^d B_d(r+M*j)*product_(h!=j,0<=h<=d)(w-h)/(j-h). B_d(t)=sum_(t>=x1>=...>=xd>=0;sum x_i even;sum x_i<=2t)1. d=10, M=5040",
+        "analytic_domain_and_branches": "Entire C; finite sums of polynomials and exponentials; no branches.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "shared-proofs.md: signed-permutation chambers, rational polytope with period dividing M, Ehrhart Theorem3.23, finite residue interpolation justified by degree, reciprocity Theorem4.1 proves Q(-1)=0 and F(0)=1.",
+        "proof_references": [
+          "shared-proofs.md",
+          "Conway-Sloane1997 Theorem3.2",
+          "Beck-Robins2020 Theorems3.23 and4.1"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_routine_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "Q_d(i)-Q_d(i-1), exactly the finite formula in shared-proofs.md; d=10, M=5040",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=10, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Expand fixed Ehrhart constants efficiently if useful; audit exact-publication and selection status later. Neither is required for this existence proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full all-index existence/domain/branches/initial proof, plus the earlier bounded definition screen; literature/selection not assessed.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008375.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "90984a10df5ac228b66595960b87e85fe3620526ead01f3a8cb0765d889f785f"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        },
+        "numerical_F_i_evaluation": "deferred",
+        "expanded_coefficients": "deferred"
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "new_first_pass_screens": 0,
+    "previously_screened_entries_revised": 6,
+    "new_verified_positives": 6,
+    "new_rigorous": 6,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "new_diagnostics": 0
+  },
+  "supersedes": "supplements/2026-12-11/batch01-primary-definition-backfill/ledger.json for the six D5-D10 continuation fields only; earlier definition evidence retained."
+}
