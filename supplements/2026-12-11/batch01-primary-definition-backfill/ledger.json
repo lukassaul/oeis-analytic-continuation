@@ -1,0 +1,605 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-11",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A002923",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A002923",
+        "sequence_identity": "Susceptibility series for diamond.",
+        "mathematical_class": "Factorial-normalized high-temperature Heisenberg susceptibility coefficients",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            4,
+            16,
+            64,
+            736,
+            11584,
+            43072,
+            -607232,
+            50435584
+          ],
+          "scope": "Kuzmin2019 Eq1 uses spin1/2 and Hamiltonian -2J sum nearest-neighbor S_i dot S_j, J>0. Eq3 defines chi=(N*g^2*mu_B^2/(4*k*T))*sum_{n>=0} a_n*x^n/(2^n*n!), x=J/(k*T). The accession is the integer numerator a_n, not the power-series coefficient itself, for the three-dimensional diamond lattice. Actual offset1 omits the Curie constant a0=1. All14 Table1 diamond a_n entries match the export, including a7=-607232 and a14=-151984023599341568. The b_n hypersusceptibility column is different. Finite HT expansions and temperature-variable singularities do not establish analytic dependence on coefficient index. No continuation found in this bounded Hamiltonian/normalization/table inspection."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Kuzmin2019 Eq1 uses spin1/2 and Hamiltonian -2J sum nearest-neighbor S_i dot S_j, J>0. Eq3 defines chi=(N*g^2*mu_B^2/(4*k*T))*sum_{n>=0} a_n*x^n/(2^n*n!), x=J/(k*T). The accession is the integer numerator a_n, not the power-series coefficient itself, for the three-dimensional diamond lattice. Actual offset1 omits the Curie constant a0=1. All14 Table1 diamond a_n entries match the export, including a7=-607232 and a14=-151984023599341568. The b_n hypersusceptibility column is different. Finite HT expansions and temperature-variable singularities do not establish analytic dependence on coefficient index. No continuation found in this bounded Hamiltonian/normalization/table inspection.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 14,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Kuzmin2019 Eq1 uses spin1/2 and Hamiltonian -2J sum nearest-neighbor S_i dot S_j, J>0. Eq3 defines chi=(N*g^2*mu_B^2/(4*k*T))*sum_{n>=0} a_n*x^n/(2^n*n!), x=J/(k*T). The accession is the integer numerator a_n, not the power-series coefficient itself, for the three-dimensional diamond lattice. Actual offset1 omits the Curie constant a0=1. All14 Table1 diamond a_n entries match the export, including a7=-607232 and a14=-151984023599341568. The b_n hypersusceptibility column is different. Finite HT expansions and temperature-variable singularities do not establish analytic dependence on coefficient index. No continuation found in this bounded Hamiltonian/normalization/table inspection.",
+        "next_test": "Derive an all-order linked-cluster or transform mechanism for a_n with the factorial factor and n1 offset retained; critical-temperature fits are not index proof.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A002/A002923.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "0779cb77bafd0d6bb0dc8aa857c0dfcb2546ab9cde2b4d8af4cce915c621d7a4"
+        },
+        "source_references": [
+          "N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "C. Domb and D. Wood, <a href=\"https://doi.org/10.1088/0370-1328/86/1/302\">On high-temperature expansions for the Heisenberg model</a>, Proc. Physical Soc., 86 (1965), 1-16.",
+          "M. D. Kuz'min, <a href=\"https://doi.org/10.1080/09500839.2019.1692156\">Extended high-temperature series for the Spin-1/2 Heisenberg ferromagnet</a>, Phil. Mag. Lett., 99 (2019), 338-350; <a href=\"https://hal.archives-ouvertes.fr/hal-02390804\">hal-02390804</a>."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Kuzmin, Extended high-temperature series for the Spin-1/2 Heisenberg ferromagnet, HAL02390804 author manuscript, Eq1,3, Table1 diamond block.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003097",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003097",
+        "sequence_identity": "Critical connected topologies with n points.",
+        "mathematical_class": "Homeomorphism classes of finite critical connected T0 topologies",
+        "actual_offset": "2,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            1,
+            3,
+            7,
+            20,
+            52,
+            157,
+            458,
+            1436
+          ],
+          "scope": "Das1973 assumes finite T0 spaces. Levels are defined by repeatedly deleting points with singleton minimal open neighborhood. Level connectedness requires each point neighborhood to be generated by neighborhoods on the immediately preceding level, together with the point itself, and connectedness. Critical connected means no strictly finer level-connected topology with the same level distribution. Count homeomorphism classes, not labelled topologies or all connected topologies. Lemma4 identifies descriptor trees with edges between consecutive levels; maximal connected topologies are only the two-level subfamily. Actual offset2 first1, and the displayed total series y2+3y3+7y4+20y5+52y6+157y7 matches the first6 terms. The Polya rooted-tree recursions are a structural counting foothold but not an analytic coefficient-index formula. No continuation found in this bounded definition/descriptor-tree/GF screen; larger counts not independently enumerated."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Das1973 assumes finite T0 spaces. Levels are defined by repeatedly deleting points with singleton minimal open neighborhood. Level connectedness requires each point neighborhood to be generated by neighborhoods on the immediately preceding level, together with the point itself, and connectedness. Critical connected means no strictly finer level-connected topology with the same level distribution. Count homeomorphism classes, not labelled topologies or all connected topologies. Lemma4 identifies descriptor trees with edges between consecutive levels; maximal connected topologies are only the two-level subfamily. Actual offset2 first1, and the displayed total series y2+3y3+7y4+20y5+52y6+157y7 matches the first6 terms. The Polya rooted-tree recursions are a structural counting foothold but not an analytic coefficient-index formula. No continuation found in this bounded definition/descriptor-tree/GF screen; larger counts not independently enumerated.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 6,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Das1973 assumes finite T0 spaces. Levels are defined by repeatedly deleting points with singleton minimal open neighborhood. Level connectedness requires each point neighborhood to be generated by neighborhoods on the immediately preceding level, together with the point itself, and connectedness. Critical connected means no strictly finer level-connected topology with the same level distribution. Count homeomorphism classes, not labelled topologies or all connected topologies. Lemma4 identifies descriptor trees with edges between consecutive levels; maximal connected topologies are only the two-level subfamily. Actual offset2 first1, and the displayed total series y2+3y3+7y4+20y5+52y6+157y7 matches the first6 terms. The Polya rooted-tree recursions are a structural counting foothold but not an analytic coefficient-index formula. No continuation found in this bounded definition/descriptor-tree/GF screen; larger counts not independently enumerated.",
+        "next_test": "Use the complete/incomplete colored-tree recursions to derive a controlled index transform, with homeomorphism quotient and minimal-level conventions retained.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A003/A003097.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "f83bbb6e6f14f64e0c7c8eca09557a5316cc8235503896295bfc526c5d29f622"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "S. K. Das, <a href=\"https://doi.org/10.1016/0095-8956(73)90020-8\">On the enumeration of finite maximal connected topologies</a>, J. Combin. Theory, B 15 (1973), 184-199."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Das1973 JCTB15 pp184-193, introduction definitions, Lemma4 and total series p193; primary web mirror readable, raw retrieval not yet attempted.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008370",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008370",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_5 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_5 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            7,
+            14,
+            22,
+            37,
+            53
+          ],
+          "scope": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=5, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=5, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=5, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Construct the rational generating function of chamber representatives by contact height, retaining any polynomial quotient and initial terms; only then audit a coefficient-index spectral continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008370.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "a2a4a9bc89881b613a3e05dc8dfb809caf320f8be349bfa415985931f5c36e34"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008371",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008371",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_6 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_6 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            16,
+            27,
+            47,
+            72
+          ],
+          "scope": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=6, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=6, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=6, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Construct the rational generating function of chamber representatives by contact height, retaining any polynomial quotient and initial terms; only then audit a coefficient-index spectral continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008371.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2415809ead6d436c458a42336485a1bbef69ce2c2151fae824d3404353a92848"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008372",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008372",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_7 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_7 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            17,
+            30,
+            54,
+            86
+          ],
+          "scope": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=7, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=7, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=7, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Construct the rational generating function of chamber representatives by contact height, retaining any polynomial quotient and initial terms; only then audit a coefficient-index spectral continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008372.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "d91c3fe997680be970b78179f1b1d5962f208aada7bb8efec8f9f458a9ac921a"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008373",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008373",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_8 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_8 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            18,
+            32,
+            59,
+            97
+          ],
+          "scope": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=8, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=8, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=8, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Construct the rational generating function of chamber representatives by contact height, retaining any polynomial quotient and initial terms; only then audit a coefficient-index spectral continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008373.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "2c1fcd542dffeeaa3af34585aaa6c923072b86fbbbd0c9dae4882c028844439d"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008374",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008374",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_9 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_9 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            18,
+            33,
+            62,
+            104
+          ],
+          "scope": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=9, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=9, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=9, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Construct the rational generating function of chamber representatives by contact height, retaining any polynomial quotient and initial terms; only then audit a coefficient-index spectral continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008374.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6b0f206a810c623e0d85d1256bea822311b82fb77679d3d0908625ae0939c0b3"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008375",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008375",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in D_10 lattice.",
+        "mathematical_class": "Signed-permutation chamber counts for D_10 contact-distance shells",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            4,
+            8,
+            18,
+            34,
+            64,
+            109
+          ],
+          "scope": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=10, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=10, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 13,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Theorem3.2 identifies D_d as integer coordinates of even sum, with contact edges given by roots (+/-1,+/-1,0,...). For d=10, use all coordinate permutations and arbitrary sign changes, rather than only the Weyl group with even sign changes. Representatives are x1>=...>=xd>=0 with even sum, and graph distance is max(x1,sum(x)/2). Actual offset0 begins1 (the origin). All13 exported terms match exact finite chamber counts, including n1=1 and n2=4; no walk-count or Euclidean-norm shell substitution. The chamber description supplies a fixed-dimension lattice-point foothold. No verified analytic coefficient-index formula found within this bounded export/primary-height/chamber screen; rational cone decomposition and full exceptional-index audit deferred. The polynomial coordination formula counts points, not these orbits.",
+        "next_test": "Construct the rational generating function of chamber representatives by contact height, retaining any polynomial quotient and initial terms; only then audit a coefficient-index spectral continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008375.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "90984a10df5ac228b66595960b87e85fe3620526ead01f3a8cb0765d889f785f"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Me220, section3 Theorem3.2 pp2379-2380; shared chamber-diagnostics.json. D4 triality case remains pending separately.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 8,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 8,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 98,
+    "literature_selection_audits_outstanding": 8,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
