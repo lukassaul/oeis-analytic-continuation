@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-11",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A008337",
+      "review_status": "SCREENED",
+      "continuation": "YES",
+      "literature": "UNRESOLVED",
+      "F_i": "Q8(i)-Q8(i-1) with exact finite constants as defined in shared-proofs.md.",
+      "research_record": {
+        "oeis_identifier": "A008337",
+        "sequence_identity": "Number of orbits on points that are at n steps from 0 in E_8 lattice.",
+        "mathematical_class": "E8 Weyl chamber contact-shell orbit quasipolynomial",
+        "actual_offset": "0,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            1,
+            3,
+            5,
+            10,
+            15,
+            27,
+            40
+          ],
+          "scope": "Conway-Sloane1997 Theorem3.7 fixes E8={integer or half-odd-integer coordinates with even sum}, contact-graph distance (minimal-root steps), and its Weyl-group chamber x1>=x2>=...>=x7>=abs(x8), x1+x8>=x2+...+x7. The fractional height is max(x1,(5*x1+x2+...+x8)/6), with actual height its ceiling. Actual offset0 first1 is the origin; root transitivity gives n1=1. Six small exact chamber-shell diagnostics n0..5 match1,1,3,5,10,15. Exact chamber-ball counts form the Ehrhart quasipolynomial of the rational unit ball cut by this chamber. Full all-index argument and finite entire continuation are in shared-proofs.md/E8 extension; constant expansion and numerical evaluation deferred."
+        },
+        "explicit_continuation_formula": "F8(z)=Q8(z)-Q8(z-1), Q8(z)=sum_(r=0)^6719 E_r(z)*sum_(j=0)^8 B8(r+6720j)*product_(h!=j,0<=h<=8)(((z-r)/6720)-h)/(j-h); E_r(z)=(1/6720)*sum_(k=0)^6719 exp(2*pi*i*k*(z-r)/6720). B8(t)=#(E8 intersect tP8), finite inequalities/lattice in shared-proofs.md.",
+        "analytic_domain_and_branches": "Entire C; finite polynomial/exponential sums, no branches.",
+        "derivation_proof_status": "structural_all_index_verified",
+        "derivation": "Full chamber/period/Ehrhart/reciprocity proof in shared-proofs.md. Interior lattice count at dilation1 is zero, giving F(0)=1.",
+        "proof_references": [
+          "shared-proofs.md E8 extension",
+          "e8-diagnostics.json exact rational vertices",
+          "Conway-Sloane1997 Theorem3.7",
+          "Beck-Robins2020 Theorems3.23 and4.1"
+        ],
+        "integer_verification": {
+          "exact_diagnostic_terms": 6,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "verified_routine_continuation",
+        "rigorous_continuation": true,
+        "distinguished_continuation": false,
+        "F_i": "Q8(i)-Q8(i-1) with exact finite constants as defined in shared-proofs.md.",
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Conway-Sloane1997 Theorem3.7 fixes E8={integer or half-odd-integer coordinates with even sum}, contact-graph distance (minimal-root steps), and its Weyl-group chamber x1>=x2>=...>=x7>=abs(x8), x1+x8>=x2+...+x7. The fractional height is max(x1,(5*x1+x2+...+x8)/6), with actual height its ceiling. Actual offset0 first1 is the origin; root transitivity gives n1=1. Six small exact chamber-shell diagnostics n0..5 match1,1,3,5,10,15. Exact chamber-ball counts form the Ehrhart quasipolynomial of the rational unit ball cut by this chamber. Full all-index argument and finite entire continuation are in shared-proofs.md/E8 extension; constant expansion and numerical evaluation deferred.",
+        "next_test": "Expand the fixed finite Ehrhart constants only if useful; literature and selection audit remain deferred.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full all-index existence, domain, branches and origin proof; full literature/selection audits deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A008/A008337.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "6fffe1fdf8a0e08b3bacd46e530a71a281cc46083bbf6fef1a5b10c884e0dc80"
+        },
+        "source_references": [
+          "J. H. Conway and N. J. A. Sloane, Low-Dimensional Lattices VII: Coordination Sequences, Proc. Royal Soc. London, A453 (1997), 2369-2389 (<a href=\"http://neilsloane.com/doc/Me220.pdf\">pdf</a>).",
+          "G. Nebe and N. J. A. Sloane, <a href=\"http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/E8.html\">Home page for this lattice</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Sloane1997 Theorem3.7, equations3.38-3.40 and E8 definition pp2383-2384; Beck-Robins2020 Theorems3.23 and4.1.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        },
+        "numerical_F_i_evaluation": "deferred",
+        "expanded_coefficients": "deferred"
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 1,
+    "verified_positives": 1,
+    "rigorous": 1,
+    "candidates": 0,
+    "bounded_unresolved": 0,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 6,
+    "literature_selection_audits_outstanding": 1,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
