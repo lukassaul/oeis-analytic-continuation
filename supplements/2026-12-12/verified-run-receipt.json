@@ -1,0 +1,53 @@
+{
+  "run_date": "2026-12-12",
+  "screening_protocol": "breadth-first-v1",
+  "checkpoint": {
+    "commit": "9c4dd0deaaf1136460b8087d2772837641e34e04",
+    "blobs": 24,
+    "unrelated_blobs_preserved": 10385,
+    "elapsed_seconds": 406.167,
+    "publication_readback_after_tree_creation_marker_seconds": 34.538000000000004,
+    "initial_tree_creation_exec_wall_seconds": 8.4,
+    "timing_scope": "Measured marker after tree creation through read-back, includes orchestration. Initial tree exec wall separately observed; no pure connector service or model reasoning attribution."
+  },
+  "summary": {
+    "commit": "c83a7b12c01ceaed6202b7d629b58797a661c0c7",
+    "blobs": 16,
+    "unrelated_blobs_preserved": 10408,
+    "publication_readback_seconds": 41.514,
+    "elapsed_seconds": 927.485,
+    "byte_exact_readbacks": [
+      "supplements/2026-12-12/RUN-SUMMARY.json",
+      "supplements/2026-12-12/resume.json",
+      "supplements/resume.json",
+      "supplements/2026-12-12/batch01-primary-definition-backfill/ledger.json"
+    ]
+  },
+  "actual_outcomes": {
+    "first_pass_screens": 4,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 4,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_or_manuscript_leads": 0,
+    "literature_selection_audits_outstanding": 4,
+    "exact_completed_screen_diagnostic_comparisons": 223,
+    "definition_recovery_attempts_still_pending": 64,
+    "remaining_supplemental_definition_gaps": 86,
+    "remaining_historical_gaps": 38,
+    "next_pending_accession": "A002883",
+    "next_untouched_cursor": null,
+    "frame_exhausted_through": "A010000",
+    "screened_10000_milestone": false
+  },
+  "timing": {
+    "elapsed_through_summary_verification_seconds": 927.485,
+    "actual_screens_per_minute_through_summary_verification": 0.2587642926839787,
+    "scope": "Whole measured setup/retrieval/analysis/verification/persistence window, not pure analysis speed. Primary web/model reasoning uninstrumented; retrieval overlaps other work. No old20-entry baseline or population comparison."
+  },
+  "persistence_failure": null,
+  "verification_scope": "All changed blob hashes, unrelated blobs, byte-exact ledger/local/canonical resumes and summary, final main head. Receipt itself verified by subsequent readback.",
+  "master_cumulative_totals": null
+}
