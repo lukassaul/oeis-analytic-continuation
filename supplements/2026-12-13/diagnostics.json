@@ -1,0 +1,55 @@
+{
+  "scope": "Six exact source-table arithmetic comparisons, not enumeration/proof/definition identification. Two singleton convention checks separately retained as conditional structural clues.",
+  "quotient_tests": [
+    {
+      "index": 4,
+      "left": 2,
+      "right": 2,
+      "equal": true
+    },
+    {
+      "index": 5,
+      "left": 10,
+      "right": 10,
+      "equal": true
+    },
+    {
+      "index": 6,
+      "left": 112,
+      "right": 112,
+      "equal": true
+    },
+    {
+      "index": 7,
+      "left": 1890,
+      "right": 1890,
+      "equal": true
+    },
+    {
+      "index": 8,
+      "left": 57138,
+      "right": 57138,
+      "equal": true
+    },
+    {
+      "index": 9,
+      "left": 2842720,
+      "right": 2842720,
+      "equal": true
+    }
+  ],
+  "singleton_checks": [
+    {
+      "oeis": "A007131",
+      "actual": 0,
+      "conditional_expected": 1,
+      "condition": "Standard loopless connected even-degree graph on one vertex"
+    },
+    {
+      "oeis": "A007132",
+      "actual": 1,
+      "expected_two_odd_vertices": 0,
+      "condition": "Usual vertex-degree meaning; fewer than two vertices cannot have two odd vertices"
+    }
+  ]
+}
