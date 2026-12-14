@@ -1,0 +1,72 @@
+{
+  "run_date": "2026-12-14",
+  "screening_protocol": "breadth-first-v1",
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "verified_checkpoints": [
+    {
+      "commit": "9a17aadbe9b605059a19bb4f027da3ac380e2e3e",
+      "changed_blobs": 20,
+      "seconds": 35.69,
+      "elapsed": 459.269
+    },
+    {
+      "commit": "fd84d9ab71d94d229430114d0898e0308644ade8",
+      "changed_blobs": 61,
+      "unrelated_blobs_preserved": 10482,
+      "publication_readback_seconds": 38.78,
+      "elapsed_seconds": 868.049,
+      "readback_exact": [
+        "supplements/resume.json",
+        "supplements/2026-12-14/resume.json",
+        "supplements/2026-12-14/RUN-SUMMARY.json",
+        "supplements/2026-12-14/pending-definition-attempts.json",
+        "supplements/2026-12-14/batch01-primary-definition-backfill/ledger.json"
+      ]
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 2,
+    "screened_ids": [
+      "A006861",
+      "A007006"
+    ],
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 2,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "manuscript_leads": 0,
+    "pending_definition_attempts": 26,
+    "source_refresh_retrievals_not_screens": 122,
+    "screen_diagnostics": 31,
+    "pending_attempt_diagnostics": 1
+  },
+  "resume": {
+    "path": "supplements/resume.json",
+    "latest_ledger": "supplements/2026-12-14/batch01-primary-definition-backfill/ledger.json",
+    "ledger_sha256": "bf80cf4fd800f4ce478b7fd689bc1a92ec55417223481d61b6e1e93645a584c2",
+    "remaining_supplemental": 84,
+    "remaining_historical": 38,
+    "earliest_pending": "A002883",
+    "next_untouched_cursor": null,
+    "frame_exhausted_through": "A010000",
+    "screened_10000_milestone": false,
+    "master_aggregate": null
+  },
+  "timing": {
+    "elapsed_through_summary_verification_seconds": 868.049,
+    "new_screens_per_hour_through_summary_verification": 8.294462639781855,
+    "source_refresh_wall_seconds": 135.4135493020001,
+    "checkpoint_publication_readback_seconds": 35.69,
+    "summary_publication_readback_seconds": 38.78,
+    "active_model_reasoning_seconds": null,
+    "primary_web_seconds": null,
+    "qualification": "Retrieval windows overlap analysis/setup; publication/readback windows include orchestration. Throughput is this bounded definition-backfill cohort only. No old20-entry baseline or population-yield comparison. Receipt publication duration will be known only after this receipt is verified."
+  },
+  "scope": "Two bounded first-pass structural screens. No F(i), no full coefficient-index literature/selection audits, no nonexistence claim.26 attempts and122 retrievals do not add screens. No pending official retrieval failures; auxiliary403/503 failures retained.",
+  "persistence": "Expected-head non-force updates; exact ledgers/local+canonical resumes, changed Git blob identities and preservation of unrelated blobs verified through summary. This receipt will itself be read back before reporting.",
+  "unchanged": "Specialist/proof/selection priorities, correction chains, Nov7/8/9 full-record reconciliation, private status, A010000 frame, schedule, fitting project and original Library identities."
+}
