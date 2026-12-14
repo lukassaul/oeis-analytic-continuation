@@ -1,0 +1,173 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-14",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A006861",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006861",
+        "sequence_identity": "Number of directed site animals on hexagonal lattice.",
+        "mathematical_class": "Rooted directed-site-animal enumeration on an oriented degree-three honeycomb graph",
+        "actual_offset": "1,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            2,
+            3,
+            6,
+            11,
+            21,
+            40,
+            77
+          ],
+          "scope": "Primary Conway-Brak-Guttmann text pp2-4 and Figure1 (printed p9), visually inspected, specify preferred up/right directions and the lower-leftmost starting site. The hexagonal graph is brickwork, with horizontal bonds on alternating pairs and vertical bonds throughout; a coordinate realization is vertical (x,y)->(x,y+1) and horizontal (x,y)->(x+1,y) when x+y is even, rooted at (0,0). Count finite site sets of size n containing this root, every site reachable within the set along preferred edges. This root has two outgoing edges, consistent with a(2)=2. It is not the six-neighbor triangular graph asserted by the exported comment. Actual offset1; a(1)=1; all29 exported values equal primary Table1. No origin value is required by this accession. Primary finite-width transfer construction has growing boundary states; no fixed rational/Binet, Gamma product or certified moment kernel for the coefficient index was recovered in this bounded screen. The source's conjecture about a nonalgebraic generating function is not a theorem and is not a coefficient-index nonexistence statement. No full-index continuation or F(i) established."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Primary Conway-Brak-Guttmann text pp2-4 and Figure1 (printed p9), visually inspected, specify preferred up/right directions and the lower-leftmost starting site. The hexagonal graph is brickwork, with horizontal bonds on alternating pairs and vertical bonds throughout; a coordinate realization is vertical (x,y)->(x,y+1) and horizontal (x,y)->(x+1,y) when x+y is even, rooted at (0,0). Count finite site sets of size n containing this root, every site reachable within the set along preferred edges. This root has two outgoing edges, consistent with a(2)=2. It is not the six-neighbor triangular graph asserted by the exported comment. Actual offset1; a(1)=1; all29 exported values equal primary Table1. No origin value is required by this accession. Primary finite-width transfer construction has growing boundary states; no fixed rational/Binet, Gamma product or certified moment kernel for the coefficient index was recovered in this bounded screen. The source's conjecture about a nonalgebraic generating function is not a theorem and is not a coefficient-index nonexistence statement. No full-index continuation or F(i) established.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 29,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Primary Conway-Brak-Guttmann text pp2-4 and Figure1 (printed p9), visually inspected, specify preferred up/right directions and the lower-leftmost starting site. The hexagonal graph is brickwork, with horizontal bonds on alternating pairs and vertical bonds throughout; a coordinate realization is vertical (x,y)->(x,y+1) and horizontal (x,y)->(x+1,y) when x+y is even, rooted at (0,0). Count finite site sets of size n containing this root, every site reachable within the set along preferred edges. This root has two outgoing edges, consistent with a(2)=2. It is not the six-neighbor triangular graph asserted by the exported comment. Actual offset1; a(1)=1; all29 exported values equal primary Table1. No origin value is required by this accession. Primary finite-width transfer construction has growing boundary states; no fixed rational/Binet, Gamma product or certified moment kernel for the coefficient index was recovered in this bounded screen. The source's conjecture about a nonalgebraic generating function is not a theorem and is not a coefficient-index nonexistence statement. No full-index continuation or F(i) established.",
+        "next_test": "Derive the source-root-specific transfer boundary functional equation and test a spectral/Mellin representation with all-index recovery; distinguish area generating variable from coefficient index. Domain, measure, convergence and uniqueness remain to prove.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A006/A006861.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "bc07f652d5beafca9f4d93f9a7de319a2f365a26852f1b90c839da02574e49dc"
+        },
+        "source_references": [
+          "D. Dhar et al., Enumeration of directed site animals on two-dimensional lattices, J. Phys. A 15 (1982), L279-L284.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "G. Nebe and N. J. A. Sloane, <a href=\"http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/A2.html\">Home page for hexagonal (or triangular) lattice A2</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Conway-Brak-Guttmann author copy dated July9,2001, pp2-4, Figure1 p9, Table1 p10; DOI identifies the journal article as1993, not the upload's indexing dates.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007006",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007006",
+        "sequence_identity": "Number of edges in graph of maximal intersecting families of sets.",
+        "mathematical_class": "Edges of the flip graph of labeled maximal intersecting set families",
+        "actual_offset": "1,3",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            1,
+            3,
+            16,
+            185,
+            10886,
+            10552451
+          ],
+          "scope": "Loeb-Meyerowitz primary indexed abstract defines V_n on all maximal intersecting families of subsets of a fixed labeled n-element ground set, with an edge when |F\\G|=1. An-Mui2024 pp2,4 independently make the graph explicit as the self-complementary-ideal flip graph of the Boolean poset, |I\\J|=|J\\I|=1. Thus one complementary pair is exchanged; families are not quotiented by permutations. The original broken author link and direct OEIS PDF403 remain recorded, but the indexed original abstract and accessible primary An-Mui definitions recover the adjacency convention. Actual offset1 and first values0,1,3,16,185,10886,10552451 retained. At n1 the unique maximal intersecting family gives one vertex/no edges; n2 gives the two dictators joined by one edge. The edge count is half the sum of admissible complementary-pair flips over vertices; the number of Boolean-poset states grows with n, so no fixed-dimensional spectral/rational handler or verified coefficient-index moment continuation follows. No full-index continuation or F(i) established within this bounded definition/structural screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Loeb-Meyerowitz primary indexed abstract defines V_n on all maximal intersecting families of subsets of a fixed labeled n-element ground set, with an edge when |F\\G|=1. An-Mui2024 pp2,4 independently make the graph explicit as the self-complementary-ideal flip graph of the Boolean poset, |I\\J|=|J\\I|=1. Thus one complementary pair is exchanged; families are not quotiented by permutations. The original broken author link and direct OEIS PDF403 remain recorded, but the indexed original abstract and accessible primary An-Mui definitions recover the adjacency convention. Actual offset1 and first values0,1,3,16,185,10886,10552451 retained. At n1 the unique maximal intersecting family gives one vertex/no edges; n2 gives the two dictators joined by one edge. The edge count is half the sum of admissible complementary-pair flips over vertices; the number of Boolean-poset states grows with n, so no fixed-dimensional spectral/rational handler or verified coefficient-index moment continuation follows. No full-index continuation or F(i) established within this bounded definition/structural screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 2,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Loeb-Meyerowitz primary indexed abstract defines V_n on all maximal intersecting families of subsets of a fixed labeled n-element ground set, with an edge when |F\\G|=1. An-Mui2024 pp2,4 independently make the graph explicit as the self-complementary-ideal flip graph of the Boolean poset, |I\\J|=|J\\I|=1. Thus one complementary pair is exchanged; families are not quotiented by permutations. The original broken author link and direct OEIS PDF403 remain recorded, but the indexed original abstract and accessible primary An-Mui definitions recover the adjacency convention. Actual offset1 and first values0,1,3,16,185,10886,10552451 retained. At n1 the unique maximal intersecting family gives one vertex/no edges; n2 gives the two dictators joined by one edge. The edge count is half the sum of admissible complementary-pair flips over vertices; the number of Boolean-poset states grows with n, so no fixed-dimensional spectral/rational handler or verified coefficient-index moment continuation follows. No full-index continuation or F(i) established within this bounded definition/structural screen.",
+        "next_test": "Express total admissible flips through counted self-complementary ideals with a specified flippable element, then seek a recurrence or transform valid for every n. Do not replace labeled vertices by the distinct permutation-quotient graph from Meyerowitz1995.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/22f61a38082e35fa4d80f1b8c92d0874238bd522/seq/A007/A007006.seq",
+          "pinned_commit": "22f61a38082e35fa4d80f1b8c92d0874238bd522",
+          "sha256": "8d676a4de7f200140575c010ae1fa4891095fadf5b7dfabd002028c7cb5dd817"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Jan C. Bioch and Toshihide Ibaraki, <a href=\"https://doi.org/10.1109/71.466629\">Generating and approximating nondominated coteries</a>, IEEE Transactions on parallel and distributed systems 6 (1995), 905-914.",
+          "D. E. Loeb and A. Meyerowitz, <a href=\"http://www.labri.u-bordeaux.fr/~loeb/nov94\">The maximal intersecting family of sets graph</a>, in H. Barcelo and G. Kalai, editors, Proceedings of the Conference on Jerusalem Combinatorics 1993. AMS series Contemporary Mathematics, 1994. [broken link]",
+          "A. Meyerowitz, <a href=\"https://doi.org/10.1016/0195-6698(95)90004-7\">Maximal intersecting families</a>, European J. Combin. 16 (1995), no. 5, 491-501."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Loeb-Meyerowitz indexed abstract (OEIS archived PDF title/date Jan14,2014); An-Mui arXiv2401.01457v2, introduction and section3 definition, pp2/4. No full original theorem/table audit.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 2,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 2,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 31,
+    "literature_selection_audits_outstanding": 2,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
