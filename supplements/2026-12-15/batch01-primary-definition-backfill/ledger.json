@@ -1,0 +1,175 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-15",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A003322",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003322",
+        "sequence_identity": "Necklace permutations.",
+        "mathematical_class": "Symmetry-reduced replacement histories on a two-color cycle",
+        "actual_offset": "1,4",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            1,
+            1,
+            1,
+            2,
+            4,
+            14,
+            57,
+            347
+          ],
+          "scope": "Gould's1974 letter visually inspected on scan page3 quotes Knuth's definition: change an n-bead necklace from all white to all black, allowing rotations/reflections preserving the current pattern. Precisely, at each stage choose an orbit of still-white positions under the stabilizer of the current black/white pattern in D_n, turn the selected bead black, and recursively count histories; two different position orbits remain different histories even if the resulting necklaces are isomorphic. Thus the current2026 export distinguishes A003322 from A397015, which merges resulting-necklace states instead. Initial all-white necklace and actual offset1 are now fixed; first1. The first six source values1,1,1,2,4,14 agree, but Gould quotes62 at n7 versus corrected accession57; this old numerical discrepancy is retained, not substituted. Integer structural description H(S)=sum over D_n-stabilizer orbits of white positions of H(S union {v}), H(all black)=1, starts S empty, with recursion dependent on n. No fixed transfer dimension, rational GF, Binet/Gamma product or coefficient-index transform verified in this bounded screen. No continuation or F(i) established; finite coefficient agreement does not prove an analytic formula."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Gould's1974 letter visually inspected on scan page3 quotes Knuth's definition: change an n-bead necklace from all white to all black, allowing rotations/reflections preserving the current pattern. Precisely, at each stage choose an orbit of still-white positions under the stabilizer of the current black/white pattern in D_n, turn the selected bead black, and recursively count histories; two different position orbits remain different histories even if the resulting necklaces are isomorphic. Thus the current2026 export distinguishes A003322 from A397015, which merges resulting-necklace states instead. Initial all-white necklace and actual offset1 are now fixed; first1. The first six source values1,1,1,2,4,14 agree, but Gould quotes62 at n7 versus corrected accession57; this old numerical discrepancy is retained, not substituted. Integer structural description H(S)=sum over D_n-stabilizer orbits of white positions of H(S union {v}), H(all black)=1, starts S empty, with recursion dependent on n. No fixed transfer dimension, rational GF, Binet/Gamma product or coefficient-index transform verified in this bounded screen. No continuation or F(i) established; finite coefficient agreement does not prove an analytic formula.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 7,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Gould's1974 letter visually inspected on scan page3 quotes Knuth's definition: change an n-bead necklace from all white to all black, allowing rotations/reflections preserving the current pattern. Precisely, at each stage choose an orbit of still-white positions under the stabilizer of the current black/white pattern in D_n, turn the selected bead black, and recursively count histories; two different position orbits remain different histories even if the resulting necklaces are isomorphic. Thus the current2026 export distinguishes A003322 from A397015, which merges resulting-necklace states instead. Initial all-white necklace and actual offset1 are now fixed; first1. The first six source values1,1,1,2,4,14 agree, but Gould quotes62 at n7 versus corrected accession57; this old numerical discrepancy is retained, not substituted. Integer structural description H(S)=sum over D_n-stabilizer orbits of white positions of H(S union {v}), H(all black)=1, starts S empty, with recursion dependent on n. No fixed transfer dimension, rational GF, Binet/Gamma product or coefficient-index transform verified in this bounded screen. No continuation or F(i) established; finite coefficient agreement does not prove an analytic formula.",
+        "next_test": "Recover the1994 correspondence correcting the early count and derive a cycle-index/stabilizer recurrence uniform in n; then test whether a coefficient-index transform can satisfy all actual indices. Do not identify histories solely by successor necklace.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A003/A003322.seq",
+          "pinned_commit": "7d95608e7c94f8570f34ba7b8b77a32e1aad2c60",
+          "sha256": "9aaca7ffcf4c3753f709be8e1a52ae4076504bf38b4e335e4855b076f9015c22"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "Martin Fuller, <a href=\"/A003322/b003322.txt\">Table of n, a(n) for n = 1..35</a>",
+          "H. W. Gould, <a href=\"/A002998/a002998.pdf\">Letters to N. J. A. Sloane, 1974</a>.",
+          "D. E. Knuth, <a href=\"https://doi.org/10.2307/2318994\">Computer science and its relation to mathematics</a>, Amer. Math. Monthly, 81 (1974), 323-343. doi: 10.2307/2318994.",
+          "D. E. Knuth, H. Wilf, C. L. Mallows, & D. Klarner, <a href=\"/A003322/a003322.pdf\">Correspondence, 1994</a>,",
+          "<a href=\"/index/Ne#necklaces\">Index entries for sequences related to necklaces</a>."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Gould1974 letters, https://oeis.org/A002998/a002998.pdf, page3 visually inspected through web screenshot; indexed definition agrees. Current full pinned OEIS comment June13,2026 specifies the pre-replacement versus post-replacement distinction.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A008403",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A008403",
+        "sequence_identity": "G-symmetric Costas arrays of order n that are inequivalent under dihedral group but are not given by the Welch construction.",
+        "mathematical_class": "Dihedral orbits of G-symmetric Costas permutation arrays excluding Welch orbits",
+        "actual_offset": "1,8",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            3
+          ],
+          "scope": "Jedwab-Wodlinger primary revision Apr23,2014 Definition4.8 gives G-symmetry: for even n, gamma(j+n/2)+gamma(j)=n+1 for j1..n/2; for odd n, gamma((n+1)/2)=(n+1)/2 and gamma(j+(n+1)/2)+gamma(j)=n+1 for j1..(n-1)/2. Costas means all rightward displacement vectors between1 entries are distinct, equivalently each row of the difference triangle has no repetition (Lemma2.2(ii)). Theorem4.14 defines W1(p,phi,c) on order p-1 by gamma(j)=least positive residue of phi^(j+c-1) mod p, p prime, phi primitive, c0..p-2. Interpret the accession as D4-orbits containing a G-symmetric representative but no Welch representative, since G-symmetry itself need not hold for every transformed representative. Actual offset1 and all23 source values retained; at n1 the singleton is Welch (p2) so exclusion gives0; at n3 G-symmetry forces center2 and remaining endpoints1/3, both possible monotone permutations repeat a width1 difference, giving0. Primary supplies structure, not a fresh certification of the23 counts. Source Taylor handbook table and related A008404 reference trail retained. Growing permutation spaces and prime/primitive-root construction do not yield a finite spectrum, Gamma product, or verified coefficient-index continuation under routine handlers. No continuation or F(i) established within this bounded scope."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Jedwab-Wodlinger primary revision Apr23,2014 Definition4.8 gives G-symmetry: for even n, gamma(j+n/2)+gamma(j)=n+1 for j1..n/2; for odd n, gamma((n+1)/2)=(n+1)/2 and gamma(j+(n+1)/2)+gamma(j)=n+1 for j1..(n-1)/2. Costas means all rightward displacement vectors between1 entries are distinct, equivalently each row of the difference triangle has no repetition (Lemma2.2(ii)). Theorem4.14 defines W1(p,phi,c) on order p-1 by gamma(j)=least positive residue of phi^(j+c-1) mod p, p prime, phi primitive, c0..p-2. Interpret the accession as D4-orbits containing a G-symmetric representative but no Welch representative, since G-symmetry itself need not hold for every transformed representative. Actual offset1 and all23 source values retained; at n1 the singleton is Welch (p2) so exclusion gives0; at n3 G-symmetry forces center2 and remaining endpoints1/3, both possible monotone permutations repeat a width1 difference, giving0. Primary supplies structure, not a fresh certification of the23 counts. Source Taylor handbook table and related A008404 reference trail retained. Growing permutation spaces and prime/primitive-root construction do not yield a finite spectrum, Gamma product, or verified coefficient-index continuation under routine handlers. No continuation or F(i) established within this bounded scope.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 2,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Jedwab-Wodlinger primary revision Apr23,2014 Definition4.8 gives G-symmetry: for even n, gamma(j+n/2)+gamma(j)=n+1 for j1..n/2; for odd n, gamma((n+1)/2)=(n+1)/2 and gamma(j+(n+1)/2)+gamma(j)=n+1 for j1..(n-1)/2. Costas means all rightward displacement vectors between1 entries are distinct, equivalently each row of the difference triangle has no repetition (Lemma2.2(ii)). Theorem4.14 defines W1(p,phi,c) on order p-1 by gamma(j)=least positive residue of phi^(j+c-1) mod p, p prime, phi primitive, c0..p-2. Interpret the accession as D4-orbits containing a G-symmetric representative but no Welch representative, since G-symmetry itself need not hold for every transformed representative. Actual offset1 and all23 source values retained; at n1 the singleton is Welch (p2) so exclusion gives0; at n3 G-symmetry forces center2 and remaining endpoints1/3, both possible monotone permutations repeat a width1 difference, giving0. Primary supplies structure, not a fresh certification of the23 counts. Source Taylor handbook table and related A008404 reference trail retained. Growing permutation spaces and prime/primitive-root construction do not yield a finite spectrum, Gamma product, or verified coefficient-index continuation under routine handlers. No continuation or F(i) established within this bounded scope.",
+        "next_test": "Read the exact Taylor handbook table for independent convention confirmation and use orbit-wise inclusion/exclusion for Welch classes; seek a uniform structural transform without replacing the ordinal/order index by a finite-field parameter.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A008/A008403.seq",
+          "pinned_commit": "7d95608e7c94f8570f34ba7b8b77a32e1aad2c60",
+          "sha256": "456fc83c3b3dba049f3989266858ee56ce3725aa98dd66195a4e852f1ca31c46"
+        },
+        "source_references": [
+          "CRC Handbook of Combinatorial Designs, C. Colbourn and J. Dinitz, Editors, IV.7: Costas Arrays by Herbert Taylor (IV.7.6, page 259, Table 2.29).",
+          "Eric Weisstein's World of Mathematics, <a href=\"https://mathworld.wolfram.com/CostasArray.html\">Costas Array</a>."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "Jedwab-Wodlinger Structural properties of Costas arrays, author PDF revision Apr23,2014: introduction, Lemma2.2(ii), Definition4.8 and Theorem4.14 read. The orbit interpretation agrees with the current export title; no independent enumeration or full literature audit.",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 2,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 2,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 9,
+    "literature_selection_audits_outstanding": 2,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
