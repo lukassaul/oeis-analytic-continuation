@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-16",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A006803",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006803",
+        "sequence_identity": "Percolation series for hexagonal lattice.",
+        "mathematical_class": "High-density directed triangular bond percolation probability coefficients",
+        "actual_offset": "0,6",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            0,
+            -1,
+            0,
+            -3,
+            1,
+            -9
+          ],
+          "scope": "Actual offset0 and a0=1 retained. Primary TableVIII matches all exported terms. q=1-p; directed graph is Figure1. The appendix fixes the site origin as occupied. This is a stabilized finite-lattice coefficient sequence, not index continuation; no full-index formula established by routine handlers in this bounded scope."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Actual offset0 and a0=1 retained. Primary TableVIII matches all exported terms. q=1-p; directed graph is Figure1. The appendix fixes the site origin as occupied. This is a stabilized finite-lattice coefficient sequence, not index continuation; no full-index formula established by routine handlers in this bounded scope.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 35,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Actual offset0 and a0=1 retained. Primary TableVIII matches all exported terms. q=1-p; directed graph is Figure1. The appendix fixes the site origin as occupied. This is a stabilized finite-lattice coefficient sequence, not index continuation; no full-index formula established by routine handlers in this bounded scope.",
+        "next_test": "Seek an index-transform prescription for the coefficient-stabilized animal/perimeter expression; prove convergence, branches and recovery at every actual index before F(i).",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A006/A006803.seq",
+          "pinned_commit": "7d95608e7c94f8570f34ba7b8b77a32e1aad2c60",
+          "sha256": "3d3e9173312ebc7d5202532253deaeee946b1e8705c721bb13b9bc70400db978"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Jensen, <a href=\"/A006803/b006803.txt\">Table of n, a(n) for n = 0..51</a>",
+          "J. Blease, <a href=\"https://doi.org/10.1088/0022-3719/10/7/003\">Series expansions for the directed-bond percolation problem</a>, J. Phys C vol 10 no 7 (1977), 917-924.",
+          "J. W. Essam, A. J. Guttmann and K. De'Bell, <a href=\"https://doi.org/10.1088/0305-4470/21/19/018\">On two-dimensional directed percolation</a>, J. Phys. A 21 (1988), 3815-3832.",
+          "I. Jensen, <a href=\"https://web.archive.org/web/20190419141853/https://researchers.ms.unimelb.edu.au/~ij@unimelb/dirperc/series/triabond_pp.ser\">More terms</a>",
+          "Iwan Jensen and Anthony J. Guttmann, <a href=\"https://arxiv.org/abs/cond-mat/9509121\">Series expansions of the percolation probability for directed square and honeycomb lattices</a>, arXiv:cond-mat/9509121, 1995; J. Phys. A 28 (1995), no. 17, 4813-4833.",
+          "G. Nebe and N. J. A. Sloane, <a href=\"http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/A2.html\">Home page for hexagonal (or triangular) lattice A2</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "triangular: Jensen/Guttmann cond-mat/9511084v1 section2/Figure1, TableVIII, AppendixA.1",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006836",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006836",
+        "sequence_identity": "Percolation series for directed hexagonal lattice.",
+        "mathematical_class": "High-density directed triangular site percolation probability coefficients",
+        "actual_offset": "0,5",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            0,
+            0,
+            -1,
+            -2,
+            -5,
+            -10,
+            -20
+          ],
+          "scope": "Actual offset0 and a0=1 retained. Primary TableIII matches all exported terms. q=1-p; directed graph is Figure1. The appendix fixes the site origin as occupied. This is a stabilized finite-lattice coefficient sequence, not index continuation; no full-index formula established by routine handlers in this bounded scope."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Actual offset0 and a0=1 retained. Primary TableIII matches all exported terms. q=1-p; directed graph is Figure1. The appendix fixes the site origin as occupied. This is a stabilized finite-lattice coefficient sequence, not index continuation; no full-index formula established by routine handlers in this bounded scope.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 30,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Actual offset0 and a0=1 retained. Primary TableIII matches all exported terms. q=1-p; directed graph is Figure1. The appendix fixes the site origin as occupied. This is a stabilized finite-lattice coefficient sequence, not index continuation; no full-index formula established by routine handlers in this bounded scope.",
+        "next_test": "Seek an index-transform prescription for the coefficient-stabilized animal/perimeter expression; prove convergence, branches and recovery at every actual index before F(i).",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A006/A006836.seq",
+          "pinned_commit": "7d95608e7c94f8570f34ba7b8b77a32e1aad2c60",
+          "sha256": "8cb72fd06a35d09cceabb703b207a49259c8be013b0c2eef56713ccdf6c429d2"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. Jensen, <a href=\"/A006836/b006836.txt\">Table of n, a(n) for n = 0..35</a> (from link below)",
+          "J. W. Essam, A. J. Guttmann and K. De'Bell, <a href=\"https://doi.org/10.1088/0305-4470/21/19/018\">On two-dimensional directed percolation</a>, J. Phys. A 21 (1988), 3815-3832.",
+          "I. Jensen, <a href=\"https://researchers.ms.unimelb.edu.au/~ij@unimelb/dirperc/series/triasite_pp.ser\">More terms</a>",
+          "Iwan Jensen, Anthony J. Guttmann, <a href=\"https://arxiv.org/abs/cond-mat/9509121\">Series expansions of the percolation probability for directed square and honeycomb lattices</a>, arXiv:cond-mat/9509121, 1995; J. Phys. A 28 (1995), no. 17, 4813-4833.",
+          "G. Nebe and N. J. A. Sloane, <a href=\"http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/A2.html\">Home page for hexagonal (or triangular) lattice A2</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "triangular: Jensen/Guttmann cond-mat/9511084v1 section2/Figure1, TableIII, AppendixA.1",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 2,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 2,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 65,
+    "literature_selection_audits_outstanding": 2,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}
