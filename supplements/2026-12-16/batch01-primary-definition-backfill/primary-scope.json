@@ -1,0 +1,50 @@
+{
+  "screening_protocol": "breadth-first-v1",
+  "scope": "Primary definitions/normalization/selected tables only; coefficient-index literature/selection/novelty audits deferred.",
+  "sources": [
+    {
+      "key": "convex",
+      "url": "https://www.researchgate.net/profile/Anthony-Guttmann/publication/225767112_Enumeration_of_three-dimensional_convex_polygons/links/02e7e514b50c289231000000/Enumeration-of-three-dimensional-convex-polygons.pdf",
+      "publication": "Bousquet-Melou and Guttmann, Ann.Comb.1(1997)27-53, DOI10.1007/BF02558462",
+      "sections": "2.1; Proposition4.1/4.12; following Remarks1,5; Table1",
+      "original_bytes_sha256": null,
+      "reason": "Web primary PDF read; direct source403.",
+      "selected_evidence": "Translation classes, axes fixed, unoriented elementary cycles. Convex perimeter=twice sum of coordinate bounding-box side lengths. Strict3D counts at perimeters4..18:0,16,180,2076,24320,283800,3271452,37122924. Embedded count for n>=2 adds three planar orientations. Planar unoriented GF=t^2(1-6t+11t^2-4t^3)/(1-4t)^2-4t^4/(1-4t)^(3/2), germ at0. Primary permits special perimeter2 loops; accession starts perimeter4, so those do not enter. No complex index formula extracted."
+    },
+    {
+      "key": "poly",
+      "url": "https://arxiv.org/pdf/hep-lat/9212032v1",
+      "sha256": "b866f359ca4bc0f75d534f8561cc2a286edd0680a0b37e3f7d8a741830609bff",
+      "sections": "section2 pp6-7",
+      "selected_evidence": "Maximally extended polygons intersect a transverse coordinate plane at most twice; finite-lattice expansion, not index continuation."
+    },
+    {
+      "key": "sphere",
+      "url": "https://arxiv.org/pdf/hep-lat/9703018",
+      "sha256": "5652645f238332885ee6c0d061975403066be5f2bcdc96d18782136be1c05a4f",
+      "sections": "sectionII Eq3",
+      "selected_evidence": "Zero-field unit-spin susceptibility chi(N,beta)=sum_x <v(0).v(x)>_connected=1+sum_r a_r(N) beta^r, nearest-neighbor sc/bcc lattice. Large-N scaling specified by companion paper; no bare lattice Green-function coefficient substitution."
+    },
+    {
+      "key": "sphere-limit",
+      "url": "https://arxiv.org/pdf/hep-lat/9710092",
+      "original_bytes_sha256": null,
+      "sections": "sectionII pp3-4",
+      "selected_evidence": "Spherical limit keeps beta_tilde=beta/N fixed; coefficients are lim_(N->infinity) N^r a_r(N). Continuation in N is separate from continuation in r. Modern square-lattice tabulation not substituted for sc/bcc coefficients."
+    },
+    {
+      "key": "theta",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2F4A3BBE8A6237461BAEE99D233A5757/S0027763000003391a.pdf/siegel_modular_forms_and_theta_series_attached_to_quaternion_algebras.pdf",
+      "sha256": "279fb13b998183d9ae0e7a1ca80539968006a1cc2214d28ee586006eee784dad",
+      "sections": "Corollary9.3 and remarks pp86-88; Hashimoto tablep87",
+      "selected_evidence": "Prime levels N with nonzero indicated theta-relation space; maximal quaternion orders. Ternary lattices L_i=(Z*1+2R_i) intersect trace-zero D. Theta dependence corresponds to a cuspidal Hecke eigenform with central L^(N)(psi,1)=0 and the stated eigencharacter condition. All60 listed prime levels match, not new membership/completeness certification."
+    },
+    {
+      "key": "braid",
+      "url": "https://mathdept.byu.edu/~steve/Braid_groups.dvi",
+      "sha256": "86a84b860cc18ea8c79284d6f3b26073c61361b7e58f2d50beccc5d5da58438f",
+      "sections": "section1 Eq1.2; Theorem7.1, Example7.2, section8",
+      "selected_evidence": "A(n;i,j) spans commuting monomials a_ik*a_kl*...*a_sj. Grade by total degree. P(4;1,2)=t+2t^2+7t^3+18t^4+42t^5+88t^6+176t^7+324t^8+581t^9+984t^10+1631t^11+2594t^12+4055t^13+6140t^14+9164t^15+.... Rationality theorem alone supplies no audited full-index formula here."
+    }
+  ]
+}

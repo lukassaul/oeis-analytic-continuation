@@ -1,0 +1,392 @@
+{
+  "schema_version": 2,
+  "methodology_version": 2,
+  "scoring_policy_version": 2,
+  "screening_protocol": "breadth-first-v1",
+  "run_date": "2026-12-16",
+  "cohort": "New first-pass screens of previously pending supplemental/historical definition gaps; no repeat screen of prior reviewed entries.",
+  "entries": [
+    {
+      "oeis": "A003279",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003279",
+        "sequence_identity": "High temperature series for spherical model susceptibility on 3-dimensional simple cubic lattice.",
+        "mathematical_class": "Spherical-model high-temperature susceptibility coefficients; simple cubic lattice",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            6,
+            30,
+            144,
+            666,
+            3024,
+            13476,
+            59328
+          ],
+          "scope": "Actual offset0 and a0=1 retained. The primary O(N) definition and scaled variable beta_tilde=beta/N identify susceptibility rather than a bare lattice Green function. Routine rational/Gamma/moment coefficient-index handlers yield no justified full-index formula in this bounded screen; spin-dimension interpolation is a different variable."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Actual offset0 and a0=1 retained. The primary O(N) definition and scaled variable beta_tilde=beta/N identify susceptibility rather than a bare lattice Green function. Routine rational/Gamma/moment coefficient-index handlers yield no justified full-index formula in this bounded screen; spin-dimension interpolation is a different variable.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Actual offset0 and a0=1 retained. The primary O(N) definition and scaled variable beta_tilde=beta/N identify susceptibility rather than a bare lattice Green function. Routine rational/Gamma/moment coefficient-index handlers yield no justified full-index formula in this bounded screen; spin-dimension interpolation is a different variable.",
+        "next_test": "Recover the Joyce spherical constraint in the same temperature normalization, then test a Lagrange-inversion or discontinuity representation with every actual index including zero.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A003/A003279.seq",
+          "pinned_commit": "7d95608e7c94f8570f34ba7b8b77a32e1aad2c60",
+          "sha256": "7731e79dc00e09437f1dfa8fe26c1653dba0bfc3c496b404382205b9cd7c1cd1"
+        },
+        "source_references": [
+          "G. S. Joyce, Critical properties of the spherical model, in C. Domb and M. S. Green, Phase Transitions and Critical Phenomena, Ac. Press 1972, Vol. 2; see especially pp. 404, 425.",
+          "G. S. Joyce, The simple cubic lattice Green function, Phil. Trans. Roy. Soc., 273 (1972), 583-610.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "sphere: hep-lat/9703018v3 sectionII Eq3 plus hep-lat/9710092v1 sectionII large-N paragraph",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A003494",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A003494",
+        "sequence_identity": "High temperature series for susceptibility for spherical model on b.c.c. lattice.",
+        "mathematical_class": "Spherical-model high-temperature susceptibility coefficients; body-centered cubic lattice",
+        "actual_offset": "0,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 0,
+          "first_terms": [
+            1,
+            8,
+            56,
+            384,
+            2536,
+            16512,
+            105664,
+            669696
+          ],
+          "scope": "Actual offset0 and a0=1 retained. Use the same primary susceptibility and large-N scaled temperature definition as A003279, with bcc nearest-neighbor lattice. Routine rational/Gamma/moment coefficient-index handlers supply no justified full-index formula in the bounded screen; continuation in N does not continue coefficient index."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Actual offset0 and a0=1 retained. Use the same primary susceptibility and large-N scaled temperature definition as A003279, with bcc nearest-neighbor lattice. Routine rational/Gamma/moment coefficient-index handlers supply no justified full-index formula in the bounded screen; continuation in N does not continue coefficient index.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 0,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Actual offset0 and a0=1 retained. Use the same primary susceptibility and large-N scaled temperature definition as A003279, with bcc nearest-neighbor lattice. Routine rational/Gamma/moment coefficient-index handlers supply no justified full-index formula in the bounded screen; continuation in N does not continue coefficient index.",
+        "next_test": "Derive the bcc spherical constraint and compare the normalized coefficient identity including origin before attempting a selected index transform.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A003/A003494.seq",
+          "pinned_commit": "7d95608e7c94f8570f34ba7b8b77a32e1aad2c60",
+          "sha256": "51918fb7eddaa09a0b99d1df96dff00d03088ace6302933c5801213a79e16347"
+        },
+        "source_references": [
+          "G. S. Joyce, Critical properties of the spherical model, in C. Domb and M. S. Green, Phase Transitions and Critical Phenomena, Ac. Press 1972, Vol. 2; see especially pp. 404, 425.",
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "<a href=\"/index/Ba#bcc\">Index entries for sequences related to b.c.c. lattice</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "sphere: hep-lat/9703018v3 sectionII Eq3 plus hep-lat/9710092v1 sectionII large-N paragraph",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006476",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006476",
+        "sequence_identity": "From relations between Siegel theta series.",
+        "mathematical_class": "Ordinal list of prime levels with nonzero theta-relation/central-L-value kernel",
+        "actual_offset": "1,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 1,
+          "first_terms": [
+            389,
+            433,
+            563,
+            571,
+            643,
+            709,
+            997,
+            1061
+          ],
+          "scope": "Actual offset1 begins389. Hashimoto's primary table lists prime levels where the indicated theta-relation space is nonzero; all60 exported levels match. Corollary9.3 and the subsequent remark relate dependence to a cuspidal Hecke eigenform with central L-value zero. No ordinal-index continuation found in this bounded screen; neither finite-table completeness nor a new L-value theorem proved."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Actual offset1 begins389. Hashimoto's primary table lists prime levels where the indicated theta-relation space is nonzero; all60 exported levels match. Corollary9.3 and the subsequent remark relate dependence to a cuspidal Hecke eigenform with central L-value zero. No ordinal-index continuation found in this bounded screen; neither finite-table completeness nor a new L-value theorem proved.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 60,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Actual offset1 begins389. Hashimoto's primary table lists prime levels where the indicated theta-relation space is nonzero; all60 exported levels match. Corollary9.3 and the subsequent remark relate dependence to a cuspidal Hecke eigenform with central L-value zero. No ordinal-index continuation found in this bounded screen; neither finite-table completeness nor a new L-value theorem proved.",
+        "next_test": "Recover an exact arithmetic membership algorithm with the stated maximal-order/eigencharacter conditions, then distinguish prime-level membership from ordinal-index continuation.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A006/A006476.seq",
+          "pinned_commit": "7d95608e7c94f8570f34ba7b8b77a32e1aad2c60",
+          "sha256": "00dfff435b2b825d409c9b2593d46c87d043036d8910554e2849effed998af99"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "S. Boecherer and R. Schultze-Pillot, <a href=\"http://projecteuclid.org/euclid.nmj/1118782781\">Siegel modular forms and theta series attached to quaternion algebras</a>, Nagoya Math. J. 121 (1991), 35-96."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "theta: Boecherer/Schulze-Pillot1991 Corollary9.3 pp86-88 and Hashimoto table p87",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A006783",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A006783",
+        "sequence_identity": "Maximally extended polygons of length 2n on cubic lattice.",
+        "mathematical_class": "Translation classes of unoriented convex self-avoiding polygons embedded in cubic lattice",
+        "actual_offset": "2,1",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            3,
+            22,
+            201,
+            2160,
+            24680,
+            285384,
+            3278484,
+            37154172
+          ],
+          "scope": "Actual offset2, perimeter2n. Primary convexity is minimal perimeter for the coordinate bounding box. The strict-3D table needs three planar orientations: a(n)=c3(n)+3*c2(n), n>=2. Eight finite table/GF comparisons match; these are diagnostics. The known perimeter GF is not coefficient-index continuation; none established in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Actual offset2, perimeter2n. Primary convexity is minimal perimeter for the coordinate bounding box. The strict-3D table needs three planar orientations: a(n)=c3(n)+3*c2(n), n>=2. Eight finite table/GF comparisons match; these are diagnostics. The known perimeter GF is not coefficient-index continuation; none established in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 8,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Actual offset2, perimeter2n. Primary convexity is minimal perimeter for the coordinate bounding box. The strict-3D table needs three planar orientations: a(n)=c3(n)+3*c2(n), n>=2. Eight finite table/GF comparisons match; these are diagnostics. The known perimeter GF is not coefficient-index continuation; none established in this bounded screen.",
+        "next_test": "Use the correctly normalized mixed-dimensional GF to test an index-contour or moment kernel; prove domain, branch and all-index recovery before any F(i).",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A006/A006783.seq",
+          "pinned_commit": "7d95608e7c94f8570f34ba7b8b77a32e1aad2c60",
+          "sha256": "8333721c2a73deb858656553d71e7d2291c27e4ac93e4bdca4e0c5fdde9c3adc"
+        },
+        "source_references": [
+          "N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).",
+          "I. G. Enting and A. J. Guttmann, <a href=\"https://doi.org/10.1088/0305-4470/22/14/013\">Area-weighted moments of convex polygons on the square lattice</a>, J. Phys. A 22 (1989), 2639-2642."
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "convex: Bousquet-Melou/Guttmann1997 section2.1, Proposition4.1/4.12, Remark1 and Table1; Enting/Guttmann1992 section2",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    },
+    {
+      "oeis": "A007991",
+      "review_status": "SCREENED",
+      "continuation": "NO",
+      "literature": "UNRESOLVED",
+      "F_i": null,
+      "research_record": {
+        "oeis_identifier": "A007991",
+        "sequence_identity": "Poincaré series [or Poincare series] of Lie algebra associated with a certain braid group.",
+        "mathematical_class": "Hilbert/Poincare coefficients of commuting directed-word monomial spaces",
+        "actual_offset": "2,2",
+        "exceptional_term_handling": {
+          "first_actual_index": 2,
+          "first_terms": [
+            1,
+            2,
+            7,
+            18,
+            42,
+            88,
+            176,
+            324
+          ],
+          "scope": "Actual offset2: a(n)=dim A_(n-1)(4;1,2), not degree n. Primary section1 defines commuting ij-word monomials along directed paths; Example7.2 supplies all15 listed terms. Theorem7.1 proves rationality with cyclotomic denominator. Explicit rational numerator, polynomial quotient and full-index continuation remain uncomputed in this bounded screen."
+        },
+        "explicit_continuation_formula": null,
+        "analytic_domain_and_branches": null,
+        "derivation_proof_status": "no_continuation_found_in_bounded_scope",
+        "derivation": "Actual offset2: a(n)=dim A_(n-1)(4;1,2), not degree n. Primary section1 defines commuting ij-word monomials along directed paths; Example7.2 supplies all15 listed terms. Theorem7.1 proves rationality with cyclotomic denominator. Explicit rational numerator, polynomial quotient and full-index continuation remain uncomputed in this bounded screen.",
+        "proof_references": [],
+        "integer_verification": {
+          "exact_diagnostic_terms": 15,
+          "independent_enumeration": false,
+          "samples_are_not_proof": true
+        },
+        "uniqueness_status": "deferred",
+        "admissible_function_class": null,
+        "literature_status": "unresolved",
+        "exact_publication_evidence": null,
+        "search_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "provisional_research_interest_score": null,
+        "score_rationale": "Unscored; difficulty and continuation success are separate from research interest.",
+        "investigation_status": "provisional",
+        "continuation_outcome": "no_continuation_found",
+        "rigorous_continuation": false,
+        "distinguished_continuation": false,
+        "F_i": null,
+        "candidate_formula_or_mechanism": null,
+        "attempted_methods": "Actual offset2: a(n)=dim A_(n-1)(4;1,2), not degree n. Primary section1 defines commuting ij-word monomials along directed paths; Example7.2 supplies all15 listed terms. Theorem7.1 proves rationality with cyclotomic denominator. Explicit rational numerator, polynomial quotient and full-index continuation remain uncomputed in this bounded screen.",
+        "next_test": "Compute the rational Hilbert series by the published section8 method; retain any polynomial quotient and prove the shifted formula covers all actual n>=2 before promotion.",
+        "novelty": "PROVISIONAL; no novelty claim",
+        "journal_viability": "not a manuscript candidate",
+        "screening_protocol": "breadth-first-v1",
+        "audit_scope": "Full pinned export: definition, actual offset, first terms, formulas/programs, reference trails. Primary definitions/selected tables checked only where primary_evidence is supplied; full coefficient-index literature, uniqueness and independent enumeration deferred.",
+        "method_version": 2,
+        "scoring_policy_version": 2,
+        "retrieval_provenance": {
+          "url": "https://raw.githubusercontent.com/oeis/oeisdata/7d95608e7c94f8570f34ba7b8b77a32e1aad2c60/seq/A007/A007991.seq",
+          "pinned_commit": "7d95608e7c94f8570f34ba7b8b77a32e1aad2c60",
+          "sha256": "2d7ce0c053063b239d21eb48631de53ed6dba88498b6da1df74c586819e70caf"
+        },
+        "source_references": [
+          "S. P. Humphries, Braid groups, infinite Lie algebras of Cartan type and rings of invariants, Topology and its Applications, 95 (3) (1999) pp. 173-205.",
+          "S. P. Humphries, <a href=\"http://www.math.byu.edu/~steve/\">Home page</a>"
+        ],
+        "primary_evidence": {
+          "shared_record": "primary-scope.json",
+          "section": "braid: Humphries author DVI section1 Eq1.2, Theorem7.1 and Example7.2",
+          "scope": "Definition, arity/series normalization and selected finite table entries only; not a full literature audit."
+        }
+      },
+      "screening_protocol": "breadth-first-v1"
+    }
+  ],
+  "counts": {
+    "first_pass_screens": 5,
+    "verified_positives": 0,
+    "rigorous": 0,
+    "candidates": 0,
+    "bounded_unresolved": 5,
+    "fully_audited": 0,
+    "distinguished": 0,
+    "new_ranked_leads": 0,
+    "exact_small_diagnostic_comparisons": 83,
+    "literature_selection_audits_outstanding": 5,
+    "new_pending_definition_gaps": 0,
+    "final_source_retrieval_failures": 0
+  },
+  "master_cumulative_totals": null
+}

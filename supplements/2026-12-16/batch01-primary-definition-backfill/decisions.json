@@ -1,0 +1,37 @@
+{
+  "3279": {
+    "mathematical_class": "Spherical-model high-temperature susceptibility coefficients; simple cubic lattice",
+    "note": "Actual offset0 and a0=1 retained. The primary O(N) definition and scaled variable beta_tilde=beta/N identify susceptibility rather than a bare lattice Green function. Routine rational/Gamma/moment coefficient-index handlers yield no justified full-index formula in this bounded screen; spin-dimension interpolation is a different variable.",
+    "next_test": "Recover the Joyce spherical constraint in the same temperature normalization, then test a Lagrange-inversion or discontinuity representation with every actual index including zero.",
+    "primary": "sphere: hep-lat/9703018v3 sectionII Eq3 plus hep-lat/9710092v1 sectionII large-N paragraph",
+    "candidate": null
+  },
+  "3494": {
+    "mathematical_class": "Spherical-model high-temperature susceptibility coefficients; body-centered cubic lattice",
+    "note": "Actual offset0 and a0=1 retained. Use the same primary susceptibility and large-N scaled temperature definition as A003279, with bcc nearest-neighbor lattice. Routine rational/Gamma/moment coefficient-index handlers supply no justified full-index formula in the bounded screen; continuation in N does not continue coefficient index.",
+    "next_test": "Derive the bcc spherical constraint and compare the normalized coefficient identity including origin before attempting a selected index transform.",
+    "primary": "sphere: hep-lat/9703018v3 sectionII Eq3 plus hep-lat/9710092v1 sectionII large-N paragraph",
+    "candidate": null
+  },
+  "6783": {
+    "mathematical_class": "Translation classes of unoriented convex self-avoiding polygons embedded in cubic lattice",
+    "note": "Actual offset2, perimeter2n. Primary convexity is minimal perimeter for the coordinate bounding box. The strict-3D table needs three planar orientations: a(n)=c3(n)+3*c2(n), n>=2. Eight finite table/GF comparisons match; these are diagnostics. The known perimeter GF is not coefficient-index continuation; none established in this bounded screen.",
+    "next_test": "Use the correctly normalized mixed-dimensional GF to test an index-contour or moment kernel; prove domain, branch and all-index recovery before any F(i).",
+    "primary": "convex: Bousquet-Melou/Guttmann1997 section2.1, Proposition4.1/4.12, Remark1 and Table1; Enting/Guttmann1992 section2",
+    "candidate": null
+  },
+  "6476": {
+    "mathematical_class": "Ordinal list of prime levels with nonzero theta-relation/central-L-value kernel",
+    "note": "Actual offset1 begins389. Hashimoto's primary table lists prime levels where the indicated theta-relation space is nonzero; all60 exported levels match. Corollary9.3 and the subsequent remark relate dependence to a cuspidal Hecke eigenform with central L-value zero. No ordinal-index continuation found in this bounded screen; neither finite-table completeness nor a new L-value theorem proved.",
+    "next_test": "Recover an exact arithmetic membership algorithm with the stated maximal-order/eigencharacter conditions, then distinguish prime-level membership from ordinal-index continuation.",
+    "primary": "theta: Boecherer/Schulze-Pillot1991 Corollary9.3 pp86-88 and Hashimoto table p87",
+    "candidate": null
+  },
+  "7991": {
+    "mathematical_class": "Hilbert/Poincare coefficients of commuting directed-word monomial spaces",
+    "note": "Actual offset2: a(n)=dim A_(n-1)(4;1,2), not degree n. Primary section1 defines commuting ij-word monomials along directed paths; Example7.2 supplies all15 listed terms. Theorem7.1 proves rationality with cyclotomic denominator. Explicit rational numerator, polynomial quotient and full-index continuation remain uncomputed in this bounded screen.",
+    "next_test": "Compute the rational Hilbert series by the published section8 method; retain any polynomial quotient and prove the shifted formula covers all actual n>=2 before promotion.",
+    "primary": "braid: Humphries author DVI section1 Eq1.2, Theorem7.1 and Example7.2",
+    "candidate": null
+  }
+}
